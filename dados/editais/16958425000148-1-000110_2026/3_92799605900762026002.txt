@@ -1,0 +1,245 @@
+===== RelacaoItens92799605900762026001.pdf =====
+93218 - EAC-SECRETARIA DE EST.INDÚST.CIÊNCIA E TECNOL
+927996 - EAC-SECRETARIA DE EST.INDÚST.CIÊNCIA E TECNOL
+
+
+                      RELAÇÃO DE ITENS - PREGÃO ELETRÔNICO Nº 90076/2026-001 SRP
+
+1 - Itens da Licitação
+
+
+1 - Outsourcing de Impressão - Locação de Equipamento - Monocromático A4 de 31 a 45 PPM
+Descrição Detalhada: Outsourcing de Impressão - Locação de Equipamento - Monocromático A4 de 31 a 45 PPM
+Tratamento Diferenciado: Não
+Aplicabilidade Decreto 7174/2010:   Não
+Quantidade Total:                   300                           Quantidade Mínima Cotada: 300
+Critério de Julgamento:             Menor Preço                   Critério de Valor:          Valor Estimado
+
+Unidade de Fornecimento:            UNIDADE                       Quantidade Máxima para Adesões: 0
+Intervalo Mínimo entre Lances (R$): 0,01
+
+Local de Entrega (Quantidade):      Rio Branco/AC (300)
+Grupo: G1
+2 - Outsourcing de Impressão - Locação de Equipamento - Monocromático - A4 - Acima de 45 PPM
+Descrição Detalhada: Outsourcing de Impressão - Locação de Equipamento - Monocromático - A4 - Acima de 45 PPM
+Tratamento Diferenciado: Não
+Aplicabilidade Decreto 7174/2010:   Não
+Quantidade Total:                   150                           Quantidade Mínima Cotada: 150
+Critério de Julgamento:             Menor Preço                   Critério de Valor:          Valor Estimado
+
+Unidade de Fornecimento:            UNIDADE                       Quantidade Máxima para Adesões: 0
+Intervalo Mínimo entre Lances (R$): 0,01
+
+Local de Entrega (Quantidade):      Rio Branco/AC (150)
+Grupo: G1
+3 - Outsourcing de Impressão - Locação de Equipamento - Policromático A4 Até 25 PPM
+Descrição Detalhada: Outsourcing de Impressão - Locação de Equipamento - Policromático A4 Até 25 PPM
+Tratamento Diferenciado: Não
+Aplicabilidade Decreto 7174/2010:   Não
+Quantidade Total:                   70                            Quantidade Mínima Cotada: 70
+Critério de Julgamento:             Menor Preço                   Critério de Valor:          Valor Estimado
+
+Unidade de Fornecimento:            UNIDADE                       Quantidade Máxima para Adesões: 0
+Intervalo Mínimo entre Lances (R$): 0,01
+
+Local de Entrega (Quantidade):      Rio Branco/AC (70)
+Grupo: G1
+4 - Outsourcing de Impressão - Locação De Equipamento - Policromático A3
+Descrição Detalhada: Outsourcing de Impressão - Locação De Equipamento - Policromático A3
+Tratamento Diferenciado: Não
+Aplicabilidade Decreto 7174/2010:   Não
+Quantidade Total:                   30                            Quantidade Mínima Cotada: 30
+Critério de Julgamento:             Menor Preço                   Critério de Valor:          Valor Estimado
+
+Unidade de Fornecimento:            UNIDADE                       Quantidade Máxima para Adesões: 0
+Intervalo Mínimo entre Lances (R$): 0,01
+
+Local de Entrega (Quantidade):      Rio Branco/AC (30)
+Grupo: G1
+
+
+
+
+ PREGÃO ELETRÔNICO Nº 90076/2026-001 SRP UASG 927996           24/08/2026 12:35                                 (1/4)
+5 - Outsourcing de Impressão - Locação Páginas Impressas A4 Monocromática com Papel
+Descrição Detalhada: Outsourcing de Impressão - Locação Páginas Impressas A4 Monocromática com Papel
+Tratamento Diferenciado: Não
+Aplicabilidade Decreto 7174/2010:    Não
+Quantidade Total:                    14400000                         Quantidade Mínima Cotada: 14400000
+Critério de Julgamento:              Menor Preço                      Critério de Valor:       Valor Estimado
+
+Unidade de Fornecimento:             PÁGINA                           Quantidade Máxima para Adesões: 0
+Intervalo Mínimo entre Lances (R$): 0,01
+
+Local de Entrega (Quantidade):       Rio Branco/AC (14400000)
+Grupo: G1
+6 - Outsourcing de Impressão - Locação Páginas Impressas A4 Policromática com Papel
+Descrição Detalhada: Outsourcing de Impressão - Locação Páginas Impressas A4 Policromática com Papel
+Tratamento Diferenciado: Não
+Aplicabilidade Decreto 7174/2010:    Não
+Quantidade Total:                    1200000                          Quantidade Mínima Cotada: 1200000
+Critério de Julgamento:              Menor Preço                      Critério de Valor:       Valor Estimado
+
+Unidade de Fornecimento:             PÁGINA                           Quantidade Máxima para Adesões: 0
+Intervalo Mínimo entre Lances (R$): 0,01
+
+Local de Entrega (Quantidade):       Rio Branco/AC (1200000)
+Grupo: G1
+7 - Outsourcing de Impressão - Locação Páginas Impressas A3 Policromática com Papel
+Descrição Detalhada: Outsourcing de Impressão - Locação Páginas Impressas A3 Policromática com Papel
+Tratamento Diferenciado: Não
+Aplicabilidade Decreto 7174/2010:    Não
+Quantidade Total:                    12000                            Quantidade Mínima Cotada: 12000
+Critério de Julgamento:              Menor Preço                      Critério de Valor:       Valor Estimado
+
+Unidade de Fornecimento:             PÁGINA                           Quantidade Máxima para Adesões: 0
+Intervalo Mínimo entre Lances (R$): 0,01
+
+Local de Entrega (Quantidade):       Rio Branco/AC (12000)
+Grupo: G1
+8 - Outsourcing de impressao - locacao paginas impressas a0 policromatica com papel
+Descrição Detalhada: OUTSOURCING DE IMPRESSAO - LOCACAO PAGINAS IMPRESSAS A0 POLICROMATICA COM PAPEL
+Tratamento Diferenciado: Não
+Aplicabilidade Decreto 7174/2010:    Não
+Quantidade Total:                    6000                             Quantidade Mínima Cotada: 6000
+Critério de Julgamento:              Menor Preço                      Critério de Valor:       Valor Estimado
+
+Unidade de Fornecimento:             PÁGINA                           Quantidade Máxima para Adesões: 0
+Intervalo Mínimo entre Lances (R$): 0,01
+
+Local de Entrega (Quantidade):       Rio Branco/AC (6000)
+Grupo: G1
+9 - Encadernação /desencadernação - livro / revista (folhas soltas)
+Descrição Detalhada: Encadernação /Desencadernação - Livro / Revista (Folhas soltas)
+Tratamento Diferenciado: Não
+Aplicabilidade Decreto 7174/2010:    Não
+Quantidade Total:                    120000                           Quantidade Mínima Cotada: 120000
+Critério de Julgamento:              Menor Preço                      Critério de Valor:       Valor Estimado
+
+Unidade de Fornecimento:             UNIDADE                          Quantidade Máxima para Adesões: 0
+Intervalo Mínimo entre Lances (R$): 0,01
+
+Local de Entrega (Quantidade):       Rio Branco/AC (120000)
+Grupo: G1
+
+
+
+
+PREGÃO ELETRÔNICO Nº 90076/2026-001 SRP UASG 927996               24/08/2026 12:35                              (2/4)
+10 - OUTSOURCING DE IMPRESSAO - IMPRESSORA TÉRMICA
+Descrição Detalhada: OUTSOURCING DE IMPRESSAO - IMPRESSORA TÉRMICA
+Tratamento Diferenciado: Não
+Aplicabilidade Decreto 7174/2010:     Não
+Quantidade Total:                     150                              Quantidade Mínima Cotada: 150
+Critério de Julgamento:               Menor Preço                      Critério de Valor:       Valor Estimado
+
+Unidade de Fornecimento:              PÁGINAS MÊS                      Quantidade Máxima para Adesões: 0
+Intervalo Mínimo entre Lances (R$): 0,01
+
+Local de Entrega (Quantidade):        Rio Branco/AC (150)
+Grupo: G2
+11 - OUTSOURCING DE IMPRESSAO - IMPRESSORA TÉRMICA
+Descrição Detalhada: OUTSOURCING DE IMPRESSAO - IMPRESSORA TÉRMICA
+Tratamento Diferenciado: Não
+Aplicabilidade Decreto 7174/2010:     Não
+Quantidade Total:                     80                               Quantidade Mínima Cotada: 80
+Critério de Julgamento:               Menor Preço                      Critério de Valor:       Valor Estimado
+
+Unidade de Fornecimento:              PÁGINAS MÊS                      Quantidade Máxima para Adesões: 0
+Intervalo Mínimo entre Lances (R$): 0,01
+
+Local de Entrega (Quantidade):        Rio Branco/AC (80)
+Grupo: G2
+12 - Bobina Papel Impressora
+Descrição Detalhada: Bobina Papel Impressora Tipo Papel: Papel Térmico, Cor: Branca, Comprimento: 0,20M, Largura: 57MM, Aplicação: Impressora
+                     De Tacográfia, Características Adicionais: Uma Via
+Tratamento Diferenciado: Não
+Aplicabilidade Decreto 7174/2010:     Não
+Quantidade Total:                     6000                             Quantidade Mínima Cotada: 6000
+Critério de Julgamento:               Menor Preço                      Critério de Valor:       Valor Estimado
+
+Unidade de Fornecimento:              Unidade                          Quantidade Máxima para Adesões: 0
+Intervalo Mínimo entre Lances (R$): 0,01
+
+Local de Entrega (Quantidade):        Rio Branco/AC (6000)
+Grupo: G2
+13 - Bobina Papel Impressora
+Descrição Detalhada: Bobina Papel Impressora Tipo Papel: Papel Térmico, Cor: Branca, Comprimento: 0,20M, Largura: 57MM, Aplicação: Impressora
+                     De Tacográfia, Características Adicionais: Uma Via
+Tratamento Diferenciado: Não
+Aplicabilidade Decreto 7174/2010:     Não
+Quantidade Total:                     3600                             Quantidade Mínima Cotada: 3600
+Critério de Julgamento:               Menor Preço                      Critério de Valor:       Valor Estimado
+
+Unidade de Fornecimento:              Unidade                          Quantidade Máxima para Adesões: 0
+Intervalo Mínimo entre Lances (R$): 0,01
+
+Local de Entrega (Quantidade):        Rio Branco/AC (3600)
+Grupo: G2
+14 - Aluguel de Impressora / Multifuncional / Plotter /Scanner
+Item Cancelado
+Descrição Detalhada: Aluguel de Impressora / Multifuncional / Plotter /Scanner
+Tratamento Diferenciado: Não
+Aplicabilidade Decreto 7174/2010:     Não
+Quantidade Total:                     500                              Quantidade Mínima Cotada: 500
+Critério de Julgamento:               Menor Preço                      Critério de Valor:       Valor Estimado
+
+Unidade de Fornecimento:              UNIDADE                          Quantidade Máxima para Adesões: 0
+Intervalo Mínimo entre Lances (R$): 0,01
+
+Local de Entrega (Quantidade):        Rio Branco/AC (500)
+
+
+
+
+PREGÃO ELETRÔNICO Nº 90076/2026-001 SRP UASG 927996                 24/08/2026 12:35                                                    (3/4)
+15 - Aluguel de Impressora / Multifuncional / Plotter /Scanner
+Item Cancelado
+Descrição Detalhada: Aluguel de Impressora / Multifuncional / Plotter /Scanner
+Tratamento Diferenciado: Não
+Aplicabilidade Decreto 7174/2010:     Não
+Quantidade Total:                     50                               Quantidade Mínima Cotada: 50
+Critério de Julgamento:               Menor Preço                      Critério de Valor:            Valor Estimado
+
+Unidade de Fornecimento:              UNIDADE                          Quantidade Máxima para Adesões: 0
+Intervalo Mínimo entre Lances (R$): 0,01
+
+Local de Entrega (Quantidade):        Rio Branco/AC (50)
+
+
+2 - Composição dos Grupos
+
+
+Grupo 1
+ Nº do Item                               Descrição                               Quantidade Total           Unidade de Fornecimento
+     1      Outsourcing de Impressão - Locação de Equipamento - Monocromático           300                         UNIDADE
+            A4 de 31 a 45 PPM
+     2      Outsourcing de Impressão - Locação de Equipamento - Monocromático           150                           UNIDADE
+            - A4 - Acima de 45 PPM
+     3      Outsourcing de Impressão - Locação de Equipamento - Policromático            70                           UNIDADE
+            A4 Até 25 PPM
+     4      Outsourcing de Impressão - Locação De Equipamento - Policromático            30                           UNIDADE
+            A3
+     5      Outsourcing de Impressão - Locação Páginas Impressas A4                  14400000                         PÁGINA
+            Monocromática com Papel
+     6      Outsourcing de Impressão - Locação Páginas Impressas A4                  1200000                          PÁGINA
+            Policromática com Papel
+     7      Outsourcing de Impressão - Locação Páginas Impressas A3                   12000                           PÁGINA
+            Policromática com Papel
+     8      Outsourcing de impressao - locacao paginas impressas a0 policromatica      6000                           PÁGINA
+            com papel
+     9      Encadernação /desencadernação - livro / revista (folhas soltas)           120000                          UNIDADE
+
+
+Grupo 2
+ Nº do Item                         Descrição                                          Quantidade Total      Unidade de Fornecimento
+     10     OUTSOURCING DE IMPRESSAO - IMPRESSORA TÉRMICA                                    150                 PÁGINAS MÊS
+     11     OUTSOURCING DE IMPRESSAO - IMPRESSORA TÉRMICA                                     80                 PÁGINAS MÊS
+     12     Bobina Papel Impressora                                                         6000                     Unidade
+     13     Bobina Papel Impressora                                                         3600                     Unidade
+
+
+
+
+PREGÃO ELETRÔNICO Nº 90076/2026-001 SRP UASG 927996                 24/08/2026 12:35                                                   (4/4)
+

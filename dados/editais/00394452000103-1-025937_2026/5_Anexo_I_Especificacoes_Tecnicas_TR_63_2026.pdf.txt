@@ -1,0 +1,115 @@
+               ANEXO I ESPECIFICACOES TECNICAS
+ Processo NUP 64307.004312/2026-78 | TR_63_2026 | Pregao SRP 90011/2026 | UASG 160482
+
+Tipo                     CATMAT                     Descricao do bem           Especificacao tecnica corrigida
+                                                                               Desktop em torre; memoria RAM 64
+                                                                               GB; processador com mais de 8
+                                                                               nucleos; SSD ate 2 TB; sem monitor;
+ 1                        606229            Microcomputador Tipo 3
+                                                                               teclado e mouse; sistema operacional
+                                                                               proprietario; garantia on-site superior a
+                                                                               36 meses.
+                                                                               Desktop basico em torre; memoria
+                                                                               RAM superior a 8 GB; processador
+                                                                               com mais de 8 nucleos; sem HDD;
+ 2                        486009            Microcomputador Tipo 1
+                                                                               SSD ate 2 TB; monitor de 21 a 29
+                                                                               polegadas; teclado e mouse; garantia
+                                                                               on-site de 12 meses.
+                                                                               Desktop intermediario em torre;
+                                                                               memoria RAM superior a 8 GB;
+                                                                               processador com mais de 8 nucleos;
+ 3                        486009            Microcomputador Tipo 2
+                                                                               sem HDD; SSD ate 2 TB; monitor de
+                                                                               21 a 29 polegadas; teclado e mouse;
+                                                                               garantia on-site de 12 meses.
+                                                                               Tela superior a 14 polegadas, sem
+                                                                               interatividade; memoria RAM superior
+                                                                               a 8 GB; processador com mais de 8
+ 4                        613702            Notebook Tipo 1
+                                                                               nucleos; sem HDD; SSD superior a
+                                                                               500 GB; alimentacao bivolt; garantia
+                                                                               on-site de 36 meses.
+                                                                               Tela superior a 14 polegadas, sem
+                                                                               interatividade; memoria RAM superior
+                                                                               a 8 GB; processador com mais de 8
+ 5                        609382            Notebook Tipo 2
+                                                                               nucleos; sem HDD; SSD superior a
+                                                                               500 GB; alimentacao bivolt; garantia
+                                                                               on-site de 36 meses.
+                                                                               24 portas RJ-45 10/100/1000 e 4
+                                                                               portas Mini-GBIC/SFP; gerenciavel;
+                                                                               PoE IEEE 802.3af/at, potencia total
+ 6                        438620            Switch 24 portas PoE               minima de 180 W; VLAN, QoS, STP,
+                                                                               agregacao de link, SNMP,
+                                                                               HTTP/HTTPS e SSH; rack 19
+                                                                               polegadas; garantia minima de 2 anos.
+                                                                               48 portas 10/100/1000; gerenciavel;
+                                                                               PoE; VLAN, QoS, STP/LACP, ACL,
+ 7                        609690            Switch 48 portas PoE
+                                                                               IPv6 e portas SFP/SFP+; alimentacao
+                                                                               bivolt; garantia minima de 1 ano.
+                                                                               Tela de 23 a 30 polegadas, LCD,
+                                                                               ultrawide, Full HD, sem interatividade,
+ 8                        619128            Monitor 29 polegadas
+                                                                               regulagem de altura, bivolt e garantia
+                                                                               on-site superior a 36 meses.
+                                                                               Tela de 23 a 30 polegadas, LED,
+                                                                               widescreen, Full HD, sem
+ 9                        626432            Monitor 24 polegadas
+                                                                               interatividade, regulagem de altura,
+                                                                               bivolt e garantia on-site de 12 meses.
+                                                                               Equipamento completo de
+                                                                               videoconferencia, com camera, audio
+ 10                       615859            Equipamento de videoconferencia    bidirecional, zoom minimo de 12x e
+                                                                               operacao independente de sistema
+                                                                               operacional.
+                                                                               Minimo de 16 portas RJ-45
+                                                                               10/100/1000 com PoE IEEE 802.3af/at;
+ 11                       300719            Switch 16 portas PoE               montavel em rack; LEDs de link e PoE;
+                                                                               MDI/MDI-X; capacidade minima de 1,8
+                                                                               Gbps; garantia minima de 1 ano.
+                                                                               Transceptor SFP 1000BASE-LX,
+ 12                       390884            Modulo Mini GBIC                   conector LC, interface Mini-GBIC, sem
+                                                                               adaptadores externos.
+                                                                               Jato de tinta colorida com sistema de
+                                                                               tanque; resolucao de impressao
+ 13                       449629            Impressora multifuncional
+                                                                               minima 5760 x 1440 dpi; scanner 1200
+                                                                               x 2400 dpi; USB e Wi-Fi; bivolt.
+                                                                               Scanner de mesa, policromatico,
+                                                                               resolucao de 600 dpi, alimentacao
+                                                                               bivolt, digitalizacao simplex, duplex,
+ 14                       448745            Scanner documental de mesa
+                                                                               colorida, preto e branco e tons de
+                                                                               cinza; interface USB; formatos A4,
+                                                                               Carta e Oficio.
+                                                                               Para fibras monomodo e multimodo;
+                                                                               tela touch de 4,95 polegadas; forno
+                                                                               semiautomatico; fusao rapida; bateria
+                                                                               para ate 230 ciclos; USB; maleta;
+ 15                       613664            Maquina de fusao de fibra optica
+                                                                               clivador e itens de apoio. Equipamento
+                                                                               de apoio tecnico a implantacao,
+                                                                               diagnostico, manutencao e
+                                                                               recuperacao de enlaces de fibra da
+Tipo   CATMAT          Descricao do bem   Especificacao tecnica corrigida
+                                          infraestrutura de TIC.
+                                          OTDR para fibras monomodo e
+                                          multimodo, com modos automatico e
+                                          manual, fonte de luz visivel e display
+                                          colorido. Equipamento de apoio
+ 16    460349   OTDR medicao optica
+                                          tecnico a implantacao, diagnostico,
+                                          teste, manutencao e recuperacao de
+                                          enlaces de fibra da infraestrutura de
+                                          TIC.
+                                          NAS com ao menos 1 processador
+                                          fisico, 2 nucleos, 2 GB de RAM, duas
+ 17    457229   Storage NAS               interfaces LAN, sem discos incluidos,
+                                          sem fonte redundante e garantia on-
+                                          site de 12 meses.
+                                          Leitor portatil sem fio para codigos 1D
+ 18    628779   Leitor de QR Code         e 2D/QR Code, com comunicacao
+                                          Bluetooth e leitor iluminado.
+
