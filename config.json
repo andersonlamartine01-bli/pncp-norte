@@ -1,0 +1,26 @@
+{
+  "ufs": ["AM", "AC", "RR", "RO"],
+  "modalidades": {"6": "Pregão eletrônico", "7": "Pregão presencial", "8": "Dispensa", "4": "Concorrência eletrônica"},
+  "dias_retroativos": 4,
+  "palavras_ramo": [
+    "impressor", "impressão", "impressao", "outsourcing", "multifuncional", "reprograf",
+    "notebook", "computador", "microcomputador", "desktop", "estação de trabalho", "estacao de trabalho",
+    "informática", "informatica", "tic", "tecnologia da informação", "tecnologia da informacao",
+    "nobreak", "no-break", "estabilizador", "toner", "cartucho", "monitor de v", "monitores", "monitor led", "monitor lcd"
+  ],
+  "palavras_genericas": [
+    "material permanente", "equipamentos", "material de expediente", "bens permanentes", "mobiliário e equipamentos"
+  ],
+  "radar": [
+    {"nome": "Pref. Manaus PE 095/2026", "cnpj": "04312641000132", "ano": 2026, "seq": 65},
+    {"nome": "CSC/PGE-AM PE 288/2026", "cnpj": "14877478000109", "ano": 2026, "seq": 20}
+  ],
+  "acompanhados": [
+    {"nome": "Pacaraima PE 22/2026", "cnpj": "01612675000154", "ano": 2026, "seq": 22},
+    {"nome": "Manicoré PE 55/2026", "cnpj": "04197166000109", "ano": 2026, "seq": 110},
+    {"nome": "FHEMOAM PE 519/2026", "cnpj": "63678320000115", "ano": 2026, "seq": 144},
+    {"nome": "Gov. Jorge Teixeira PE 044/2026", "cnpj": "63761944000100", "ano": 2026, "seq": 37}
+  ],
+  "baixar_editais": true,
+  "max_mb_por_arquivo": 25
+}
