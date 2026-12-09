@@ -50,7 +50,7 @@ def get(url, params=None, tentativas=4, binario=False):
     ultimo = ""
     for i in range(tentativas):
         try:
-            r = S.get(url, params=params, timeout=60)
+            r = S.get(url, params=params, timeout=40)
             if r.status_code == 204:
                 return {} if not binario else b""
             if r.status_code == 200:
@@ -77,6 +77,7 @@ def varredura(tipo, uf, mod, d_ini, d_fim):
             break
         total_pag = j.get("totalPaginas") or 0
         regs.extend(j.get("data") or [])
+        print(f"  {tipo} {uf}/{mod} pág {pagina}/{total_pag}: {len(j.get('data') or [])} registros", flush=True)
         pagina += 1
         time.sleep(0.5)
     return {"tipo": tipo, "uf": uf, "mod": mod, "ok": ok, "registros": regs}
@@ -201,6 +202,18 @@ def main():
     d_fim = os.environ.get("DATA_FINAL") or agora.strftime("%Y%m%d")
     re_ramo = compila(cfg["palavras_ramo"])
     re_gen = compila(cfg["palavras_genericas"])
+    print(f"Período {d_ini} a {d_fim}", flush=True)
+
+    # 0) Teste de conexão: se o PNCP não responder, registra e encerra logo
+    teste = get(f"{BASE_CONSULTA}/orgaos/04312641000132/compras/2026/65", tentativas=3)
+    if teste is None:
+        print("PNCP NÃO RESPONDEU ao GitHub:", ERROS[-1], flush=True)
+        os.makedirs(os.path.join(RAIZ, "dados"), exist_ok=True)
+        with open(os.path.join(RAIZ, "dados", "ultimo.json"), "w") as f:
+            json.dump({"gerado_em_manaus": agora.isoformat(), "periodo": {"dataInicial": d_ini, "dataFinal": d_fim},
+                       "falha_total": "PNCP não respondeu à conexão do GitHub", "erros": ERROS}, f, ensure_ascii=False, indent=1)
+        sys.exit(3)
+    print("Conexão com o PNCP OK", flush=True)
 
     # 1) Varreduras (publicação e atualização) – 4 UFs x 4 modalidades x 2 tipos
     jobs = [(t, uf, m) for t in ("publicacao", "atualizacao") for uf in cfg["ufs"] for m in cfg["modalidades"]]
