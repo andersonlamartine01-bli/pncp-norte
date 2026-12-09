@@ -1,0 +1,54 @@
+name: Consulta PNCP diária
+
+on:
+  schedule:
+    # 11:20 UTC = 07:20 em Manaus, de segunda a sexta (o GitHub pode atrasar alguns minutos)
+    - cron: "20 11 * * 1-5"
+  workflow_dispatch:
+    inputs:
+      dias:
+        description: "Quantos dias para trás consultar"
+        required: false
+        default: "4"
+      data_inicial:
+        description: "Data inicial AAAAMMDD (opcional, substitui 'dias')"
+        required: false
+      data_final:
+        description: "Data final AAAAMMDD (opcional)"
+        required: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pncp
+  cancel-in-progress: false
+
+jobs:
+  consulta:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Instalar dependências
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils
+          pip install -q requests
+      - name: Consultar PNCP
+        env:
+          DIAS: ${{ github.event.inputs.dias }}
+          DATA_INICIAL: ${{ github.event.inputs.data_inicial }}
+          DATA_FINAL: ${{ github.event.inputs.data_final }}
+        run: python pncp_monitor.py
+      - name: Salvar resultados
+        if: always()
+        run: |
+          git config user.name "monitor-pncp"
+          git config user.email "monitor-pncp@users.noreply.github.com"
+          git pull --rebase -q || true
+          git add dados
+          git commit -m "PNCP $(TZ=America/Manaus date +'%Y-%m-%d %H:%M')" || echo "sem mudanças"
+          git push
