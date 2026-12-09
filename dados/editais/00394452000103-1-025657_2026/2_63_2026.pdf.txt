@@ -1,0 +1,1495 @@
+                                                                                                         UASG 160011
+
+
+                                           4 DIVISAO DE LEVANTAMENTO/MEX/AM
+
+
+                                    Estudo Técnico Preliminar 63/2026
+
+1. Informações Básicas
+Número do processo: 64492.005360/2026-33
+
+
+
+
+2. Descrição da necessidade
+2.1. A presente contratação visa atender às necessidades do 4º Centro de Geoinformação e das demais
+Organizações Militares participantes quanto à manutenção, reposição e atualização de componentes, periféricos,
+ferramentas e equipamentos de apoio à informática, recursos audiovisuais e de telefonia, infraestrutura elétrica e de
+cabeamento, equipamentos de CFTV, plotter e câmeras. Esses bens apoiam a continuidade das atividades técnicas,
+administrativas e operacionais, a produção geoinformacional e a proteção das instalações.
+
+2.2. O DIEx nº 42-E1/DSG, de 26 de março de 2024, encaminhou planilha de distribuição dos objetos do GCALC/DSG
+que identifica o 4º CGEO como Unidade Gestora Gerenciadora da aquisição de equipamentos de TIC. Essa
+distribuição constitui antecedente da atuação da unidade na reunião e no atendimento das demandas das
+Organizações Militares participantes.
+
+2.3. O planejamento originário (NUP 64492.003415/2026-71) abrangia recursos de TIC e outros bens. O
+desmembramento manteve os recursos de TIC no Pregão Eletrônico nº 90007/2026. O presente Pregão Eletrônico nº
+90066/2026, autuado sob o NUP 64492.005360/2026-33, reúne os 57 itens-base classificados como não TIC. O NUP
+64492.004441/2026-16 consta da instrução anterior como referência correlata. A correspondência entre os itens e as
+justificativas técnicas consta do anexo de enquadramento.
+
+2.4. A aquisição será realizada por pregão eletrônico, mediante Sistema de Registro de Preços — SRP, com
+adjudicação por item. O SRP justifica-se pelo atendimento a diferentes unidades e pela necessidade de aquisições e
+entregas parceladas, conforme as demandas de reposição, manutenção e atualização. Cada contratação observará a
+necessidade efetiva, a disponibilidade orçamentária e os quantitativos registrados, sem obrigatoriedade de aquisição
+da totalidade estimada.
+
+2.5. A consolidação das demandas por item busca padronizar as especificações, reduzir a repetição de
+procedimentos e favorecer a economia de escala, preservadas a identificação e a justificativa das quantidades de
+cada unidade. A adjudicação por item permite a participação de fornecedores dos diferentes segmentos e o
+atendimento individualizado das necessidades.
+
+2.6. Pretende-se assegurar o suprimento oportuno dos bens, preservar equipamentos aproveitáveis e reduzir o risco
+de interrupção das atividades, contribuindo para a capacidade de trabalho das unidades e para o OEE 6 do PEEx
+2024–2027, voltado ao aperfeiçoamento dos sistemas de informação e de comando e controle do Exército.
+
+
+
+3. Área requisitante
+                           Área Requisitante                                      Responsável
+Divisão de Geoinformação                                   Major Diogo Luiz
+
+
+
+
+                                                                                                                1 de 25
+4. Descrição dos Requisitos da Contratação
+4.1. Padrões mínimos de qualidade e desempenho
+
+     4.1.1. Os materiais e equipamentos deverão ser novos, de primeiro uso, sem avarias e acompanhados dos
+     acessórios necessários ao funcionamento previstos nas especificações de cada item.
+
+     4.1.2. Os requisitos técnicos do Anexo A foram organizados conforme a finalidade dos bens e as condições
+     necessárias à sua utilização, considerando os seguintes fundamentos:
+
+     a) Componentes e periféricos de informática: a aquisição busca repor peças e atualizar equipamentos
+     aproveitáveis, evitando sua substituição integral quando a intervenção em componentes for suficiente. Por essa
+     razão, as interfaces, os conectores, as dimensões e os requisitos de alimentação são relevantes para
+     assegurar a instalação e o funcionamento nos equipamentos destinatários. A capacidade e o desempenho
+     devem corresponder à aplicação prevista, sem exigir características que não contribuam para o atendimento da
+     necessidade.
+
+     b) Dispositivos de armazenamento e memórias: as diferenças entre SSDs, discos SATA e SAS, memórias de
+     servidores e memórias de desktops atendem a aplicações e arquiteturas distintas. Os formatos, interfaces e
+     tecnologias especificados condicionam a compatibilidade com os equipamentos existentes. Para unidades
+     destinadas a servidores, storage e NAS, os requisitos de operação contínua, resistência à carga de trabalho e
+     confiabilidade buscam reduzir interrupções e substituições prematuras. Para dispositivos portáteis e mídias
+     removíveis, consideram-se a capacidade de transporte de arquivos, as interfaces disponíveis e as condições de
+     utilização.
+
+     c) Nobreaks e dispositivos de proteção elétrica: a diferenciação entre os equipamentos permite atender cargas
+     com necessidades distintas de potência, autonomia e continuidade de alimentação. A potência em VA e W
+     determina a capacidade de atendimento da carga; a tensão e os conectores condicionam a instalação; e a
+     autonomia estabelece o período de sustentação dos equipamentos durante a interrupção do fornecimento
+     elétrico. As tecnologias de saída senoidal e de dupla conversão atendem às aplicações que demandem maior
+     compatibilidade e continuidade de alimentação. Os protetores de surto e filtros de linha complementam a
+     proteção dos pontos de utilização, sem substituir a função de alimentação temporária dos nobreaks.
+
+     d) Materiais de cabeamento e interfaces de rede: os requisitos de categoria, composição dos condutores,
+     conectores e capacidade de transmissão buscam assegurar a integração dos componentes e o desempenho
+     das conexões. A adoção de cabos, conectores e patch panels de categoria compatível evita que um
+     componente limite o funcionamento do conjunto. Para placas de rede e transceivers, a interface, o meio físico e
+     a compatibilidade com os equipamentos destinatários são determinantes para a utilização.
+
+     e) Equipamentos audiovisuais, de telefonia e câmeras: os requisitos de captação, reprodução, resolução e
+     conectividade atendem às atividades de comunicação, instrução, apresentação e registro. A qualidade de áudio
+     busca assegurar a compreensão da fala; a resolução de imagem permite visualizar e registrar os conteúdos
+     necessários; e as interfaces possibilitam a integração aos meios utilizados pelas unidades. A definição dos
+     acessórios considera o funcionamento do conjunto, especialmente a relação entre microfone e receptor, os
+     meios de alimentação e as conexões de áudio e vídeo.
+
+     f) Equipamentos de CFTV: os requisitos de resolução, gravação, armazenamento e conectividade permitem a
+     captação, a conservação e a consulta das imagens. A compatibilidade entre câmeras e gravadores é
+     necessária para integrar os equipamentos ao sistema de monitoramento. A capacidade de canais e de
+     armazenamento deve guardar relação com a quantidade de câmeras atendidas, a qualidade de gravação e o
+     período de retenção pretendido. As características de proteção ambiental dos equipamentos destinam-se à sua
+     utilização nos locais de instalação previstos.
+
+     g) Plotter de grande formato: a largura de 36 polegadas permite trabalhar com mapas, cartas e documentos
+     técnicos em grande formato, inclusive A0, preservando a apresentação do produto cartográfico sem depender
+     de montagem de folhas menores. A resolução de impressão busca assegurar a definição de linhas e a
+     legibilidade de símbolos e textos. A digitalização integrada permite reproduzir e converter documentos físicos
+     no mesmo fluxo de trabalho, complementando a função predominante de impressão. A alimentação por rolo, o
+
+
+                                                                                                               2 de 25
+      corte automático, o suporte e a cesta coletora auxiliam o manuseio dos documentos, enquanto as interfaces de
+      conexão permitem o recebimento dos arquivos a imprimir.
+
+      h) Ferramentas e materiais de manutenção: a composição, as dimensões e as propriedades dos produtos
+      foram consideradas em função das intervenções físicas nos equipamentos. Os materiais de limpeza devem
+      permitir a remoção de resíduos sem comprometer os componentes; a pasta térmica destina-se à transferência
+      de calor entre as superfícies de contato; e as ferramentas devem permitir montagem, desmontagem e ajustes
+      compatíveis com as peças atendidas. Essas características buscam preservar os equipamentos e permitir a
+      execução segura das atividades de manutenção.
+
+      4.1.3. O Anexo A integra este ETP e materializa os parâmetros técnicos da solução, incluindo capacidades,
+      interfaces, desempenho, acessórios e condições de fornecimento. A fundamentação apresentada neste item
+      explica a finalidade dos requisitos por grupo de bens. As exigências vinculadas a equipamentos ou ambientes
+      específicos deverão estar associadas aos respectivos registros técnicos, especialmente de compatibilidade,
+      dimensionamento elétrico e capacidade dos sistemas.
+
+      4.1.4. A avaliação dos produtos considerará o atendimento aos requisitos objetivos do Anexo A, admitindo
+      diferentes marcas e modelos que satisfaçam a necessidade. As referências comerciais auxiliam a compreensão
+      das características pretendidas e não substituem os critérios técnicos de aceitação. Características
+      proprietárias ou particularidades construtivas somente poderão constituir exigência quando sua necessidade
+      estiver especificamente demonstrada.
+
+      4.1.5. O Termo de Referência deverá refletir os requisitos resultantes deste estudo e estabelecer as obrigações
+      de fornecimento, os documentos comprobatórios e os procedimentos de recebimento. A proposta deverá
+      identificar o produto ofertado e permitir verificar suas características por catálogo, ficha técnica, manual ou
+      documentação equivalente.
+
+4.2. Requisitos técnicos e regulatórios
+
+      4.2.1. Será exigida homologação da Anatel para os produtos sujeitos a essa obrigação, como equipamentos de
+      telefonia e dispositivos de comunicação sem fio, conforme seu enquadramento regulatório.
+
+      4.2.2. Será exigida certificação do Inmetro somente para os produtos abrangidos por regulamentação
+      compulsória.
+
+      4.2.3. Plugues e tomadas deverão atender ao padrão brasileiro aplicável, observada a ABNT NBR 14136.
+      Cabos, conectores e demais componentes de rede deverão atender aos padrões técnicos da categoria
+      especificada no Termo de Referência.
+
+      4.2.4. O simples fornecimento dos bens não exigirá registro em conselho profissional. Eventual instalação que
+      envolva atividade legalmente reservada a profissional habilitado deverá observar a responsabilidade técnica
+      correspondente, exclusivamente para essa atividade.
+
+4.3. Critérios de sustentabilidade
+
+      4.3.1. Bens de informática e equipamentos eletrônicos. Os produtos abrangidos pelo Anexo A da Portaria
+      Inmetro nº 304/2023 deverão atender aos requisitos de segurança e compatibilidade eletromagnética previstos
+      para sua categoria. A eficiência energética será exigida nos casos em que esse requisito estiver contemplado
+      na regulamentação do produto. Será aceita certificação ou comprovação equivalente por meio válido, sem
+      exigência exclusiva de certificação voluntária ou de selo ambiental específico.
+
+      4.3.2. Pilhas e baterias. As pilhas e baterias fornecidas, inclusive as que acompanham nobreaks e demais
+      equipamentos, deverão observar os limites de chumbo, cádmio e mercúrio estabelecidos pela Resolução
+      CONAMA nº 401/2008 para o respectivo tipo de produto. Quando aplicável, a comprovação será solicitada ao
+      licitante provisoriamente classificado em primeiro lugar, mediante laudo físico-químico ou outro documento
+      comprobatório admitido.
+
+
+
+
+                                                                                                                3 de 25
+     4.3.3. Recolhimento de pilhas e baterias. A contratada deverá providenciar o recolhimento adequado das pilhas
+     e baterias usadas originárias da contratação, abrangidas pela regulamentação específica, para
+     encaminhamento ao fabricante, importador ou destinador autorizado. Ficam vedados o descarte em lixo
+     comum, o lançamento no solo ou em corpos d’água e a queima ou destinação em instalações não licenciadas.
+
+     4.3.4. Resíduos eletroeletrônicos. As obrigações de logística reversa de equipamentos e componentes
+     observarão os regulamentos, acordos setoriais e termos de compromisso efetivamente aplicáveis ao produto e
+     ao uso governamental. Eventual obrigação adicional de recolhimento deverá ser previamente avaliada quanto à
+     disponibilidade no mercado e aos custos, evitando restrição à competitividade. O recolhimento de bens
+     pertencentes ao patrimônio das Organizações Militares dependerá dos procedimentos de desfazimento e da
+     autorização da Administração.
+
+     4.3.5. Embalagens e resíduos de instalação. As embalagens deverão ter volume adequado à proteção e ao
+     transporte dos produtos, evitando material desnecessário. Quando houver instalação pela contratada, esta
+     deverá recolher as embalagens e os resíduos gerados pela atividade, separando os materiais recicláveis e
+     encaminhando os resíduos à destinação ambientalmente adequada.
+
+     4.3.6. Regularidade ambiental. Para os produtos cuja fabricação ou importação esteja sujeita ao Cadastro
+     Técnico Federal de Atividades Potencialmente Poluidoras e Utilizadoras de Recursos Ambientais — CTF/APP,
+     será verificada a inscrição e a regularidade do fabricante ou importador legalmente obrigado. A exigência não
+     será estendida automaticamente ao licitante que atue exclusivamente como revendedor e não exerça atividade
+     sujeita ao cadastro.
+
+4.4. Garantia, manutenção e assistência técnica
+
+     4.4.1. Os prazos e as coberturas de garantia estão individualizados no Anexo A e deverão ser reproduzidos no
+     Termo de Referência. A garantia busca assegurar a correção de defeitos e preservar a utilização dos bens
+     durante o período contratado. Sua diferenciação considera a natureza dos produtos, a intensidade de
+     utilização, a necessidade de continuidade das atividades e as despesas associadas ao reparo ou à
+     substituição, sem prejuízo da garantia legal aplicável.
+
+     4.4.2. Durante a garantia, a contratada deverá assegurar o reparo ou a substituição dos produtos com defeito
+     coberto, incluindo peças, mão de obra e transporte, sem custos adicionais para a Administração. A inclusão
+     dessas despesas busca evitar que a localização das unidades destinatárias inviabilize ou torne oneroso o
+     exercício da garantia.
+
+     4.4.3. A contratada deverá disponibilizar telefone ou endereço eletrônico para abertura e acompanhamento dos
+     chamados, com registro da solicitação e das providências adotadas. Os prazos de atendimento e solução
+     deverão considerar a criticidade do equipamento, as condições logísticas dos destinos e a disponibilidade de
+     suporte, sendo expressamente estabelecidos no Termo de Referência.
+
+     4.4.4. Para o nobreak do item 4 e a plotter do item 39, o Anexo A prevê atendimento no local. Essa condição
+     considera o porte dos equipamentos, os cuidados necessários à movimentação e sua integração ao ambiente
+     de utilização. No nobreak, a retirada pode exigir intervenção nas conexões elétricas e afetar a alimentação das
+     cargas atendidas; na plotter, o deslocamento exige acondicionamento e transporte compatíveis com o
+     equipamento. O atendimento no local busca reduzir essas intervenções e facilitar o diagnóstico e a correção de
+     defeitos.
+
+     4.4.5. A contratada deverá assegurar o atendimento nos locais de entrega, nas condições e nos prazos
+     estabelecidos, diretamente ou por meio de assistência técnica habilitada, sem necessidade de estabelecimento
+     previamente instalado no município. Quando necessária a remoção de equipamento para reparo coberto pela
+     garantia, os custos de retirada, transporte, devolução e reinstalação, quando aplicável, serão de sua
+     responsabilidade.
+
+     4.4.6. A manutenção rotineira observará as orientações dos fabricantes e as condições de garantia. Serviços
+     especializados não abrangidos pela cobertura contratada serão objeto de avaliação e planejamento próprios,
+     evitando sobreposição de obrigações e despesas.
+
+
+
+
+                                                                                                               4 de 25
+4.5. Natureza do fornecimento
+
+     4.5.1. O objeto consiste na aquisição de bens comuns, com fornecimento parcelado mediante Sistema de
+     Registro de Preços, conforme as solicitações das Organizações Militares participantes do GCALC/DSG.
+
+     4.5.2. A instalação e a colocação em funcionamento integrarão o fornecimento apenas nos itens que
+     expressamente prevejam essas atividades, como o nobreak de maior porte, conforme sua especificação.
+
+     4.5.3. Não está prevista contratação autônoma de manutenção continuada. O suporte pós-entrega ficará
+     vinculado às obrigações de garantia, sem necessidade de transição contratual ou transferência de
+     conhecimento além dos manuais e das orientações de operação dos equipamentos.
+
+4.6. Locais e condições de entrega
+
+     4.6.1. Os materiais e equipamentos serão entregues nas seguintes Organizações Militares:
+
+           1º Centro de Geoinformação – 1º CGEO;
+
+           2º Centro de Geoinformação – 2º CGEO;
+
+           3º Centro de Geoinformação – 3º CGEO;
+
+           4º Centro de Geoinformação – 4º CGEO;
+
+           5º Centro de Geoinformação – 5º CGEO.
+
+     4.6.2. Os endereços completos, os horários de recebimento e os prazos de entrega constarão do Termo de
+     Referência. Cada ordem de fornecimento identificará a unidade destinatária, os itens e os quantitativos
+     solicitados.
+
+     4.6.3. O transporte e a descarga serão de responsabilidade da contratada, com todos os custos necessários à
+     entrega incluídos nos preços ofertados.
+
+4.7. Regras de execução e segurança
+
+     4.7.1. As entregas e instalações deverão ocorrer nos horários estabelecidos pela unidade destinatária,
+     mediante coordenação com o responsável pelo recebimento e identificação das pessoas que ingressarão nas
+     instalações militares.
+
+     4.7.2. Quando houver intervenção elétrica, deverão ser observadas as medidas de segurança aplicáveis à
+     atividade, inclusive a NR-10, quando cabível.
+
+     4.7.3. O acesso a redes, sistemas ou dados institucionais somente poderá ocorrer mediante autorização e
+     acompanhamento da Organização Militar. Credenciais eventualmente configuradas deverão ser entregues ao
+     responsável designado, sem manutenção de acesso pela contratada.
+
+4.8. Recebimento e verificação da conformidade
+
+     4.8.1. O recebimento compreenderá a conferência dos quantitativos, da identificação dos produtos, da
+     integridade física, dos acessórios e da documentação exigida.
+
+     4.8.2. Para os equipamentos, poderão ser realizados testes de funcionamento e compatibilidade relacionados
+     às características previstas no Termo de Referência.
+
+     4.8.3. Produtos entregues em desacordo com a proposta aceita ou com as especificações deverão ser
+     substituídos pela contratada, sem ônus para a Administração, no prazo estabelecido no Termo de Referência.
+
+4.9. Indicação de marcas ou modelos
+
+     4.9.1. Para o item 39 - Plotter multifuncional de grande formato de 36 polegadas, indica-se a marca Epson,
+     modelo SureColor SC-T5470M, como referência de características técnicas e desempenho, nos termos do art.
+     41, inciso I, alínea “d”, da Lei nº 14.133/2021.
+
+
+                                                                                                           5 de 25
+     4.9.2. A indicação considera a necessidade de impressão e digitalização de produtos cartográficos em grande
+     formato, com definição de linhas, legibilidade de símbolos e textos e reprodução adequada das informações
+     geográficas. As características exigidas no anexo técnico buscam atender às atividades de produção e
+     reprodução cartográfica dos Centros de Geoinformação.
+
+     4.9.3. A disponibilidade de assistência técnica constitui fator relevante para a escolha, diante das dificuldades
+     de acesso a profissionais capacitados para manutenção de equipamentos de grande formato relatadas pela
+     área requisitante. A existência de canais de suporte e de rede de assistência da Epson integra essa avaliação,
+     com o objetivo de facilitar o atendimento, reduzir períodos de indisponibilidade e preservar a continuidade da
+     produção cartográfica.
+
+     4.9.4. As marcas e os modelos mencionados nas especificações dos itens 6, 31, 33, 35, 50, 51, 52 e 56
+     constituem referências comparativas para facilitar a compreensão das características e do desempenho
+     pretendidos, sem estabelecer exclusividade de fornecimento. Serão admitidos produtos de outras marcas e
+     modelos que atendam aos requisitos técnicos mínimos expressamente definidos no Anexo A.
+
+     4.9.5. A equivalência será verificada mediante catálogos, fichas técnicas ou outros documentos pertinentes,
+     considerando os requisitos de desempenho, capacidade, interfaces, compatibilidade e garantia aplicáveis a
+     cada item. Características exclusivas do produto de referência que não tenham sido expressamente justificadas
+     e exigidas nas especificações não serão utilizadas como fundamento para rejeição de produto equivalente.
+
+     4.9.6. A escolha das referências decorre, portanto, das necessidades de uso de cada item e, quando aplicável,
+     da compatibilidade com os equipamentos já utilizados pelas organizações militares participantes.
+
+4.10. Justificativa de não enquadramento como bens de luxo
+
+     4.10.1. Os bens não se enquadram como bens de luxo, nos termos do art. 20 da Lei nº 14.133/2021 e do
+     Decreto nº 10.818/2021, no que couber. Suas características de qualidade e desempenho estão vinculadas à
+     manutenção da infraestrutura, à produção cartográfica, à comunicação e à segurança das Organizações
+     Militares participantes do GCALC/DSG, sem finalidade de ostentação ou requinte. Os requisitos técnicos
+     atendem à funcionalidade, à compatibilidade e à durabilidade necessárias ao uso institucional.
+
+4.11. Participação de cooperativas
+
+     4.11.1. Será admitida a participação de cooperativas, observadas as condições do art. 16 da Lei nº 14.133
+     /2021 e os requisitos de habilitação aplicáveis ao objeto. A natureza da aquisição de bens não fundamenta
+     restrição à participação dessas entidades, desde que atendidas as condições legais e as obrigações de
+     fornecimento.
+
+4.12. Participação de consórcios
+
+     4.12.1. Será admitida a participação de pessoas jurídicas reunidas em consórcio, observadas as condições do
+     art. 15 da Lei nº 14.133/2021 e as regras estabelecidas no edital. A participação consorciada permite a atuação
+     conjunta de empresas para o atendimento das exigências da contratação, preservadas a adjudicação por item
+     e as responsabilidades legais dos integrantes.
+
+4.13. Subcontratação
+
+     4.13.1. Não será admitida a subcontratação do fornecimento dos bens, considerando que os itens são
+     individualizados e podem ser executados diretamente pelos fornecedores selecionados, aos quais caberá a
+     responsabilidade integral pelo cumprimento das obrigações contratuais.
+
+     4.13.2. A utilização de transportadoras para entrega e de assistência técnica do fabricante ou de sua rede
+     autorizada para instalação e atendimento em garantia não caracteriza transferência do fornecimento a
+     terceiros, permanecendo a contratada integralmente responsável perante a Administração.
+
+4.14. Garantia de execução contratual
+
+
+
+
+                                                                                                                 6 de 25
+     4.14.1. Não será exigida garantia de execução contratual prevista nos arts. 96 e seguintes da Lei nº 14.133
+     /2021. A dispensa justifica-se pela aquisição de bens comuns, individualizados por item, com pagamento
+     condicionado ao recebimento e à verificação da conformidade dos produtos. Nessas condições, o custo
+     adicional da garantia mostra-se desproporcional ao benefício esperado, podendo repercutir nos preços
+     ofertados.
+
+     4.14.2. Permanecem exigíveis as garantias dos produtos e as obrigações de reparo, substituição e assistência
+     técnica previstas nas especificações, bem como as sanções aplicáveis em caso de descumprimento contratual.
+
+4.15. Enquadramento como atividade de custeio
+
+     4.15.1. A contratação enquadra-se como atividade de custeio com fundamento no art. 2º, caput e inciso V, da
+     Portaria ME nº 7.828, de 30 de agosto de 2022, para fins do art. 3º do Decreto nº 10.193, de 27 de dezembro
+     de 2019. O enquadramento decorre da aquisição de equipamentos e dos materiais, componentes, periféricos e
+     ferramentas associados à manutenção e ao funcionamento dos meios de apoio às atividades institucionais das
+     Organizações Militares participantes.
+
+     4.15.2. Nos termos do parágrafo único do art. 2º da Portaria ME nº 7.828/2022, esse enquadramento considera
+     a natureza da atividade contratada e independe da classificação orçamentária da despesa, preservada a
+     classificação própria de cada item como material de consumo ou material permanente, conforme aplicável.
+
+4.16. Catálogo eletrônico de padronização
+
+     4.16.1. Não será utilizado o catálogo eletrônico de padronização nesta contratação, tendo em vista que, na
+     consulta realizada, não foram identificados itens padronizados compatíveis com as especificações e condições
+     de fornecimento necessárias ao atendimento da demanda. Dessa forma, foram adotadas especificações
+     próprias, detalhadas no Anexo A, observados os requisitos de desempenho, qualidade e compatibilidade
+     descritos neste Estudo Técnico Preliminar.
+
+     4.16.2. A presente justificativa atende ao disposto no art. 19, § 2º, da Lei nº 14.133/2021.
+
+4.17. Condições de aquisição e pagamento
+
+     4.17.1. As condições de aquisição e pagamento observarão, sempre que compatíveis com o regime jurídico
+     administrativo, aquelas praticadas no setor privado, nos termos do art. 40, inciso I, da Lei nº 14.133/2021. A
+     exigência de recebimento e liquidação antes do pagamento justifica-se pela necessidade de verificar a
+     quantidade e a conformidade dos bens entregues e apurar o valor efetivamente devido. Os prazos dessas
+     etapas e do pagamento estão definidos no Termo de Referência.
+
+4.18. Do enquadramento dos itens
+
+     4.18.1. A área técnica realizou o enquadramento individualizado dos bens considerando suas características,
+     funcionalidades, destinação e forma de aquisição, observadas as categorias e exclusões do Anexo II da
+     Instrução Normativa SGD/ME nº 94/2022. As justificativas constam do anexo de enquadramento, que integra
+     este ETP e apresenta a correspondência entre a numeração original e a dos procedimentos decorrentes do
+     desmembramento. As referências numéricas deste subitem seguem a relação de itens deste ETP.
+
+     4.18.2. Materiais e equipamentos excluídos pelo item 1.1, alínea “b”, do Anexo II: foram classificados como não
+     TIC os mouses e teclados dos itens 12, 13, 14 e 55; a caixa de som do item 5; o projetor do item 42; o
+     smartphone do item 29; o aparelho telefônico do item 30; a webcam do item 40; e a câmera de ação adquirida
+     isoladamente do item 56. O microfone do item 6 e o headset do item 41 foram enquadrados na mesma alínea
+     como equipamentos dos segmentos de áudio e vídeo.
+
+     4.18.3. Infraestrutura elétrica — item 1.5, alínea “b”, do Anexo II: os nobreaks dos itens 1 a 4 foram
+     classificados como não TIC por sua finalidade de alimentação e proteção elétrica. O item 50 — protetor de
+     surto unitário, o item 51 — filtro de linha com DPS de cinco tomadas e o item 52 — filtro de linha com DPS de
+     oito tomadas foram enquadrados pela área técnica na mesma categoria, considerando suas funções de
+     proteção contra surtos e de distribuição de alimentação elétrica. Esses dispositivos integram a infraestrutura
+     elétrica abrangida pela exclusão, cujos exemplos normativos incluem nobreaks e geradores.
+
+
+                                                                                                               7 de 25
+4.18.4. Soluções de CFTV e seus componentes — item 1.5, alínea “b”, do Anexo II: a câmera de segurança IP
+do item 34 e o gravador de vídeo em rede do item 35 foram classificados como não TIC por sua destinação ao
+videomonitoramento das instalações, como componentes de solução de Circuito Fechado de Televisão.
+
+4.18.5. Cabeamento estruturado — item 1.5, alínea “b”, do Anexo II: o patch panel do item 36, o cabo de rede
+do item 37 e os conectores RJ-45 do item 38 foram classificados como não TIC por integrarem a infraestrutura
+física de cabeamento estruturado.
+
+4.18.6. Telefonia VoIP — item 1.6, alínea “b”, do Anexo II: o aparelho telefônico VoIP do item 30 foi classificado
+como não TIC pela exclusão da telefonia baseada em voz sobre IP, cumulativamente com a exclusão dos
+aparelhos telefônicos prevista no item 1.1, alínea “b”.
+
+4.18.7. Acessórios, materiais e ferramentas: o setor técnico concluiu pelo não enquadramento como recursos
+de TIC dos cabos e adaptadores dos itens 7 a 11, 45, 46 e 49, destinados à conexão entre equipamentos; dos
+materiais e utensílios dos itens 24 a 28 e 48, destinados à limpeza, manutenção e proteção física ou elétrica; da
+fonte de alimentação do item 33; e da tela de projeção do item 43. A conclusão considera suas funções de
+conexão, manutenção, alimentação elétrica ou apoio audiovisual, conforme as justificativas individualizadas do
+anexo técnico.
+
+4.18.8. Componentes e dispositivos adquiridos individualmente: o setor técnico adotou a classificação como
+não TIC para os itens abaixo, considerando a configuração de fornecimento e a finalidade de cada aquisição:
+
+a) Item 15 — SSD interno de 1 TB, NVMe M.2: componente adquirido individualmente para manutenção ou
+expansão, separado do equipamento completo.
+
+b) Item 16 — SSD interno de 500 GB, SATA III: componente de armazenamento adquirido isoladamente para
+utilização nos equipamentos das unidades.
+
+c) Item 17 — SSD externo de 2 TB: unidade de armazenamento adquirida individualmente, sem integração ao
+fornecimento de equipamento completo.
+
+d) Item 18 — memória para servidores: módulo adquirido isoladamente para expansão ou reposição.
+
+e) Item 19 — disco rígido interno SATA III: componente adquirido isoladamente para manutenção, expansão ou
+estoque.
+
+f) Item 20 — disco rígido interno SAS/Enterprise: componente de armazenamento adquirido separadamente do
+servidor ou storage.
+
+g) Item 21 — pendrive de 64 GB, correspondente ao item 29 da numeração original: mídia removível portátil
+adquirida individualmente, classificada pelo setor técnico como não TIC conforme a avaliação registrada no
+anexo.
+
+h) Item 22 — disco rígido SAS para reposição em storage: peça adquirida especificamente para reposição em
+equipamento existente.
+
+i) Item 23 — docking station SAS/SATA para USB: acessório destinado à conexão e ao manuseio de unidades
+de armazenamento.
+
+j) Item 31 — placa controladora de vídeo: componente adquirido isoladamente para expansão ou reposição.
+
+k) Item 32 — placa de rede de 10 GbE: componente adquirido isoladamente, sem fornecimento conjunto de
+equipamento completo.
+
+l) Item 44 — memória DDR4 para desktop de 8 GB: módulo de memória adquirido isoladamente para utilização
+em equipamento compatível.
+
+m) Item 47 — transceiver óptico, correspondente ao item 64 da numeração original: módulo avulso destinado à
+utilização em equipamento compatível, sem aquisição de equipamento ativo completo de rede.
+
+
+
+
+                                                                                                             8 de 25
+      n) Item 53 — cartão de memória de 128 GB, correspondente ao item 70 da numeração original: mídia de
+      armazenamento removível adquirida individualmente, classificada pelo setor técnico como não TIC conforme a
+      avaliação registrada no anexo.
+
+      o) Item 54 — memória DDR5 para desktop de 32 GB: módulo adquirido isoladamente para expansão ou
+      reposição.
+
+      p) Item 57 — disco rígido de 24 TB Enterprise/NAS: disco adquirido isoladamente para instalação em NAS,
+      separado do fornecimento do equipamento completo.
+
+      4.18.9. As classificações do subitem 4.18.8 decorrem da avaliação do setor técnico quanto às aquisições
+      individualizadas de componentes, acessórios e mídias, nas condições descritas no anexo de enquadramento.
+      Essas conclusões constituem a fundamentação técnica adotada para sua inclusão neste procedimento como
+      bens não TIC.
+
+      4.18.10. Item 39 — plotter multifuncional de grande formato: exclusão prevista no item 1.1, alínea “b”, do Anexo
+      II. O equipamento destina-se predominantemente à impressão de mapas, cartas e documentos técnicos em
+      grande formato. O scanner integra a própria plotter e exerce função complementar de digitalização e
+      reprodução no fluxo de produção cartográfica. A configuração adquirida corresponde a plotter multifuncional,
+      cuja função predominante permanece sendo a impressão em grande formato. Com esse fundamento, o setor
+      técnico adotou a classificação como não TIC pela exclusão expressa de plotters na referida alínea.
+
+      4.18.11. O anexo de enquadramento integra a fundamentação deste ETP e registra a autoria e a
+      responsabilidade pelas conclusões técnicas, mediante identificação dos responsáveis, respectivas funções,
+      data e assinaturas. A numeração dos bens deverá permanecer compatível com a relação definitiva de itens
+      deste ETP e do Termo de Referência.
+
+
+
+5. Levantamento de Mercado
+5.1. Objetivo e fontes consultadas
+
+      5.1.1. O levantamento de mercado examina as alternativas para atender às necessidades de manutenção,
+      reposição e atualização dos equipamentos e materiais das Organizações Militares participantes. A análise
+      considera a finalidade dos bens, a compatibilidade com a infraestrutura existente, a disponibilidade para
+      utilização, as condições de fornecimento e as despesas associadas à operação e à manutenção.
+
+      5.1.2. Foram considerados o Anexo A de especificações técnicas, a Pesquisa de Preços nº 59/2026 e sua Nota
+      Técnica, as demandas discriminadas por Organização Militar e as informações patrimoniais utilizadas no
+      planejamento. A pesquisa reúne referências de contratações públicas e ofertas de sítios eletrônicos
+      especializados ou de domínio amplo, permitindo identificar produtos, fornecedores e preços de aquisição nas
+      categorias abrangidas.
+
+      5.1.3. A Nota Técnica identifica consultas comerciais para os nobreaks do item 3, SSDs dos itens 15 e 16,
+      memórias dos itens 18 e 54, discos dos itens 19 e 57, fusíveis do item 28, placas de vídeo do item 31, fontes do
+      item 33 e adaptadores do item 45. Essas referências auxiliam a avaliação das condições de oferta dos bens. A
+      existência de diferentes fornecedores, entretanto, não significa, por si só, que os produtos ofertados atendam
+      integralmente à mesma especificação.
+
+      5.1.4. Como referência de fornecimento de equipamento de grande formato, a Nota Técnica registra aquisição
+      de plotter pelo próprio 4º CGEO, identificada pela compra nº 16001106000622026, item 1, com entrega em
+      Manaus. Esse registro constitui referência de aquisição no destino da unidade gerenciadora, observadas as
+      características e condições da contratação de origem.
+
+      5.1.5. O Pregão Eletrônico nº 90057/2025, identificado no planejamento como contratação correlata, constitui
+      referência de atendimento anterior de necessidades semelhantes. Seu aproveitamento nesta análise depende
+      da correspondência entre os bens, as condições de fornecimento e as necessidades atuais.
+
+
+
+
+                                                                                                                 9 de 25
+     5.1.6. As fontes de preços subsidiam a estimativa de aquisição, mas não substituem a análise das alternativas
+     de atendimento. O detalhamento das fontes, da seleção das referências, da metodologia de cálculo e dos
+     valores estimados integra o item 8 deste ETP e os documentos da pesquisa.
+
+5.2. Alternativas consideradas
+
+     5.2.1. Aquisição de componentes para manutenção e atualização de equipamentos existentes. Para os SSDs,
+     discos rígidos, memórias, placas e fontes dos itens 15 a 20, 22, 31 a 33, 44, 54 e 57, a aquisição
+     individualizada permite substituir componentes ou ampliar a capacidade de equipamentos existentes. A
+     alternativa de substituição integral do equipamento deve ser considerada quando houver incompatibilidade,
+     obsolescência ou custo de recuperação que não se justifique diante de sua condição e vida útil remanescente.
+
+     5.2.2. Aquisição de periféricos, acessórios, mídias, ferramentas e materiais de manutenção. Para os itens 7 a
+     14, 21, 23 a 28, 45 a 49, 53 e 55, o atendimento consiste no fornecimento de bens destinados à conexão,
+     operação, armazenamento removível e manutenção dos equipamentos. A contratação de serviço de
+     manutenção pode substituir determinadas atividades, mas não supre automaticamente a necessidade de
+     materiais e acessórios utilizados diretamente pelas unidades. A comparação deve considerar se a atividade
+     será executada pela equipe interna ou se exige serviço especializado.
+
+     5.2.3. Aquisição ou locação de equipamentos de proteção elétrica. Para os nobreaks dos itens 1 a 4, podem ser
+     consideradas a aquisição e a locação com manutenção, conforme a disponibilidade de fornecedores e a
+     configuração requerida. A aquisição incorpora o equipamento ao patrimônio e permite sua utilização
+     continuada, enquanto a locação envolve pagamentos periódicos e condições específicas de manutenção e
+     substituição. Para os protetores e filtros de linha dos itens 50 a 52, a aquisição individualizada atende
+     diretamente à necessidade de proteção e distribuição elétrica nos pontos de utilização.
+
+     5.2.4. Aquisição de equipamentos de CFTV e materiais de cabeamento ou contratação de solução com
+     serviços. Para os itens 34 a 38, as alternativas compreendem a compra dos equipamentos e materiais para
+     integração à infraestrutura das unidades ou a contratação de solução que reúna fornecimento, instalação e
+     manutenção. A escolha depende da infraestrutura disponível, da capacidade de instalação e configuração e da
+     extensão das intervenções necessárias.
+
+     5.2.5. Aquisição, locação ou contratação de serviços audiovisuais e de comunicação. Para os itens 5, 6, 29, 30,
+     40 a 43 e 56, a aquisição disponibiliza meios próprios para comunicação, reuniões, instruções, apresentações e
+     registros. A locação e a contratação de serviços podem atender atividades pontuais, especialmente eventos e
+     produções específicas, mas envolvem agendamento, disponibilidade do prestador e definição de cada
+     atendimento.
+
+     5.2.6. Aquisição ou locação de plotter e contratação de impressão externa. Para o item 39, foram consideradas,
+     como alternativas de atendimento, a aquisição de plotter multifuncional, a locação de equipamento e a
+     contratação externa de impressão e digitalização em grande formato. A aquisição permite integrar impressão,
+     cópia e digitalização ao fluxo interno de produção cartográfica. A locação pode reunir disponibilização e
+     manutenção, conforme o contrato. O serviço externo dispensa a manutenção de equipamento próprio, mas
+     exige encaminhamento de arquivos ou documentos, coordenação com o prestador e observância de prazos e
+     condições de tratamento das informações.
+
+5.3. Comparação técnica, econômica e de riscos
+
+     5.3.1. Componentes para recuperação e atualização. A compra de componentes é tecnicamente adequada
+     quando permite aproveitar equipamentos compatíveis e ainda aptos ao uso. O benefício esperado é prolongar
+     sua utilização e evitar a substituição integral por falha ou insuficiência de um componente. A existência de
+     registro patrimonial não demonstra, isoladamente, que todos os equipamentos sejam recuperáveis. A
+     destinação dos componentes deve estar associada à verificação de compatibilidade, condição de
+     funcionamento e necessidade de intervenção.
+
+     5.3.2. Periféricos, acessórios, mídias e materiais de manutenção. A aquisição atende ao consumo, à reposição
+     e à utilização direta pelas unidades, sem depender de contratação de serviço para cada substituição ou
+     intervenção simples. A adequação dessa alternativa pressupõe materiais compatíveis, armazenamento
+
+
+
+                                                                                                              10 de 25
+     apropriado e disponibilidade de pessoal para as atividades internas. Intervenções especializadas que
+     ultrapassem essa capacidade devem ser tratadas em contratação própria ou incluídas expressamente no
+     fornecimento pertinente.
+
+     5.3.3. Proteção elétrica. A seleção dos nobreaks deve partir da carga a proteger, da tensão, da autonomia e
+     das condições de instalação. A aquisição permite manter os equipamentos vinculados aos pontos de utilização
+     e contar com a garantia contratada, mas implica despesas futuras com baterias e manutenção. A locação deve
+     ser comparada considerando prazo de utilização, mensalidades, cobertura de manutenção, substituição de
+     baterias e atendimento nas localidades das unidades. A pesquisa apresentada contém preços de compra e não
+     demonstra o custo total de uma alternativa de locação equivalente.
+
+     5.3.4. CFTV e cabeamento. A aquisição separada dos bens permite repor ou ampliar partes da infraestrutura
+     sem exigir a substituição integral do sistema. Essa alternativa depende da interoperabilidade entre câmeras,
+     gravadores e armazenamento, da adequação do cabeamento e da disponibilidade de instalação e
+     configuração. Uma solução com serviços pode ser pertinente quando as intervenções necessárias
+     ultrapassarem a capacidade interna. A aquisição dos materiais, por si só, não assegura que todas as unidades
+     disponham dos recursos necessários à implantação.
+
+     5.3.5. Audiovisual, telefonia e registro de imagens. A aquisição favorece a disponibilidade dos equipamentos
+     para as atividades institucionais e sua utilização em diferentes ocasiões. A locação ou contratação de serviços
+     pode ser adequada para demandas esporádicas ou que exijam estrutura superior à necessária nas atividades
+     rotineiras. A escolha por meios próprios considera a finalidade institucional descrita neste ETP; a superioridade
+     econômica em relação a serviços por evento depende da frequência de uso e dos respectivos custos.
+
+     5.3.6. Plotter multifuncional. A aquisição permite realizar internamente a impressão e a reprodução de produtos
+     cartográficos, com controle sobre o agendamento, o manuseio dos documentos e o acesso aos arquivos. O
+     scanner integrado complementa esse fluxo, permitindo digitalização e reprodução no mesmo equipamento. A
+     utilização própria implica custos com papel, tinta, energia, manutenção e eventual substituição de
+     componentes, além da preparação do ambiente.
+
+     5.3.7. A locação da plotter deve ser avaliada conforme as condições de disponibilização, manutenção,
+     franquias, insumos e atendimento técnico. A contratação de impressão externa deve considerar formatos,
+     volumes, acabamento, prazo de entrega, transporte e condições de tratamento dos arquivos. Os documentos
+     utilizados apresentam estimativa de aquisição, mas não contêm propostas equivalentes de locação ou de
+     impressão externa que permitam quantificar a diferença de custo entre essas alternativas. Assim, a preferência
+     pela aquisição, neste estudo, está fundamentada na adequação operacional ao fluxo interno de produção, sem
+     atribuir economia financeira ainda não demonstrada.
+
+     5.3.8. Logística e assistência técnica. As alternativas devem considerar o atendimento às unidades em Porto
+     Alegre, Brasília, Olinda, Manaus e Rio de Janeiro. Peso, volume, origem do fornecedor, quantidade por
+     remessa e condições de garantia influenciam os custos e prazos, especialmente para nobreaks, caixa de som,
+     caixas de cabo, plotter e tela de projeção. As particularidades descritas na Nota Técnica não autorizam
+     acréscimo uniforme de frete nem demonstram que todas as referências pesquisadas incluam as mesmas
+     condições de entrega.
+
+     5.3.9. Alternativas de fabricantes e modelos. O Anexo A utiliza referências comparativas e admite produtos
+     equivalentes. A Nota Técnica registra, entre outros exemplos, ofertas de fontes de 700 W e 750 W, SSDs com
+     diferentes capacidades e interfaces e placas RTX 3070 de 8 GB. Essas referências permitem examinar opções
+     comerciais dentro das categorias pesquisadas, mas a pesquisa de várias ofertas de um mesmo modelo não
+     demonstra diversidade de soluções técnicas. A verificação de equivalência deverá relacionar os produtos aos
+     requisitos efetivamente necessários, evitando utilizar marca, denominação comercial ou característica exclusiva
+     como critério implícito de aceitação.
+
+5.4. Elementos econômicos considerados na escolha
+
+     5.4.1. A Pesquisa de Preços nº 59/2026 e sua Nota Técnica apresentam os preços estimados de aquisição dos
+     57 itens. Esses valores constituem a base para dimensionar o investimento inicial da alternativa de compra. A
+     estimativa consolidada e a metodologia de formação dos preços serão apresentadas no item 8 deste ETP.
+
+
+
+                                                                                                                11 de 25
+     5.4.2. Para componentes e peças, a avaliação econômica deve relacionar o custo de aquisição e instalação à
+     utilidade da intervenção e à condição do equipamento atendido. Para equipamentos completos, devem ser
+     considerados também os custos pertinentes de infraestrutura, energia, insumos, manutenção e reposição ao
+     longo do período de utilização.
+
+     5.4.3. A comparação com locação ou serviços deve utilizar necessidades e condições equivalentes,
+     especialmente quanto ao período de atendimento, à capacidade, às quantidades, aos insumos, à manutenção,
+     à logística e aos prazos. Os preços de compra, isoladamente, não permitem calcular a vantagem financeira
+     dessas alternativas.
+
+     5.4.4. As informações econômicas disponíveis sustentam a estimativa da aquisição proposta. Não são
+     atribuídos valores a despesas futuras ou a alternativas sem documentação de suporte, nem presumidos
+     percentuais de economia decorrentes da agregação das demandas.
+
+5.5. Conclusão do levantamento
+
+     5.5.1. Indica-se a aquisição de componentes, periféricos, acessórios, ferramentas e materiais para reposição e
+     manutenção dos meios existentes, associada à aquisição dos equipamentos completos necessários às
+     atividades institucionais. Essa composição permite atender necessidades distintas sem pressupor a
+     substituição integral de todos os equipamentos utilizados pelas unidades.
+
+     5.5.2. Para os componentes e materiais, a escolha está vinculada à utilização em bens compatíveis e à
+     execução das atividades de manutenção e atualização previstas. Para a proteção elétrica, o CFTV e o
+     cabeamento, está vinculada à integração com a infraestrutura e ao dimensionamento necessário. Para os
+     equipamentos audiovisuais, de telefonia e de registro, considera-se sua disponibilidade para as atividades das
+     unidades.
+
+     5.5.3. A aquisição da plotter atende ao fluxo interno de produção e reprodução cartográfica, com impressão em
+     grande formato e digitalização complementar no próprio ambiente de trabalho. O dimensionamento da pesquisa
+     estima o investimento inicial. A escolha se fundamenta na adequação operacional, sem atribuição de economia
+     frente à locação ou à impressão externa
+
+     5.5.4. Propõe-se o atendimento por pregão eletrônico, mediante Sistema de Registro de Preços e adjudicação
+     por item, conforme a modelagem da contratação. A reunião das demandas permite organizar os quantitativos
+     por produto, enquanto a disputa individualizada possibilita a participação de fornecedores dos diferentes
+     segmentos abrangidos.
+
+     5.5.5. A escolha deverá permanecer compatível com as demandas documentadas, as condições de instalação
+     e utilização e os requisitos técnicos do Anexo A. A pesquisa de preços integra a fundamentação econômica da
+     aquisição, enquanto as justificativas deste levantamento registram a adequação das alternativas às
+     necessidades identificadas e os limites das informações disponíveis.
+
+
+
+6. Descrição da solução como um todo
+6.1. Definição e abrangência
+
+     6.1.1. A solução indicada no item 5 consiste no registro de preços para fornecimento de materiais,
+     componentes, periféricos, ferramentas e equipamentos de apoio à informática, equipamentos audiovisuais e de
+     telefonia, infraestrutura elétrica e de cabeamento estruturado, equipamentos de CFTV, plotter de grande
+     formato e câmeras, conforme as demandas das Organizações Militares participantes.
+
+     6.1.2. A composição reúne bens destinados à manutenção e à atualização de equipamentos existentes, bem
+     como equipamentos completos para reposição ou atendimento de necessidades institucionais. As
+     características e condições de fornecimento estão individualizadas no Anexo A, e o enquadramento dos bens
+     encontra-se descrito no item 4.18 e no respectivo anexo técnico.
+
+     6.1.3. A solução compreende a aquisição, a entrega, o recebimento, a integração dos bens à infraestrutura das
+     unidades e o atendimento em garantia. Sua utilização pressupõe compatibilidade física, elétrica e lógica com os
+
+
+                                                                                                              12 de 25
+     equipamentos e ambientes destinatários, especialmente quanto à alimentação elétrica, às interfaces, à
+     conectividade, ao espaço físico e à interoperabilidade.
+
+6.2. Composição funcional
+
+     6.2.1. Componentes, periféricos e manutenção: memórias, dispositivos de armazenamento, placas, fontes,
+     periféricos, ferramentas e materiais de limpeza técnica destinam-se à conservação, recuperação e atualização
+     dos equipamentos das unidades. A aplicação dos componentes deverá observar a compatibilidade com os
+     bens destinatários e a viabilidade da intervenção, evitando substituições em equipamentos cuja recuperação
+     não se justifique.
+
+     6.2.2. Proteção elétrica e conectividade: nobreaks, protetores contra surtos e filtros de linha destinam-se à
+     alimentação e à proteção elétrica dos equipamentos. Cabos, conectores, patch panels e interfaces destinam-se
+     à conexão e à integração dos dispositivos. O emprego desses bens deverá observar o dimensionamento das
+     cargas, as tensões disponíveis, os padrões de conexão e as características da infraestrutura existente.
+
+     6.2.3. Comunicação e documentação visual: equipamentos audiovisuais, de telefonia, projeção e captura de
+     imagens, incluindo webcams e headsets, apoiarão reuniões, instruções, apresentações, comunicação e
+     registros das atividades institucionais. Os produtos deverão ser compatíveis com os sistemas e meios de
+     utilização previstos, incluindo receptores, conexões e acessórios necessários ao funcionamento.
+
+     6.2.4. Monitoramento: câmeras IP e gravadores de vídeo em rede, acompanhados dos dispositivos de
+     armazenamento especificados, permitirão visualizar, registrar e consultar imagens das instalações. Sua
+     integração deverá observar a compatibilidade entre os equipamentos, a capacidade de gravação e
+     armazenamento e a disponibilidade de rede e alimentação.
+
+     6.2.5. Produção cartográfica: a plotter multifuncional de grande formato destina-se predominantemente à
+     impressão de mapas, cartas e documentos técnicos. O scanner integrado complementa o fluxo de produção,
+     permitindo digitalização e reprodução no mesmo equipamento. O fornecimento compreenderá o suporte, os
+     acessórios, os cabos e o kit inicial de tintas expressamente previstos no Anexo A.
+
+6.3. Fornecimento e integração
+
+     6.3.1. A aquisição será realizada por pregão eletrônico, mediante Sistema de Registro de Preços, com
+     adjudicação por item. As entregas atenderão às demandas do 1º, 2º, 3º, 4º e 5º Centros de Geoinformação,
+     conforme a consolidação da contratação, observadas as eventuais atualizações decorrentes da Intenção de
+     Registro de Preços, os quantitativos contratados e a disponibilidade orçamentária.
+
+     6.3.2. O fornecimento compreenderá os bens, o transporte, a descarga e os acessórios expressamente
+     exigidos. Os locais, prazos, condições de entrega e responsabilidades deverão ser compatíveis com as
+     especificações e considerados na estimativa de preços.
+
+     6.3.3. Para o nobreak do item 4, o fornecimento inclui instalação física e colocação em funcionamento por
+     fornecedor ou assistência autorizada, no local de entrega, conforme o Anexo A. As condições de infraestrutura
+     necessárias à instalação deverão ser verificadas previamente pela unidade destinatária.
+
+     6.3.4. Nos demais itens, a instalação, a configuração ou a integração pela contratada somente estarão
+     incluídas quando expressamente previstas nas especificações e consideradas na formação do preço. As
+     atividades atribuídas à Administração deverão ser executadas por pessoal com capacidade técnica compatível,
+     observadas as instruções dos fabricantes e as condições de garantia.
+
+     6.3.5. As unidades deverão verificar, antes da contratação dos itens afetados, o espaço físico, as condições de
+     acesso e movimentação, a alimentação elétrica, as conexões e os recursos necessários à utilização. Eventuais
+     adequações deverão ter responsáveis, custos e prazos definidos, de modo que estejam concluídas em tempo
+     de permitir o funcionamento dos equipamentos.
+
+     6.3.6. Para o microfone sem fio, a composição do fornecimento deverá esclarecer a inclusão de receptor ou a
+     compatibilidade com receptor existente. Para telefonia, CFTV, componentes e interfaces de rede, deverão ser
+     identificadas as condições de integração com os sistemas destinatários, evitando a aquisição de bens sem os
+     recursos necessários ao funcionamento.
+
+
+                                                                                                              13 de 25
+6.4. Recebimento, garantia e manutenção
+
+      6.4.1. O recebimento compreenderá a conferência dos quantitativos, da identificação dos produtos, da
+      integridade física, dos acessórios, da documentação e do atendimento às especificações. Os testes de
+      funcionamento e compatibilidade observarão os requisitos e critérios de aceitação estabelecidos para cada item.
+
+      6.4.2. Nos equipamentos cuja instalação integre o fornecimento, a verificação deverá abranger a execução
+      dessa atividade e a colocação em funcionamento. Para a plotter, deverão ser verificadas as funções de
+      impressão e digitalização integrada, conforme os parâmetros do Anexo A e os procedimentos de recebimento
+      definidos no Termo de Referência.
+
+      6.4.3. A garantia e a assistência técnica observarão o item 4.4 e as condições individualizadas no Anexo A,
+      incluindo os prazos, as coberturas e o atendimento no local quando exigido. O reparo ou a substituição de bens
+      com defeitos cobertos deverá ocorrer sem custos adicionais para a Administração, abrangendo as despesas
+      atribuídas à contratada.
+
+      6.4.4. Cada unidade deverá manter registros dos produtos recebidos, números de série quando existentes,
+      prazos de garantia, canais de atendimento e ocorrências. Esses registros permitirão acompanhar o
+      desempenho dos bens e o cumprimento das obrigações dos fornecedores.
+
+      6.4.5. A conservação e as intervenções rotineiras serão organizadas pelas unidades, respeitadas as
+      orientações dos fabricantes e as condições de garantia. Necessidades de manutenção especializada não
+      abrangidas pelo fornecimento deverão ser avaliadas e planejadas separadamente, evitando sobreposição com
+      obrigações já assumidas pela contratada.
+
+6.5. Utilização e ciclo de vida
+
+      6.5.1. A utilização dos bens envolve despesas posteriores com energia, insumos, conservação, manutenção e
+      reposição. Para a plotter, destacam-se papel, tintas e componentes de manutenção; para os nobreaks, baterias
+      e atendimento técnico; e, para os sistemas de gravação e armazenamento, a reposição ou ampliação de
+      unidades compatíveis. Integram esta aquisição apenas os insumos, acessórios e serviços expressamente
+      discriminados nas especificações.
+
+      6.5.2. As unidades deverão organizar o abastecimento dos consumíveis e as intervenções necessárias à
+      continuidade da utilização, considerando os modelos efetivamente adquiridos, o consumo observado e a
+      cobertura de garantia. A estimativa de aquisição apresentada no item 8 não representa, isoladamente, o custo
+      total de utilização dos bens ao longo de sua vida útil.
+
+      6.5.3. A manutenção e a atualização deverão priorizar o aproveitamento dos equipamentos cuja recuperação
+      seja técnica e economicamente viável. A substituição de componentes deverá considerar sua compatibilidade,
+      a condição do equipamento e o benefício esperado da intervenção.
+
+      6.5.4. Ao final da vida útil, serão observados os procedimentos de desfazimento patrimonial, reaproveitamento
+      e destinação ambientalmente adequada, conforme os itens 4.3 e 14 deste ETP. A retirada de dispositivos de
+      armazenamento deverá ser precedida das medidas de preservação ou eliminação segura das informações,
+      conforme as normas internas aplicáveis.
+
+6.6. Contribuição para o atendimento da necessidade
+
+      6.6.1. A solução busca atender às necessidades de reposição, manutenção e disponibilização de equipamentos
+      das unidades, preservando bens aproveitáveis e apoiando a produção geoinformacional, a comunicação e a
+      proteção das instalações.
+
+      6.6.2. A adjudicação e o fornecimento por item permitem atender às demandas específicas de cada
+      Organização Militar, sem obrigatoriedade de aquisição da totalidade do conjunto ou dos quantitativos
+      registrados. A efetivação das compras deverá considerar a necessidade atual, os estoques disponíveis, os
+      fornecimentos pendentes e as condições de utilização.
+
+
+
+
+                                                                                                               14 de 25
+       6.6.3. O atendimento da necessidade dependerá da correspondência entre os bens adquiridos e as demandas
+       documentadas, da preparação dos ambientes, da integração à infraestrutura e da organização do uso e da
+       manutenção. Esses elementos vinculam a solução às alternativas examinadas no item 5 e às providências
+       previstas neste ETP.
+
+6.7. Da aplicação da margem de preferência
+
+       6.7.1. Nos termos do art. 26 da Lei nº 14.133, de 1º de abril de 2021, do Decreto nº 11.890, de 22 de janeiro de
+       2024, e da Resolução SEGES-CICS/MGI nº 4, de 18 de outubro de 2024, com suas alterações, inclusive as
+       promovidas pela Resolução CICS/MGI nº 10, de 28 de outubro de 2026, a Equipe de Planejamento da
+       Contratação avaliou a aplicabilidade das margens de preferência aos bens objeto da presente contratação.
+       Portal de Compras do Governo Federal
+
+       6.7.2. A tabela a seguir apresenta, para cada um dos 57 itens da pesquisa de preços final, o enquadramento
+       adotado na Nomenclatura Comum do Mercosul (NCM) e os percentuais de margem de preferência normal e
+       adicional aplicáveis, conforme o Anexo I da Resolução SEGES-CICS/MGI nº 4, de 2024, na redação dada pela
+       Resolução CICS/MGI nº 10, de 2026. O traço indica que a margem da respectiva coluna não se aplica ao item.
+
+Item                            Descrição do objeto                              Enquadramento Normal Adicional
+  1                           Nobreak 01 — 1.500 VA                               NCM 8504.40.40      10%       —
+  2                           Nobreak 02 — 3.000 VA                               NCM 8504.40.40      10%      10%
+  3                       Nobreak 03 — 3.000 a 6.000 VA                           NCM 8504.40.40      10%      10%
+  4                      Nobreak 04 — acima de 6.000 VA                           NCM 8504.40.40      10%      10%
+  5                             Caixa de som ativa                                 NCM 8518.2         10%       —
+  6                          Microfone de mão sem fio                             NCM 8518.10.90      10%       —
+  7               Cabo DisplayPort macho para DisplayPort macho                   NCM 8544.42.00      10%       —
+  8             Cabo Mini DisplayPort macho para DisplayPort macho                NCM 8544.42.00      10%       —
+  9               Cabo Mini DisplayPort macho para HDMI macho                     NCM 8544.42.00      10%       —
+ 10                 Cabo DisplayPort macho para HDMI macho                        NCM 8544.42.00      10%       —
+                                                                                      Sem
+ 11                       Cabo USB tipo C para USB tipo C                                              —        —
+                                                                                  enquadramento
+ 12                           Mouse ergonômico com fio                            NCM 8471.60.53      10%      10%
+ 13                               Mouse USB padrão                                NCM 8471.60.53      10%      10%
+ 14                  Teclado e mouse multimídia sem fio ABNT2                      NCM 8471.60        10%      10%
+ 15                        SSD interno 1 TB — NVMe M.2                            NCM 8471.70.40      10%      10%
+ 16                        SSD interno 500 GB — SATA III                          NCM 8471.70.40      10%      10%
+ 17                         SSD externo 2 TB — USB 3.2                            NCM 8471.70.40      10%      10%
+ 18                            Memória para servidores                              NCM 8473          10%      10%
+ 19                  Disco rígido interno — SATA III, 7.200 RPM                   NCM 8471.70.10      10%      10%
+ 20                     Disco rígido interno — SAS/Enterprise                     NCM 8471.70.10      10%      10%
+ 21                           Pendrive 64 GB — USB 3.0                            NCM 8523.51.90      10%      10%
+ 22                  Disco rígido SAS para reposição em storage                   NCM 8471.70.10      10%      10%
+ 23                   Docking station SAS/SATA para USB 3.0                        NCM 8471.80        10%      10%
+                                                                                      Sem
+ 24                    Limpador de contato elétrico/eletrônico                                         —        —
+                                                                                  enquadramento
+                                                                                      Sem
+ 25                         Álcool isopropílico — 1.000 ml                                             —        —
+                                                                                  enquadramento
+ 26                       Pasta térmica de alta performance                            85             10%       —
+                                                                                      Sem
+ 27              Soprador térmico de ar para limpeza de eletrônicos                                    —        —
+                                                                                  enquadramento
+ 28                        Fusível de vidro — kit diversos                        NCM 8536.10.00      10%       —
+ 29                        Celular smartphone institucional                         NCM 8517          10%      10%
+ 30                           Aparelho telefônico VoIP                              NCM 8517          10%      10%
+
+
+
+                                                                                                                 15 de 25
+ 31                      Placa controladora de vídeo — GPU                      NCM 8471          10%      10%
+ 32                             Placa de rede 10 GbE                           NCM 8517.62        10%      10%
+ 33                 Fonte de alimentação para estação de trabalho              NCM 8504.40        10%      10%
+ 34                       Câmera de segurança IP — CFTV                         NCM 8525          10%      10%
+ 35                      NVR — gravador de vídeo em rede                      NCM 8521.90.00      10%      10%
+ 36                          Patch panel 24 portas CAT6                       NCM 8536.90.90      10%       —
+ 37                     Cabo de rede CAT6 — caixa de 305 m                    NCM 8544.49.00      10%       —
+ 38                        Conector RJ-45 CAT6 — pacote                       NCM 8536.69.90      10%       —
+      Plotter multifuncional de grande formato — 36 polegadas, com scanner
+ 39                                                                           NCM 8443.31.16      10%      10%
+                                      integrado
+ 40                                Webcam Full HD                               NCM 8525          10%      10%
+                                                                                  Sem
+ 41                        Headset USB com microfone                                               —        —
+                                                                              enquadramento
+ 42                            Projetor multimídia                             NCM 8528.6         10%      10%
+ 43                         Tela de projeção retrátil                         NCM 9010.60.00      10%       —
+ 44                   Memória DDR4 para desktop — 8 GB                         NCM 8473.30        10%      10%
+ 45                     Adaptador DisplayPort para VGA                          NCM 8543          10%      10%
+ 46               Cabo DisplayPort macho para HDMI macho                      NCM 8544.42.00      10%       —
+ 47                               Transceiver                                  NCM 8517.62        10%      10%
+ 48          Conjunto de chaves para manutenção de PC e notebook                   82             10%       —
+ 49               Cabo HDMI macho para HDMI macho — 5 m                       NCM 8544.42.00      10%       —
+ 50                         Protetor de surto unitário                        NCM 8536.30.90      10%      10%
+                                                                                  Sem
+ 51                      Filtro de linha DPS — 5 tomadas                                           —        —
+                                                                              enquadramento
+ 52                    Filtro de linha DPS — 8 tomadas                         NCM 8536.30        10%      10%
+ 53                     Cartão de memória — 128 GB                            NCM 8523.51.10      10%      10%
+ 54                 Memória DDR5 para desktop — 32 GB                          NCM 8473.30        10%      10%
+ 55                             Teclado com fio                               NCM 8471.60.52      10%      10%
+ 56                       Câmera de ação 360° — 8K                              NCM 8525          10%      10%
+ 57          HD 24 TB Enterprise/NAS — SATA III, CMR, 7.200 RPM               NCM 8471.70.10      10%      10%
+
+      6.7.2.1. A margem de preferência normal de 10% aplica-se aos itens assinalados na coluna “Normal”, mediante
+      comprovação de que o produto ofertado atende à regra de origem prevista para o respectivo enquadramento no
+      Anexo I da Resolução. Quando a regra de origem exigir Código CFI ou Código CFI-A, o produto deverá ser
+      passível de credenciamento pelo BNDES, nos termos da Resolução. Portal de Compras do Governo Federal
+
+      6.7.2.2. Para os itens também assinalados na coluna “Adicional”, poderá ser acrescida à margem normal a
+      margem de preferência adicional de 10%, desde que o licitante comprove o atendimento aos requisitos de
+      desenvolvimento e inovação tecnológica no País, na forma prevista para o respectivo produto. Portal de
+      Compras do Governo Federal
+
+      6.7.2.3. Quando houver cota reservada, aplicam-se a ela os mesmos percentuais e requisitos de comprovação
+      previstos para o item principal correspondente.
+
+      6.7.2.4. A comprovação do direito à margem de preferência será examinada conforme o edital e o
+      procedimento aplicável no Compras.gov.br, admitida diligência quando juridicamente cabível. Caso o direito à
+      margem declarada não seja comprovado, o benefício correspondente não será concedido. Eventual
+      desclassificação da proposta dependerá de fundamento específico, a ser registrado pelo agente de contratação.
+
+      6.7.3. A Resolução CIIA-PAC/CC nº 3, de 28 de julho de 2025, não se aplica ao presente certame, por tratar
+      especificamente de produtos manufaturados sujeitos à aplicação de margem de preferência em ações
+      vinculadas ao Programa de Aceleração do Crescimento — Novo PAC, Eixo Saúde, Subeixos Atenção Primária
+      e Atenção Especializada, situação que não guarda relação com o objeto desta contratação.
+
+6.8. Análise de vantajosidade da prorrogação da Ata de Registro de Preços
+
+
+                                                                                                             16 de 25
+       6.8.1. Considera-se vantajoso prever a possibilidade de prorrogação da Ata de Registro de Preços por igual
+       período de um ano, condicionada à comprovação de preço vantajoso, conforme o art. 84 da Lei nº 14.133/2021
+       e o art. 22 do Decreto nº 11.462/2023.
+
+       6.8.2. As Organizações Militares participantes do GCALC/DSG apresentam necessidades recorrentes de
+       reposição de materiais e componentes e de manutenção da infraestrutura de informática. A prorrogação poderá
+       dar continuidade ao atendimento dessas demandas, preservar a padronização das especificações e reduzir os
+       custos administrativos associados à realização de novo procedimento licitatório para os mesmos objetos.
+
+       6.8.3. Em comparação com uma nova licitação, a prorrogação oferece a possibilidade de aproveitar condições
+       de fornecimento já estabelecidas e reduzir o tempo necessário às aquisições. Entretanto, uma nova disputa
+       poderá apresentar melhores resultados quando houver redução dos preços de mercado, evolução tecnológica
+       ou alteração das necessidades das unidades. A economia processual, isoladamente, não será suficiente para
+       justificar a prorrogação.
+
+       6.8.4. A vantajosidade será verificada por item, mediante pesquisa atualizada de preços, considerando
+       especificações equivalentes, quantidades, frete para os locais de entrega, garantia e demais condições de
+       fornecimento. Também serão avaliados o desempenho do fornecedor, a permanência da necessidade e a
+       adequação tecnológica dos bens, especialmente dos equipamentos de informática e armazenamento.
+
+       6.8.5. Prevê-se a possibilidade de renovação dos quantitativos inicialmente registrados no momento da
+       prorrogação, mediante confirmação das demandas pelas Organizações Militares participantes e atualização
+       das respectivas memórias de cálculo. Essa possibilidade deverá constar expressamente do edital e da ata,
+       dependerá de acordo entre as partes e não implicará obrigação de aquisição pela Administração.
+
+       6.8.6. A prorrogação dependerá de anuência do fornecedor, comprovação do preço vantajoso e formalização
+       antes do término da vigência da ata. Os itens cujas condições deixarem de ser vantajosas ou adequadas às
+       necessidades institucionais não deverão ser prorrogados.
+
+       6.8.7. Conclui-se pela conveniência de prever a prorrogação da ata, inclusive com possibilidade de renovação
+       dos quantitativos, como alternativa para assegurar o suprimento das unidades participantes com
+       economicidade. A decisão de efetivá-la ficará condicionada à análise documentada das condições técnicas e
+       econômicas existentes na ocasião.
+
+
+
+7. Estimativa das Quantidades a serem Contratadas
+7.1. Levantamento e consolidação das demandas
+
+       7.1.1. Os quantitativos foram consolidados a partir das manifestações de interesse das Organizações Militares
+       participantes, com identificação dos itens e das quantidades solicitadas por unidade. Os documentos
+       patrimoniais extraídos do SISCOFIS foram utilizados como apoio à avaliação das necessidades de
+       manutenção, reposição e atualização dos bens.
+
+       7.1.2. A distribuição das quantidades por Organização Militar encontra-se registrada nos quadros de
+       consolidação da Nota Técnica da Pesquisa de Preços nº 59/2026. O quantitativo total de cada item
+       corresponde à soma das demandas das unidades, permitindo identificar a participação do órgão gerenciador e
+       dos participantes na estimativa.
+
+       7.1.3. A tabela a seguir apresenta os quantitativos, as unidades de fornecimento e os preços estimados
+       atualizados, conforme a Pesquisa de Preços nº 59/2026, da UASG 160011, e sua Nota Técnica.
+
+                                                                                           Preço      Valor total
+Item                       Descrição resumida                         Qtd. Unidade
+                                                                                        unitário (R$)    (R$)
+ 1                       Nobreak 01 — 1.500 VA                         80      UND         1.285,00    102.800,00
+ 2                       Nobreak 02 — 3.000 VA                         27      UND         4.569,00    123.363,00
+ 3                    Nobreak 03 — 3.000 a 6.000 VA                    13      UND         4.090,45     53.175,85
+
+
+
+                                                                                                              17 de 25
+ 4                Nobreak 04 — acima de 6.000 VA                      8    UND       12.824,20   102.593,60
+ 5                        Caixa de som ativa                          4    UND       4.500,00     18.000,00
+ 6                     Microfone de mão sem fio                      11    UND        608,69      6.695,59
+ 7         Cabo DisplayPort macho para DisplayPort macho             60    UND           27       1.620,00
+ 8       Cabo Mini DisplayPort macho para DisplayPort macho          40    UND         31,48      1.259,20
+ 9         Cabo Mini DisplayPort macho para HDMI macho               40    UND         37,70      1.508,00
+10           Cabo DisplayPort macho para HDMI macho                  65    UND          52,8      3.432,00
+11                Cabo USB tipo C para USB tipo C                    35    UND           26          910
+12                    Mouse ergonômico com fio                       80    UND        295,17      23.613,60
+13                        Mouse USB padrão                           75    UND           99       7.425,00
+14           Teclado e mouse multimídia sem fio ABNT2                54    UND        177,21      9.569,34
+15                 SSD interno 1 TB — NVMe M.2                       53    UND       1.102,00     58.406,00
+16                 SSD interno 500 GB — SATA III                    100    UND        604,35      60.435,00
+17                  SSD externo 2 TB — USB 3.2                       35    UND       1.700,00     59.500,00
+18                     Memória para servidores                       32    UND       2.898,90     92.764,80
+19           Disco rígido interno — SATA III, 7.200 RPM              85    UND       1.623,52    137.999,20
+20              Disco rígido interno — SAS/Enterprise                55    UND       1.015,00     55.825,00
+21                    Pendrive 64 GB — USB 3.0                       55    UND         62,74      3.450,70
+22           Disco rígido SAS para reposição em storage              55    UND         889,1      48.900,50
+23            Docking station SAS/SATA para USB 3.0                  22    UND        553,58      12.178,76
+24              Limpador de contato elétrico/eletrônico              95    UND         21,45      2.037,75
+25                  Álcool isopropílico — 1.000 ml                   80   LITRO        39,95      3.196,00
+26                Pasta térmica de alta performance                  89    UND         59,99      5.339,11
+27        Soprador térmico de ar para limpeza de eletrônicos         11    UND          485       5.335,00
+28                  Fusível de vidro — kit diversos                  14 PACOTE         32,84       459,76
+29                 Celular smartphone institucional                   7    UND       1.786,50     12.505,50
+30                     Aparelho telefônico VoIP                      17    UND          408       6.936,00
+31               Placa controladora de vídeo — GPU                   41    UND       3.130,36    128.344,76
+32                      Placa de rede 10 GbE                         40    UND          620       24.800,00
+33          Fonte de alimentação para estação de trabalho           127    UND         657,9      83.553,30
+34                Câmera de segurança IP — CFTV                     100    UND        358,99      35.899,00
+35                NVR — gravador de vídeo em rede                    16 CONJUNTO     4.599,00     73.584,00
+36                   Patch panel 24 portas CAT6                      19    UND        362,86      6.894,34
+                                                                         Caixa 305
+37              Cabo de rede CAT6 — caixa de 305 m                   20              1.611,25    32.225,00
+                                                                             m
+38                   Conector RJ-45 CAT6 — pacote                    21    UND        65,99       1.385,79
+     Plotter multifuncional de grande formato — 36 polegadas, com
+39                                                                   6    UND        29.431,30   176.587,80
+                             scanner integrado
+40                            Webcam Full HD                         7     UND          450      3.150,00
+41                     Headset USB com microfone                    13     UND        285,22     3.707,86
+42                           Projetor multimídia                     7     UND       5.460,00    38.220,00
+43                         Tela de projeção retrátil                 6     UND          620      3.720,00
+44                 Memória DDR4 para desktop — 8 GB                 61     UND         327,5     19.977,50
+45                   Adaptador DisplayPort para VGA                 30     UND         53,68     1.610,40
+46             Cabo DisplayPort macho para HDMI macho               40     UND         52,15     2.086,00
+47                                Transceiver                       12     UND          119      1.428,00
+48      Conjunto de chaves para manutenção de PC e notebook         16    JOGO         153,3     2.452,80
+49            Cabo HDMI macho para HDMI macho — 5 m                 31     UND           73      2.263,00
+50                        Protetor de surto unitário                76     UND         59,22     4.500,72
+51                   Filtro de linha DPS — 5 tomadas                44     UND         81,82     3.600,08
+52                   Filtro de linha DPS — 8 tomadas                50     UND          115      5.750,00
+
+
+
+                                                                                                       18 de 25
+ 53                    Cartão de memória — 128 GB                        15     UND            280        4.200,00
+ 54                Memória DDR5 para desktop — 32 GB                     19     UND         4.352,93      82.705,67
+ 55                            Teclado com fio                           51     UND           83,6        4.263,60
+ 56                     Câmera de ação 360° — 8K                          6     UND         4.158,50      24.951,00
+ 57         HD 24 TB Enterprise/NAS — SATA III, CMR, 7.200 RPM           18     UND         7.718,70     138.936,60
+                                               Total geral                                              1.932.031,48
+
+       7.1.4. A estimativa abrange 57 itens, com valor global de R$ 1.932.030,86 (m milhão, novecentos e trinta e dois
+       mil e trinta reais e oitenta e seis centavos). As descrições da tabela são resumidas e não substituem as
+       especificações do Anexo A. A metodologia de formação dos preços encontra-se descrita no item 8 deste ETP e
+       nos documentos da pesquisa.
+
+7.2. Atendimento das unidades participantes
+
+       7.2.1. A distribuição dos quantitativos entre o 1º, 2º, 3º, 4º e 5º Centros de Geoinformação consta dos quadros
+       individualizados da Nota Técnica da Pesquisa de Preços nº 59/2026. A Intenção de Registro de Preços nº
+       160011 - 66/2026, conduzida pelo 4º CGEO, permaneceu divulgada por 8 dias úteis até 10/11/2026, e foi
+       concluída . O 4º CGEO aceitou formalmente as demandas do 1º, 2º, 3º e 5º CGEO e consolidou os respectivos
+       quantitativos com os da unidade gerenciadora.
+
+       7.2.2. A consolidação reúne necessidades semelhantes em um único procedimento, preservando a
+       identificação das demandas de cada Organização Militar, sem impor distribuição uniforme dos materiais.
+
+       7.2.3. As aquisições serão realizadas conforme a necessidade efetiva e a disponibilidade orçamentária de cada
+       unidade, observados os quantitativos registrados e as condições do Sistema de Registro de Preços, sem
+       obrigatoriedade de aquisição da totalidade estimada. Antes de cada solicitação, serão considerados os
+       estoques disponíveis e os fornecimentos pendentes, evitando aquisições em duplicidade.
+
+
+
+8. Estimativa do Valor da Contratação
+Valor (R$): 1.932.031,48
+
+8.1. O valor global estimado da contratação é de R$ 1.932.031,48 (um milhão, novecentos e trinta e dois mil e trinta e
+um reais e quarenta e oito centavos.), conforme a Pesquisa de Preços nº 59/2026, da UASG 160011, e sua Nota
+Técnica. A data efetiva de conclusão corresponde à última assinatura dos responsáveis na Nota Técnica, que
+formaliza a validação final da pesquisa.
+
+8.2. O montante resulta da soma dos valores totais dos 57 itens, calculados pela multiplicação dos quantitativos
+consolidados pelos preços unitários estimados mediante a mediana das referências selecionadas. Foram utilizadas
+referências de contratações públicas e cotações de sítios eletrônicos especializados ou de domínio amplo, conforme a
+composição de cada item. A tabela consolidada consta do item 7 deste ETP.
+
+8.3. A metodologia, as fontes consultadas, os critérios de seleção dos preços e a memória de cálculo encontram-se
+na Nota Técnica e no Relatório Detalhado da Pesquisa de Preços nº 59/2026. Esses documentos, juntamente com a
+consolidação das demandas por Organização Militar, constituem o suporte da estimativa de aquisição e do
+planejamento da contratação.
+
+
+
+9. Justificativa para o Parcelamento ou não da Solução
+       9.1. Será adotado o parcelamento do objeto, com adjudicação por item, considerando que os materiais e
+       equipamentos possuem especificações individualizadas e podem ser fornecidos por empresas distintas, sem
+       prejuízo ao atendimento das necessidades das Organizações Militares participantes do GCALC/DSG.
+
+       9.2. A contratação abrange diferentes segmentos de mercado, como componentes de informática, materiais de
+       rede, proteção elétrica, equipamentos audiovisuais, telefonia, CFTV e impressão em grande formato. A disputa
+
+
+
+                                                                                                                19 de 25
+     por item permite a participação de fornecedores especializados que não comercializam a totalidade dos
+     produtos, ampliando a competição e favorecendo a obtenção de preços mais vantajosos.
+
+     9.3. A complementaridade entre determinados bens, como câmeras e gravadores ou cabos e conectores, será
+     atendida pelas especificações de compatibilidade e interoperabilidade. Essas condições não exigem, por si só,
+     fornecimento por uma única empresa. Os acessórios, componentes e obrigações necessários ao
+     funcionamento de cada equipamento permanecerão vinculados ao respectivo item, preservando a
+     responsabilidade do fornecedor.
+
+     9.4. O parcelamento preserva a agregação das quantidades solicitadas pelas Organizações Militares para cada
+     item, mantendo o potencial de economia de escala decorrente da consolidação das demandas. A reunião dos
+     produtos em grupos ou lote único poderia limitar a participação de fornecedores e condicionar a aquisição de
+     determinados bens à oferta conjunta de produtos de outros segmentos.
+
+     9.5. Embora a adjudicação por item possa resultar em diferentes fornecedores, o recebimento, a conferência e
+     o acionamento da garantia são individualizáveis por produto. Essa característica favorece a gestão das
+     responsabilidades e sustenta a adoção do parcelamento diante dos benefícios esperados com a ampliação da
+     competitividade.
+
+     9.6. Dessa forma, a adjudicação por item mostra-se tecnicamente adequada à natureza divisível do objeto e à
+     participação do mercado fornecedor, em consonância com o art. 40, inciso V, alínea “b”, e §§ 2º e 3º, da Lei nº
+     14.133/2021 e com a Súmula nº 247 do TCU.
+
+
+
+10. Contratações Correlatas e/ou Interdependentes
+10.1. Contratações correlatas
+
+     10.1.1. Foi identificado como contratação correlata o Pregão Eletrônico nº 90057/2025, realizado pelo 4º
+     CGEO, UASG 160011, que reuniu bens de TIC, materiais de consumo e permanentes e periféricos de
+     informática. A relação decorre da similaridade dos objetos e do atendimento à mesma infraestrutura tecnológica.
+
+     10.1.2. A conciliação entre os procedimentos envolve os bens já adquiridos, que compõem a infraestrutura a
+     ser mantida ou atualizada, e os eventuais fornecimentos ainda pendentes, que podem atender às mesmas
+     demandas da contratação atual. Os primeiros influenciam a compatibilidade dos novos componentes; os
+     segundos influenciam os quantitativos necessários, evitando a aquisição duplicada para uma mesma finalidade.
+
+     10.1.3. Na presente contratação, as necessidades semelhantes das Organizações Militares participantes foram
+     agregadas por item, mediante planilha de consolidação das manifestações de interesse. Essa organização
+     reúne quantitativos para favorecer a economia de escala e a padronização das especificações, mantendo a
+     identificação das demandas de cada unidade.
+
+     10.1.4. A contratação atual não implica, por si só, substituição ou encerramento dos instrumentos decorrentes
+     do PE nº 90057/2025. As informações disponíveis não demonstram substituição de contrato vigente que exija
+     período de transição. Eventuais obrigações de entrega e garantia do procedimento anterior permanecem
+     vinculadas aos respectivos instrumentos.
+
+     10.1.5. Como contratação complementar planejada, o PDTIC 2025–2029 do 4º CGEO prevê, na meta M12,
+     manutenção preventiva e corretiva de impressoras e plotters. A aquisição de novas plotters impacta a definição
+     dos equipamentos abrangidos por essa manutenção, considerando a retirada dos bens substituídos e a
+     cobertura de garantia dos novos equipamentos, para evitar sobreposição de obrigações.
+
+     10.1.6. O fornecimento de papel, tintas e demais consumíveis também se relaciona à aquisição das plotters. A
+     definição dos equipamentos repercute nas especificações e quantidades desses insumos, cuja reposição deve
+     ser compatível com os modelos adquiridos e com o consumo das unidades.
+
+10.2. Contratações interdependentes
+
+
+
+
+                                                                                                              20 de 25
+      10.2.1. Nos documentos analisados, não foi identificada contratação específica cuja conclusão constitua
+      condição prévia para o fornecimento dos bens. A existência de aquisições semelhantes ou de necessidades
+      futuras de manutenção não caracteriza, isoladamente, interdependência contratual.
+
+      10.2.2. A utilização dos equipamentos, entretanto, depende de recursos compatíveis: infraestrutura elétrica
+      para os nobreaks, rede e alimentação para o CFTV, infraestrutura de telefonia IP para os aparelhos VoIP e
+      equipamentos compatíveis para instalação das memórias, discos e placas. Essas dependências técnicas
+      somente implicam outra contratação quando os recursos necessários não estiverem disponíveis na unidade
+      destinatária.
+
+      10.2.3. Os acessórios, a instalação e a assistência técnica expressamente incluídos nas especificações dos
+      itens são obrigações do próprio fornecimento. Sua execução não depende de contratação separada para o
+      mesmo atendimento.
+
+
+
+11. Alinhamento entre a Contratação e o Planejamento
+11.1. Planejamento da demanda institucional
+
+      11.1.1. A necessidade do 4º Centro de Geoinformação está formalizada no DFD nº 119/2026, elaborado com a
+      participação da Divisão de Geoinformação e do Setor de Informática. O documento relaciona a aquisição à
+      manutenção, reposição e atualização dos meios necessários às atividades administrativas, técnicas e
+      operacionais da unidade, especialmente à produção, ao processamento e à disseminação de informações
+      geoespaciais.
+
+      11.1.2. O DFD vincula os quantitativos da unidade ao quadro do órgão gerenciador constante da Nota Técnica
+      da Pesquisa de Preços nº 59/2026, considerando a avaliação das áreas envolvidas e os documentos
+      patrimoniais de apoio. Essa vinculação permite identificar a parcela da demanda do 4º CGEO no conjunto da
+      contratação.
+
+11.2. Alinhamento às atividades institucionais
+
+      11.2.1. A contratação apoia a continuidade da produção geoinformacional e das atividades administrativas e
+      operacionais, mediante a conservação de equipamentos aproveitáveis, a reposição de materiais e a
+      disponibilização de meios de comunicação, proteção elétrica, monitoramento e impressão cartográfica.
+
+      11.2.2. A aquisição articulada entre as unidades busca racionalizar os procedimentos, padronizar requisitos
+      compatíveis com necessidades semelhantes e subsidiar a programação orçamentária, preservadas as
+      particularidades de cada Organização Militar.
+
+11.3. Planejamento conjunto do GCALC/DSG
+
+      11.3.1. O DIEx nº 42-E1/DSG, de 26 de março de 2024, encaminhou planilha de distribuição dos objetos do
+      GCALC/DSG que identifica o 4º CGEO como Unidade Gestora Gerenciadora da aquisição de equipamentos de
+      TIC. Esse registro constitui antecedente da atuação da unidade na organização das demandas que deram
+      origem à contratação, posteriormente desmembrada em procedimentos para recursos de TIC e bens não TIC,
+      conforme descrito no item 2 deste ETP.
+
+      11.3.2. As demandas das Organizações Militares foram reunidas nos quadros de consolidação da Nota Técnica
+      da Pesquisa de Preços nº 59/2026, conforme o item 7 deste ETP. A adoção do Sistema de Registro de Preços
+      permite o atendimento parcelado dessas necessidades, observadas a disponibilidade orçamentária, a
+      necessidade efetiva e as quantidades atribuídas a cada participante.
+
+11.4. Plano de Contratações Anual — PCA
+
+      11.4.1. O DFD nº 119/2026 fundamenta a inclusão da demanda do 4º CGEO no PCA 2026, com prioridade alta
+      e previsão de conclusão da contratação até 31 de dezembro de 2026. O documento considera a continuidade
+      das atividades institucionais e a programação da aplicação dos recursos disponíveis.
+
+
+                                                                                                           21 de 25
+        11.4.2. O Plano de Contratações Anual do 4º CGEO para o exercício de 2026, ao qual se refere a demanda
+        formalizada no DFD nº 119/2026, está disponível no Portal Nacional de Contratações Públicas (PNCP), no
+        endereço eletrônico: https://pncp.gov.br/app/pca/00394452000103/2026/193. As previsões relativas às parcelas
+        das demais Organizações Militares participantes constam de seus respectivos Planos de Contratações Anuais,
+        disponíveis nos sítios eletrônicos de cada Organização Militar.
+
+        11.4.3. Eventuais inclusões ou alterações no PCA deverão ser formalizadas e aprovadas pela autoridade
+        competente, mantendo correspondência entre o planejamento anual, os documentos de demanda, este ETP e
+        o Termo de Referência.
+
+
+
+12. Benefícios a serem alcançados com a contratação
+12.1. Economicidade e economia de escala. A consolidação das demandas das Organizações Militares amplia os quantitativos disputados por item e
+busca favorecer condições mais vantajosas de fornecimento. A adjudicação por item permite a participação de fornecedores especializados nos diferentes
+segmentos, contribuindo para a competitividade. A economia efetivamente obtida será verificada a partir dos resultados da contratação, sem presunção
+de redução de preços.
+
+12.2. Padronização e compatibilidade. A adoção de especificações comuns para necessidades semelhantes busca uniformizar os padrões de qualidade e
+desempenho, respeitadas as características da infraestrutura de cada unidade. Pretende-se reduzir incompatibilidades e facilitar o recebimento, a
+utilização, a manutenção e a reposição dos bens.
+
+12.3. Melhor aproveitamento dos recursos humanos. A reunião das demandas em um único procedimento busca reduzir a repetição de atividades de
+elaboração de especificações, pesquisa de preços e seleção de fornecedores nas unidades participantes. Espera-se diminuir o esforço administrativo
+conjunto, preservadas as responsabilidades de cada Organização Militar pelo planejamento de sua demanda e pelo acompanhamento de suas aquisições.
+
+12.4. Racionalização dos recursos financeiros e dos estoques. O Sistema de Registro de Preços permite realizar aquisições e entregas parceladas
+conforme a necessidade efetiva e a disponibilidade orçamentária de cada participante. A consideração dos estoques e dos fornecimentos pendentes antes
+de cada solicitação busca evitar duplicidades, excesso de materiais, perdas e obsolescência.
+
+12.5. Aproveitamento e conservação dos equipamentos existentes. A disponibilidade de componentes, periféricos, ferramentas e materiais de
+manutenção permite recuperar, conservar ou atualizar equipamentos cujo aproveitamento permaneça técnica e economicamente adequado. Busca-se
+prolongar sua utilização e evitar substituições integrais quando a intervenção em componentes for suficiente.
+
+12.6. Continuidade e qualidade das atividades institucionais. A reposição de materiais e a disponibilização dos equipamentos buscam reduzir
+interrupções nas atividades técnicas, administrativas e operacionais. A plotter apoia a impressão cartográfica e a digitalização complementar; os
+equipamentos de telefonia, áudio e imagem apoiam a comunicação e os registros; e os bens de cabeamento, proteção elétrica e CFTV contribuem para o
+funcionamento da infraestrutura e a proteção das instalações.
+
+12.7. Verificação dos resultados. Os benefícios serão acompanhados por meio dos preços contratados em comparação com os valores estimados,
+consideradas as mesmas condições de fornecimento; das quantidades solicitadas e efetivamente recebidas por unidade; dos registros de conformidade,
+incompatibilidades e atendimento em garantia; e dos registros de equipamentos recuperados, atualizados ou substituídos. Essas informações permitirão
+avaliar o atendimento das demandas e subsidiar futuras aquisições.
+
+
+
+
+13. Providências a serem Adotadas
+13.1. Organização das aquisições. O órgão gerenciador e as Organizações Militares participantes deverão definir os
+responsáveis pela comunicação e pelo acompanhamento das solicitações de fornecimento. Antes de cada
+contratação, a unidade requisitante verificará a necessidade efetiva, os estoques disponíveis, os fornecimentos
+pendentes, o saldo registrado e a disponibilidade orçamentária, evitando aquisições em duplicidade.
+
+13.2. Designação e preparação dos responsáveis. Cada unidade deverá designar os responsáveis pela gestão,
+fiscalização e recebimento de suas aquisições, com apoio da área técnica para a conferência dos bens. Antes do
+início da execução, esses agentes deverão conhecer as especificações do Anexo A, os critérios de aceitação, os
+prazos e as condições de garantia, recebendo orientação ou capacitação complementar quando necessária.
+
+13.3. Preparação dos ambientes. As áreas técnicas deverão verificar, antes da contratação dos itens afetados, o
+espaço e as condições de acesso para acomodação da plotter, a tensão e a capacidade das instalações elétricas, as
+
+
+
+
+                                                                                                                                                22 de 25
+cargas atendidas pelos nobreaks, os pontos de rede e a compatibilidade com os sistemas de telefonia e CFTV.
+Eventuais adequações deverão ter responsáveis, custos e prazos definidos e estar concluídas em tempo de permitir a
+instalação e a utilização dos bens.
+
+13.4. Organização do recebimento e da guarda. Os setores de almoxarifado e patrimônio das unidades destinatárias
+deverão organizar os locais de entrega e armazenamento, informar horários e contatos para agendamento e
+estabelecer os procedimentos de acesso dos entregadores. Também deverão preparar os registros de entrada,
+distribuição e incorporação patrimonial, conforme a natureza de cada bem, e disponibilizar apoio técnico para as
+verificações de conformidade.
+
+13.5. Preparação para utilização dos equipamentos. As áreas técnicas deverão organizar a instalação e a
+configuração atribuídas à Administração, incluindo integração à rede, definição de acessos e substituição de
+componentes, observadas as condições de garantia. Para o nobreak do item 4, deverão acompanhar a instalação e a
+colocação em funcionamento incluídas no fornecimento. Antes da intervenção em equipamentos que armazenem
+informações, deverão ser adotados os procedimentos de cópia de segurança e proteção dos dados previstos nas
+normas internas.
+
+13.6. Controle de garantia e suporte. Cada unidade deverá registrar a identificação dos produtos, os números de série
+quando existentes, as datas de recebimento, os prazos de garantia e os canais de atendimento dos fornecedores.
+Deverão ser identificados os responsáveis pelo uso e pela conservação dos equipamentos, bem como organizados os
+registros de chamados, reparos e substituições, conforme os manuais e as condições contratadas.
+
+13.7. Tratamento de dependências e necessidades complementares. Caso as verificações identifiquem necessidade
+de adequação ou contratação complementar, a unidade responsável deverá registrar sua relação com esta aquisição,
+conforme o item 10, e considerar seus custos e prazos na avaliação da solução. Para a plotter, deverá ser organizado
+o abastecimento de papel e tintas após o consumo do kit inicial. A solicitação e a entrega dos bens deverão ser
+coordenadas com essas providências, evitando seu recebimento sem condições de utilização.
+
+
+
+14. Possíveis Impactos Ambientais
+      14.1. Impactos ao longo do ciclo de vida. Os possíveis impactos ambientais da aquisição estão associados ao
+      consumo de matérias-primas na fabricação, às emissões decorrentes do transporte, ao consumo de energia e
+      insumos durante o uso e à geração de resíduos na substituição e no descarte dos bens. As medidas abaixo
+      complementam os critérios de sustentabilidade estabelecidos no item 4.3.
+
+      14.2. Consumo de energia elétrica. O funcionamento dos equipamentos de informática, audiovisuais, de
+      telefonia, CFTV e da plotter implica consumo de energia. Para reduzir desperdícios, as OMs deverão utilizar os
+      recursos de economia de energia disponíveis e desligar os equipamentos fora dos períodos de utilização,
+      quando isso não comprometer a continuidade dos serviços ou a segurança das instalações.
+
+      14.3. Geração de resíduos eletrônicos e de cabeamento. A substituição de componentes, periféricos e
+      equipamentos, bem como as intervenções no cabeamento, pode gerar resíduos metálicos, plásticos e
+      eletrônicos. As unidades deverão priorizar o reaproveitamento dos bens ainda utilizáveis e separar os materiais
+      sem possibilidade de recuperação para destinação ambientalmente adequada, observados os procedimentos
+      de desfazimento patrimonial e a logística reversa aplicável.
+
+      14.4. Pilhas, baterias e resíduos de manutenção. O descarte inadequado de pilhas, baterias, inclusive as de
+      nobreaks, e resíduos de produtos de manutenção pode provocar contaminação do solo e da água. Esses
+      materiais deverão ser segregados dos resíduos comuns, acondicionados de forma a evitar vazamentos e
+      encaminhados aos canais de coleta ou destinação adequados à sua natureza, conforme as regras aplicáveis e
+      as responsabilidades previstas no item 4.3.
+
+      14.5. Consumo de papel e tinta. A operação da plotter gera consumo de papel e tinta, além de resíduos de
+      cartuchos e recipientes. A redução desses impactos envolve a conferência dos arquivos antes da impressão, o
+      aproveitamento da área útil do papel e a manutenção recomendada pelo fabricante, evitando reimpressões e
+      desperdícios. Os resíduos deverão ser separados e destinados conforme sua composição.
+
+
+
+
+                                                                                                               23 de 25
+        14.6. Embalagens e transporte. As entregas geram resíduos de papelão, plástico e outros materiais de
+        acondicionamento, além das emissões do transporte. As OMs deverão encaminhar as embalagens reutilizáveis
+        ou recicláveis aos fluxos de reaproveitamento e coleta seletiva e, quando compatível com as necessidades de
+        abastecimento e as condições contratadas, agrupar solicitações de fornecimento para reduzir deslocamentos
+        desnecessários.
+
+                14.6.1. No recebimento, a fiscalização verificará as exigências ambientais aplicáveis a cada item
+                mediante inspeção das embalagens e análise das especificações, da identificação do produto e dos
+                comprovantes previstos no TR. Para baterias e componentes sujeitos à logística reversa, a destinação
+                observará as responsabilidades e os registros previstos para o respectivo fluxo.
+
+        14.7. Prevenção de perdas e descarte prematuro. O controle dos estoques, o armazenamento adequado e a
+        manutenção dos equipamentos contribuem para evitar deterioração, obsolescência e substituições
+        desnecessárias. Caberá às unidades destinatárias acompanhar essas medidas durante a utilização dos bens e
+        manter os registros de sua destinação ambientalmente adequada, quando aplicável.
+
+
+
+15. Declaração de Viabilidade
+Esta equipe de planejamento declara viável esta contratação.
+
+15.1. Justificativa da Viabilidade
+
+                15.1.1. Com base nos elementos apresentados neste Estudo Técnico Preliminar, a equipe de
+                planejamento considera a solução de aquisição adequada ao atendimento das necessidades das
+                Organizações Militares participantes. Sua viabilidade está vinculada à consolidação das justificativas
+                técnicas e econômicas, dos quantitativos e da compatibilidade dos bens com a infraestrutura destinatária.
+
+                15.1.2. A solução fundamenta-se nas demandas das unidades, nas especificações do Anexo A, nas
+                alternativas examinadas no levantamento de mercado e na estimativa apresentada pela Pesquisa de
+                Preços nº 59/2026 e sua Nota Técnica. A adoção do pregão eletrônico, com Sistema de Registro de
+                Preços e adjudicação por item, permite reunir demandas semelhantes e realizar aquisições parceladas
+                conforme a necessidade efetiva e a disponibilidade orçamentária, preservando a participação de
+                fornecedores dos diferentes segmentos.
+
+                15.1.3. As condições de fornecimento, garantia e assistência técnica, as providências de preparação dos
+                ambientes e as medidas ambientais estabelecidas neste ETP orientam a implementação da solução.
+                Conclui-se pelo prosseguimento da instrução processual, com conclusão das complementações
+                identificadas no estudo e compatibilização dos documentos de planejamento antes da divulgação do
+                edital.
+
+
+
+16. Responsáveis
+Todas as assinaturas eletrônicas seguem o horário oficial de Brasília e fundamentam-se no §3º do Art. 4º do Decreto nº 10.543, de 13 de novembro de
+2020.
+
+
+
+
+                                                           DIOGO LUIZ FERREIRA
+                                                               Integrante Requisitante
+
+                                                    Assinou eletronicamente em 01/12/2026 às 12:44:13.
+
+
+
+
+                                                                                                                                               24 de 25
+ALEXANDRE SILVA DAS VIRGENS
+          Integrante Administrativo
+
+Assinou eletronicamente em 30/11/2026 às 14:27:33.
+
+
+
+
+      LUCAS DE MELO SILVA
+             Integrante Técnico
+
+Assinou eletronicamente em 01/12/2026 às 10:37:48.
+
+
+
+
+                                                     25 de 25
+

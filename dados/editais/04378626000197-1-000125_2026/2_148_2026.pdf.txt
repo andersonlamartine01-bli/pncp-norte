@@ -1,0 +1,201 @@
+                                                                                                                                                  UASG 154039
+
+
+                                               FUNDACAO UNIVERSIDADE DO AMAZONAS/AM
+
+
+                                   Mapa de Gerenciamento de Riscos 148/2026
+
+1. Informações Básicas
+
+Número do Mapa de Gerenciamento de Riscos                                        Responsável pela Edição                            Data de Criação
+148/2026                                                                         MICHEL DA SILVA SOUSA                              22/09/2026 13:49
+Status do Mapa de Gerenciamento de Riscos
+Assinado (Planejamento)
+Objeto do Mapa de Riscos
+Aquisição por SRP de impressoras colorida de grande porte e impressoras Braile
+
+
+
+2. Histórico de Revisões
+
+
+Nenhuma Revisão encontrada.
+
+
+3. Riscos Identificados
+Número     Risco                   Causa do Risco                                    Fase             Alocado para              Nível do Risco (I x P)     Nº Item
+                                   Levantamento insuficiente das necessidades dos
+           Definição inadequada
+                                   Núcleos de Acessibilidade e da COMPEC;
+           das     especificações
+R-01                               manutenção de características de modelos Planejamento              Administração                     Médio
+           técnicas            dos
+                                   específicos sem justificativa; divergências entre
+           equipamentos.
+                                   ETP e TR
+                Impactos
+  1             Restrição à competitividade; aquisição de equipamentos incompatíveis com as necessidades institucionais; impugnações e atraso da contratação.
+               Ações Preventivas
+  P-01         Validar os requisitos com as unidades demandantes e a área de TIC; pesquisar soluções Responsáveis: MICHEL DA SILVA SOUSA,
+               disponíveis no mercado; definir requisitos mínimos de desempenho e compatibilidade;                          ARLENA CUNHA DE ALMEIDA,
+               harmonizar as especificações do ETP e do TR.                                                                 ISRAEL DE JESUS ROCHA
+               Ações de Contingência
+  C-01         Revisar as especificações e os documentos afetados; submeter as alterações às aprovações Responsáveis: MICHEL DA SILVA SOUSA,
+               cabíveis; caso o edital já tenha sido publicado, avaliar a necessidade de retificação,                       ARLENA CUNHA DE ALMEIDA
+               republicação e reabertura dos prazos.
+
+Número     Risco                     Causa do Risco                                   Fase              Alocado para             Nível do Risco (I x P)    Nº Item
+           Infraestrutura            Ausência de avaliação prévia de energia, rede,
+R-02       inadequada          para climatização, ventilação, acústica, espaço físico Planejamento      Administração                   Médio
+           instalação                e segurança
+                 Impactos
+  1              Sobrecarga elétrica no equipamento, inadequação de uso do espaço para o equipamento sendo necessário custo adicional para modificar o espaço
+                Ações Preventivas
+  P-01          Avaliação Prévia pela unidade competente sobre a rede elétrica, emitindo laudo para o uso dos Responsável: MICHEL DA SILVA SOUSA
+                equipamentos conforme suas especificações
+                Ações de Contingência
+  C-01          Acionamento da manutenção predial e garantia: notificação imediata à unidade de manutenção Responsável: MICHEL DA SILVA SOUSA
+                /engenharia em caso de aquecimento
+
+Número     Risco                     Causa do Risco                                    Fase                 Alocado para      Nível do Risco (I x P) Nº Item
+           Estimativa de preços Utilização de equipamentos com especificações
+R-03       incompatível com o inferiores; fontes sem rastreabilidade; preços Planejamento                   Administração           Extremo
+           objeto                    antigos ou de objetos não equivalentes
+                Impactos
+  1             Orçamento subestimado ou superestimado; licitação fracassada; sobrepreço; contratação antieconômica
+               Ações Preventivas
+  P-01         Validar a equivalência técnica de cada preço; registrar data e hora da pesquisa; priorizar Responsáveis: ARLENA CUNHA DE ALMEIDA,
+               fontes oficiais; excluir valores inexequíveis ou de objetos incompatíveis mediante justificativa           ISRAEL DE JESUS ROCHA,
+                                                                                                                          MICHEL DA SILVA SOUSA
+               Ações de Contingência
+  C-01         Atualizar a pesquisa; solicitar novas cotações; revisar o valor estimado; suspender o Responsável: MICHEL DA SILVA SOUSA
+
+
+
+
+                                                                                                                                                             1 de 3
+              procedimento até a regularização do orçamento
+
+Número    Risco                    Causa do Risco                                        Fase                  Alocado para     Nível do Risco (I x P) Nº Item
+                                   Mercado        especializado;      especificações
+          Baixa participação de
+R-04                               excessivas;      dificuldade     logística      para Seleção do Fornecedor  Administração            Alto
+          fornecedores
+                                   atendimento no Amazonas
+               Impactos
+ 1             Licitação deserta ou fracassada; redução da competitividade; preços elevados
+              Ações Preventivas
+ P-01         Divulgar adequadamente a licitação; realizar consulta ao mercado; evitar exigências Responsável: MICHEL DA SILVA SOUSA
+              desproporcionais; admitir equivalência técnica
+              Ações de Contingência
+ C-01         Revisar requisitos e prazos; atualizar preços; republicar o edital; realizar nova licitação     Responsável: MICHEL DA SILVA SOUSA
+
+Número    Risco                    Causa do Risco                                    Fase                    Alocado para     Nível do Risco (I x P) Nº Item
+                                   Habilitação ou qualificação técnica insuficiente;
+          Fornecedor          sem
+R-05                               atestados incompatíveis; ausência de estrutura Seleção do Fornecedor      Administração          Extremo
+          capacidade operacional
+                                   de suporte
+               Impactos
+ 1             Atraso, entrega incompleta e falhas na assistência técnica
+              Ações Preventivas
+ P-01         Exigir atestados proporcionais à complexidade de cada item; verificar autenticidade; realizar Responsável: ISRAEL DE JESUS ROCHA
+              diligências
+              Ações de Contingência
+ C-01         Inabilitar o fornecedor; convocar o próximo colocado; instaurar procedimento para aplicação Responsável: ARLENA CUNHA DE ALMEIDA
+              de sanções se houver documentação falsa
+
+Número    Risco                    Causa do Risco                                     Fase                     Alocado para  Nível do Risco (I x P) Nº Item
+          Atraso na entrega dos Problemas de fabricação, transporte, logística
+R-06                                                                                  Gestão de Contrato       Administração       Extremo
+          equipamentos             regional ou indisponibilidade do modelo
+               Impactos
+ 1             Prejuízo às atividades acadêmicas, de acessibilidade e aos processos seletivos; atraso no cronograma
+              Ações Preventivas
+ P-01         Definir prazo realista; acompanhar a ordem de fornecimento; exigir comunicação prévia de Responsável: MICHEL DA SILVA SOUSA
+              impedimentos; monitorar o cronograma
+              Ações de Contingência
+ C-01         Notificar a contratada; conceder prorrogação somente quando justificada; aplicar multa; Responsável: ISRAEL DE JESUS ROCHA
+              convocar fornecedor remanescente ou cancelar o item
+
+
+4. Acompanhamento das Ações de Tratamento de Riscos
+
+
+Nenhum acompanhamento incluído.
+
+
+5. Responsáveis / Assinantes
+
+Equipe de Planejamento
+
+
+
+
+                                                         ARLENA CUNHA DE ALMEIDA
+                                                              Membro da comissão de contratação
+
+                                                       Assinou eletronicamente em 01/12/2026 às 15:11:15.
+
+
+
+
+                                                              ISRAEL DE JESUS ROCHA
+                                                              Membro da comissão de contratação
+
+
+
+
+                                                              MICHEL DA SILVA SOUSA
+
+
+
+                                                                                                                                                         2 de 3
+                             Membro da comissão de contratação
+
+                        Assinou eletronicamente em 01/12/2026 às 14:54:22.
+
+
+
+
+                          KELLEM DOS SANTOS SALES
+                                     Integrante Técnico
+
+                        Assinou eletronicamente em 01/12/2026 às 16:02:08.
+
+
+
+
+                            DIOGO SOARES MOREIRA
+                                      Autoridade - TIC
+
+                        Assinou eletronicamente em 01/12/2026 às 15:47:14.
+
+
+
+
+Seleção de fornecedor
+
+
+
+
+                            DIOGO SOARES MOREIRA
+                                      Autoridade - TIC
+
+
+
+
+Gestão de Contrato
+
+
+
+
+                            DIOGO SOARES MOREIRA
+                                      Autoridade - TIC
+
+
+
+
+                                                                             3 de 3
+

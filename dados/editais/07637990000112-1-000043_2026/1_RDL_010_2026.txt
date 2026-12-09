@@ -1,0 +1,1098 @@
+                                                                           2026.17848.17891.0.001835 (VOLUME 1) - 2026.17848.17891.9.030381 (Folha 14)
+
+
+
+
+                                       TERMO DE REFERÊNCIA
+
+
+
+
+                                       MANAUS PREVIDÊNCIA
+
+
+
+
+                                         OBJETO: AQUISIÇÃO DE BATERIAS PARA NOBREAKS,
+                                         NOBREAKS E FILTROS DE LINHA PARA ATENDIMENTO DAS
+                                         NECESSIDADES DA MANAUS PREVIDÊNCIA.
+
+
+
+
+                                             16 de outubro de 2026.
+
+
+
+                                                    DOCUMENTO ASSINADO POR LOGIN E SENHA POR: DENNISON SILVA LEITE EM 16/10/2026 16:18:43
+                                DOCUMENTO ASSINADO POR LOGIN E SENHA POR: RAIMUNDO ALDER DOS SANTOS GUIMARAES EM 16/10/2026 12:58:32
+                                                                                DOCUMENTO ASSINADO ELETRONICAMENTE POR MAIS 3 USUÁRIOS
+VERIFIQUE A AUTENCIDADE DESTE DOCUMENTO EM https://siged.manaus.am.gov.br/cadastrousuarioexterno/verificacao.aspx INFORMANDO O CÓDIGO: 1593A583
+                                                                            2026.17848.17891.0.001835 (VOLUME 1) - 2026.17848.17891.9.030381 (Folha 15)
+
+
+
+
+1.       DADOS DO ÓRGÃO CONTRATANTE
+
+      Órgão: Manaus Previdência
+
+      CNPJ: 07.637.990/0001-12
+
+      Endereço: Av. Constantino Nery, nº. 2480 – Chapada
+
+      CEP: 69.050-001
+
+      Cidade: Manaus – AM
+
+      Fone: (92) 3186-8000 / 3186-8015
+
+
+2.       OBJETO
+
+2.1      O presente Termo de Referência tem por objeto a aquisição de baterias para nobreaks,
+nobreaks e filtros de linha, destinados ao atendimento das necessidades da Manaus
+Previdência, conforme especificações e quantidades estabelecidas neste Termo de Referência.
+
+3.       JUSTIFICATIVA
+
+3.1      JUSTIFICATIVA PARA A AQUISIÇÃO
+
+        3.1.1      A presente aquisição decorre da necessidade de reposição de componentes e
+        disponibilização de equipamentos destinados à proteção elétrica dos equipamentos
+        eletrônicos utilizados nos diversos setores da Manaus Previdência, mediante a aquisição
+        de baterias para nobreaks, nobreaks e filtros de linha, conforme especificações
+        estabelecidas neste Termo de Referência.
+
+        3.1.2      As baterias para nobreaks são necessárias para a substituição daquelas que
+        apresentam desgaste ou perda de capacidade de armazenamento de energia,
+        assegurando o funcionamento adequado dos equipamentos e permitindo a manutenção
+        temporária do fornecimento de energia elétrica em situações de interrupção da rede.
+
+        3.1.3       A aquisição de nobreaks justifica-se pela necessidade de ampliar a proteção dos
+        equipamentos eletrônicos e dos pontos de trabalho que não dispõem desses
+
+                                                     DOCUMENTO ASSINADO POR LOGIN E SENHA POR: DENNISON SILVA LEITE EM 16/10/2026 16:18:43
+                                 DOCUMENTO ASSINADO POR LOGIN E SENHA POR: RAIMUNDO ALDER DOS SANTOS GUIMARAES EM 16/10/2026 12:58:32
+                                                                                 DOCUMENTO ASSINADO ELETRONICAMENTE POR MAIS 3 USUÁRIOS
+ VERIFIQUE A AUTENCIDADE DESTE DOCUMENTO EM https://siged.manaus.am.gov.br/cadastrousuarioexterno/verificacao.aspx INFORMANDO O CÓDIGO: 1593A583
+                                                                            2026.17848.17891.0.001835 (VOLUME 1) - 2026.17848.17891.9.030381 (Folha 16)
+
+
+
+
+            dispositivos, considerando a ocorrência de oscilações, quedas e interrupções no
+            fornecimento de energia elétrica, que podem ocasionar desligamentos inesperados,
+            perda de dados e interrupção das atividades administrativas e operacionais da
+            Autarquia.
+
+            3.1.4   Os filtros de linha destinam-se à conexão e à proteção dos equipamentos
+            eletrônicos contra determinadas ocorrências elétricas, contribuindo para reduzir os
+            riscos de danos decorrentes de sobrecargas e proporcionando condições adequadas de
+            utilização dos equipamentos nos ambientes de trabalho da Manaus Previdência.
+
+            3.1.5   A ausência ou insuficiência de dispositivos de proteção elétrica, bem como a
+            utilização de baterias desgastadas, pode comprometer a segurança e a disponibilidade
+            dos equipamentos de tecnologia da informação e dos demais equipamentos eletrônicos,
+            ocasionando prejuízos ao patrimônio público e à continuidade dos serviços
+            institucionais.
+
+            3.1.6   Diante do exposto, a presente aquisição justifica-se pela necessidade de
+            assegurar a disponibilidade de componentes e equipamentos adequados à proteção
+            elétrica, reduzir os riscos de danos aos equipamentos eletrônicos e de indisponibilidade
+            dos sistemas institucionais, bem como contribuir para a segurança dos dados e a
+            continuidade das atividades administrativas e operacionais da Manaus Previdência,
+            observadas as disposições da Lei Federal nº 14.133/2021 e demais normas aplicáveis.
+
+4.          ESPECIFICAÇÕES DO OBJETO E QUANTIDADE
+
+
+     ITEM                        ESPECIFICAÇÃO                                     UNIDADE                    QUANTIDADE
+
+              ID-515749 – BATERIA, Tipo: selada, Aplicação:
+              para nobreak, Dimensão(ões): 100mm x 65mm x
+              151mm (A x L x C), variação aceitável de ±10%,
+       1.     Amperagem: 9Ah, Tensão: 12V, Característica(s)                        unidade                            90
+              Adicional(is): produto novo, não reformado.
+              Conforme Projeto Básico/Termo de Referência.
+              ID-508628 - NOBREAK, Apresentação: contendo
+       2.     de 06 a 08 tomadas de saída, alarme para                              Unidade                            30
+
+
+                                                     DOCUMENTO ASSINADO POR LOGIN E SENHA POR: DENNISON SILVA LEITE EM 16/10/2026 16:18:43
+                                 DOCUMENTO ASSINADO POR LOGIN E SENHA POR: RAIMUNDO ALDER DOS SANTOS GUIMARAES EM 16/10/2026 12:58:32
+                                                                                 DOCUMENTO ASSINADO ELETRONICAMENTE POR MAIS 3 USUÁRIOS
+ VERIFIQUE A AUTENCIDADE DESTE DOCUMENTO EM https://siged.manaus.am.gov.br/cadastrousuarioexterno/verificacao.aspx INFORMANDO O CÓDIGO: 1593A583
+                                                                            2026.17848.17891.0.001835 (VOLUME 1) - 2026.17848.17891.9.030381 (Folha 17)
+
+
+
+
+             sinalização de eventuais quedas de rede,
+             Aplicação: proteção eletrônica contra sobrecarga
+             de energia, subtensão, sobretensão e curto-
+             circuito, Potência: 1200VA, Tensão: bivolt,
+             Frequência:       50/60Hz,       Característica(s)
+             Adicional(is): Norma Técnica ABNT, Garantia:
+             mínima de 12 meses.
+             ID-508475 - FILTRO DE LINHA, Tipo: 2P+T,
+             Material(is): plástico, Dimensão(ões) Cabo: 1m a
+             2m      de     comprimento,       Tensão:  bivolt,
+      3.     Característica(s) Adicional(is): com 04 tomadas,                       Unidade                            50
+             circuito de proteção, chave liga/desliga e
+             indicador luminoso de funcionamento, Norma
+             Técnica ABNT.
+
+4.1        Serão aceitos equipamentos que atendam integralmente às especificações técnicas
+estabelecidas neste Termo de Referência, desde que compatíveis com a finalidade do objeto e
+com os equipamentos existentes na Manaus Previdência.
+
+4.2        Características adicionais do objeto:
+
+4.2.1 Baterias
+
+           4.2.1.1 Deverão ser novas, de primeira linha e estar em conformidade com as normas
+           técnicas aplicáveis da Associação Brasileira de Normas Técnicas (ABNT);
+
+           4.2.1.2 Deverão ser compatíveis com os nobreaks existentes na Manaus Previdência,
+           observadas as especificações técnicas estabelecidas neste Termo de Referência.
+
+4.2.2 Nobreaks
+
+           4.2.2.1 Deverão possuir tecnologia senoidal pura e autonomia mínima de 30 (trinta)
+           minutos sob carga plena;
+
+           4.2.2.2 Deverão ser compatíveis com baterias seladas de chumbo-ácido ou tecnologia
+           equivalente, com vida útil superior a 2 (dois) anos;
+
+           4.2.2.3 Deverão possuir proteção contra surtos de tensão, sobrecarga e curto-circuito.
+
+                                                     DOCUMENTO ASSINADO POR LOGIN E SENHA POR: DENNISON SILVA LEITE EM 16/10/2026 16:18:43
+                                 DOCUMENTO ASSINADO POR LOGIN E SENHA POR: RAIMUNDO ALDER DOS SANTOS GUIMARAES EM 16/10/2026 12:58:32
+                                                                                 DOCUMENTO ASSINADO ELETRONICAMENTE POR MAIS 3 USUÁRIOS
+ VERIFIQUE A AUTENCIDADE DESTE DOCUMENTO EM https://siged.manaus.am.gov.br/cadastrousuarioexterno/verificacao.aspx INFORMANDO O CÓDIGO: 1593A583
+                                                                            2026.17848.17891.0.001835 (VOLUME 1) - 2026.17848.17891.9.030381 (Folha 18)
+
+
+
+
+5.       PAGAMENTO
+
+5.1      O pagamento será efetuado em até 30 (trinta) dias corridos, contados do recebimento
+definitivo dos materiais e da apresentação da nota fiscal, acompanhada da documentação
+completa, regular e devidamente atestada pelo departamento competente da Manaus
+Previdência, nos termos da legislação vigente.
+
+5.2      A nota fiscal referente ao objeto deverá ser entregue, na forma física ou digital, ao
+Departamento de Contratações, Manutenção e Logística (DMAT) da Manaus Previdência,
+situado na Av. Constantino Nery, 2480, Manaus-Amazonas, CEP 69.050–001;
+
+5.3      Para a liberação do pagamento, a CONTRATADA deverá apresentar os seguintes
+documentos:
+
+        5.3.1      Requerimento de solicitação de pagamento contendo os dados bancários da
+        CONTRATADA (banco, agência e conta);
+
+        5.3.2      Nota Fiscal/Fatura;
+
+        5.3.3      Taxa de Expediente (DAM – Documento de arrecadação do Município de
+        Manaus) e Comprovante de Pagamento;
+
+        5.3.4      A Taxa de Expediente deve ser emitida e paga pela CONTRATADA, seu valor
+        corresponde a um décimo da Unidade Fiscal do Município (UFM), por meio do link:
+        https://manausatende.manaus.am.gov.br/servicoJanela.php?servico=271;
+
+        5.3.5      Certidões: Federal (INSS/RFB), Estadual, Municipal, Trabalhista e FGTS, válidas;
+
+        5.3.6      Comprovante de opção pelo Simples Nacional, quando aplicável, acompanhado
+        do último Documento de Arrecadação do Simples Nacional – DAS e respectivo
+        comprovante de pagamento;
+
+        5.3.7      Nenhum pagamento será efetuado à CONTRATADA enquanto houver pendência
+        de liquidação de obrigação financeira, fiscal, trabalhista ou contratual, sem que isso gere
+        direito a reajustamento de preços ou atualização monetária.
+
+
+
+                                                     DOCUMENTO ASSINADO POR LOGIN E SENHA POR: DENNISON SILVA LEITE EM 16/10/2026 16:18:43
+                                 DOCUMENTO ASSINADO POR LOGIN E SENHA POR: RAIMUNDO ALDER DOS SANTOS GUIMARAES EM 16/10/2026 12:58:32
+                                                                                 DOCUMENTO ASSINADO ELETRONICAMENTE POR MAIS 3 USUÁRIOS
+ VERIFIQUE A AUTENCIDADE DESTE DOCUMENTO EM https://siged.manaus.am.gov.br/cadastrousuarioexterno/verificacao.aspx INFORMANDO O CÓDIGO: 1593A583
+                                                                            2026.17848.17891.0.001835 (VOLUME 1) - 2026.17848.17891.9.030381 (Folha 19)
+
+
+
+
+        5.3.8      A documentação necessária para fins de pagamento deverá ser encaminhada por
+        meio do e-mail: contratos.manausprev@manaus.am.gov.br, exclusivamente para essa
+        finalidade.
+
+5.4      Na hipótese de a documentação apresentada conter erros, inconsistências, incorreções
+ou estar incompleta, a CONTRATANTE notificará a CONTRATADA para que promova as devidas
+correções ou complementações.
+
+5.5      Nessa hipótese, o prazo para pagamento ficará suspenso até a reapresentação da
+documentação regularizada, reiniciando-se a contagem após a conferência e aprovação pela
+CONTRATANTE.
+
+5.6      Após a reapresentação da documentação devidamente corrigida, a CONTRATANTE terá o
+prazo de até 05 (cinco) dias úteis para proceder à análise, conferência e aprovação dos
+documentos.
+
+5.7      Para atender ao disposto no art. 2º do Decreto Municipal nº. 9.406 de 19 de dezembro
+de 2007 e alterações, que dispõe sobre o pagamento aos credores da Prefeitura de Manaus
+mediante crédito bancário em conta-corrente, fica estabelecido:
+
+        5.7.1      Para as compras e contratações que gerem contratos, o pagamento será
+        efetuado por crédito em conta-corrente especificada pelo credor, mantida
+        exclusivamente no banco Bradesco S/A.
+
+                   5.7.1.1        Consoante ao § 1º do art. 1º do citado Decreto, os credores que ainda
+                   não sejam correntistas do banco Bradesco S/A, deverão providenciar a abertura
+                   de conta-corrente em agência de sua preferência.
+
+        5.7.2      Para as compras e contratações com pagamento único, o crédito será efetuado
+        em conta-corrente especificada pelo credor, mantida em banco de sua preferência.
+
+5.8     A CONTRATADA deverá considerar ainda:
+
+
+
+
+                                                     DOCUMENTO ASSINADO POR LOGIN E SENHA POR: DENNISON SILVA LEITE EM 16/10/2026 16:18:43
+                                 DOCUMENTO ASSINADO POR LOGIN E SENHA POR: RAIMUNDO ALDER DOS SANTOS GUIMARAES EM 16/10/2026 12:58:32
+                                                                                 DOCUMENTO ASSINADO ELETRONICAMENTE POR MAIS 3 USUÁRIOS
+ VERIFIQUE A AUTENCIDADE DESTE DOCUMENTO EM https://siged.manaus.am.gov.br/cadastrousuarioexterno/verificacao.aspx INFORMANDO O CÓDIGO: 1593A583
+                                                                            2026.17848.17891.0.001835 (VOLUME 1) - 2026.17848.17891.9.030381 (Folha 20)
+
+
+
+
+         5.8.1       A retenção do Imposto de Renda Retido na Fonte (IRRF) nos pagamentos da
+         Administração Pública, efetuados às pessoas jurídicas pelo fornecimento de bens,
+         prestação de serviços em geral, inclusive obras, com fundamento no Manual do
+         Imposto de Renda Retido na Fonte (MAFON), versão 2023, e Anexo I da Instrução
+         Normativa nº 1.234/2012. Para empresas optantes pelo Simples Nacional, a retenção
+         de IRRF será dispensada, exceto quando a empresa estiver enquadrada no Anexo IV da
+         Lei Complementar nº 123/2006 ou em hipóteses previstas na legislação específica;
+
+         5.8.2         A retenção de 1% (um por cento) do valor total do pagamento, realizado pela
+         Manaus Previdência, relativo à aquisição de bens, prestação de serviços de qualquer
+         natureza, locação e ocupação de imóveis (pessoa física e jurídica) ou à realização de
+         obras, ao FUNDO MUNICIPAL DE EMPREENDEDORISMO E INOVAÇÃO – FUMIPEQ, em
+         consonância ao art. 2º, I, da Lei Municipal nº 2.476, de 09 de julho de 2019. Esta
+         retenção aplica-se normalmente, independentemente do regime tributário da
+         contratada;
+
+         5.8.3         A retenção de 0,5% (meio por cento) do valor total do pagamento, realizado
+         pela Manaus Previdência, relativo ao fornecimento de bens, serviços e construção de
+         obras, exceto os realizados por meio de convênios com o Estado ou a União, ao FUNDO
+         MUNICIPAL DE SOLIDARIEDADE – FMS, em consonância com o Decreto nº 3.729/2017,
+         art. 2º e incisos, e art. 15º da Lei nº 2.389, de 04 de janeiro de 2019. Esta retenção
+         aplica-se normalmente, inclusive para empresas optantes pelo Simples Nacional;
+
+         5.8.4 O Município de Manaus não acata imunidades concedidas por Estados e outros
+         Municípios sem a prévia análise pela SEMEF, que poderá ou não reconhecer a
+         imunidade requerida;
+
+         5.8.5 Eventuais isenções ou dispensas de retenções tributárias deverão ser
+         comprovadas documentalmente, para efeito de regularização do pagamento, junto aos
+         órgãos competentes da Administração Pública.
+
+6.       PRAZO E LOCAL DE ENTREGA
+
+
+                                                     DOCUMENTO ASSINADO POR LOGIN E SENHA POR: DENNISON SILVA LEITE EM 16/10/2026 16:18:43
+                                 DOCUMENTO ASSINADO POR LOGIN E SENHA POR: RAIMUNDO ALDER DOS SANTOS GUIMARAES EM 16/10/2026 12:58:32
+                                                                                 DOCUMENTO ASSINADO ELETRONICAMENTE POR MAIS 3 USUÁRIOS
+ VERIFIQUE A AUTENCIDADE DESTE DOCUMENTO EM https://siged.manaus.am.gov.br/cadastrousuarioexterno/verificacao.aspx INFORMANDO O CÓDIGO: 1593A583
+                                                                            2026.17848.17891.0.001835 (VOLUME 1) - 2026.17848.17891.9.030381 (Folha 21)
+
+
+
+
+6.1      O prazo de entrega é de até 30(trinta) dias corridos, a contar da data do recebimento da
+Nota de Empenho;
+
+        6.1.1      Se ocorrer atraso na entrega do objeto, o fornecedor deverá justificar o motivo
+        de tal atraso. Caso o motivo seja aceito pela Administração, o prazo poderá ser
+        prorrogado, no máximo, por igual período;
+
+6.2       A entrega dos objetos destinados a atender à Manaus Previdência deverá ocorrer no
+Departamento de Contratações, Manutenção e Logística – DMAT, situado na Av. Constantino
+Nery, 2480, Manaus-Amazonas, CEP 69.050–001;
+
+6.3      A entrega deverá ser agendada previamente com o departamento DMAT por meio do
+telefone (92) 3186-8005 ou pelo endereço de e-mail compras.manausprev@manaus.am.gov.br.
+Na oportunidade, deverá ser informado: o número da nota de empenho a qual se refere o
+produto a ser entregue, a descrição e a quantidade, além de outras informações que venham a
+ser solicitadas pelo DMAT;
+
+6.4      A entrega deverá ocorrer em dias úteis, de segunda a sexta, entre 8:00h e 14:00h.
+
+7.       DO RECEBIMENTO DO OBJETO
+
+7.1      Os itens serão recebidos:
+
+        7.1.1      Provisoriamente: para apuração de conformidade dos bens com as
+        especificações constantes no Termo de Referência e na proposta;
+
+        7.1.2      Definitivamente: com a aceitação dos itens, depois de verificada a conformidade
+        com as especificações constantes no Termo de Referência e na proposta, o que ocorrerá
+        no prazo de 10 (dez) dias úteis contados da data da entrega.
+
+7.2      O recebimento definitivo não isenta a CONTRATADA da responsabilidade pela
+substituição do produto que apresentar vício ou defeito de fabricação, inclusive aqueles que
+somente sejam constatados posteriormente, observado o prazo de garantia;
+
+7.3      Não serão recebidos itens com especificações divergentes das descritas na Nota de
+Empenho e na proposta da empresa;
+
+                                                     DOCUMENTO ASSINADO POR LOGIN E SENHA POR: DENNISON SILVA LEITE EM 16/10/2026 16:18:43
+                                 DOCUMENTO ASSINADO POR LOGIN E SENHA POR: RAIMUNDO ALDER DOS SANTOS GUIMARAES EM 16/10/2026 12:58:32
+                                                                                 DOCUMENTO ASSINADO ELETRONICAMENTE POR MAIS 3 USUÁRIOS
+ VERIFIQUE A AUTENCIDADE DESTE DOCUMENTO EM https://siged.manaus.am.gov.br/cadastrousuarioexterno/verificacao.aspx INFORMANDO O CÓDIGO: 1593A583
+                                                                            2026.17848.17891.0.001835 (VOLUME 1) - 2026.17848.17891.9.030381 (Folha 22)
+
+
+
+
+7.4      Os itens recusados em razão de não conformidade deverão ser substituídos pela
+CONTRATADA, sem ônus para a Manaus Previdência, no prazo máximo de 05 (cinco) dias úteis,
+contado da comunicação formal da CONTRATANTE, salvo prazo diverso expressamente
+autorizado pela Administração;
+
+7.5      Qualquer excepcionalidade que possa interferir no prazo, nas condições ou na forma de
+entrega dos produtos deverá ser comunicada previamente, por escrito, ao Departamento de
+Contratações, Manutenção e Logística – DMAT, para análise e, quando necessário, autorização
+da CONTRATANTE;
+
+7.6      No ato da entrega, deverá ser apresentado a Nota Fiscal Eletrônica, nos moldes da
+legislação vigente, devendo ainda constar obrigatoriamente as seguintes informações:
+
+        7.6.1      A descrição do material, unidades de medida, quantidade e preço, em
+        conformidade com a Nota de Empenho (NE) correspondente;
+
+        7.6.2      Informações referentes aos produtos, tais como: fabricante, modelo, tipo e lote.
+
+8.     FORMA DE SELEÇÃO E CRITÉRIO DE JULGAMENTO DA PROPOSTA
+
+8.1    O fornecedor será selecionado por meio da realização de procedimento de CONTRATAÇÃO
+DIRETA, por dispensa de licitação (Art. 75, II, da Lei nº 14.133/2021), com adoção do critério de
+seleção pelo MENOR PREÇO GLOBAL PARA O ITEM, correspondente ao fornecimento dos
+materiais objeto desta contratação, compreendendo baterias para nobreaks, nobreaks e filtros
+de linha, conforme as especificações e quantidades estabelecidas neste Termo de Referência.
+
+8.2    O procedimento de seleção do fornecedor observará as seguintes etapas:
+
+        8.2.1      Realização de pesquisa direta com fornecedores, mediante solicitação formal de
+        cotação, para fins de estimativa de preços e coleta inicial de propostas;
+
+        8.2.2      Divulgação do aviso de contratação direta, acompanhado do diretório para
+        acesso        ao      Termo        de     Referência,         no      Portal        da      Manaus           Previdência
+        (https://manausprevidencia.manaus.am.gov.br/avisos-de-contratacos-diretas/),                                            pelo
+        prazo mínimo de 3 (três) dias úteis;
+
+                                                     DOCUMENTO ASSINADO POR LOGIN E SENHA POR: DENNISON SILVA LEITE EM 16/10/2026 16:18:43
+                                 DOCUMENTO ASSINADO POR LOGIN E SENHA POR: RAIMUNDO ALDER DOS SANTOS GUIMARAES EM 16/10/2026 12:58:32
+                                                                                 DOCUMENTO ASSINADO ELETRONICAMENTE POR MAIS 3 USUÁRIOS
+ VERIFIQUE A AUTENCIDADE DESTE DOCUMENTO EM https://siged.manaus.am.gov.br/cadastrousuarioexterno/verificacao.aspx INFORMANDO O CÓDIGO: 1593A583
+                                                                            2026.17848.17891.0.001835 (VOLUME 1) - 2026.17848.17891.9.030381 (Folha 23)
+
+
+
+
+        8.2.3      Recebimento de propostas adicionais de eventuais interessados durante o
+        período de divulgação do aviso;
+
+        8.2.4      Verificação das propostas recebidas, incluindo aquelas obtidas na fase de
+        pesquisa direta com fornecedores;
+
+        8.2.5      Negociação com o proponente da melhor proposta, visando obter condições
+        mais vantajosas, se pertinente;
+
+        8.2.6      Verificação dos requisitos de habilitação do fornecedor com a proposta mais
+        vantajosa;
+
+        8.2.7      Caso a melhor proposta de preços seja desclassificada ou a documentação não
+        atenda aos requisitos de habilitação, será convocado o participante que estiver na ordem
+        de classificação para cumprimento dos requisitos de habilitação e ocorrendo o
+        cumprimento, o respectivo participante será declarado vencedor;
+
+        8.2.8      Justificativa acerca das razões de seleção do contratado, demonstrando:
+
+                   8.2.8.1 O método utilizado para a coleta de propostas, incluindo a pesquisa
+                   direta com fornecedores;
+
+                   8.2.8.2 O número de propostas válidas recebidas;
+
+                   8.2.8.3 A comparação entre as propostas, destacando a mais vantajosa;
+
+                   8.2.8.4 A confirmação de que o valor da proposta escolhida reflete o preço de
+                   mercado, contemplando todos os custos diretos e indiretos do objeto;
+
+                   8.2.8.5 O atendimento aos requisitos de habilitação pelo fornecedor escolhido.
+
+8.3 Caso sejam obtidas menos de 3 (três) propostas válidas, a justificativa da escolha do
+contratado deverá ser reforçada, incluindo:
+
+        8.3.1      As razões pelas quais não foi possível obter 3 (três) propostas válidas;
+
+        8.3.2      Uma análise detalhada demonstrando que o valor da proposta escolhida
+        efetivamente reflete o preço de mercado;
+
+
+                                                     DOCUMENTO ASSINADO POR LOGIN E SENHA POR: DENNISON SILVA LEITE EM 16/10/2026 16:18:43
+                                 DOCUMENTO ASSINADO POR LOGIN E SENHA POR: RAIMUNDO ALDER DOS SANTOS GUIMARAES EM 16/10/2026 12:58:32
+                                                                                 DOCUMENTO ASSINADO ELETRONICAMENTE POR MAIS 3 USUÁRIOS
+ VERIFIQUE A AUTENCIDADE DESTE DOCUMENTO EM https://siged.manaus.am.gov.br/cadastrousuarioexterno/verificacao.aspx INFORMANDO O CÓDIGO: 1593A583
+                                                                            2026.17848.17891.0.001835 (VOLUME 1) - 2026.17848.17891.9.030381 (Folha 24)
+
+
+
+
+        8.3.3      A demonstração de que foram considerados todos os custos diretos e indiretos
+        do objeto na avaliação do preço.
+
+8.4 A Administração poderá solicitar à empresa com proposta de menor valor, bem como às
+demais participantes, documentos complementares, explicações e esclarecimentos que se
+fizerem necessários;
+
+8.5 A pesquisa direta com fornecedores será realizada mediante o envio de solicitação formal
+de cotação, por meio de correio eletrônico (compras.manausprev@manaus.am.gov.br),
+contendo a especificação detalhada do objeto, as condições de fornecimento e os critérios de
+seleção, de modo a assegurar a isonomia entre os potenciais fornecedores.
+
+9.     DA ESTIMATIVA DO PREÇO
+
+9.1 Nos termos do art. 24 da Lei nº 14.133/2021 e do art. 17, §1º, do Decreto Municipal nº
+5.525/2023, optou-se, excepcionalmente, pela atribuição de caráter sigiloso ao orçamento
+estimado da contratação.
+
+9.2 A medida visa preservar a obtenção da proposta mais vantajosa para a Administração,
+evitando a indução dos licitantes à apresentação de preços próximos ao valor máximo estimado,
+circunstância que pode comprometer a competitividade do certame e reduzir a possibilidade de
+obtenção de economia.
+
+9.3 O orçamento estimado permanecerá acessível aos órgãos de controle interno e externo e
+será tornado público imediatamente após o encerramento da fase de julgamento das propostas,
+em observância ao disposto na legislação vigente.
+
+
+10. DA GARANTIA DO OBJETO
+
+10.1     A CONTRATADA deverá oferecer o prazo de garantia mínima de 12 (doze) meses para o
+objeto, a contar do recebimento definitivo, com o objetivo de assegurar à CONTRATANTE a
+qualidade, a eficiência e a durabilidade;
+
+
+
+
+                                                     DOCUMENTO ASSINADO POR LOGIN E SENHA POR: DENNISON SILVA LEITE EM 16/10/2026 16:18:43
+                                 DOCUMENTO ASSINADO POR LOGIN E SENHA POR: RAIMUNDO ALDER DOS SANTOS GUIMARAES EM 16/10/2026 12:58:32
+                                                                                 DOCUMENTO ASSINADO ELETRONICAMENTE POR MAIS 3 USUÁRIOS
+ VERIFIQUE A AUTENCIDADE DESTE DOCUMENTO EM https://siged.manaus.am.gov.br/cadastrousuarioexterno/verificacao.aspx INFORMANDO O CÓDIGO: 1593A583
+                                                                            2026.17848.17891.0.001835 (VOLUME 1) - 2026.17848.17891.9.030381 (Folha 25)
+
+
+
+
+10.2     A CONTRATANTE tem o prazo de 90 (noventa) dias para reclamar de problemas com os
+objetos considerados duráveis, conforme estabelecido pelo Código de Defesa do Consumidor —
+CDC, independentemente de previsão em contrato ou instrumento equivalente;
+
+10.3     O prazo acima, de igual forma, começa a contar a partir do recebimento definitivo do
+objeto, independentemente do prazo contratual, se for o caso;
+
+10.4     No decorrer do período de garantia, eventuais defeitos no objeto fornecido deverão ser
+prontamente corrigidos pela CONTRATADA. Nesses casos, o objeto deverá ser substituído por
+novo, sem ônus à CONTRATANTE;
+
+10.5     O prazo para atendimento será de até 24 (vinte e quatro) horas, contados da abertura
+do chamado via telefone ou e-mail, salvo comprovação de impossibilidade, reconhecida pela
+CONTRATANTE;
+
+10.6     No caso de vício oculto (aquele defeito não aparente, que somente se mostra depois de
+um certo tempo de uso do produto), o prazo da garantia legal começa a contar a partir do
+momento em que esse defeito é constatado e notificado pela CONTRATANTE.
+
+11.      OBRIGAÇÕES DA CONTRATADA
+
+11.1     Fornecer o(s) material(is) em perfeitas condições de uso, ficando a CONTRATADA
+responsável por qualquer dano que venha a prejudicar os mesmos no ato de sua utilização, bem
+como o desempenho das atividades desta MANAUS PREVIDÊNCIA;
+
+11.2     Encarregar-se da entrega dos itens adquiridos, arcando com qualquer custo advindo do
+transporte, carga, descarga, bem como qualquer serviço relativo ao procedimento de entrega;
+
+11.3     Arcar com todas as despesas, diretas ou indiretas, decorrentes do fornecimento do
+objeto, sem qualquer ônus para Manaus Previdência;
+
+11.4     Substituir, sem ônus para a CONTRATANTE, no prazo máximo de 05 (cinco) dias úteis,
+contado da comunicação formal, os produtos que apresentarem defeitos ou não atenderem às
+especificações estabelecidas neste Termo de Referência, por produto novo, de igual modelo ou
+de desempenho igual ou superior, mantidas as características mínimas exigidas.
+
+                                                     DOCUMENTO ASSINADO POR LOGIN E SENHA POR: DENNISON SILVA LEITE EM 16/10/2026 16:18:43
+                                 DOCUMENTO ASSINADO POR LOGIN E SENHA POR: RAIMUNDO ALDER DOS SANTOS GUIMARAES EM 16/10/2026 12:58:32
+                                                                                 DOCUMENTO ASSINADO ELETRONICAMENTE POR MAIS 3 USUÁRIOS
+ VERIFIQUE A AUTENCIDADE DESTE DOCUMENTO EM https://siged.manaus.am.gov.br/cadastrousuarioexterno/verificacao.aspx INFORMANDO O CÓDIGO: 1593A583
+                                                                            2026.17848.17891.0.001835 (VOLUME 1) - 2026.17848.17891.9.030381 (Folha 26)
+
+
+
+
+11.5     Responder por todos e quaisquer danos pessoais ou materiais causados por seus
+profissionais ou prepostos durante o fornecimento e a entrega dos produtos, às dependências,
+instalações e equipamentos da CONTRATANTE ou de terceiros, quando decorrentes de culpa ou
+dolo devidamente comprovados, providenciando a correspondente indenização;
+
+11.6     Responsabilizar-se pelos gastos de transporte e outros gastos derivados da devolução
+e/ou substituição dos produtos defeituosos;
+
+11.7     Comunicar antecipadamente a data e horário da entrega dos produtos;
+
+11.8     As empresas que não cumprirem o estabelecido neste Termo de Referência sofrerão as
+sanções previstas na Lei 14.133/21 e suas alterações;
+
+11.9     Proceder com todo o empenho e dedicação necessários ao fiel cumprimento do objeto
+do presente Termo de Referência;
+
+11.10 Prestar todos os esclarecimentos que lhe forem solicitados pela Manaus Previdência,
+relacionados com as características do(s) produto(s) cotado(s);
+
+11.11 Observar o Código de Ética da Manaus Previdência, no que lhe for cabível, disponível no
+link:     https://manausprevidencia.manaus.am.gov.br/wp-content/uploads/2024/07/1.-Codigo-
+de-Etica-da-Manaus-Previdencia_revisao2024.pdf.
+
+12.      OBRIGAÇÕES DA CONTRATANTE
+
+12.1     Notificar a empresa contratada, sobre imperfeições, falhas ou quaisquer irregularidades
+constatadas no fornecimento, para que sejam adotadas as medidas corretivas necessárias;
+
+12.2     Efetuar o pagamento devido à empresa contratada, nas condições estabelecidas;
+
+12.3     Participar ativamente das sistemáticas de supervisão, acompanhamento e controle de
+qualidade do material fornecido;
+
+12.4     Emitir Nota de Empenho, ou outro documento equivalente de fornecimento, com todas
+as informações necessárias, por intermédio do representante da administração designado, bem
+como comunicar esse fato à empresa por meio de telefone / e-mail;
+
+
+                                                     DOCUMENTO ASSINADO POR LOGIN E SENHA POR: DENNISON SILVA LEITE EM 16/10/2026 16:18:43
+                                 DOCUMENTO ASSINADO POR LOGIN E SENHA POR: RAIMUNDO ALDER DOS SANTOS GUIMARAES EM 16/10/2026 12:58:32
+                                                                                 DOCUMENTO ASSINADO ELETRONICAMENTE POR MAIS 3 USUÁRIOS
+ VERIFIQUE A AUTENCIDADE DESTE DOCUMENTO EM https://siged.manaus.am.gov.br/cadastrousuarioexterno/verificacao.aspx INFORMANDO O CÓDIGO: 1593A583
+                                                                            2026.17848.17891.0.001835 (VOLUME 1) - 2026.17848.17891.9.030381 (Folha 27)
+
+
+
+
+12.5     Indicar os locais e horários em que deverá ser entregue o material;
+
+12.6     Permitir ao pessoal da empresa contratada acesso ao local da entrega, se for o caso,
+desde que observadas às normas de segurança;
+
+12.7     Rejeitar no todo ou em parte os produtos fornecidos, se em desacordo com as
+especificações estabelecidas no presente Termo de Referência;
+
+12.8     Comunicar à Comissão Permanente de Ética e Disciplina nas Licitações e Contratos -
+CED/LC os casos de descumprimento de compromisso pela CONTRATADA, nos termos da Lei
+Municipal n° 2.442/2019.
+
+13.      CRITÉRIOS DE SUSTENTABILIDADE
+
+13.1     O fornecedor deve adotar medidas necessárias para evitar, atenuar ou reparar os
+impactos resultantes de sua atividade, mantendo-se disponível à fiscalização pelos órgãos
+responsáveis;
+13.2     A Contratada deverá certificar que os bens não contenham substâncias perigosas em
+concentração acima da recomendada, tais como mercúrio (Hg), chumbo (Pb), cromo
+hexavalente (Cr(VI)), cádmio (Cd), bifenil-polibromados (PBBs), éteres difenil-polibromados
+(PBDEs).
+
+14.      DA FISCALIZAÇÃO
+
+14.1     O cumprimento das obrigações será acompanhado e fiscalizado, em todos os seus
+termos, pela fiscalização do objeto, a ser constituída pela CONTRATANTE;
+
+14.2     O acompanhamento e a fiscalização da execução do objeto consistem na verificação da
+conformidade do fornecimento dos materiais e dos recursos necessários, de forma a assegurar
+o perfeito cumprimento do objeto, devendo ser exercido pelo gestor do objeto, que deverá ser
+auxiliado pelos fiscais do objeto.
+
+14.3     Considera-se:
+
+        14.3.1 Gestor do contrato: servidor designado para coordenar e comandar o processo
+        da fiscalização da execução contratual;
+                                                     DOCUMENTO ASSINADO POR LOGIN E SENHA POR: DENNISON SILVA LEITE EM 16/10/2026 16:18:43
+                                 DOCUMENTO ASSINADO POR LOGIN E SENHA POR: RAIMUNDO ALDER DOS SANTOS GUIMARAES EM 16/10/2026 12:58:32
+                                                                                 DOCUMENTO ASSINADO ELETRONICAMENTE POR MAIS 3 USUÁRIOS
+ VERIFIQUE A AUTENCIDADE DESTE DOCUMENTO EM https://siged.manaus.am.gov.br/cadastrousuarioexterno/verificacao.aspx INFORMANDO O CÓDIGO: 1593A583
+                                                                            2026.17848.17891.0.001835 (VOLUME 1) - 2026.17848.17891.9.030381 (Folha 28)
+
+
+
+
+        14.3.2 Fiscal do contrato: servidor(es) designado(s) para exercer a fiscalização do objeto
+        e auxiliar o gestor no subsídio de informações.
+
+14.4     Caberá à fiscalização as seguintes funções:
+
+        a) Acompanhar e fiscalizar a prestação de serviços ou o fornecimento dos materiais pela
+        contratada;
+
+        b) Manter registro das ocorrências relacionadas à prestação dos serviços ou ao
+        fornecimento dos materiais, para fins de acompanhamento do desempenho da
+        CONTRATADA; e
+
+        c) Comunicar à Administração o cometimento de falhas pela contratada, que impliquem
+        comprometimento da prestação dos serviços e/ou fornecimento dos materiais,
+        indicando a aplicação de penalidades previstas.
+
+14.5     Não obstante a CONTRATADA seja a única e exclusiva responsável pela execução de
+todos os serviços e fornecimentos, à CONTRATANTE é reservado o direito de, sem que de
+qualquer forma restrinja a plenitude dessa responsabilidade, exercer a mais ampla e completa
+fiscalização sobre o objeto, diretamente ou por comissão designada, podendo para isso:
+
+        14.5.1 Executar a medição dos serviços ou materiais efetivamente prestados ou
+        entregues, descontando o equivalente aos não realizados, bem como aqueles não
+        aprovados por inconformidade aos padrões estabelecidos, desde que por motivos
+        imputáveis à CONTRATADA, sem prejuízo das demais sanções disciplinadas neste
+        documento;
+
+        14.5.2 Encaminhar à autoridade competente proposta de adoção das medidas
+        administrativas cabíveis, inclusive eventual extinção do instrumento contratual, quando
+        constatado o descumprimento das obrigações assumidas pela CONTRATADA ou das
+        especificações estabelecidas neste Termo de Referência, observados o contraditório e a
+        ampla defesa, quando cabíveis.
+
+        14.5.3 Emitir pareceres em todos os atos da Administração, relativos à execução do
+        objeto, inclusive atestar faturas, entre outros de sua competência.
+                                                     DOCUMENTO ASSINADO POR LOGIN E SENHA POR: DENNISON SILVA LEITE EM 16/10/2026 16:18:43
+                                 DOCUMENTO ASSINADO POR LOGIN E SENHA POR: RAIMUNDO ALDER DOS SANTOS GUIMARAES EM 16/10/2026 12:58:32
+                                                                                 DOCUMENTO ASSINADO ELETRONICAMENTE POR MAIS 3 USUÁRIOS
+ VERIFIQUE A AUTENCIDADE DESTE DOCUMENTO EM https://siged.manaus.am.gov.br/cadastrousuarioexterno/verificacao.aspx INFORMANDO O CÓDIGO: 1593A583
+                                                                            2026.17848.17891.0.001835 (VOLUME 1) - 2026.17848.17891.9.030381 (Folha 29)
+
+
+
+
+14.6     A execução do objeto será acompanhada e fiscalizada por meio de instrumentos de
+controle, que compreendam a verificação dos seguintes aspectos:
+
+        14.6.1 Os resultados alcançados em relação ao objeto contratado, especialmente
+        quanto ao cumprimento dos prazos de entrega e à qualidade e conformidade dos
+        produtos fornecidos;
+
+        14.6.2 A conformidade dos produtos entregues com as especificações, características e
+        condições estabelecidas neste Termo de Referência;
+
+        14.6.3 O cumprimento das demais obrigações decorrentes do objeto; e
+
+        14.6.4 As condições de funcionamento dos equipamentos no momento do
+        recebimento, quando aplicável.
+
+14.7     Considerando que a Manaus Previdência possui a certificação ISO 9001, a CONTRATADA
+está sujeita à Avaliação de Fornecedores prevista no procedimento “PRO.DMAT.02 – Seleção,
+Qualificação e Acompanhamento dos Fornecedores de Serviços e Materiais”;
+
+14.8     Além do acompanhamento e da fiscalização do fornecimento dos materiais, a
+fiscalização do objeto poderá, ainda, recusar os produtos fornecidos em desacordo com as
+especificações estabelecidas neste Termo de Referência, sempre que essa medida se tornar
+necessária;
+
+14.9     A fiscalização anotará em registro próprio todas as ocorrências relacionadas com a
+execução do objeto, determinando o que for necessário à regularização das faltas ou defeitos
+observados;
+
+14.10 As decisões e providências que ultrapassarem as atribuições da fiscalização deverão ser
+encaminhadas à autoridade competente, em tempo hábil, para adoção das medidas
+convenientes;
+
+14.11 A fiscalização pela CONTRATANTE não exclui nem reduz a responsabilidade da
+CONTRATADA por quaisquer irregularidades, ainda que resultante de imperfeições técnicas,
+
+
+
+
+                                                     DOCUMENTO ASSINADO POR LOGIN E SENHA POR: DENNISON SILVA LEITE EM 16/10/2026 16:18:43
+                                 DOCUMENTO ASSINADO POR LOGIN E SENHA POR: RAIMUNDO ALDER DOS SANTOS GUIMARAES EM 16/10/2026 12:58:32
+                                                                                 DOCUMENTO ASSINADO ELETRONICAMENTE POR MAIS 3 USUÁRIOS
+ VERIFIQUE A AUTENCIDADE DESTE DOCUMENTO EM https://siged.manaus.am.gov.br/cadastrousuarioexterno/verificacao.aspx INFORMANDO O CÓDIGO: 1593A583
+                                                                            2026.17848.17891.0.001835 (VOLUME 1) - 2026.17848.17891.9.030381 (Folha 30)
+
+
+
+
+vícios redibitórios e, na ocorrência destes, não implica corresponsabilidade da CONTRATANTE
+ou da fiscalização do Objeto.
+
+15.      DAS INFRAÇÕES E SANÇÕES ADMINISTRATIVAS
+
+15.1     Nos termos do art. 155 da Lei nº 14.133/2021, o licitante ou contratado será
+responsabilizado administrativamente pelas infrações previstas no referido artigo, garantida a
+observância do contraditório e da ampla defesa, podendo ser aplicadas, conforme o caso, as
+sanções previstas no art. 156 da mesma Lei:
+         a) advertência por escrito;
+         b) multa, calculada na forma do edital ou do contrato, não podendo ser inferior a 0,5%
+         (cinco décimos por cento) nem superior a 30% (trinta por cento) do valor do contrato
+         licitado ou celebrado com contratação direta e será aplicada ao responsável por
+         qualquer das infrações administrativas previstas no art. 155 da Lei nº 14.133/2021,
+         facultada a defesa do interessado no prazo de 15 (quinze) dias úteis, contado da data de
+         sua intimação.
+         c) impedimento de licitar e contratar com a Manaus Previdência, quando não se
+         justificar a imposição de penalidade mais grave, e impedirá o responsável de licitar ou
+         contratar no âmbito da Administração Pública direta e indireta do ente federativo que
+         tiver aplicado a sanção, pelo prazo máximo de 3 (três) anos, de acordo com o § 4º do
+         art. 156 da Lei nº 14.133/2021.
+         d) declaração de inidoneidade para licitar ou contratar, enquanto perdurarem os
+         motivos determinantes da punição ou até que seja promovida a reabilitação perante a
+         própria autoridade que aplicou a penalidade, observado o prazo mínimo de 3 (três) anos
+         e máximo de 6 (seis) anos, nos termos do § 5º do art. 156 da Lei nº 14.133/2021.
+
+15.2     Considera-se, para fins de aplicação das sanções cabíveis, sem prejuízo das demais
+hipóteses previstas na legislação, o atraso injustificado na entrega, a entrega de produto em
+desacordo com as especificações estabelecidas neste Termo de Referência, a não substituição
+de produto recusado ou que apresente defeito, bem como o descumprimento das demais
+obrigações previstas neste Termo de Referência e no instrumento equivalente.
+
+                                                     DOCUMENTO ASSINADO POR LOGIN E SENHA POR: DENNISON SILVA LEITE EM 16/10/2026 16:18:43
+                                 DOCUMENTO ASSINADO POR LOGIN E SENHA POR: RAIMUNDO ALDER DOS SANTOS GUIMARAES EM 16/10/2026 12:58:32
+                                                                                 DOCUMENTO ASSINADO ELETRONICAMENTE POR MAIS 3 USUÁRIOS
+ VERIFIQUE A AUTENCIDADE DESTE DOCUMENTO EM https://siged.manaus.am.gov.br/cadastrousuarioexterno/verificacao.aspx INFORMANDO O CÓDIGO: 1593A583
+                                                                            2026.17848.17891.0.001835 (VOLUME 1) - 2026.17848.17891.9.030381 (Folha 31)
+
+
+
+
+15.3     A aplicação de multa de mora não impedirá que a Administração a converta em
+compensatória e promova a extinção unilateral do contrato com a aplicação cumulada de outras
+sanções previstas na Lei 14.133/21;
+
+15.4     Se a multa aplicada e as indenizações cabíveis forem superiores ao valor de pagamento
+eventualmente devido pela Administração ao contratado, além da perda desse valor, a
+diferença será descontada da garantia prestada ou será cobrada judicialmente;
+
+15.5     A Manaus Previdência enviará os autos à Comissão Permanente de Ética e Disciplina nas
+Licitações e Contratos – CED/LC para apurar os casos de descumprimento de compromisso pela
+CONTRATADA, nos termos da Lei Municipal nº 2.442/2019;
+
+15.6     As sanções previstas no item 14.1 poderão cominar-se entre si e não exclui, em hipótese
+alguma, a obrigação de reparação integral do dano causado à Administração Pública.
+
+16.      DA HABILITAÇÃO
+
+16.1     Para habilitar-se na presente demanda as empresas devem apresentar os documentos
+previstos nos itens 15.1.1, 15.1.2, 15.1.3 e 15.1.4;
+
+         16.1.1 Relativos à Habilitação Jurídica:
+
+                   16.1.1.1            Requerimento de empresário;
+                   16.1.1.2            Ato     constitutivo,       estatuto       ou      contrato        social       em      vigor
+                   devidamente registrado, para as sociedades empresárias, e, no caso de
+                   sociedades por ações, acompanhado dos documentos comprobatórios de
+                   eleição de seus administradores;
+                   16.1.1.3            Inscrição do ato constitutivo, devidamente registrado no cartório
+                   de Registro Civil das Pessoas Jurídicas, acompanhada de prova da diretoria em
+                   exercício, para as sociedades simples e demais entidades;
+                   16.1.1.4            Decreto de autorização, em se tratando de empresa ou sociedade
+                   estrangeira em funcionamento no País e ato de registro ou autorização para
+                   funcionamento expedido pelo Órgão competente, quando a atividade assim o
+                   exigir;
+
+                                                     DOCUMENTO ASSINADO POR LOGIN E SENHA POR: DENNISON SILVA LEITE EM 16/10/2026 16:18:43
+                                 DOCUMENTO ASSINADO POR LOGIN E SENHA POR: RAIMUNDO ALDER DOS SANTOS GUIMARAES EM 16/10/2026 12:58:32
+                                                                                 DOCUMENTO ASSINADO ELETRONICAMENTE POR MAIS 3 USUÁRIOS
+ VERIFIQUE A AUTENCIDADE DESTE DOCUMENTO EM https://siged.manaus.am.gov.br/cadastrousuarioexterno/verificacao.aspx INFORMANDO O CÓDIGO: 1593A583
+                                                                           2026.17848.17891.0.001835 (VOLUME 1) - 2026.17848.17891.9.030381 (Folha 32)
+
+
+
+
+                  16.1.1.5            Os documentos indicados nos itens 15.1.1.1 a 15.1.1.3 deverão
+                  estar acompanhados de todas as alterações ou da consolidação respectiva.
+
+        16.1.2 Relativos à Regularidade Fiscal e Trabalhista:
+
+                  16.1.2.1            Prova de inscrição no Cadastro Nacional de Pessoa Jurídica (CNPJ);
+                  16.1.2.2            Prova de regularidade para com a Fazenda Federal e INSS através
+                  de Certidão Conjunta de Débitos relativos a Tributos Federais e a Dívida Ativa da
+                  União, conforme Decreto Federal n° 5.512 de 15/08/2005, admitindo-se que seja
+                  emitida via INTERNET, em validade, bem como prova de regularidade relativa ao
+                  Fundo de Garantia por Tempo de Serviço (FGTS), demonstrando a situação
+                  regular, no cumprimento dos encargos sociais instituídos por lei, em validade;
+                  16.1.2.3            Prova de regularidade para com a Fazenda Estadual e Municipal
+                  do domicílio ou sede da empresa, em validade;
+                  16.1.2.4            Prova de inexistência de débitos inadimplidos perante a Justiça do
+                  Trabalho, mediante a apresentação de certidão negativa, nos termos do Título
+                  VII-A da Consolidação das Leis do Trabalho, aprovada pelo Decreto-Lei n°. 5.452,
+                  de 1° de maio de 1943;
+                  16.1.2.5            A aceitação de certidões emitidas via internet ficará sujeita à
+                  confirmação de sua validade mediante consulta on line ao cadastro emissor
+                  respectivo;
+                  16.1.2.6            Caso       a     documentação              de      regularidade            fiscal       da(s)
+                  Microempresa(s) e/ou Empresa(s) de Pequeno Porte apresente alguma restrição,
+                  será concedido o prazo de 5 (cinco) dias úteis, podendo, a critério da
+                  Administração, ser prorrogado, por igual período, para comprovar a sua
+                  regularidade, prazo este contado a partir do momento em que a empresa for
+                  indicada vencedora, a comunicação será realizada via e-mail;
+                  16.1.2.7            A prorrogação do prazo previsto no subitem anterior só poderá
+                  ser concedida se requerida antes do término do prazo de 5 (cinco) dias úteis
+
+
+
+                                                    DOCUMENTO ASSINADO POR LOGIN E SENHA POR: DENNISON SILVA LEITE EM 16/10/2026 16:18:43
+                                DOCUMENTO ASSINADO POR LOGIN E SENHA POR: RAIMUNDO ALDER DOS SANTOS GUIMARAES EM 16/10/2026 12:58:32
+                                                                                DOCUMENTO ASSINADO ELETRONICAMENTE POR MAIS 3 USUÁRIOS
+VERIFIQUE A AUTENCIDADE DESTE DOCUMENTO EM https://siged.manaus.am.gov.br/cadastrousuarioexterno/verificacao.aspx INFORMANDO O CÓDIGO: 1593A583
+                                                                           2026.17848.17891.0.001835 (VOLUME 1) - 2026.17848.17891.9.030381 (Folha 33)
+
+
+
+
+                  inicialmente concedidos pela Manaus Previdência, e o requerimento deverá ser
+                  enviado via e-mail: compras.manausprev@manaus.am.gov.br;
+                  16.1.2.8            A não-regularização da documentação implicará a decadência do
+                  direito à contratação, sem prejuízo das sanções previstas na Lei n°. 14.133/21,
+                  sendo facultado à Administração convocar os participantes remanescentes, na
+                  ordem de classificação, ou revogar o procedimento;
+                  16.1.2.9            Para que seja concedido o prazo previsto no subitem 15.1.2.7, é
+                  necessária a apresentação de toda a documentação exigida para a habilitação,
+                  inclusive as certidões em restrição.
+
+        16.1.3 Qualificação Técnica:
+
+                  16.1.3.1            Considerando a característica comum do objeto, como também a
+                  entrega única, fica dispensada a apresentação de qualificação técnica específica.
+
+        16.1.4 Demais Documentos da Habilitação:
+
+                  16.1.4.1            Declaração de que não possui em seu quadro pessoal e nem
+                  utilizará, sob qualquer pretexto, empregados com idade inferior a 18 (dezoito)
+                  anos em trabalho noturno, perigoso ou insalubre; nem menores de 16
+                  (dezesseis) anos em qualquer trabalho, salvo na condição de aprendiz, a partir de
+                  14 (quatorze) anos;
+                  16.1.4.2            No caso de procurador, é obrigatória a apresentação da
+                  Procuração atualizada na qual conste expresso poderes para atuar em nome do
+                  outorgante, acompanhado do documento de identificação com foto;
+                  16.1.4.3            Toda a documentação de habilitação deve estar válida à data da
+                  solicitação, salvo a excepcionalidade prevista às Microempresas e Empresas de
+                  Pequeno Porte, que usufruírem do benefício legal;
+                  16.1.4.4            Sob pena de inabilitação os documentos apresentados deverão
+                  estar em nome da empresa participante, com o n° do CNPJ e o endereço
+                  respectivo, conforme segue: a) se a empresa participante for a matriz, todos os
+                  documentos deverão estar em nome da matriz; b) se a empresa participante for
+
+                                                    DOCUMENTO ASSINADO POR LOGIN E SENHA POR: DENNISON SILVA LEITE EM 16/10/2026 16:18:43
+                                DOCUMENTO ASSINADO POR LOGIN E SENHA POR: RAIMUNDO ALDER DOS SANTOS GUIMARAES EM 16/10/2026 12:58:32
+                                                                                DOCUMENTO ASSINADO ELETRONICAMENTE POR MAIS 3 USUÁRIOS
+VERIFIQUE A AUTENCIDADE DESTE DOCUMENTO EM https://siged.manaus.am.gov.br/cadastrousuarioexterno/verificacao.aspx INFORMANDO O CÓDIGO: 1593A583
+                                                                            2026.17848.17891.0.001835 (VOLUME 1) - 2026.17848.17891.9.030381 (Folha 34)
+
+
+
+
+                   filial, todos os documentos deverão estar em nome da filial; c) serão dispensados
+                   da filial aqueles documentos que COMPROVADAMENTE, forem emitidos
+                   SOMENTE em nome da matriz.
+
+17.      DISPOSIÇÕES GERAIS
+
+17.1     Consoante ao Art. 45 da Lei nº 9.784, de 1999, “Em caso de risco iminente, a
+Administração Pública poderá motivadamente adotar providências acauteladoras sem a prévia
+manifestação do interessado”;
+17.2     No valor cotado deverão estar inclusas todas as despesas decorrentes direta e
+indiretamente da execução do objeto deste Termo de Referência, dentro dos padrões técnicos
+informados;
+17.3     Fica expressamente estipulado que não se estabelece por força do fornecimento do
+objeto qualquer relação de emprego entre a CONTRATANTE e os empregados da CONTRATADA;
+
+17.4     O presente Termo de Referência tem caráter orientativo, cujas cláusulas exigidas neste
+documento não tem o objetivo de restringir ou limitar a utilização de ferramentas ou métodos
+necessários ao alcance do objetivo almejado com a presente aquisição/contratação.
+
+18.      DOTAÇÃO ORÇAMENTÁRIA
+
+                                                 PLANO DE APLICAÇÃO
+  PROGRAMA DE TRABALHO                               FONTE                               ELEMENTO DE DESPESA
+                                                                                              4.4.90.52
+         09.126.0013.2334                              18020000
+                                                                                                    3.3.90.30
+
+19.      DA FUNDAMENTAÇÃO LEGAL
+
+19.1     Lei nº 14.133 de 01.04.2021, atualizada;
+19.2     Decreto nº 5.525, de 28 de Março de 2023, regulamenta a Lei Federal nº 14.133, de 1º
+de abril de 2021, que dispõe sobre licitações e contratos administrativos, no âmbito do Poder
+Executivo Municipal, e dá outras providências;
+19.3     Demais normas aplicáveis direta e indiretamente ao objeto de que trata este Termo de
+Referência;
+
+
+                                                     DOCUMENTO ASSINADO POR LOGIN E SENHA POR: DENNISON SILVA LEITE EM 16/10/2026 16:18:43
+                                 DOCUMENTO ASSINADO POR LOGIN E SENHA POR: RAIMUNDO ALDER DOS SANTOS GUIMARAES EM 16/10/2026 12:58:32
+                                                                                 DOCUMENTO ASSINADO ELETRONICAMENTE POR MAIS 3 USUÁRIOS
+ VERIFIQUE A AUTENCIDADE DESTE DOCUMENTO EM https://siged.manaus.am.gov.br/cadastrousuarioexterno/verificacao.aspx INFORMANDO O CÓDIGO: 1593A583
+                                                                            2026.17848.17891.0.001835 (VOLUME 1) - 2026.17848.17891.9.030381 (Folha 35)
+
+
+
+
+19.4     Modalidade pretendida: dispensa de licitação, com amparo legal no art. 75, II, da Lei nº
+14.133/21.
+
+20.      ANEXO
+
+20.1     Anexo I – Modelo de Proposta;
+20.2     Anexo II – Declaração de Inexistência de Parentesco;
+
+21.      DA DESIGNAÇÃO E CIÊNCIA DA EQUIPE DE PLANEJAMENTO RESPONSÁVEL PELA
+ELABORAÇÃO DO TERMO DE REFERÊNCIA
+
+21.1     PORTARIA CONJUNTA N.º 1.049/2025-GP/MANAUS PREVIDÊNCIA
+
+                                        (Assinado Digitalmente)
+                                           Dennison Silva Leite
+                                         Integrante Requisitante
+                          Chefe de Departamento – DTIN/MANAUS PREVIDÊNCIA
+
+                                          (Assinado Digitalmente)
+                                   Osvaldo Machado de Carvalho Júnior
+                                         Integrante Administrativo
+                           Técnico Previdenciário – DMAT/MANAUS PREVIDÊNCIA
+
+                                          (Assinado Digitalmente)
+                                  Raimundo Alder dos Santos Guimarães
+                                             Integrante Técnico
+                           Analista Previdenciário – DTIN/MANAUS PREVIDÊNCIA
+
+
+22.      APROVAÇÃO FINAL DOS ORDENADORES DE DESPESAS
+
+                                       (Assinado Digitalmente)
+                                       Lucas de Souza Batalha
+               Diretor de Administração e Finanças em exercício da Manaus Previdência
+
+                                             (Assinado Digitalmente)
+                                    Daniela Cristina da Eira Corrêa Benayon
+                                   Diretora-Presidente da Manaus Previdência
+
+
+
+
+                                                     DOCUMENTO ASSINADO POR LOGIN E SENHA POR: DENNISON SILVA LEITE EM 16/10/2026 16:18:43
+                                 DOCUMENTO ASSINADO POR LOGIN E SENHA POR: RAIMUNDO ALDER DOS SANTOS GUIMARAES EM 16/10/2026 12:58:32
+                                                                                 DOCUMENTO ASSINADO ELETRONICAMENTE POR MAIS 3 USUÁRIOS
+ VERIFIQUE A AUTENCIDADE DESTE DOCUMENTO EM https://siged.manaus.am.gov.br/cadastrousuarioexterno/verificacao.aspx INFORMANDO O CÓDIGO: 1593A583
+                                                                                       2026.17848.17891.0.001835 (VOLUME 1) - 2026.17848.17891.9.030381 (Folha 36)
+
+
+
+
+                                         ANEXO I – MODELO DE PROPOSTA
+
+  Nome de Fantasia:
+  Razão Social:
+  CNPJ:                                                        Optante pelo SIMPLES? (Sim/Não)
+  Endereço:
+  Bairro:                                                      Cidade:
+  CEP:                                                         E-mail:
+  Telefone:                                                    Fax:
+  Banco:                                                       Conta Bancária:
+  Nome e nº da agência bancária:
+                                                                                   Valor                 Valor
+   Item         Descrição              Und             Quantidade                                                       Marca
+                                                                                  Unitário               Total
+      1
+
+
+
+  Valor total da proposta em número e por extenso: R$ XX (XXX)
+
+A empresa (NOME DA EMPRESA) declara que:
+
+a) Nos valores propostos estão incluídas todas as despesas, tributos, deslocamentos e custos diretos e
+indiretos, tais como as despesas com tributos, fornecimento de certidões e documentos, encargos
+fiscais, sociais, trabalhistas, previdenciários, comerciais e outros de qualquer natureza e, ainda, gastos
+com transportes e acondicionamento em embalagens adequadas, conforme caso;
+
+b) Atende todas as condições decorrentes desta aquisição, prazos de entrega e as respectivas
+quantidades, conforme caso;
+
+c) Validade mínima da Proposta: 60 (sessenta) dias a contar da data da apresentação da proposta de
+preços à Manaus Previdência.
+
+
+
+
+                                  ....................................., ........de ........de 2026.
+
+                                  .............................................................................
+
+                                Sócio Administrador, Diretor ou Representante Legal
+
+
+
+
+                                                     DOCUMENTO ASSINADO POR LOGIN E SENHA POR: DENNISON SILVA LEITE EM 16/10/2026 16:18:43
+                                 DOCUMENTO ASSINADO POR LOGIN E SENHA POR: RAIMUNDO ALDER DOS SANTOS GUIMARAES EM 16/10/2026 12:58:32
+                                                                                 DOCUMENTO ASSINADO ELETRONICAMENTE POR MAIS 3 USUÁRIOS
+ VERIFIQUE A AUTENCIDADE DESTE DOCUMENTO EM https://siged.manaus.am.gov.br/cadastrousuarioexterno/verificacao.aspx INFORMANDO O CÓDIGO: 1593A583
+                                                                            2026.17848.17891.0.001835 (VOLUME 1) - 2026.17848.17891.9.030381 (Folha 37)
+
+
+
+
+                ANEXO II – DECLARAÇÃO DE INEXISTÊNCIA DE PARENTESCO
+
+
+
+
+A empresa ____________, por intermédio de seu representante legal a Sr (a) ________________,
+portador (a) do CPF nº _______________com o RG nº _________________, Residente à
+_____________, Bairro____________, CEP ___________. DECLARA, para os devidos fins, que não
+mantém vínculo de natureza técnica, comercial, econômica, financeira, trabalhista ou civil com dirigente
+da Manaus Previdência ou com agente público que tenha desempenhado função nesta contratação ou
+foi designado para atuar na fiscalização ou gestão do contrato, ou que dele seja cônjuge, companheiro
+ou parente em linha reta, colateral ou por afinidade, até o terceiro grau.
+
+
+
+
+CIDADE- ESTADO, ________ de__________ de 2026.
+
+
+
+
+                                    _________________________________________
+
+                                                           Empresa
+
+
+
+
+                                                     DOCUMENTO ASSINADO POR LOGIN E SENHA POR: DENNISON SILVA LEITE EM 16/10/2026 16:18:43
+                                 DOCUMENTO ASSINADO POR LOGIN E SENHA POR: RAIMUNDO ALDER DOS SANTOS GUIMARAES EM 16/10/2026 12:58:32
+                                                                                 DOCUMENTO ASSINADO ELETRONICAMENTE POR MAIS 3 USUÁRIOS
+ VERIFIQUE A AUTENCIDADE DESTE DOCUMENTO EM https://siged.manaus.am.gov.br/cadastrousuarioexterno/verificacao.aspx INFORMANDO O CÓDIGO: 1593A583
+      REGISTROS DE ASSINATURAS                                       ELETRÔNICAS
+
+O arquivo do documento 2026.17848.17891.9.030381 foi assinado pelos signatários
+
+                        DADOS DO SIGNATÁRIO                              DADOS DA ASSINATURA
+ LUCAS DE SOUZA BATALHA                                                      16/10/2026 12:08:17
+ 010.557.762-65                                                                (LOGIN E SENHA)
+
+ DANIELA CRISTINA DA EIRA CORREA BENAYON                                     16/10/2026 12:14:51
+ 474.482.292-49                                                             (CERTIFICADO DIGITAL)
+
+ OSVALDO MACHADO DE CARVALHO JÚNIOR                                          16/10/2026 12:56:51
+ 008.127.362-22                                                                (LOGIN E SENHA)
+
+ RAIMUNDO ALDER DOS SANTOS GUIMARAES                                         16/10/2026 12:58:32
+ 735.733.612-34                                                                (LOGIN E SENHA)
+
+ DENNISON SILVA LEITE                                                        16/10/2026 16:18:43
+ 814.027.912-91                                                                (LOGIN E SENHA)
+

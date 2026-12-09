@@ -1,0 +1,939 @@
+                                                                                                                                                                              TERMO DE REFERÊNCIA PARA FORNECIMENTO E/ OU SERVIÇO
+
+                                                                                                                                                                       1. OBJETO
+                                                                                                                                                                       1.1. Aquisição de nobreaks, com potência de saída de 1,2 kVA, para atender às
+
+
+
+
+Documento 6DB9.B4E1.EB1D.63DA assinado por: EDWENDEL STAYLER PIMENTEL DE SOUZA:622******** em 23/10/2026 às 17:08 utilizando assinatura por login/senha.
+                                                                                                                                                                       necessidades da Fundação Hospitalar de Hematologia e Hemoterapia do Amazonas –
+                                                                                                                                                                       FHEMOAM (HEMOAM Sede e Hospital do Sangue – Idenir de Araújo Rodrigues),
+                                                                                                                                                                       conforme especificações, quantitativos, requisitos e condições estabelecidos neste Termo de
+                                                                                                                                                                       Referência, bem como, observando-se o disposto na Lei Federal n.º 14.133 de 1º de abril de
+
+
+
+
+                                                                                                                                                                                                                                                                        Documento 6DB9.B4E1.EB1D.63DA assinado por: PAULO HENRIQUE DE SOUZA SOARES:786******** em 23/10/2026 às 11:38 utilizando assinatura por login/senha.
+                                                                                                                                                                       2021, no Decreto Estadual n.º 47.133 de 10 de março de 2023.
+
+                                                                                                                                                                       2. JUSTIFICATIVA
+                                                                                                                                                                       2.1. A presente aquisição tem por finalidade viabilizar a aquisição de nobreaks, com potência
+                                                                                                                                                                       de saída de 1,2 kVA, destinados ao atendimento das necessidades da Fundação Hospitalar de
+                                                                                                                                                                       Hematologia e Hemoterapia do Amazonas – FHEMOAM (HEMOAM Sede e Hospital do
+                                                                                                                                                                       Sangue – Idenir de Araújo Rodrigues), conforme previsto no Convênio Federal nº
+                                                                                                                                                                       858802/2017. A demanda foi formalmente encaminhada pela Diretoria Administrativo-
+                                                                                                                                                                       Financeira – DAF, que determinou a adoção, em caráter de urgência e prioridade, das
+                                                                                                                                                                       providências necessárias à formalização do respectivo processo de aquisição.
+                                                                                                                                                                       2.2. A aquisição mostra-se necessária para proporcionar maior segurança, estabilidade e
+                                                                                                                                                                       continuidade ao funcionamento dos equipamentos eletroeletrônicos utilizados nas atividades
+                                                                                                                                                                       institucionais, uma vez que os nobreaks têm a finalidade de proteger os equipamentos
+
+
+
+
+                                                                                                                                                                                                                                                                        Documento 6DB9.B4E1.EB1D.63DA assinado por: TALYTA MAIARA OLIVEIRA DE SOUZA:013******** em 23/10/2026 às 11:10 utilizando assinatura por login/senha.
+                                                                                                                                                                       conectados contra oscilações de tensão, surtos elétricos, quedas de energia e interrupções
+                                                                                                                                                                       momentâneas no fornecimento, além de fornecer alimentação temporária por meio de baterias
+                                                                                                                                                                       internas em situações de indisponibilidade da rede elétrica.
+                                                                                                                                                                       2.3. A utilização desses equipamentos assume especial relevância no contexto da Fundação
+                                                                                                                                                                       HEMOAM, cuja estrutura compreende atividades administrativas, técnicas, laboratoriais,
+                                                                                                                                                                       assistenciais e operacionais que dependem do funcionamento regular de equipamentos
+                                                                                                                                                                       eletrônicos e sistemas de apoio. A ocorrência de variações ou interrupções abruptas de energia
+
+
+
+
+Documento 6DB9.B4E1.EB1D.63DA assinado por: MARIA DO PERPETUO SOCORRO SAMPAIO CARVALHO:214******** em 26/10/2026 às 10:06 utilizando assinatura por login/senha.
+                                                                                                                                                                       pode ocasionar desligamentos inesperados, perda de informações, interrupção de atividades,
+                                                                                                                                                                       redução da vida útil dos equipamentos e, em determinadas situações, comprometimento da
+                                                                                                                                                                       continuidade dos serviços.
+                                                                                                                                                                       2.4. Nesse sentido, a disponibilização de nobreaks constitui medida de caráter preventivo,
+                                                                                                                                                                       voltada à proteção dos ativos institucionais, à mitigação de riscos relacionados ao
+                                                                                                                                                                       fornecimento de energia elétrica e ao fortalecimento da continuidade operacional,
+                                                                                                                                                                       contribuindo para condições mais seguras e adequadas de utilização dos equipamentos
+
+
+
+
+                                                                                                                                                                                                                                                                        Documento 6DB9.B4E1.EB1D.63DA assinado por: CLAUDIA SILVA THOMAZ DE LIMA:313******** em 23/10/2026 às 10:10 utilizando assinatura por login/senha.
+                                                                                                                                                                       instalados nas unidades da Fundação.
+
+
+
+
+                                                                                                                                                                                             A autenticidade deste documento pode ser conferida no site
+                                                                                                                                                                                             https://edoc.amazonas.am.gov.br/6DB9.B4E1.EB1D.63DA/C774E914
+                                                                                                                                                               Folha: 119                    Código verificador: 6DB9.B4E1.EB1D.63DA CRC: C774E914
+                                                                                                                                                                       2.5. Diante do exposto, resta demonstrada a necessidade da aquisição dos nobreaks de 1,2
+                                                                                                                                                                       kVA, por constituir solução adequada para proteção dos equipamentos institucionais,
+                                                                                                                                                                       fortalecimento da continuidade das atividades da Fundação HEMOAM e, especialmente, para
+                                                                                                                                                                       assegurar a regular e tempestiva execução do objeto previsto no Convênio Federal nº
+
+
+
+
+Documento 6DB9.B4E1.EB1D.63DA assinado por: EDWENDEL STAYLER PIMENTEL DE SOUZA:622******** em 23/10/2026 às 17:08 utilizando assinatura por login/senha.
+                                                                                                                                                                       858802/2017, em conformidade com a Lei Federal n.º 14.133 de 1º de abril de 2021 e o Decreto
+                                                                                                                                                                       Estadual n.º 47.133 de 10 de março de 2023.
+
+                                                                                                                                                                       3. DO PLANO DE CONTRATAÇÕES ANUAL
+
+
+
+
+                                                                                                                                                                                                                                                                           Documento 6DB9.B4E1.EB1D.63DA assinado por: PAULO HENRIQUE DE SOUZA SOARES:786******** em 23/10/2026 às 11:38 utilizando assinatura por login/senha.
+                                                                                                                                                                       3.1. A presente aquisição não consta no Plano de Contratações Anual – PCA da Fundação
+                                                                                                                                                                       HEMOAM para o exercício de 2026.
+                                                                                                                                                                       3.2. Entretanto, a ausência de previsão no referido instrumento não afasta a necessidade da
+                                                                                                                                                                       contratação, considerando que a aquisição dos nobreaks, com potência de saída de 1,2 kVA,
+                                                                                                                                                                       encontra-se vinculada ao Convênio Federal nº 858802/2017, conforme demanda formal
+                                                                                                                                                                       encaminhada pela Diretoria Administrativo-Financeira – DAF.
+                                                                                                                                                                       3.3. A necessidade de formalização do processo decorre da obrigação de assegurar a adequada
+                                                                                                                                                                       e tempestiva execução dos recursos provenientes do referido Convênio, evitando atrasos que
+                                                                                                                                                                       possam comprometer o cumprimento do objeto pactuado e a utilização dos recursos
+                                                                                                                                                                       disponibilizados.
+                                                                                                                                                                       3.4. Dessa forma, justifica-se o prosseguimento da contratação, ainda que não prevista
+                                                                                                                                                                       originalmente no PCA, devendo ser adotadas as providências administrativas cabíveis quanto à
+                                                                                                                                                                       sua adequação, registro ou inclusão superveniente no planejamento institucional, se aplicável,
+                                                                                                                                                                       observadas as normas vigentes.
+
+
+
+
+                                                                                                                                                                                                                                                                           Documento 6DB9.B4E1.EB1D.63DA assinado por: TALYTA MAIARA OLIVEIRA DE SOUZA:013******** em 23/10/2026 às 11:10 utilizando assinatura por login/senha.
+                                                                                                                                                                       4. DOS PRAZOS E CONDIÇÕES DE EXECUÇÃO
+                                                                                                                                                                       4.1. O prazo para entrega do objeto será de até 45 (quarenta e cinco) dias, contados a partir da
+                                                                                                                                                                       data da emissão da Nota de Empenho, podendo, a pedido da contratante e considerando os
+                                                                                                                                                                       interesses da Administração, o prazo ser prorrogado, a solicitação deverá ser feita por carta com
+                                                                                                                                                                       Aviso de Recebimento (AR) podendo ser aceito por e-mail, ou outros meios formais, com as
+
+
+
+
+Documento 6DB9.B4E1.EB1D.63DA assinado por: MARIA DO PERPETUO SOCORRO SAMPAIO CARVALHO:214******** em 26/10/2026 às 10:06 utilizando assinatura por login/senha.
+                                                                                                                                                                       justificativas relevantes quanto ao atraso, podendo ser aceita ou não pela Administração;
+                                                                                                                                                                       4.2. Local de Entrega: Os Equipamentos deverão ser entregues para a Comissão de
+                                                                                                                                                                       Recebimento, na Subgerência de Patrimônio, situado no endereço: Av. Constantino Nery, n°
+                                                                                                                                                                       4397 – Bairro Chapada, Bloco “E” de segunda-feira a sexta-feira no horário das 08h às 11h e
+                                                                                                                                                                       das 14h às 16h, sem ônus para a Fundação, dentro do prazo estabelecido neste Termo de
+                                                                                                                                                                       Referência, e deverá estar acompanhada da Nota Fiscal;
+                                                                                                                                                                       4.3. Qualquer solicitação de troca de marca requerida pela vencedora será INDEFERIDA,
+
+
+
+
+                                                                                                                                                                                                                                                                           Documento 6DB9.B4E1.EB1D.63DA assinado por: CLAUDIA SILVA THOMAZ DE LIMA:313******** em 23/10/2026 às 10:10 utilizando assinatura por login/senha.
+                                                                                                                                                                       devendo ser mantida a marca ofertada no Pregão.
+
+
+
+
+                                                                                                                                                                                              A autenticidade deste documento pode ser conferida no site
+                                                                                                                                                                                              https://edoc.amazonas.am.gov.br/6DB9.B4E1.EB1D.63DA/C774E914
+                                                                                                                                                               Folha: 120                     Código verificador: 6DB9.B4E1.EB1D.63DA CRC: C774E914
+                                                                                                                                                                       5. DO DETALHAMENTO DO OBJETO
+                                                                                                                                                                       5.1. O presente Termo de Referência tem por objeto a viabilidade de aquisição de nobreaks,
+                                                                                                                                                                       com potência de saída de 1,2 kVA, para atender às necessidades da Fundação Hospitalar
+                                                                                                                                                                       de Hematologia e Hemoterapia do Amazonas – FHEMOAM (HEMOAM Sede e Hospital
+
+
+
+
+Documento 6DB9.B4E1.EB1D.63DA assinado por: EDWENDEL STAYLER PIMENTEL DE SOUZA:622******** em 23/10/2026 às 17:08 utilizando assinatura por login/senha.
+                                                                                                                                                                       do Sangue – Idenir de Araújo Rodrigues), no seguinte item:
+                                                                                                                                                                                        Quant.                                                          Valor         Valor
+                                                                                                                                                                       Item     Unid.                            Descrição:
+                                                                                                                                                                                        Total                                                           Unit.         Total
+                                                                                                                                                                                                 Serviço/Material
+
+
+
+
+                                                                                                                                                                                                                                                                                  Documento 6DB9.B4E1.EB1D.63DA assinado por: PAULO HENRIQUE DE SOUZA SOARES:786******** em 23/10/2026 às 11:38 utilizando assinatura por login/senha.
+                                                                                                                                                                                                 ID 134868 – NOBREAK, Potência Saída: 1,2kVA ou
+                                                                                                                                                                                                 superior; Forma Onda: senoidal por aproximação; Tensão
+                                                                                                                                                                                                 Entrada: 115/220V (bivolt automática); Tensão Saída:
+                                                                                                                                                                                                 115V; Regulação Saída: ±5% em bateria, ±15% para
+                                                                                                                                                                                                 operação rede; Frequência Rede: 60Hz (±6,5%);
+                                                                                                                                                                                                 Frequência Saída: 60Hz (±1%); Fator Potência: 0,6 a 0,8:
+                                                                                                                                                                                                 Autonomia: de 30 minutos (para configuração típica de um
+                                                                                                                                                                                                 microcomputador e fonte de 400W); Deverá vir
+                                                                                                                                                                                                 acompanhado de cabo de forca; Estabilizador interno com
+                                                                                                                                                                            01 UNID.     122
+                                                                                                                                                                                                 4 estágios de regulação: contra sub/sobretensão de rede R$ 781,14 R$ 95.299,39
+                                                                                                                                                                                                 com retorno e desligamento automático; Contra
+                                                                                                                                                                                                 sobrecarga e curto-circuito (inversor); Contra surtos de
+                                                                                                                                                                                                 tensão entre fase e neutro; Contra descarga total das
+                                                                                                                                                                                                 baterias; Filtro de linha interno; Deverá permitir a recarga
+                                                                                                                                                                                                 das baterias, mesmo com níveis muito baixos de carga;
+                                                                                                                                                                                                 Deverá permitir a recarga automática das baterias (mesmo
+                                                                                                                                                                                                 com o nobreak desligado); Alarme para queda de rede
+                                                                                                                                                                                                 elétrica (modo bateria) e final do tempo de autonomia;
+                                                                                                                                                                                                 Autodiagnóstico da bateria; N° Tomadas/Saída: 6.
+
+
+
+
+                                                                                                                                                                                                                                                                                  Documento 6DB9.B4E1.EB1D.63DA assinado por: TALYTA MAIARA OLIVEIRA DE SOUZA:013******** em 23/10/2026 às 11:10 utilizando assinatura por login/senha.
+                                                                                                                                                                                                         VALOR TOTAL GERAL                                        R$ 95.299,39
+
+                                                                                                                                                                       5.2. Com base nas necessidades operacionais da Fundação Hospitalar de Hematologia e
+                                                                                                                                                                       Hemoterapia do Amazonas – FHEMOAM estima-se a aquisição de 122 (cento e vinte e duas)
+                                                                                                                                                                       unidades de nobreaks, com potência de saída de 1,2 kVA, a serem distribuídos nas seguintes
+                                                                                                                                                                       unidades:
+
+
+
+
+Documento 6DB9.B4E1.EB1D.63DA assinado por: MARIA DO PERPETUO SOCORRO SAMPAIO CARVALHO:214******** em 26/10/2026 às 10:06 utilizando assinatura por login/senha.
+                                                                                                                                                                                                          AMBIENTE                                          QUANTIDADE
+                                                                                                                                                                                                        HEMOAM Sede                                           29 unidades
+                                                                                                                                                                                         Hospital do Sangue – Idenir de Araújo Rodrigues                      93 unidades
+                                                                                                                                                                                                        TOTAL GERAL                                         20 UNIDADES
+
+
+                                                                                                                                                                       6. DA APRESENTAÇÃO DE FICHA TÉCNICA
+
+
+
+
+                                                                                                                                                                                                                                                                                  Documento 6DB9.B4E1.EB1D.63DA assinado por: CLAUDIA SILVA THOMAZ DE LIMA:313******** em 23/10/2026 às 10:10 utilizando assinatura por login/senha.
+
+                                                                                                                                                                                                  A autenticidade deste documento pode ser conferida no site
+                                                                                                                                                                                                  https://edoc.amazonas.am.gov.br/6DB9.B4E1.EB1D.63DA/C774E914
+                                                                                                                                                               Folha: 121                         Código verificador: 6DB9.B4E1.EB1D.63DA CRC: C774E914
+                                                                                                                                                                       6.1. Encerrada a sessão de disputa e definida a licitante de menor preço, o Pregoeiro suspenderá
+                                                                                                                                                                       a sessão e convocará os 03 (três) primeiros licitantes melhores classificados para que entreguem
+                                                                                                                                                                       a(s) FICHA(S) TÉCNICA(S) (layout, catálogo, prospecto, folder e/ou outros documentos em
+
+
+
+
+Documento 6DB9.B4E1.EB1D.63DA assinado por: EDWENDEL STAYLER PIMENTEL DE SOUZA:622******** em 23/10/2026 às 17:08 utilizando assinatura por login/senha.
+                                                                                                                                                                       língua portuguesa) que possuam todas as especificações técnicas detalhadas do(s) objeto (s)
+                                                                                                                                                                       deste Pregão e apresentem também a documentação descrita no item XX.X.X.X.X. e XX.X.X.
+                                                                                                                                                                       do Termo de Referência, até o dia XX/XX/XXXX (até o 3º dia útil contando da data da abertura
+                                                                                                                                                                       da sessão inaugural), para análise da Comissão Técnica da XXX, com o acompanhamento do
+
+
+
+
+                                                                                                                                                                                                                                                                          Documento 6DB9.B4E1.EB1D.63DA assinado por: PAULO HENRIQUE DE SOUZA SOARES:786******** em 23/10/2026 às 11:38 utilizando assinatura por login/senha.
+                                                                                                                                                                       servidor deste CSC. Estas fichas técnicas deverão ser encaminhadas através do e-mail
+                                                                                                                                                                       fichatecnica@csc.am.gov.br ou entregues no Centro de Serviços Compartilhados, situado
+                                                                                                                                                                       a Rua Belo Horizonte, n° 1420, Bairro Adrianópolis, CEP 69057- 060, Manaus/AM no
+                                                                                                                                                                       horário de 08:00 às 14:00 horas (horário local).
+                                                                                                                                                                              6.1.1. As fichas técnicas deverão estar identificadas individualmente com o número do
+                                                                                                                                                                              item correspondente ao número do Pregão, a identificação da empresa (nome ou razão
+                                                                                                                                                                              social), telefone e endereço;
+                                                                                                                                                                              6.1.2. A análise de que trata o subitem 6.1 será pública, podendo dela participar
+                                                                                                                                                                              qualquer interessado, e dar-se-á em FASE ÚNICA para o item 01, conforme critérios
+                                                                                                                                                                              definidos neste Termo de Referência e no Edital;
+                                                                                                                                                                              6.1.3. A análise das fichas técnicas e documentações técnicas ocorrerá no dia
+                                                                                                                                                                              XX/XX/XXXX às XX:XX horas de Brasília (DF) (NO 1º DIA ÚTIL APÓS A
+                                                                                                                                                                              ENTREGA DAS FICHAS/DOCUMENTAÇÕES), no Centro de Serviços
+                                                                                                                                                                              Compartilhados, situado a Rua Belo Horizonte, n° 1420, Bairro Adrianópolis, CEP
+
+
+
+
+                                                                                                                                                                                                                                                                          Documento 6DB9.B4E1.EB1D.63DA assinado por: TALYTA MAIARA OLIVEIRA DE SOUZA:013******** em 23/10/2026 às 11:10 utilizando assinatura por login/senha.
+                                                                                                                                                                              69057-060, Manaus/AM. Nesta fase, a Comissão Técnica formada por membros da
+                                                                                                                                                                              Fundação Hospitalar de Hematologia e Hemoterapia do Amazonas – FHEMOAM,
+                                                                                                                                                                              acompanhados por servidor do CSC verificarão:
+                                                                                                                                                                              6.1.4. Se os produtos/materiais/fichas cumprem com o solicitado nos descritivos
+                                                                                                                                                                              (especificações técnicas) constantes no Termo de Referência/Sistema e_Compras.AM e
+                                                                                                                                                                              no Edital;
+
+
+
+
+Documento 6DB9.B4E1.EB1D.63DA assinado por: MARIA DO PERPETUO SOCORRO SAMPAIO CARVALHO:214******** em 26/10/2026 às 10:06 utilizando assinatura por login/senha.
+                                                                                                                                                                              6.1.5. Avaliará a seguinte documentação técnica:
+                                                                                                                                                                              6.1.6. Caso o produto cotado seja dispensado do registro na Agência Nacional de
+                                                                                                                                                                              Vigilância Sanitária do Ministério da Saúde, deverá ser apresentada cópia do ato que
+                                                                                                                                                                              isenta o produto de registro, conforme previsto na RDC n° 751/22 e RDC n° 830/2023,
+                                                                                                                                                                              bem como suas atualizações; ou
+                                                                                                                                                                              6.1.7. Caso o produto não seja regulado pela Agência Nacional de Vigilância Sanitária
+                                                                                                                                                                              do Ministério da Saúde o licitante deverá encaminhar cópia legível da lista de Produtos
+                                                                                                                                                                              não Regulados pela ANVISA e suas atualizações;
+
+
+
+
+                                                                                                                                                                                                                                                                          Documento 6DB9.B4E1.EB1D.63DA assinado por: CLAUDIA SILVA THOMAZ DE LIMA:313******** em 23/10/2026 às 10:10 utilizando assinatura por login/senha.
+
+                                                                                                                                                                                             A autenticidade deste documento pode ser conferida no site
+                                                                                                                                                                                             https://edoc.amazonas.am.gov.br/6DB9.B4E1.EB1D.63DA/C774E914
+                                                                                                                                                               Folha: 122                    Código verificador: 6DB9.B4E1.EB1D.63DA CRC: C774E914
+                                                                                                                                                                            6.1.8. Havendo necessidade de avaliação quanto à regulamentação do produto a
+                                                                                                                                                                            Comissão Técnica da Fundação Hospitalar de Hematologia e Hemoterapia do
+                                                                                                                                                                            Amazonas – FHEMOAM poderá realizar diligência, durante a sessão de análise,
+                                                                                                                                                                            destinada a esclarecer ou complementar a instrução do processo.
+
+
+
+
+Documento 6DB9.B4E1.EB1D.63DA assinado por: EDWENDEL STAYLER PIMENTEL DE SOUZA:622******** em 23/10/2026 às 17:08 utilizando assinatura por login/senha.
+                                                                                                                                                                            6.1.9. As fichas técnicas e documentações técnicas poderão ser abertos, manuseados,
+                                                                                                                                                                            desmontados conforme a necessidade da Comissão Técnica de Análise, que ficará
+                                                                                                                                                                            restrita à averiguação objetiva da compatibilidade destas com as especificações técnicas
+                                                                                                                                                                            dispostas no Termo de Referência/Sistema e-Compras.AM.
+
+
+
+
+                                                                                                                                                                                                                                                                       Documento 6DB9.B4E1.EB1D.63DA assinado por: PAULO HENRIQUE DE SOUZA SOARES:786******** em 23/10/2026 às 11:38 utilizando assinatura por login/senha.
+                                                                                                                                                                            6.1.10. Uma vez entregues as fichas técnicas e documentações técnicas será permitido
+                                                                                                                                                                            fazer ajustes ou modificações para fins de adequá-los às especificações constantes no
+                                                                                                                                                                            Termo de Referência/Sistema e_Compras.AM, desde que dentro do prazo aduzido no
+                                                                                                                                                                            subitem 6.1.
+                                                                                                                                                                                     6.1.10.1. A Comissão Técnica ou o Servidor do CSC responsável pela condução
+                                                                                                                                                                                     da sessão pública presencial de análise de conformidade da proposta poderá
+                                                                                                                                                                                     solicitar a instauração de processo de responsabilização administrativa do
+                                                                                                                                                                                     licitante por comportamento inidôneo, nos termos do Subitem XX.X.X.
+                                                                                                                                                                                     X.X. do Edital (subitem referente a infração administrativa no Edital).
+                                                                                                                                                                                     6.1.10.2. Considera-se comportamento inidôneo no curso da sessão pública
+                                                                                                                                                                                     presencial: desacatar funcionário público no exercício da função, perturbar ou
+                                                                                                                                                                                     prejudicar o andamento da sessão.
+                                                                                                                                                                            6.1.11. Os critérios objetivos que ensejarão a reprovação da ficha técnica e/ou
+                                                                                                                                                                            documentações técnicas do licitante, com a consequente desclassificação, são os
+
+
+
+
+                                                                                                                                                                                                                                                                       Documento 6DB9.B4E1.EB1D.63DA assinado por: TALYTA MAIARA OLIVEIRA DE SOUZA:013******** em 23/10/2026 às 11:10 utilizando assinatura por login/senha.
+                                                                                                                                                                            seguintes:
+                                                                                                                                                                                     6.1.11.1. Apresentar fichas técnicas e documentações técnicas em
+                                                                                                                                                                                     desconformidade com os critérios definidos no Edital/Termo de Referência.
+                                                                                                                                                                                     6.1.11.2. Apresentar fichas técnicas que reproduzam descrições exatas dos
+                                                                                                                                                                                     objetos a serem analisados pela Comissão Técnica competente, a não ser que o
+                                                                                                                                                                                     objeto seja de fabricação própria, motivo que deverá ser evidenciado no
+
+
+
+
+Documento 6DB9.B4E1.EB1D.63DA assinado por: MARIA DO PERPETUO SOCORRO SAMPAIO CARVALHO:214******** em 26/10/2026 às 10:06 utilizando assinatura por login/senha.
+                                                                                                                                                                                     descritivo do produto.
+                                                                                                                                                                                     6.1.11.3. As especificações indicadas como itens opcionais/acessórios nas
+                                                                                                                                                                                     fichas técnicas não serão consideradas, sendo responsabilidade do licitante a
+                                                                                                                                                                                     especificação da oferta do produto que será realmente entregue, tendo em vista
+                                                                                                                                                                                     que estes itens opcionais alteram a proposta do produto. Caso o item
+                                                                                                                                                                                     opcional/acessório seja ofertado, é imprescindível que seja devidamente
+                                                                                                                                                                                     indicado para permitir a análise objetiva por parte da Comissão Técnica.
+
+
+
+
+                                                                                                                                                                                                                                                                       Documento 6DB9.B4E1.EB1D.63DA assinado por: CLAUDIA SILVA THOMAZ DE LIMA:313******** em 23/10/2026 às 10:10 utilizando assinatura por login/senha.
+
+                                                                                                                                                                                           A autenticidade deste documento pode ser conferida no site
+                                                                                                                                                                                           https://edoc.amazonas.am.gov.br/6DB9.B4E1.EB1D.63DA/C774E914
+                                                                                                                                                               Folha: 123                  Código verificador: 6DB9.B4E1.EB1D.63DA CRC: C774E914
+                                                                                                                                                                                      6.1.11.4. Ofertar produto com características que possam provocar acidentes ou
+                                                                                                                                                                                      danos aos usuários. Especial atenção deverá ser dada à inexistência de cantos
+                                                                                                                                                                                      cortantes, rebarbas, uso de matérias-primas tóxicas ou qualquer material que
+                                                                                                                                                                                      possa causar reação alérgica, independente das especificações estabelecidas.
+
+
+
+
+Documento 6DB9.B4E1.EB1D.63DA assinado por: EDWENDEL STAYLER PIMENTEL DE SOUZA:622******** em 23/10/2026 às 17:08 utilizando assinatura por login/senha.
+                                                                                                                                                                              6.1.12. Será desclassificado e terá sua proposta desconsiderada para efeito de
+                                                                                                                                                                              julgamento, o licitante que:
+                                                                                                                                                                                      6.1.12.1. Deixar de apresentar as fichas técnicas e/ou documentações ou
+                                                                                                                                                                                      apresentar fora do prazo estabelecido.
+
+
+
+
+                                                                                                                                                                                                                                                                            Documento 6DB9.B4E1.EB1D.63DA assinado por: PAULO HENRIQUE DE SOUZA SOARES:786******** em 23/10/2026 às 11:38 utilizando assinatura por login/senha.
+                                                                                                                                                                                      6.1.12.2. Ofertar a amostra/ficha técnica/catálogo/folders com marca e modelo
+                                                                                                                                                                                      já reprovados, segundo Laudo/Parecer Técnico do órgão demandante, na
+                                                                                                                                                                                      licitação corrente.
+                                                                                                                                                                                      6.1.12.3. Será classificada a proposta do licitante que tiver suas amostras, fichas
+                                                                                                                                                                                      técnicas e documentações técnicas aprovadas.
+                                                                                                                                                                                      6.1.12.4. No final da sessão de análise das amostras, fichas técnicas e
+                                                                                                                                                                                      documentações técnicas será lavrada uma Ata contendo o resultado desta fase.
+                                                                                                                                                                              6.1.13. As documentações e fichas técnicas entregues junto com as amostras aprovadas
+                                                                                                                                                                              ou reprovadas serão anexadas ao processo.
+                                                                                                                                                                              6.1.14. A reabertura da sessão do pregão ocorrerá no dia XX/XX/XXXX às XX: XX
+                                                                                                                                                                              horas de Brasília (DF) (NO 2º DIA CORRIDO DA DATA DA SESSÃO DE
+                                                                                                                                                                              ANÁLISE), para divulgar o resultado da análise de amostras, fichas técnicas e
+                                                                                                                                                                              documentações técnicas.
+                                                                                                                                                                                      6.1.14.1. Caso a amostras e/ou fichas técnicas e/ou documentações técnicas não
+
+
+
+
+                                                                                                                                                                                                                                                                            Documento 6DB9.B4E1.EB1D.63DA assinado por: TALYTA MAIARA OLIVEIRA DE SOUZA:013******** em 23/10/2026 às 11:10 utilizando assinatura por login/senha.
+                                                                                                                                                                                      sejam aprovadas, serão convocados os licitantes subsequentes para apresentar
+                                                                                                                                                                                      suas amostras, fichas técnicas e documentações técnicas sendo observado os
+                                                                                                                                                                                      procedimentos e prazos descritos no item XX.X.
+                                                                                                                                                                       6.2. DA JUSTIFICATIVA DE APRESENTAÇÃO DE FICHA TÉCNICA
+                                                                                                                                                                              6.2.1. A presente aquisição conterá análise de ficha técnica, tendo em vista que a
+                                                                                                                                                                              finalidade é permitir que a Administração Pública possa aferir a compatibilidade do
+
+
+
+
+Documento 6DB9.B4E1.EB1D.63DA assinado por: MARIA DO PERPETUO SOCORRO SAMPAIO CARVALHO:214******** em 26/10/2026 às 10:06 utilizando assinatura por login/senha.
+                                                                                                                                                                              material solicitado e o objeto ofertado pelo licitante. Nesse viés, com à análise de ficha
+                                                                                                                                                                              técnica, no julgamento da proposta à Administração Pública poderá certificar-se de que
+                                                                                                                                                                              o bem proposto pelo licitante atenda a todas as condições e especificações técnicas
+                                                                                                                                                                              indicadas na descrição do objeto, bem como, reduz os riscos e possibilita a quem julga
+                                                                                                                                                                              a certeza de que o objeto proposto atenderá à necessidade da Administração.
+
+
+
+
+                                                                                                                                                                                                                                                                            Documento 6DB9.B4E1.EB1D.63DA assinado por: CLAUDIA SILVA THOMAZ DE LIMA:313******** em 23/10/2026 às 10:10 utilizando assinatura por login/senha.
+
+                                                                                                                                                                                              A autenticidade deste documento pode ser conferida no site
+                                                                                                                                                                                              https://edoc.amazonas.am.gov.br/6DB9.B4E1.EB1D.63DA/C774E914
+                                                                                                                                                               Folha: 124                     Código verificador: 6DB9.B4E1.EB1D.63DA CRC: C774E914
+                                                                                                                                                                              6.2.2. Por fim, e imprescindível à apresentação de ficha técnica para a presente
+                                                                                                                                                                              licitação, mesmo que à Administração Pública descreva detalhadamente o que pretende
+                                                                                                                                                                              contratar, nem sempre uma boa descrição assegura a qualidade do objeto, sendo
+                                                                                                                                                                              necessária a presente análise do produto ofertado, para assegurar a qualidade do produto
+
+
+
+
+Documento 6DB9.B4E1.EB1D.63DA assinado por: EDWENDEL STAYLER PIMENTEL DE SOUZA:622******** em 23/10/2026 às 17:08 utilizando assinatura por login/senha.
+                                                                                                                                                                              e, consequentemente, resguardar o erário, a fim de evitar o risco de aceitar objeto distinto
+                                                                                                                                                                              do objeto que se pretende licitar.
+
+                                                                                                                                                                       7. DA HABILITAÇÃO TÉCNICA
+
+
+
+
+                                                                                                                                                                                                                                                                             Documento 6DB9.B4E1.EB1D.63DA assinado por: PAULO HENRIQUE DE SOUZA SOARES:786******** em 23/10/2026 às 11:38 utilizando assinatura por login/senha.
+                                                                                                                                                                       7.1. Comprovação de aptidão para o fornecimento do objeto, por meio de Atestado de
+                                                                                                                                                                       capacidade técnica, em condições compatíveis em características, quantidades e prazos, emitido
+                                                                                                                                                                       por pessoa jurídica de direito público ou privado, que ateste o bom e regular fornecimento
+                                                                                                                                                                       similar ao objeto do Edital e seus anexos;
+                                                                                                                                                                       7.2. Com a finalidade de tornar objetivo o julgamento da documentação de qualificação
+                                                                                                                                                                       técnica, considera (m)-se compatível (eis) o (s) documento (s) que expressamente certifique
+                                                                                                                                                                       (m) que o licitante já forneceu pelo menos 10% das quantidades e prazos descritos na proposta
+                                                                                                                                                                       de preços apresentada nesta licitação.
+                                                                                                                                                                       7.3. DA JUSTIFICATIVA DA QUALIFICAÇÃO TÉCNICA
+                                                                                                                                                                               7.3.1. A presente solicitação surge devido à necessidade de avaliar a capacidade do
+                                                                                                                                                                               proponente em executar de forma adequada o objeto quanto ao aspecto técnico, e se o
+                                                                                                                                                                               mesmo reúne as habilitações profissionais e experiência na execução do objeto em
+                                                                                                                                                                               disputa, sendo essa análise indispensável para assegurar um mínimo de segurança
+                                                                                                                                                                               quanto à idoneidade dos proponentes.
+
+
+
+
+                                                                                                                                                                                                                                                                             Documento 6DB9.B4E1.EB1D.63DA assinado por: TALYTA MAIARA OLIVEIRA DE SOUZA:013******** em 23/10/2026 às 11:10 utilizando assinatura por login/senha.
+                                                                                                                                                                       8. DAS OBRIGAÇÕES DA CONTRATADA
+                                                                                                                                                                       8.1. Os equipamentos deverão ser fornecidos de acordo com as especificações constantes neste
+                                                                                                                                                                       Termo de Referência, conforme planilha do subitem 5.1;
+                                                                                                                                                                       8.2. Não transferir a terceiros, no todo ou em parte, o objeto adquirido, nem subcontratar
+                                                                                                                                                                       quaisquer partes da prestação dos serviços, sem prévia e expressa anuência da
+
+
+
+
+Documento 6DB9.B4E1.EB1D.63DA assinado por: MARIA DO PERPETUO SOCORRO SAMPAIO CARVALHO:214******** em 26/10/2026 às 10:06 utilizando assinatura por login/senha.
+                                                                                                                                                                       CONTRATANTE;
+                                                                                                                                                                       8.3. Assumir inteiramente a responsabilidade pelo fornecimento de itens que não forem
+                                                                                                                                                                       autorizados;
+                                                                                                                                                                       8.4. Fornecer quaisquer informações inerentes ao objeto da presente licitação, prestando todos
+                                                                                                                                                                       os esclarecimentos necessários a CONTRATANTE, atendendo às reclamações formuladas e
+                                                                                                                                                                       cumprindo todas as orientações da mesma, visando o fiel cumprimento das suas obrigações;
+                                                                                                                                                                       8.5. Assumir inteiramente a responsabilidade pela qualidade dos Equipamentos;
+
+
+
+
+                                                                                                                                                                                                                                                                             Documento 6DB9.B4E1.EB1D.63DA assinado por: CLAUDIA SILVA THOMAZ DE LIMA:313******** em 23/10/2026 às 10:10 utilizando assinatura por login/senha.
+                                                                                                                                                                       8.6. Responsabilizar-se a manter durante toda a execução do Contrato, as condições de
+                                                                                                                                                                       habilitação e qualificação exigidas pela lei nº 14.133/2021 e suas alterações;
+
+
+
+
+                                                                                                                                                                                             A autenticidade deste documento pode ser conferida no site
+                                                                                                                                                                                             https://edoc.amazonas.am.gov.br/6DB9.B4E1.EB1D.63DA/C774E914
+                                                                                                                                                               Folha: 125                    Código verificador: 6DB9.B4E1.EB1D.63DA CRC: C774E914
+                                                                                                                                                                       8.7. Providenciar a imediata correção das deficiências, falhas, defeitos ocultos irregularidades
+                                                                                                                                                                       constatadas pela Comissão de Recebimento;
+                                                                                                                                                                       8.8. Responsabilizar-se pelos vícios e danos decorrentes do produto, de acordo com os artigos
+                                                                                                                                                                       12, 13, 18 e 26, do Código de Defesa do Consumidor (Lei nº 8.078, de 1990);
+
+
+
+
+Documento 6DB9.B4E1.EB1D.63DA assinado por: EDWENDEL STAYLER PIMENTEL DE SOUZA:622******** em 23/10/2026 às 17:08 utilizando assinatura por login/senha.
+                                                                                                                                                                       8.9. A CONTRATANTE está isenta de vínculo empregatício com os empregados da
+                                                                                                                                                                       CONTRATADA;
+                                                                                                                                                                       8.10. Responsabilizar-se por todas as despesas tributárias, contribuições previdenciárias,
+                                                                                                                                                                       encargos trabalhistas e quaisquer outros que forem devidos;
+
+
+
+
+                                                                                                                                                                                                                                                                          Documento 6DB9.B4E1.EB1D.63DA assinado por: PAULO HENRIQUE DE SOUZA SOARES:786******** em 23/10/2026 às 11:38 utilizando assinatura por login/senha.
+                                                                                                                                                                       8.11. No caso de equipamento médico, o fabricante ou importador deve atender o que preconiza
+                                                                                                                                                                       o artigo nº 04º da RDC Nº 185, de 22 de outubro de 2001, fixando de forma indelével em local
+                                                                                                                                                                       visível na parte externa do equipamento, no mínimo as seguintes informações de rotulagem:
+                                                                                                                                                                           a) Identificação do fabricante (nome ou marca);
+                                                                                                                                                                           b) Identificação do equipamento (nome e modelo comercial);
+                                                                                                                                                                           c) Número de série do equipamento;
+                                                                                                                                                                           d) Número de registro do equipamento na ANVISA. (Ficando dispensados dessas
+                                                                                                                                                                               exigências os equipamentos médicos que não carece de registro na ANVISA).
+                                                                                                                                                                       8.12. A contratada deve entregar o objeto:
+                                                                                                                                                                           a) Isento de defeitos de fabricação, danos, avarias, ou de qualquer modo, que estejam em
+                                                                                                                                                                               desacordo com as especificações solicitadas, sem qualquer ônus à CONTRATANTE;
+                                                                                                                                                                           b) Substituir, no prazo a ser acordado com a CONTRATANTE, o Equipamento ou a parte
+                                                                                                                                                                               dele que apresentar defeitos sistemáticos de fabricação ou que não possua registro na
+                                                                                                                                                                               ANVISA caso esses registros sejam necessários;
+
+
+
+
+                                                                                                                                                                                                                                                                          Documento 6DB9.B4E1.EB1D.63DA assinado por: TALYTA MAIARA OLIVEIRA DE SOUZA:013******** em 23/10/2026 às 11:10 utilizando assinatura por login/senha.
+                                                                                                                                                                           c) O transporte e as taxas serão por conta da CONTRATADA, não cabendo a
+                                                                                                                                                                               FUNDAÇÃO qualquer responsabilidade e/ou ônus sobre os mesmos;
+                                                                                                                                                                           d) Efetuar a entrega dentro do prazo estabelecido, conforme especificações exigidas.
+
+                                                                                                                                                                       9. DA MODALIDADE DE LICITAÇÃO E O JULGAMENTO DAS PROPOSTAS
+                                                                                                                                                                       9.1. A presente aquisição do objeto dar-se-á pela modalidade de PREGÃO ELETRÔNICO,
+
+
+
+
+Documento 6DB9.B4E1.EB1D.63DA assinado por: MARIA DO PERPETUO SOCORRO SAMPAIO CARVALHO:214******** em 26/10/2026 às 10:06 utilizando assinatura por login/senha.
+                                                                                                                                                                       com modo de disputa aberto, e o julgamento das propostas deverá ser de MENOR PREÇO
+                                                                                                                                                                       POR GLOBAL.
+
+                                                                                                                                                                       10. DO PARCELAMENTO DO OBJETO
+                                                                                                                                                                       10.1. Trata-se de uma licitação em que a natureza do objeto não permite o parcelamento, em
+                                                                                                                                                                       virtude de possível desvantagem a administração pública no momento da fiscalização e por
+                                                                                                                                                                       trata-se de aquisição de um único item que é NOBREAK.
+
+
+
+
+                                                                                                                                                                                                                                                                          Documento 6DB9.B4E1.EB1D.63DA assinado por: CLAUDIA SILVA THOMAZ DE LIMA:313******** em 23/10/2026 às 10:10 utilizando assinatura por login/senha.
+                                                                                                                                                                       11. DAS OBRIGAÇÕES DO CONTRATANTE
+
+
+
+
+                                                                                                                                                                                             A autenticidade deste documento pode ser conferida no site
+                                                                                                                                                                                             https://edoc.amazonas.am.gov.br/6DB9.B4E1.EB1D.63DA/C774E914
+                                                                                                                                                               Folha: 126                    Código verificador: 6DB9.B4E1.EB1D.63DA CRC: C774E914
+                                                                                                                                                                       11.1. Obriga-se a proporcionar todas as facilidades para que a contratada possa desempenhar a
+                                                                                                                                                                       entrega do objeto dentro das normas deste Termo de Referência;
+                                                                                                                                                                       11.2. Disponibilizar espaço apropriado para guarda/armazenamento do (s) equipamento (s),
+                                                                                                                                                                       consoante determinação do art. 40, inciso IV da Lei 14.133/2021;
+
+
+
+
+Documento 6DB9.B4E1.EB1D.63DA assinado por: EDWENDEL STAYLER PIMENTEL DE SOUZA:622******** em 23/10/2026 às 17:08 utilizando assinatura por login/senha.
+                                                                                                                                                                       11.3. Aceitar ou recusar os motivos alegados pela contratada para configurar caso fortuito ou
+                                                                                                                                                                       de força maior, dando por escrito, as razões de sua eventual aceitação ou recusa, no prazo
+                                                                                                                                                                       máximo de 02 (dois) dias consecutivos, contados do recebimento dos documentos de
+                                                                                                                                                                       comprovação;
+
+
+
+
+                                                                                                                                                                                                                                                                             Documento 6DB9.B4E1.EB1D.63DA assinado por: PAULO HENRIQUE DE SOUZA SOARES:786******** em 23/10/2026 às 11:38 utilizando assinatura por login/senha.
+                                                                                                                                                                       11.4. Fiscalizar e inspecionar a entrega dos equipamentos, verificar o cumprimento das
+                                                                                                                                                                       especificações técnicas, podendo rejeitá-los, quando estes não atenderem as exigências técnicas
+                                                                                                                                                                       especificadas;
+                                                                                                                                                                       11.5. Fornecer, a qualquer momento e com o máximo de presteza, mediante solicitação escrita
+                                                                                                                                                                       da Contratada, informações adicionais, dirimir dúvidas e orientar em todos os casos omissos;
+                                                                                                                                                                       11.6. Solicitar a reparação ou substituição do objeto contratado que esteja em desacordo com a
+                                                                                                                                                                       especificação ou apresentar defeito oculto ou de fabricação;
+
+                                                                                                                                                                       12. DA RESPONSABILIDADE SOCIOAMBIENTAL
+                                                                                                                                                                       12.1. A CONTRATADA deverá empregar materiais e equipamentos que atendam a critérios
+                                                                                                                                                                       de sustentabilidade, tais como segurança, durabilidade e eficiência, de modo a gerar menos
+                                                                                                                                                                       resíduos, menor desperdício e menor impacto ambiental.
+                                                                                                                                                                       12.2. O descarte de materiais deve estar em observância à política de responsabilidade
+                                                                                                                                                                       socioambiental do órgão. Observar, no que couber, os critérios de sustentabilidade ambiental,
+
+
+
+
+                                                                                                                                                                                                                                                                             Documento 6DB9.B4E1.EB1D.63DA assinado por: TALYTA MAIARA OLIVEIRA DE SOUZA:013******** em 23/10/2026 às 11:10 utilizando assinatura por login/senha.
+                                                                                                                                                                       contidos na Instrução Normativa nº 01, de 19 de janeiro de 2010, da Secretaria de Logística e
+                                                                                                                                                                       Tecnologia da Informação do Ministério do Planejamento, Orçamento e Gestão – SLTI/MPOG
+                                                                                                                                                                       e no Decreto nº 7.746, de 05/06/2012, da Casa Civil, da Presidência da República.
+
+                                                                                                                                                                        13. DA GESTÃO E FISCALIZAÇÃO DO OBJETO
+                                                                                                                                                                       13.1. A fiscalização da entrega do (s) equipamento será exercida pela Fundação HEMOAM
+
+
+
+
+Documento 6DB9.B4E1.EB1D.63DA assinado por: MARIA DO PERPETUO SOCORRO SAMPAIO CARVALHO:214******** em 26/10/2026 às 10:06 utilizando assinatura por login/senha.
+                                                                                                                                                                       através da Comissão de Recebimento, sendo estes nomeados pela Portaria nº 062/2023-
+                                                                                                                                                                       GHEMOAM, de 01/03/2023, a qual competirá dirimir as dúvidas que surgirem no curso da
+                                                                                                                                                                       execução do contrato, dando ciência de tudo ao Contratante. A execução do contrato deverá ser
+                                                                                                                                                                       acompanhada e fiscalizada por 01 (um) ou mais fiscais do contrato, representantes da
+                                                                                                                                                                       Administração especialmente designados conforme requisitos estabelecidos no art. 7º desta Lei,
+                                                                                                                                                                       ou pelos respectivos substitutos, permitida a contratação de terceiros para assisti-los e subsidiá-
+                                                                                                                                                                       los com informações pertinentes a essa atribuição. (Art.117, da lei 14.133/2021).
+
+
+
+
+                                                                                                                                                                                                                                                                             Documento 6DB9.B4E1.EB1D.63DA assinado por: CLAUDIA SILVA THOMAZ DE LIMA:313******** em 23/10/2026 às 10:10 utilizando assinatura por login/senha.
+
+                                                                                                                                                                                              A autenticidade deste documento pode ser conferida no site
+                                                                                                                                                                                              https://edoc.amazonas.am.gov.br/6DB9.B4E1.EB1D.63DA/C774E914
+                                                                                                                                                               Folha: 127                     Código verificador: 6DB9.B4E1.EB1D.63DA CRC: C774E914
+                                                                                                                                                                       13.2. Fiscalização Administrativa: A CONTRATADA está sujeita à fiscalização do produto
+                                                                                                                                                                       no ato da entrega e posteriormente, reservando-se a esta Fundação, através do responsável, o
+                                                                                                                                                                       direito de não receber o produto, caso o mesmo não se encontre em condições satisfatórias ou
+                                                                                                                                                                       no caso de o produto não ser o aprovado na licitação.
+
+
+
+
+Documento 6DB9.B4E1.EB1D.63DA assinado por: EDWENDEL STAYLER PIMENTEL DE SOUZA:622******** em 23/10/2026 às 17:08 utilizando assinatura por login/senha.
+                                                                                                                                                                       13.3. Fiscalização Técnica: Cabe a CONTRATANTE o acompanhamento do objetivo e
+                                                                                                                                                                       avaliar se a entrega do objeto nos moldes contratados e, se for o caso, aferir se a quantidade,
+                                                                                                                                                                       qualidade, tempo e modo da prestação dos serviços estão compatíveis com os indicadores de
+                                                                                                                                                                       níveis mínimos de desempenho estipulados no ato convocatório, para efeito de pagamento
+
+
+
+
+                                                                                                                                                                                                                                                                           Documento 6DB9.B4E1.EB1D.63DA assinado por: PAULO HENRIQUE DE SOUZA SOARES:786******** em 23/10/2026 às 11:38 utilizando assinatura por login/senha.
+                                                                                                                                                                       conforme o resultado, podendo ser auxiliado pela fiscalização do público usuário.
+
+                                                                                                                                                                       14. DO RECEBIMENTO E ACEITAÇÃO DO OBJETO
+                                                                                                                                                                       14.1. Nos termos do Art.140, inciso II, alíneas a e b da Lei nº 14.133/2021, o objeto dessa
+                                                                                                                                                                       aquisição, será recebido no local especificado no subitem 4.2, da seguinte forma:
+                                                                                                                                                                       14.2. PROVISORIAMENTE: de forma sumária, pelo responsável por seu acompanhamento
+                                                                                                                                                                       e fiscalização, com verificação posterior da conformidade do material com as exigências
+                                                                                                                                                                       contratuais; na entrega inicial, para efeito de posterior verificação da conformidade do material
+                                                                                                                                                                       com a especificação compreendendo, dentre outras, as seguintes verificações:
+                                                                                                                                                                           a) As especificações gerais e quantidade dos objetos, conforme descritivo do ID, subitem
+                                                                                                                                                                               5.1;
+                                                                                                                                                                           b) A apresentação de documento, com identificação do fornecedor, descrição do objeto e
+                                                                                                                                                                               quantidades, dentre outros;
+                                                                                                                                                                       14.3. DEFINITIVAMENTE: por servidor ou comissão designada pela autoridade
+
+
+
+
+                                                                                                                                                                                                                                                                           Documento 6DB9.B4E1.EB1D.63DA assinado por: TALYTA MAIARA OLIVEIRA DE SOUZA:013******** em 23/10/2026 às 11:10 utilizando assinatura por login/senha.
+                                                                                                                                                                       competente, mediante termo detalhado que comprove o atendimento das exigências contratuais.
+                                                                                                                                                                       Após a verificação da quantidade e qualidade do equipamento e sua aceitação formal,
+                                                                                                                                                                       compreendendo, dentre outras, as seguintes verificações:
+                                                                                                                                                                           a) Correspondência do Equipamento entregue com as especificações exigidas no Edital e
+                                                                                                                                                                               na proposta da CONTRATADA, mediante verificação detalhadamente efetuada;
+                                                                                                                                                                           b) Qualidade do objeto entregue e conformidade da documentação apresentada quanto à
+
+
+
+
+Documento 6DB9.B4E1.EB1D.63DA assinado por: MARIA DO PERPETUO SOCORRO SAMPAIO CARVALHO:214******** em 26/10/2026 às 10:06 utilizando assinatura por login/senha.
+                                                                                                                                                                               identificação do CONTRATANTE e a descrição do objeto;
+                                                                                                                                                                           c) Após efetiva instalação do equipamento pela contratada e aprovação da equipe técnica
+                                                                                                                                                                               do HEMOAM;
+                                                                                                                                                                           d) Emissão de PARECER TÉCNICO pela equipe técnica da CONTRATANTE,
+                                                                                                                                                                               habilitada para tal, citando em sua avaliação se há estrita correspondência dos objetos
+                                                                                                                                                                               entregues com as especificações exigidas no Edital e a proposta da CONTRATADA;
+                                                                                                                                                                       14.4. As despesas com fretes e transportes dos objetos serão de inteira responsabilidade da
+
+
+
+
+                                                                                                                                                                                                                                                                           Documento 6DB9.B4E1.EB1D.63DA assinado por: CLAUDIA SILVA THOMAZ DE LIMA:313******** em 23/10/2026 às 10:10 utilizando assinatura por login/senha.
+                                                                                                                                                                       CONTRATADA, não cabendo à CONTRATANTE quaisquer encargos sobre os mesmos;
+
+
+
+
+                                                                                                                                                                                              A autenticidade deste documento pode ser conferida no site
+                                                                                                                                                                                              https://edoc.amazonas.am.gov.br/6DB9.B4E1.EB1D.63DA/C774E914
+                                                                                                                                                               Folha: 128                     Código verificador: 6DB9.B4E1.EB1D.63DA CRC: C774E914
+                                                                                                                                                                       14.5. Caso sejam satisfatórias as verificações, lavrar-se-á um TERMO DE
+                                                                                                                                                                       RECEBIMENTO, que deverá obedecer às exigências da Portaria nº 062/2023-GHEMOAM,
+                                                                                                                                                                       de 01 de março de 2023, a qual atestará a nota de transporte ou equivalente, ficando a
+                                                                                                                                                                       conferência e atesto das Notas Fiscais/DANFE’s a serem realizadas na presença dos Membros
+
+
+
+
+Documento 6DB9.B4E1.EB1D.63DA assinado por: EDWENDEL STAYLER PIMENTEL DE SOUZA:622******** em 23/10/2026 às 17:08 utilizando assinatura por login/senha.
+                                                                                                                                                                       da Comissão de Recebimento, bem como por um Fiscal da SEFAZ;
+                                                                                                                                                                       14.6. Caso sejam insatisfatórias as verificações, lavrar-se-á um TERMO DE RECUSA E
+                                                                                                                                                                       DEVOLUÇÃO, onde se consignarão as desconformidades com as especificações contidas
+                                                                                                                                                                       neste Termo. O Equipamento será rejeitado, devendo ser substituído / trocado no prazo
+
+
+
+
+                                                                                                                                                                                                                                                                          Documento 6DB9.B4E1.EB1D.63DA assinado por: PAULO HENRIQUE DE SOUZA SOARES:786******** em 23/10/2026 às 11:38 utilizando assinatura por login/senha.
+                                                                                                                                                                       máximo de 10 (dez) dias úteis;
+                                                                                                                                                                       14.7. Caso a substituição não ocorra nos prazos previstos neste Termo de Referência, estará a
+                                                                                                                                                                       CONTRATADA incorrendo em atraso na entrega, ficando sujeita à aplicação das sanções
+                                                                                                                                                                       constantes neste Termo e na Nota de Empenho, sendo que os custos da substituição do objeto
+                                                                                                                                                                       rejeitado correrão exclusivamente à conta da CONTRATADA;
+                                                                                                                                                                       14.8. O RECEBIMENTO DEFINITIVO não exclui a responsabilidade da CONTRATADA
+                                                                                                                                                                       pelos defeitos ocultos e o consequente mau desempenho do equipamento, cabendo-lhe sanar
+                                                                                                                                                                       quaisquer irregularidades detectadas na sua utilização, em até 30 (trinta) dias corridos.
+
+                                                                                                                                                                        15. DO REAJUSTE OU REPACTUAÇÃO DE PREÇOS
+                                                                                                                                                                        15.1. Observado o prazo mínimo de 01 (um) ano, a partir da data de apresentação da proposta,
+                                                                                                                                                                        o contrato celebrado poderá ter seus valores, ajustados, por índice adotado em lei, ou na falta
+                                                                                                                                                                        de previsão específica, pelo índice de Preços ao Consumidor Amplo (IPCA), nos termos do
+                                                                                                                                                                        art. 238, §1º do Decreto nº 47.133/23, quando couber.
+
+
+
+
+                                                                                                                                                                                                                                                                          Documento 6DB9.B4E1.EB1D.63DA assinado por: TALYTA MAIARA OLIVEIRA DE SOUZA:013******** em 23/10/2026 às 11:10 utilizando assinatura por login/senha.
+                                                                                                                                                                       16. DA PRORROGAÇÃO CONTRATUAL
+                                                                                                                                                                       16.1. NÃO será admitida a PRORROGAÇÃO CONTRATUAL da atividade fim do Objeto
+                                                                                                                                                                       Licitatório constante neste Termo de Referência, uma vez que a entrega será única.
+
+                                                                                                                                                                       17. DAS SANÇÕES DA CONTRATADA
+
+
+
+
+Documento 6DB9.B4E1.EB1D.63DA assinado por: MARIA DO PERPETUO SOCORRO SAMPAIO CARVALHO:214******** em 26/10/2026 às 10:06 utilizando assinatura por login/senha.
+                                                                                                                                                                       17.1. A empresa convocada dentro do prazo de validade de sua proposta, que deixar de entregar
+                                                                                                                                                                       ou apresentar documentação falsa exigida para o certame, ensejar o retardamento da execução
+                                                                                                                                                                       de seu objeto, não mantiver a proposta, falhar ou cometer fraude, garantido o direito de ampla
+                                                                                                                                                                       defesa e do contraditório, ficará impedida de licitar com a FUNDAÇÃO HEMOAM,
+                                                                                                                                                                       conforme os ditames da Lei 14.133/2021, enquanto perdurarem os motivos determinantes da
+                                                                                                                                                                       punição ou até que seja promovida a reabilitação, sem prejuízo das multas previstas em Edital
+                                                                                                                                                                       e as demais sansões legais cabíveis;
+
+
+
+
+                                                                                                                                                                                                                                                                          Documento 6DB9.B4E1.EB1D.63DA assinado por: CLAUDIA SILVA THOMAZ DE LIMA:313******** em 23/10/2026 às 10:10 utilizando assinatura por login/senha.
+                                                                                                                                                                       17.2. O licitante ou o contratado será responsabilizado administrativamente pelas seguintes
+                                                                                                                                                                       infrações:
+
+
+
+
+                                                                                                                                                                                              A autenticidade deste documento pode ser conferida no site
+                                                                                                                                                                                              https://edoc.amazonas.am.gov.br/6DB9.B4E1.EB1D.63DA/C774E914
+                                                                                                                                                               Folha: 129                     Código verificador: 6DB9.B4E1.EB1D.63DA CRC: C774E914
+                                                                                                                                                                               I – dar causa à inexecução parcial do contrato, dar causa à inexecução parcial do contrato
+                                                                                                                                                                               que cause grave dano à Administração, ao funcionamento dos serviços públicos ou ao
+                                                                                                                                                                               interesse coletivo.
+                                                                                                                                                                               III – dar causa à inexecução total do contrato. Art.137 e Art.155 incisos I, II, III.
+
+
+
+
+Documento 6DB9.B4E1.EB1D.63DA assinado por: EDWENDEL STAYLER PIMENTEL DE SOUZA:622******** em 23/10/2026 às 17:08 utilizando assinatura por login/senha.
+                                                                                                                                                                       17.3. O contratado será responsável pelos danos causados diretamente à Administração ou a
+                                                                                                                                                                       terceiros em razão da execução do contrato, e não excluirá nem reduzirá essa responsabilidade
+                                                                                                                                                                       a fiscalização ou o acompanhamento pelo contratante. Art.170 da Lei 14.133/2021.
+                                                                                                                                                                       17.4. Os casos de descumprimento das obrigações pela CONTRATADA perante a
+
+
+
+
+                                                                                                                                                                                                                                                                            Documento 6DB9.B4E1.EB1D.63DA assinado por: PAULO HENRIQUE DE SOUZA SOARES:786******** em 23/10/2026 às 11:38 utilizando assinatura por login/senha.
+                                                                                                                                                                       CONTRATANTE ensejará a aplicação das sanções administrativas no que couber dispostas no
+                                                                                                                                                                       Termo de Contrato, conforme Minuta aprovada pela Procuradoria Geral do Estado – PGE, a
+                                                                                                                                                                       qual será anexada ao Edital pela Centro de Serviços Compartilhados – CSC.
+
+                                                                                                                                                                       18. DA GARANTIA
+                                                                                                                                                                       18.1. Prazo mínimo de 12 (doze) meses de garantia e assistência técnica, contados a partir
+                                                                                                                                                                       data de conclusão da instalação, para as características gerais do Equipamento, contra qualquer
+                                                                                                                                                                       defeito aparente ou falha do fabricante, computados a partir da entrega e/ou instalação do
+                                                                                                                                                                       equipamento, na Fundação HEMOAM, em conformidade com o artigo 26 do Código de Defesa
+                                                                                                                                                                       do Consumidor (CDC);
+                                                                                                                                                                               18.1.1. Considerado defeito oculto, será adotado o critério da vida útil do bem, e não
+                                                                                                                                                                               o critério da garantia, podendo o fornecedor ser responsabilizado pelo vício mesmo
+                                                                                                                                                                               depois de expirada a garantia contratual, conforme o parágrafo 3º do artigo 26 do CDC;
+                                                                                                                                                                       18.2. No caso de apresentarem defeitos e, consequentemente serem substituídos, a garantia será
+
+
+
+
+                                                                                                                                                                                                                                                                            Documento 6DB9.B4E1.EB1D.63DA assinado por: TALYTA MAIARA OLIVEIRA DE SOUZA:013******** em 23/10/2026 às 11:10 utilizando assinatura por login/senha.
+                                                                                                                                                                       contada a partir da nova data de entrega;
+                                                                                                                                                                       18.3. O ônus de correção de defeitos apresentados pelo (s) equipamento (s) ou substituição do
+                                                                                                                                                                       (s) mesmo (s), serão suportados exclusivamente pela CONTRATADA;
+                                                                                                                                                                       18.4. Durante o prazo de garantia deverá ser providenciada a troca do (s) equipamento (s) caso
+                                                                                                                                                                       apresente (m) defeitos técnicos de fabricação, no prazo máximo de 30 (trinta) dias úteis,
+                                                                                                                                                                       contados da data do comunicado à empresa responsável pelo fornecimento.
+
+
+
+
+Documento 6DB9.B4E1.EB1D.63DA assinado por: MARIA DO PERPETUO SOCORRO SAMPAIO CARVALHO:214******** em 26/10/2026 às 10:06 utilizando assinatura por login/senha.
+                                                                                                                                                                       19. PAGAMENTO
+                                                                                                                                                                       19.1. O pagamento será efetuado pela Fundação HEMOAM, em até 60 (sessenta) dias após a
+                                                                                                                                                                       efetiva entrega e recebimento definitivo do objeto e da instalação quando for o caso,
+                                                                                                                                                                       mediante apresentação da documentação regular da empresa, certidões negativas, e Nota
+                                                                                                                                                                       Fiscal/DANFE, devidamente atestada pela Comissão de Recebimento e por um fiscal da
+                                                                                                                                                                       SEFAZ;
+
+
+
+
+                                                                                                                                                                                                                                                                            Documento 6DB9.B4E1.EB1D.63DA assinado por: CLAUDIA SILVA THOMAZ DE LIMA:313******** em 23/10/2026 às 10:10 utilizando assinatura por login/senha.
+                                                                                                                                                                       19.2. Na Nota Fiscal/DANFE deverão constar:
+                                                                                                                                                                               19.2.1. Nome: Fundação Hospitalar de Hematologia e Hemoterapia do Amazonas.
+
+
+
+
+                                                                                                                                                                                              A autenticidade deste documento pode ser conferida no site
+                                                                                                                                                                                              https://edoc.amazonas.am.gov.br/6DB9.B4E1.EB1D.63DA/C774E914
+                                                                                                                                                               Folha: 130                     Código verificador: 6DB9.B4E1.EB1D.63DA CRC: C774E914
+                                                                                                                                                                              19.2.2. CNPJ: 63.678.320/0001-15;
+                                                                                                                                                                              19.2.3. ENDEREÇO: Avenida Constantino Nery, nº 4397, Bairro Chapada –
+                                                                                                                                                                              MANAUS/AM – CEP: 69.050-001.
+                                                                                                                                                                       19.3. Na ocorrência de rejeição da Nota Fiscal/DANFE, motivada por erro ou incorreções, o
+
+
+
+
+Documento 6DB9.B4E1.EB1D.63DA assinado por: EDWENDEL STAYLER PIMENTEL DE SOUZA:622******** em 23/10/2026 às 17:08 utilizando assinatura por login/senha.
+                                                                                                                                                                       prazo para pagamento estipulado acima passará a ser contado a partir da data da sua
+                                                                                                                                                                       reapresentação;
+                                                                                                                                                                       19.4. Os preços não sofrerão reajustes contratuais;
+                                                                                                                                                                       19.5. A CONTRATANTE poderá deduzir do montante a pagar os valores correspondentes a
+
+
+
+
+                                                                                                                                                                                                                                                                         Documento 6DB9.B4E1.EB1D.63DA assinado por: PAULO HENRIQUE DE SOUZA SOARES:786******** em 23/10/2026 às 11:38 utilizando assinatura por login/senha.
+                                                                                                                                                                       multas ou indenizações devidas pelo FORNECEDOR, se for o caso;
+                                                                                                                                                                       19.6. Caso haja incorreção no faturamento, os documentos de cobrança serão devolvidos para
+                                                                                                                                                                       regularização, não cabendo atualização financeira;
+                                                                                                                                                                       19.7. Nas Notas Fiscais/DANFE deverão constar, obrigatoriamente, o número do processo, o
+                                                                                                                                                                       número do empenho, o número do Contrato e Descrição do Objeto, conforme proposta;
+                                                                                                                                                                       19.8. Não serão efetuados quaisquer pagamentos à CONTRATADA, enquanto houver
+                                                                                                                                                                       pendência de liquidação da obrigação, em virtude de penalidade imposta à CONTRATADA ou
+                                                                                                                                                                       inadimplência contratual;
+                                                                                                                                                                       19.9. A critério da CONTRATANTE poderão ser utilizados os pagamentos devidos para cobrir
+                                                                                                                                                                       possíveis despesas com multas, indenizações ou outras de responsabilidade da
+                                                                                                                                                                       CONTRATADA;
+                                                                                                                                                                       19.10. Havendo erro na apresentação da Nota Fiscal/Fatura ou dos documentos pertinentes à
+                                                                                                                                                                       contratação, ou ainda, circunstância que impeça a liquidação da despesa, como por exemplo,
+                                                                                                                                                                       obrigação financeira pendente, decorrente de penalidade imposta ou inadimplência, o
+
+
+
+
+                                                                                                                                                                                                                                                                         Documento 6DB9.B4E1.EB1D.63DA assinado por: TALYTA MAIARA OLIVEIRA DE SOUZA:013******** em 23/10/2026 às 11:10 utilizando assinatura por login/senha.
+                                                                                                                                                                       pagamento ficará sobrestado até que a CONTRATADA providencie as medidas saneadoras.
+                                                                                                                                                                       Nesta hipótese, o prazo para pagamento iniciar-se-á após a comprovação da regularização da
+                                                                                                                                                                       situação, não acarretando qualquer ônus para a CONTRATANTE.
+
+                                                                                                                                                                       20. DAS DISPOSIÇÕES GERAIS
+                                                                                                                                                                       20.1. NÃO será admitida a SUBCONTRATAÇÃO da atividade fim do Objeto Licitatório
+
+
+
+
+Documento 6DB9.B4E1.EB1D.63DA assinado por: MARIA DO PERPETUO SOCORRO SAMPAIO CARVALHO:214******** em 26/10/2026 às 10:06 utilizando assinatura por login/senha.
+                                                                                                                                                                       constante neste Termo de Referência.
+                                                                                                                                                                       20.2. NÃO será permitida a PARTICIPAÇÃO em CONSÓRCIO ou COOPERATIVAS. Essa
+                                                                                                                                                                       vedação é resultado da avaliação da realidade do mercado em razão do objeto a ser licitado, e a
+                                                                                                                                                                       ponderação dos riscos inerentes à atuação de uma pluridade de sujeitos associados para a
+                                                                                                                                                                       execução do objeto, visando assim, ao atendimento ao interesse público. Por fim, a ausência de
+                                                                                                                                                                       consórcio não trará prejuízo à competitividade do certame, para o caso concreto em análise,
+                                                                                                                                                                       que visa exatamente afastar a restrição à competição, tendo em vista que existem diversas
+
+
+
+
+                                                                                                                                                                                                                                                                         Documento 6DB9.B4E1.EB1D.63DA assinado por: CLAUDIA SILVA THOMAZ DE LIMA:313******** em 23/10/2026 às 10:10 utilizando assinatura por login/senha.
+                                                                                                                                                                       empresas com capacidade para fornecer o objeto a ser licitado;
+                                                                                                                                                                       20.3. Aplicam-se no que couber, as disposições constantes da Lei n° 8.078/90 – Código Defesa
+                                                                                                                                                                       Consumidor, quanto à garantia do produto e obrigações do CONTRATANTE;
+
+
+
+
+                                                                                                                                                                                             A autenticidade deste documento pode ser conferida no site
+                                                                                                                                                                                             https://edoc.amazonas.am.gov.br/6DB9.B4E1.EB1D.63DA/C774E914
+                                                                                                                                                               Folha: 131                    Código verificador: 6DB9.B4E1.EB1D.63DA CRC: C774E914
+                                                                                                                                                                       20.4. Nenhuma indenização será devida aos licitantes pela elaboração ou pela apresentação de
+                                                                                                                                                                       documentos referentes ao presente instrumento;
+                                                                                                                                                                       20.5. Na contagem dos prazos estabelecidos nesse termo exclui-se o dia do início e inclui-se o
+                                                                                                                                                                       dia dos vencimentos, observado que só se iniciam e vencem prazos em dia de expediente da
+
+
+
+
+Documento 6DB9.B4E1.EB1D.63DA assinado por: EDWENDEL STAYLER PIMENTEL DE SOUZA:622******** em 23/10/2026 às 17:08 utilizando assinatura por login/senha.
+                                                                                                                                                                       Unidade Gestora, decorrentes deste instrumento;
+                                                                                                                                                                       20.6. Os casos omissos e as dúvidas que surjam quando da execução dos serviços, constantes
+                                                                                                                                                                       do Termo de Referência, serão resolvidos pela CONTRATANTE e exclusivamente no FORO
+                                                                                                                                                                       da cidade de Manaus/AM.
+
+
+
+
+                                                                                                                                                                                                                                                                               Documento 6DB9.B4E1.EB1D.63DA assinado por: PAULO HENRIQUE DE SOUZA SOARES:786******** em 23/10/2026 às 11:38 utilizando assinatura por login/senha.
+                                                                                                                                                                       21. PLANO DE APLICAÇÃO
+
+                                                                                                                                                                                   Projeto/Atividade                Elemento de Despesa                    Valor
+                                                                                                                                                                            Manutenção e Conservação de      Outros Serviços de Terceiros Pessoa
+                                                                                                                                                                                                                                                        R$ 95.299,39
+                                                                                                                                                                                  Equipamentos                            Jurídica
+
+
+                                                                                                                                                                       22. CRONOGRAMA DE DESEMBOLSO
+
+                                                                                                                                                                                                                                  Valor Estimado das
+                                                                                                                                                                              N° de Parcelas                Entrega                                     Valor Estimado Total
+                                                                                                                                                                                                                                       Parcelas
+                                                                                                                                                                                      01                     ÚNICA                    R$ 95.299,39          R$ 95.299,39
+
+
+                                                                                                                                                                       23. DECLARAÇÃO
+
+
+
+
+                                                                                                                                                                                                                                                                               Documento 6DB9.B4E1.EB1D.63DA assinado por: TALYTA MAIARA OLIVEIRA DE SOUZA:013******** em 23/10/2026 às 11:10 utilizando assinatura por login/senha.
+                                                                                                                                                                       23.1. Declaramos que este Termo de Referência se encontra em consonância com a Lei Federal
+                                                                                                                                                                       nº 14.133/2021 e suas alterações posteriores e com o Decreto Estadual nº 47.133/2023.
+
+                                                                                                                                                                                                                                          Manaus/AM, 23 de outubro de 2026.
+                                                                                                                                                                       Solicito:                                                Aprovo:
+
+
+
+
+Documento 6DB9.B4E1.EB1D.63DA assinado por: MARIA DO PERPETUO SOCORRO SAMPAIO CARVALHO:214******** em 26/10/2026 às 10:06 utilizando assinatura por login/senha.
+                                                                                                                                                                                  (Documento assinado digitalmente)                    (Documento assinado digitalmente)
+                                                                                                                                                                             TALYTA MAIRA OLIVEIRA DE SOUZA                         PAULO HENRIQUE DE SOUZA SOARES
+                                                                                                                                                                            Gerente de Manutenção e Serviços Terceirizados             Chefe do Departamento de Logística
+                                                                                                                                                                       Autorizo:                                                Ciente:
+
+                                                                                                                                                                             (Documento assinado digitalmente)                        (Documento assinado digitalmente)
+                                                                                                                                                                        EDWENDEL STAYLER PIMENTEL DE SOUZA                       MARIA DO PERPÉTUO SOCORRO SAMPAIO
+                                                                                                                                                                              Diretor Administrativo-Financeiro                               CARVALHO
+                                                                                                                                                                                                                                            Diretora Presidente
+
+
+
+
+                                                                                                                                                                                                                                                                               Documento 6DB9.B4E1.EB1D.63DA assinado por: CLAUDIA SILVA THOMAZ DE LIMA:313******** em 23/10/2026 às 10:10 utilizando assinatura por login/senha.
+
+                                                                                                                                                                                                   A autenticidade deste documento pode ser conferida no site
+                                                                                                                                                                                                   https://edoc.amazonas.am.gov.br/6DB9.B4E1.EB1D.63DA/C774E914
+                                                                                                                                                               Folha: 132                          Código verificador: 6DB9.B4E1.EB1D.63DA CRC: C774E914
+

@@ -1,0 +1,1348 @@
+                                                                                                                                           UASG 154039
+
+
+                                          FUNDACAO UNIVERSIDADE DO AMAZONAS/AM
+
+
+                                      Estudo Técnico Preliminar 182/2026
+
+1. Informações Básicas
+Número do processo: 23105.039647/2026-04
+
+
+
+
+2. Declaração de Autonomia das Soluções
+A contratação compreende soluções de Tecnologia da Informação e Comunicação autônomas, destinadas à impressão Braille e à produção digital
+colorida de grande porte. Cada item possui finalidade, requisitos técnicos e condições de execução próprios, podendo ser fornecido e utilizado
+independentemente dos demais.
+
+As contratações decorrentes da Ata de Registro de Preços serão formalizadas por meio de instrumentos contratuais distintos por item e
+fornecedor, inclusive quando um mesmo fornecedor for adjudicatário de itens correspondentes a soluções distintas, de modo a não reunir soluções de
+TIC diversas em um único contrato, em observância ao art. 3º, inciso I, da Instrução Normativa SGD/ME nº 94/2022.
+
+Os acessórios, módulos, softwares e serviços de instalação, configuração, capacitação, garantia e assistência técnica vinculados a cada equipamento
+integrarão a respectiva solução, conforme os requisitos estabelecidos para cada item.
+
+As soluções objeto desta contratação enquadram-se na categoria “Materiais e Equipamentos de TIC”, prevista no item 1.1, alínea “a”, do Anexo II da
+Instrução Normativa SGD/ME nº 94/2022,
+
+                                 a) São considerados recursos de TIC equipamentos e dispositivos baseados em técnica digital, com funções de coleta,
+                                 tratamento, estruturação, armazenamento, comutação, transmissão, recuperação ou apresentação da informação, a
+                                 exemplo de: desktops, notebooks, coletores de dados do tipo personal digital assistant - PDA, equipamentos de coleta
+                                 de dados satelitais, monitores de vídeo, impressoras, impressoras térmicas, scanners de documentos, tablets,
+                                 incluindo-se serviços de manutenção e suporte desses equipamentos;
+
+Por compreenderem equipamentos digitais destinados à apresentação da informação por meio de impressão Braille e impressão digital colorida de
+grande porte. Embora pertençam à mesma categoria, constituem soluções autônomas, com finalidades, requisitos técnicos e condições de
+utilização próprios, conforme o enquadramento técnico registrado nos autos.
+
+
+
+
+3. Descrição da necessidade
+Registro de preços para eventual aquisição de equipamentos de impressão, compreendendo: impressora de produção digital colorida de grande
+porte; impressora Braille; com os respectivos acessórios, instalação, configuração, treinamento, garantia e suporte, conforme requisitos específicos de
+cada item.
+
+A Universidade Federal do Amazonas (UFAM) visa por meio deste processo modernizar e ampliar sua infraestrutura tecnológica para atender, de forma
+articulada, às demandas de produção gráfica de grande volume voltadas aos processos seletivos institucionais (concursos, vestibulares, etc.),promover e
+/ou divulgar a acessibilidade informacional e inclusão na instituição e a fabricação digital.
+
+A impressora Braille é necessária para ampliar a capacidade institucional de produzir, com tempestividade e autonomia, provas, comunicados, materiais
+acadêmicos, orientações e outros conteúdos em sistema Braille. A solução contribuirá para eliminar barreiras de acesso à informação enfrentadas por
+candidatos, estudantes, servidores e demais usuários com deficiência visual, fortalecendo a acessibilidade, a inclusão e a igualdade de oportunidades.
+
+A aquisição de impressora de produção digital de grande porte decorre da necessidade de ampliar e modernizar a capacidade da COMPEC (Comissão
+Permanente de Concursos), assegurando autonomia, celeridade, qualidade, confiabilidade e continuidade operacional. O equipamento permitirá reduzir
+retrabalho, operações manuais, custos de manutenção do parque antigo e exposição a riscos decorrentes da dependência de equipamento com
+aproximadamente dez anos de utilização.
+
+
+
+
+                                                                                                                                                      1 de 20
+A aquisição deverá contemplar equipamento de produção digital colorida de grande porte, com capacidade e características técnicas compatíveis com as
+necessidades da COMPEC, incluindo os acessórios e módulos necessários ao adequado funcionamento da solução. A especificação técnica detalhada
+será apresentada nos demais itens deste Estudo Técnico Preliminar e, posteriormente, no Termo de Referência, de modo a assegurar a definição objetiva
+do objeto e permitir a aceitação de equipamento similar ou de qualidade superior, quando tecnicamente equivalente.
+
+A especificação técnica detalhada, dos equipamentos será apresentada nos demais itens deste Estudo Técnico Preliminar e, posteriormente, no Termo de
+Referência, de modo a assegurar a definição objetiva dos objetos e permitir a aceitação de equipamentos similares ou de qualidade superior, quando
+tecnicamente equivalente.
+
+Ressalta-se que a caracterização da solução não estará vinculada exclusivamente a determinada marca ou modelo, devendo prevalecer o atendimento às
+especificações técnicas mínimas estabelecidas nos artefatos da contratação. A adoção de referência comercial, quando necessária para facilitar a
+descrição das características e do desempenho pretendidos, não impedirá a participação de fornecedores que ofereçam equipamentos tecnicamente
+equivalentes ou superiores, em observância aos princípios da isonomia, competitividade e seleção da proposta mais vantajosa.
+
+
+
+A contratação encontra fundamento, especialmente, nos seguintes normativos:
+
+Lei nº 14.133, de 1º de abril de 2021, que estabelece normas gerais de licitação e contratação para as Administrações Públicas;
+
+Decreto nº 10.947, de 25 de janeiro de 2022, que regulamenta o Plano de Contratações Anual e institui o Sistema de Planejamento e Gerenciamento de
+Contratações no âmbito da Administração Pública federal direta, autárquica e fundacional;
+
+Instrução Normativa SEGES/ME nº 65, de 7 de julho de 2021, que dispõe sobre o procedimento administrativo para a realização de pesquisa de preços
+para aquisição de bens e contratação de serviços em geral;
+
+Instrução Normativa SEGES nº 58, de 8 de agosto de 2022, que dispõe sobre a elaboração dos Estudos Técnicos Preliminares para a aquisição de bens e
+a contratação de serviços e obras, no âmbito da Administração Pública federal direta, autárquica e fundacional;
+
+Instrução Normativa SEGES/ME nº 81, de 25 de novembro de 2022, que dispõe sobre a elaboração do Termo de Referência para a aquisição de bens e a
+contratação de serviços, no âmbito da Administração Pública federal direta, autárquica e fundacional;
+
+Lei nº 13.146/2015, que institui a Lei Brasileira de Inclusão da Pessoa com Deficiência. Lei nº 10.098/2000, estabelece normas gerais e critérios básicos
+para a promoção da acessibilidade das pessoas portadoras de deficiência ou mobilidade reduzida, e dá outras providências.
+
+
+
+A solução deverá admitir equipamentos similares, equivalentes ou superiores, sem vinculação indevida a fabricante ou modelo. Referências comerciais
+somente poderão ser usadas como parâmetro técnico, acompanhadas da expressão 'ou equivalente, ou similar, ou de melhor qualidade' e de critérios
+objetivos de equivalência.
+
+
+
+
+4. Área requisitante
+                             Área Requisitante                                                               Responsável
+Departamento de Materiais                                                    Michel da Silva Sousa
+Comissão Permanente de Concursos - COMPEC                                    Israel de Jesus Rocha
+PROAE                                                                        Arlena Cunha de Almeida
+
+
+
+
+5. Necessidades de Negócio
+
+
+A Universidade Federal do Amazonas (UFAM) necessita ampliar sua capacidade de produção de materiais impressos e de disponibilização de conteúdos
+acessíveis, de modo a atender às demandas acadêmicas e administrativas e à realização de concursos e processos seletivos institucionais. A contratação
+visa assegurar autonomia, qualidade, tempestividade e continuidade dessas atividades, bem como promover condições de igualdade no acesso à
+informação.
+
+
+
+
+                                                                                                                                                     2 de 20
+No âmbito da acessibilidade, a necessidade de negócio consiste em viabilizar a produção de provas, comunicados, materiais acadêmicos, orientações e
+demais documentos em sistema Braille, conforme as demandas de candidatos, estudantes, servidores e demais usuários com deficiência visual. A solução
+deverá permitir que esses conteúdos sejam disponibilizados em tempo adequado às atividades institucionais, contribuindo para a eliminação de barreiras
+informacionais, a participação do público atendido e a ampliação da autonomia da Universidade na produção de materiais acessíveis.
+
+Quanto à produção gráfica de grande volume, a Comissão Permanente de Concursos (COMPEC) necessita assegurar a impressão de provas e demais
+documentos utilizados na organização e execução dos certames, com qualidade uniforme, confiabilidade e cumprimento dos cronogramas estabelecidos.
+A solução deverá atender aos volumes demandados e permitir a produção de materiais coloridos e respectivos acabamentos, conforme as necessidades
+operacionais da unidade.
+
+Essa demanda decorre também da necessidade de reduzir a dependência de equipamento com aproximadamente dez anos de utilização, mitigando os
+riscos de interrupção da produção e de comprometimento dos prazos institucionais. Busca-se, ainda, reduzir retrabalhos, intervenções manuais e custos
+associados à manutenção do parque existente, proporcionando maior eficiência às rotinas da COMPEC.
+
+Dessa forma, as necessidades de negócio compreendem a ampliação da capacidade de impressão institucional, a produção tempestiva de conteúdos em
+Braille, a continuidade das atividades de produção gráfica e a melhoria da eficiência operacional. O atendimento dessas necessidades deverá orientar a
+definição dos requisitos da impressora Braille e da impressora de produção digital colorida de grande porte, com foco nos resultados esperados pela
+UFAM, independentemente de marca, modelo ou tecnologia específica.
+
+
+
+
+6. Necessidades Tecnológicas
+
+
+Para atender às necessidades institucionais identificadas, a Universidade Federal do Amazonas (UFAM) necessita de soluções tecnológicas de impressão
+Braille e de produção digital colorida de grande porte, compatíveis com os sistemas e a infraestrutura disponíveis na instituição. As soluções deverão
+compreender os equipamentos, softwares, interfaces e acessórios necessários ao seu pleno funcionamento.
+
+Para a impressão Braille, necessita-se de equipamento capaz de produzir textos em relevo com legibilidade e uniformidade, a partir de arquivos digitais
+preparados em software compatível. A solução deverá disponibilizar os recursos necessários à conversão, à formatação e à impressão dos conteúdos em
+sistema Braille, incluindo as licenças indispensáveis à operação, quando aplicável. Deverá, ainda, permitir a utilização dos formatos de papel e dos
+materiais adequados à produção de provas, comunicados e documentos acadêmicos e administrativos.
+
+Para a produção gráfica da Comissão Permanente de Concursos (COMPEC), necessita-se de equipamento de impressão digital colorida de grande porte,
+com capacidade produtiva compatível com os volumes e os prazos dos concursos e processos seletivos. A solução deverá oferecer qualidade uniforme de
+impressão, impressão automática frente e verso, alimentação de papel compatível com os formatos e as gramaturas utilizados pela unidade, recursos de
+digitalização e módulos de acabamento adequados às atividades desenvolvidas, incluindo dobra e grampeamento, conforme os requisitos definidos no
+Termo de Referência.
+
+As soluções deverão permitir o processamento dos arquivos digitais utilizados pelas unidades demandantes e a comunicação com as estações de trabalho
+autorizadas, mediante interfaces e drivers compatíveis com o ambiente institucional. Para a produção de documentos relacionados aos certames, deverão
+ser previstos recursos de controle de acesso e de gerenciamento dos trabalhos de impressão, conforme os requisitos de segurança da informação
+estabelecidos pela UFAM.
+
+Os equipamentos deverão ser fornecidos com todos os componentes necessários à instalação, configuração, operação e realização dos testes de aceitação,
+acompanhados de documentação técnica e orientações de uso. A implantação deverá considerar as condições de alimentação elétrica, conectividade,
+espaço físico e demais requisitos ambientais dos locais de instalação, previamente verificados pela Universidade.
+
+A contratação deverá contemplar capacitação dos operadores, garantia, assistência técnica e suporte, além das atualizações corretivas dos softwares
+fornecidos durante o período de garantia, quando aplicável. Os requisitos tecnológicos deverão ser definidos de forma objetiva e verificável, com base
+em desempenho, compatibilidade, segurança e qualidade, admitindo soluções tecnicamente equivalentes que atendam às necessidades institucionais.
+
+
+
+
+7. Demais requisitos necessários e suficientes à escolha da solução de TIC
+
+
+A solução deverá atender aos requisitos funcionais, não funcionais e externos descritos a seguir, considerando as necessidades de impressão Braille e de
+produção digital colorida de grande porte da Universidade Federal do Amazonas (UFAM). As exigências deverão ser proporcionais à demanda,
+tecnicamente justificadas e passíveis de verificação, de modo a assegurar o atendimento institucional e a economicidade da contratação.
+
+a) Requisitos internos funcionais
+
+
+
+
+     1.
+                                                                                                                                                    3 de 20
+    1. Produção de materiais em Braille: permitir a impressão de provas, avaliações, materiais didáticos, comunicados e documentos institucionais,
+       com legibilidade tátil, uniformidade e regularidade dos pontos, incluindo representações gráficas táteis necessárias às atividades da unidade
+       demandante.
+
+
+    2. Preparação de conteúdos acessíveis: apresentar compatibilidade com o software Braille Fácil ou com outro programa de tradução e edição
+       Braille adotado pela UFAM, permitindo o processamento e a impressão dos arquivos utilizados pela instituição.
+
+    3. Produção gráfica de grande volume: permitir a impressão digital colorida e monocromática de provas e documentos da COMPEC, com
+       capacidade produtiva compatível com os volumes e os prazos dos concursos e processos seletivos.
+
+    4. Manuseio e acabamento: disponibilizar impressão automática frente e verso, alimentação de papel compatível com os formatos e as gramaturas
+       utilizados pela unidade e recursos de digitalização, dobra e grampeamento necessários ao fluxo de produção. Os acessórios exigidos deverão
+       corresponder a funcionalidades efetivamente demandadas e justificadas.
+
+    5. Operação integrada: permitir o envio e o gerenciamento dos trabalhos de impressão a partir das estações de trabalho autorizadas, mediante
+       interfaces, drivers e softwares compatíveis com o ambiente institucional.
+
+    6. Disponibilização da solução: compreender entrega, instalação, configuração, testes e capacitação dos operadores, incluindo todos os
+       componentes, licenças e insumos necessários aos testes de aceitação e ao treinamento.
+
+b) Requisitos internos não funcionais
+
+    1. Qualidade e desempenho: assegurar resultados de impressão uniformes e compatíveis com a finalidade de cada equipamento. Os parâmetros
+       mínimos de velocidade, capacidade, qualidade e alimentação de papel deverão ser mensuráveis e fundamentados na demanda institucional, com
+       detalhamento no Termo de Referência.
+
+    2. Compatibilidade: funcionar com os sistemas operacionais e a infraestrutura efetivamente utilizados pela UFAM, identificados pela equipe
+       técnica antes da conclusão das especificações. Eventuais adequações de infraestrutura deverão ser previamente identificadas e consideradas na
+       avaliação dos custos.
+
+    3. Segurança e integridade: permitir a restrição de acesso às funções administrativas e aos trabalhos de impressão, conforme a criticidade dos
+       documentos. Quando houver armazenamento interno, deverão existir procedimentos para exclusão segura dos arquivos, inclusive antes de
+       manutenção externa, substituição de componentes de armazenamento ou retirada do equipamento.
+
+    4. Confidencialidade: preservar o sigilo das provas, dos documentos institucionais e dos dados pessoais eventualmente acessados durante a
+       instalação, configuração, manutenção e suporte. O acesso da contratada deverá ser autorizado e limitado ao necessário à execução dos serviços.
+
+    5. Usabilidade e acessibilidade: apresentar comandos e procedimentos operacionais compreensíveis, acompanhados de manuais em português e
+       documentação digital acessível. A capacitação deverá abranger preparação dos arquivos, operação, utilização dos acessórios, conservação e
+       identificação de falhas comuns.
+
+    6. Disponibilidade e manutenção: contar com garantia contratual mínima de 12 meses, assistência técnica e canais de suporte. Os prazos de
+       atendimento e reparo deverão ser definidos por equipamento, considerando a criticidade das atividades, a logística de atendimento em Manaus e
+       a disponibilidade de soluções no mercado.
+
+    7. Condições de fornecimento: os equipamentos deverão ser novos, de primeiro uso, acompanhados dos acessórios indispensáveis, documentação
+       técnica e licenças regulares. As condições de instalação deverão observar as exigências de alimentação elétrica, ventilação, espaço e segurança
+       indicadas pelo fabricante.
+
+    8. Economicidade: a escolha deverá considerar o custo total de propriedade, abrangendo aquisição, acessórios, licenciamento, consumíveis,
+       manutenção, energia, capacitação e adequações necessárias. Deverão ser avaliados o rendimento e a disponibilidade dos insumos, a reposição de
+       peças e os custos recorrentes, evitando despesas indispensáveis à operação que não estejam identificadas no planejamento.
+
+    9. Verificação e recebimento: a aceitação deverá ocorrer mediante testes documentados das funcionalidades exigidas, incluindo impressão
+       Braille, impressão colorida e monocromática, frente e verso, acabamentos e compatibilidade com o ambiente institucional, conforme aplicável a
+       cada item.
+
+c) Requisitos externos
+
+    1. Conformidade com as normas de contratação: observar a Lei nº 14.133/2021, a IN SGD/ME nº 94/2022 e os demais normativos aplicáveis ao
+       planejamento, à seleção do fornecedor e à gestão da contratação de TIC.
+
+    2. Acessibilidade: atender à Lei nº 13.146/2015 e à Lei nº 10.098/2000, no que couber ao objeto, contemplando a produção de conteúdos
+       acessíveis. A impressão deverá ser compatível com a grafia Braille oficialmente adotada no Brasil e com as normas técnicas pertinentes aos
+       materiais produzidos.
+
+
+    3.
+
+                                                                                                                                                    4 de 20
+     3. Proteção de dados pessoais: observar a Lei nº 13.709/2018, quando houver tratamento de dados pessoais, estabelecendo obrigações de
+        confidencialidade, controle de acesso e proteção das informações durante a execução contratual.
+
+     4. Regularidade dos softwares: assegurar o fornecimento de programas e licenças de uso regulares e suficientes à operação contratada, com
+        identificação de eventuais limitações, prazos de validade e custos de renovação.
+
+     5. Segurança e conformidade dos produtos: atender às exigências técnicas e regulatórias obrigatórias aplicáveis a cada equipamento e
+        componente. Certificações e homologações deverão ser exigidas apenas quando pertinentes ao objeto e amparadas em regulamentação ou
+        justificativa técnica.
+
+     6. Sustentabilidade: adotar critérios proporcionais de eficiência energética, uso racional de papel e consumíveis e destinação ambientalmente
+        adequada de embalagens, peças e resíduos decorrentes dos serviços. As responsabilidades pela coleta e destinação deverão ser definidas no
+        Termo de Referência, observada a legislação aplicável e as orientações do Guia Nacional de Contratações Sustentáveis.
+
+     7. Competitividade e equivalência: admitir equipamentos de diferentes fabricantes que atendam aos requisitos objetivos da contratação.
+        Referências a marcas, modelos, tecnologias proprietárias ou certificações específicas deverão possuir justificativa técnica, evitando restrições
+        desnecessárias à competição.
+
+A consolidação desses requisitos no Termo de Referência deverá indicar, para cada item, os parâmetros mínimos exigidos, a forma de comprovação e os
+critérios de aceitação. A definição final deverá se apoiar nas demandas das unidades requisitantes e no levantamento de mercado, evitando
+funcionalidades sem utilização demonstrada ou exigências que elevem os custos sem benefício institucional correspondente.
+
+
+
+Subcontratação
+ Não será admitida a subcontratação do fornecimento do equipamento objeto da contratação. Eventuais serviços acessórios ou atividades técnicas que,
+por sua natureza, sejam executados por terceiros autorizados pelo fabricante, tais como instalação, configuração ou assistência técnica especializada,
+somente poderão ser realizados nos limites estabelecidos no Termo de Referência e sem afastar a responsabilidade integral da Contratada perante a
+Administração.
+
+Garantia da contratação
+Não será exigida garantia da contratação prevista nos arts. 96 e seguintes da Lei nº 14.133/2021.
+ A não exigência de garantia contratual decorre da avaliação da relação entre os riscos envolvidos, o objeto da contratação e os custos decorrentes da
+constituição da garantia, considerando-se que o fornecimento será acompanhado das condições de garantia do fabricante e das demais obrigações
+contratuais estabelecidas no Termo de Referência.
+
+
+
+Vedação à participação de empresas em consórcio, cooperativas e pessoas físicas
+Não será admitida a participação de pessoas físicas na contratação, considerando que o objeto consiste no fornecimento de equipamento de produção
+digital de grande porte, destinado ao atendimento de demanda institucional da Administração Pública, devendo o fornecedor possuir capacidade jurídica
+e operacional compatível com o fornecimento.
+Quanto à participação de empresas reunidas em consórcio, considerando as características do objeto e a possibilidade de fornecimento integral por
+empresa individual especializada no segmento, não se mostra necessária a formação de consórcio para execução da contratação.
+
+
+A vedação à participação em consórcio fundamenta-se, portanto, na natureza do objeto, que consiste no fornecimento de um
+equipamento completo, com seus respectivos módulos e acessórios, cuja execução não exige a reunião de diferentes empresas para complementar
+capacidades técnicas ou econômico-financeiras.
+
+
+A restrição não deverá ser interpretada como exigência de estrutura empresarial extraordinária, devendo ser admitida a participação de fornecedores que
+comprovem, individualmente, as condições de habilitação e qualificação técnica, econômica e operacional estabelecidas no instrumento convocatório.
+
+
+Não será admitida a participação de cooperativas quando a natureza da contratação não for compatível com o regime jurídico próprio dessas entidades ou
+quando a execução do objeto pressupuser relação típica de fornecimento empresarial, observadas as disposições legais e os entendimentos dos órgãos de
+controle aplicáveis.
+
+
+As condições de habilitação e qualificação técnica deverão ser estabelecidas de forma proporcional às características e aos riscos da contratação,
+buscando assegurar que o fornecedor possua capacidade suficiente para realizar o fornecimento, a instalação, a garantia e o suporte técnico
+eventualmente exigidos, sem estabelecer requisitos que restrinjam indevidamente a competitividade do certame.
+
+
+
+Condições de entrega, instalação e recebimento
+O equipamento deverá ser entregue em remessa unica, no prazo máximo de 15 (quinze) dias corridos, contados da
+
+
+
+                                                                                                                                                      5 de 20
+emissão da Ordem de Fornecimento, Nota de Empenho ou instrumento equivalente, salvo prazo diverso expressamente estabelecido no Termo de
+Referência. Caso não seja possível a entrega na data assinalada, a empresa deverá comunicar as razões respectivas com pelo menos 3 (três) dias de
+antecedência para que qualquer pleito de prorrogação de prazo seja analisado, ressalvadas situações de caso fortuito e força maior.
+
+
+A entrega deverá ocorrer nas dependências da Universidade Federal do Amazonas, na Coordenação de
+Patrimônio Avenida Rodrigo Otávio, 6.200, Estrada do Aviário, Prédio do Patrimônio, Setor Sul, Campus
+Universitário Senador Arthur Virgílio Filho, 69080-900, Manaus-AM
+
+Todos os custos relacionados ao transporte, seguro, carga, descarga, movimentação, instalação, e nos
+casos montagem, configuração inicial e demais providências necessárias à disponibilização do equipamento em
+condições de funcionamento serão de responsabilidade da Contratada.
+
+
+
+Continuidade operacional
+A Contratada deverá prestar suporte técnico durante o período de garantia, adotando as medidas necessárias para
+preservar o funcionamento adequado da solução e reduzir o tempo de indisponibilidade do equipamento.
+A solução deverá ser fornecida completa e em condições de utilização, não sendo admitida a entrega de equipamento
+cuja operação dependa da aquisição posterior de módulos, componentes ou acessórios expressamente previstos
+como integrantes do objeto.
+
+
+A descrição da solução deverá ser interpretada em conjunto com as especificações técnicas constantes do Termo de
+Referência, que estabelecerá de forma detalhada os requisitos mínimos de desempenho, capacidade, qualidade,
+funcionalidades, garantia, instalação, assistência técnica e demais condições necessárias ao atendimento da
+necessidade administrativa.
+
+
+
+
+8. Estimativa da demanda - quantidade de bens e serviços
+Estimativa das quantidades a serem contratadas
+A estimativa dos quantitativos foi elaborada considerando: o histórico de contratações e aquisições realizadas pela
+Universidade Federal do Amazonas – UFAM; a atual estrutura multicampi da instituição; a quantidade de núcleos de
+acessibilidade setoriais; e a necessidade de continuidade dos serviços institucionais de impressão em grande capacidade.
+
+
+
+ Impressoras Braille
+Como parâmetro de universalização do atendimento acessível, considera-se necessária uma impressora Braille em
+cada unidade da UFAM (Sede e Interior)
+
+
+O quantitativo encontra respaldo no histórico da própria Universidade. No Pregão Eletrônico SRP nº 29/2015, a UFAM
+estimou 1 impressoras Braille no item 23 . A estimativa atual de 6 unidades representa a atualização daquele
+quantitativo para o atendimento dos núcleos de acessibilidade da capital e do interior.
+
+
+Pregão Eletrônico SRP nº 29/2015 https://www.comprasnet.gov.br/ConsultaLicitacoes/download
+/download_editais_detalhe.asp?coduasg=154039&modprp=5&numprp=292015
+
+
+Os quantitativos foram levantados com base nos Núcleos de Acessibilidade de cada Campi, a Universidade Federal
+do Amazonas (UFAM) possui núcleos de atendimento estruturados em 6 campi (o campus sede em Manaus e 5
+unidades no interior do estado).
+
+
+A distribuição descentralizada permitirá a produção local de materiais acadêmicos, provas, comunicados, conteúdos
+pedagógicos e documentos acessíveis, reduzindo o deslocamento de estudantes com deficiência visual e o tempo
+necessário para atendimento das demandas. A estimativa de 6 impressoras Braille considera a disponibilização de
+
+
+
+
+                                                                                                                                           6 de 20
+uma unidade para cada Núcleo de Acessibilidade e Permanência da UFAM, abrangendo o campus-sede, em Manaus,
+e as cinco unidades acadêmicas localizadas no interior do Estado. A distribuição descentralizada permitirá a produção
+local de materiais acadêmicos acessíveis, reduzindo a dependência do campus-sede.
+
+                                            Núcleo de Acessibilidade e
+Item Unidade/Campus da UFAM                                                      Município                   Quantidade estimada
+                                                  Permanência
+  1        Campus -Sede/Manaus                     NAP Manaus                   Manaus/AM                               1
+       Instituto de Ciências Exatas e
+  2            Tecnologia —                        NAP ICET                    Itacoatiara/AM                           1
+                    ICET
+           Instituto de Educação,
+  3             Agricultura e                      NAP IEAA                    Humaitá/AM                               1
+            Ambiente — IEAA
+       Instituto de Ciências Sociais,
+  4              Educação e                        NAP ICSEZ                    Parintins/AM                            1
+            Zootecnia — ICSEZ
+           Instituto de Saúde e
+  5                                                 NAP ISB                      Coari/AM                               1
+           Biotecnologia — ISB
+      Instituto de Natureza e Cultura                                           Benjamin
+  6                                                 NAP INC                                                             1
+                   — INC                                                       Constant/AM
+                                    Quantidade total estimada                                                6 impressoras Braille
+
+
+
+
+Impressoras digitais coloridas de produção de grande porte
+
+
+Estima-se a contratação de duas impressoras digitais coloridas de produção de grande porte, com a seguinte
+distribuição funcional:
+
+
+A previsão de duas unidades proporciona segregação das demandas, capacidade de atendimento simultâneo e
+redundância operacional. Em períodos críticos de processos seletivos, a indisponibilidade de um único equipamento
+poderia comprometer cronogramas institucionais, enquanto a existência de dois equipamentos permite
+contingenciamento e continuidade dos serviços.
+
+
+O histórico de contratações da UFAM demonstra a utilização de equipamentos de produção da linha RISO ComColor.
+O Pregão Eletrônico nº 205/2019 contemplou grandes quantidades de suprimentos para os modelos ComColor 7050R
+e 7150R, enquanto o Pregão Eletrônico nº 54/2016 contemplou serviços de manutenção para equipamento ComColor
+7050.
+
+
+Esses registros evidenciam demanda institucional anterior por, pelo menos, duas referências de equipamentos de
+impressão de alta produtividade. [Pregão Eletrônico nº 205/2019](https://www.comprasnet.gov.br/ConsultaLicitacoes
+/download/download_editais_detalhe.asp?coduasg=154039&modprp=5&numprp=2052019) e [Pregão Eletrônico nº 54
+/2016](https://www.comprasnet.gov.br/ConsultaLicitacoes/download/download_editais_detalhe.asp?
+coduasg=154039&modprp=5&numprp=542016).
+
+
+
+Consolidação e condições para utilização do SRP
+O quantitativo estimado para o Sistema de Registro de Preços corresponde ao limite máximo de demanda durante a
+vigência da ata, não representando obrigação de aquisição integral.
+
+As aquisições deverão ocorrer de forma parcelada, conforme:
+- formalização da demanda pelas unidades interessadas;
+- levantamento patrimonial atualizado;
+- avaliação das condições dos equipamentos existentes;
+- disponibilidade de espaço, energia, rede e demais condições de instalação;
+- existência de servidores capacitados para operação;
+- planejamento dos insumos e da manutenção necessários;
+
+   ITEM                                   DESCRIÇÃO SUCINTA                                           QUANTIDADE ESTIMADA
+
+
+
+                                                                                                                                     7 de 20
+      1                            IMPRESSORA - ESCRITA BRAILLE                                                      6
+      2                      IMPRESSORA DIGITAL DE GRANDE PORTE                                                      2
+  TOTAL                                                                                                              8
+
+
+
+
+9. Catálogos de Soluções de TIC
+Da verificação dos Catálogos de Soluções de TIC e da não aplicação à contratação
+
+Em atendimento às disposições aplicáveis às contratações de Tecnologia da Informação e Comunicação, a Equipe de Planejamento da Contratação
+procedeu à consulta aos instrumentos de padronização disponibilizados pelo Governo Federal, com o objetivo de verificar a existência de solução
+padronizada aplicável ao objeto da presente contratação.
+
+Foi realizada consulta ao portal de Catálogos de Soluções de TIC com Condições Padronizadas, mantido pela Secretaria de Governo Digital –
+SGD /MGI.
+
+Verificou-se que os catálogos nele disponibilizados são estruturados a partir de soluções ofertadas por fabricantes específicos e abrangem,
+predominantemente, licenciamento e subscrição de softwares, plataformas, serviços tecnológicos e respectivos serviços associados, incluindo soluções
+de fabricantes como Microsoft, Google, Adobe, Autodesk, Red Hat, VMware, Qlik, Esri, SUSE, TeamViewer, Graebert, entre outros. Após
+confrontar as soluções atualmente disponibilizadas no referido ambiente com os itens previstos neste Estudo Técnico Preliminar, não foi identificada
+solução padronizada que corresponda à aquisição pretendidas pela Administração.
+
+Os catálogos atualmente disponibilizados concentram-se em soluções de software, licenciamento, subscrições, plataformas e serviços associados de
+fabricantes específicos, não contemplando os equipamentos físicos pretendidos na forma desta contratação. Assim, sua não adoção decorre da
+ausência de correspondência entre as soluções catalogadas e o objeto a ser contratado, restando caracterizada a inaplicabilidade do instrumento ao caso
+concreto.
+
+Na elaboração deste Estudo Técnico Preliminar foram observados, no que couber, os guias, manuais, modelos e demais orientações publicados pelo
+Órgão Central do Sistema de Administração dos Recursos de Tecnologia da Informação – SISP, em conformidade com o art. 8º, § 2º, da IN SGD/ME nº
+94/2022.
+
+
+
+
+10. Aprovação prévia do Órgão Central
+Não se aplica pelo valor, pois a estimativa de R$ 1.841.783,20 está abaixo da alçada de R$ 20 milhões. A hipótese específica de ata aberta à adesão de
+não participantes, prevista no art. 1º, § 3º, da IN nº 94/2022, refere-se a atas de serviços de TIC. Registrar nos autos o enquadramento como compra,
+com atividades acessórias.
+
+
+
+
+11. Cota Reservada ME/EPP
+
+
+O tratamento favorecido às microempresas e empresas de pequeno porte (ME/EPP) observará os arts. 47 a 49 da Lei Complementar nº 123/2006 e os
+arts. 6º, 8º, 9º e 10 do Decreto nº 8.538/2015.
+
+Como o valor total estimado de cada item supera R$ 80.000,00, a análise recai sobre a reserva de até 25% do quantitativo de cada item divisível.
+
+
+Item 1 - Impressora Braille. A entrega e a instalação de cada unidade podem ocorrer de forma independente, pois os equipamentos se destinam a
+núcleos distintos. A reserva de 1 das 6 unidades corresponde a 16,67%. Cada cota manterá os mesmos requisitos técnicos, inclusive quanto a instalação,
+capacitação, garantia e assistência técnica nos locais previstos.
+
+Item 2 - Impressora digital colorida de produção de grande porte. Com apenas 2 unidades, a menor reserva possível seria de 1 unidade, equivalente
+a 50% do item. Como essa divisão supera o limite de 25% e cada equipamento é fornecido integralmente, as 2 unidades ficam na ampla concorrência, da
+qual as ME/EPP também podem participar.
+
+                         Item                           Total     Ampla concorrência                         Cota reservada ME/EPP
+                  Impressora Braille                      6                 5                    1 unidade (16,67%), estimada em R$ 48.447,20
+      Impressora digital colorida de grande porte         2                 2                                       0 unidades
+
+
+
+                                                                                                                                                   8 de 20
+                                                                                                      Valor unitário     Valor total
+Item CATMAT                             Descrição simplificada                         Quantidade
+                                                                                                        estimado          estimado
+  1     633339                  Impressora Braille – ampla concorrência                      5          R$ 48.447,20   R$ 242.236,00
+  2     633339             Impressora Braille – cota reservada para ME/EPP                   1          R$ 48.447,20    R$ 48.447,20
+                   Impressora digital colorida de produção de grande porte – ampla                                          R$
+  3     248443                                                                               2         R$ 775.550,00
+                                             concorrência                                                               1.551.100,00
+                                                                                                                            R$
+                                              Total geral                                    8
+                                                                                                                        1.841.783,20
+
+
+
+
+12. Levantamento de soluções
+Para identificação das soluções disponíveis no mercado, foram realizadas consultas a contratações públicas de objetos semelhantes, disponíveis no Portal
+Nacional de Contratações Públicas – PNCP, no sistema Compras.gov.br e em outros bancos oficiais de preços, bem como pesquisas em sítios eletrônicos
+especializados e solicitações de propostas comerciais a potenciais fornecedores.
+
+
+O levantamento de mercado considerou informações obtidas a partir de pesquisa de soluções disponíveis no mercado nacional, consulta a fornecedores
+especializados e análise das características técnicas de equipamentos de produção digital compatíveis com a necessidade identificada.
+
+
+
+Objetivos do levantamento
+O levantamento de mercado teve como principais objetivos:
+
+
+Identificar fornecedores e fabricantes que disponibilizem equipamentos e compatíveis com as necessidades da UFAM;
+Verificar as características técnicas, capacidade produtiva, recursos de alimentação, impressão, digitalização e acabamento disponíveis nas soluções
+existentes no mercado;
+Avaliar a existência de soluções tecnicamente equivalentes ou superiores capazes de atender aos requisitos definidos pela Administração; Identificar os
+preços praticados no mercado para equipamentos com características compatíveis com a solução pretendida; Avaliar as condições de garantia, assistência
+técnica, suporte e disponibilidade de peças e componentes necessários à manutenção da solução durante sua vida útil;
+
+
+Subsidiar a definição dos requisitos técnicos do objeto e a estimativa do valor da contratação, de modo a assegurar a escolha de solução adequada ao
+interesse público e compatível com os princípios da economicidade, eficiência e competitividade.
+O levantamento contemplou três categorias de equipamentos, destinadas a finalidades distintas no âmbito da Universidade Federal do Amazonas –
+UFAM:
+I – impressora Braille, voltada à produção de materiais acessíveis para pessoas com deficiência visual;
+II – impressora de produção digital colorida de grande porte, destinada à produção institucional de materiais gráficos para COMPEC.
+
+A partir das pesquisas realizadas, foram identificadas as seguintes alternativas para atendimento da necessidade:
+
+
+
+
+Solução 1 – Aquisição dos equipamentos via Pregão SRP
+
+
+Consiste na aquisição definitiva das impressoras Braille, e de produção digital colorida de grande porte, incluindo, conforme as especificações de cada
+item, acessórios, softwares, instalação, configuração, treinamento, garantia e assistência técnica. Essa alternativa permite que a UFAM mantenha os
+equipamentos permanentemente disponíveis, com autonomia para organizar a produção de acordo com as demandas acadêmicas e administrativas, sem
+depender de prazos de fornecedores externos. Também possibilita a utilização continuada dos bens durante sua vida útil, bem como a incorporação dos
+equipamentos ao patrimônio institucional.
+
+
+
+
+                                                                                                                                                  9 de 20
+Solução 2 – Locação dos equipamentos
+
+
+A locação consiste na disponibilização temporária dos equipamentos por empresa especializada, normalmente acompanhada de manutenção preventiva e
+corretiva, reposição de peças, suporte técnico e, em determinadas contratações, fornecimento de insumos. Essa alternativa pode reduzir o investimento
+inicial e os riscos relacionados à obsolescência tecnológica. Todavia, gera despesa continuada e dependência contratual, podendo apresentar custo total
+superior à aquisição quando os equipamentos forem utilizados por período prolongado.
+No caso das impressoras Braille, verificou-se que a oferta de locação é mais restrita, em razão da especialização dos equipamentos e da menor
+quantidade de empresas atuantes nesse segmento. A limitação de fornecedores pode reduzir a competitividade, elevar os custos e dificultar a contratação
+de assistência técnica local, especialmente na Região Norte.
+
+
+
+
+Solução 3 – Contratação de serviços de impressão e produção sob demanda
+
+Essa solução consiste na contratação de empresas especializadas para produzir os materiais sempre que houver demanda, sem
+aquisição ou locação dos equipamentos pela Universidade. A terceirização pode ser adequada para demandas eventuais ou de baixo volume, pois elimina
+os custos de aquisição, manutenção, armazenamento de insumos e operação dos equipamentos. Entretanto, quando as demandas são frequentes,
+diversificadas ou urgentes, essa alternativa pode resultar em maior custo acumulado, além de sujeitar a Administração aos prazos e à capacidade
+operacional dos fornecedores.
+
+
+A produção externa também pode limitar a realização de testes, ajustes e protótipos, especialmente no caso das impressões 3D e Braille. Para a produção
+gráfica institucional, a terceirização pode dificultar o atendimento de solicitações urgentes e demandar sucessivas contratações ou emissão de ordens de
+serviço.
+
+Também devem ser considerados os riscos relacionados ao transporte dos materiais, às revisões e reimpressões, à padronização dos produtos e, quando
+aplicável, ao tratamento externo de documentos que contenham informações institucionais de acesso restrito.
+
+
+
+
+Características do mercado fornecedor
+
+
+O mercado de impressoras Braille apresenta caráter especializado, sendo composto por fabricantes, representantes, distribuidores e empresas voltadas à
+comercialização de tecnologias assistivas. Em razão dessa especialização, há menor quantidade de fornecedores quando comparada ao mercado de
+impressoras convencionais, devendo a Administração estabelecer requisitos técnicos compatíveis com sua necessidade, evitando especificações que
+restrinjam injustificadamente a competição.
+O mercado de impressoras de grande porte apresenta maior diversidade de fabricantes, modelos e tecnologias. Os equipamentos disponíveis
+variam quanto ao processo de impressão, dimensões da área de construção, precisão, velocidade, conectividade, recursos de segurança e aplicações.
+Dessa forma, as especificações devem considerar a finalidade institucional e o nível de desempenho necessário, sem indicação indevida de marca ou
+modelo.
+
+
+
+
+13. Análise comparativa de soluções
+Análise comparativa das soluções
+
+
+
+A análise considera o atendimento às necessidades da Universidade Federal do Amazonas (UFAM) relativas à impressão em Braille e à produção gráfica
+digital colorida de grande porte, no âmbito do Processo nº 23105.039647/2026-04. O escopo de TIC compreende as impressoras Braille e as impressoras
+digitais coloridas de produção de grande porte, conforme o Parecer nº 5 do CTIC (SEI nº 3451386).
+
+Foram avaliadas três formas de atender à demanda: aquisição de equipamentos, locação e terceirização da produção. Para a aquisição, foram comparadas
+duas estratégias: pregão eletrônico com e sem Sistema de Registro de Preços (SRP).
+
+
+
+Matriz qualitativa
+
+  Dimensão      Aquisição por pregão eletrônico         Aquisição por pregão
+                                                                                       Locação dos equipamentos         Terceirização da produção
+   avaliada                com SRP                       eletrônico sem SRP
+                                                                                                                      Condicionado. Depende de
+Atendimento                                                                           Condicionado. Depende de
+               Alto. Permite definir requisitos                                                                       prestador capaz de produzir em
+
+
+
+                                                                                                                                                 10 de 20
+aos            próprios para cada item e exigir    Alto. Permite adotar os mesmos oferta que reúna equipamentos, Braille e atender aos padrões de
+requisitos     testes de aceitação.                requisitos e testes.           software, acessórios e suporte impressão e acabamento
+técnicos                                                                          equivalentes.                  exigidos.
+                                                                                     Alto durante a vigência do
+                                                                                     contrato. A produção             Menor. O atendimento depende
+Autonomia e Alto. Após a instalação, a UFAM
+                                                   Alto. Oferece a mesma             permanece interna e a            da agenda, dos prazos de
+prazo de    pode produzir internamente e
+                                                   autonomia após a instalação.      continuidade depende da          produção e da entrega pelo
+atendimento priorizar demandas urgentes.
+                                                                                     disponibilidade dos              prestador.
+                                                                                     equipamentos locados.
+              Alta. Permite contratar durante a
+Flexibilidade                                      Moderada. Admite entregas         Variável. A inclusão ou          Alta para pedidos pontuais. A
+              vigência da ata, conforme a
+para                                               parceladas, com quantidades e     retirada de equipamentos         produção pode ser demandada
+              necessidade das unidades, a
+implantar                                          cronograma definidos na           depende das condições            por serviço, conforme as
+              disponibilidade orçamentária e a
+por etapas                                         contratação.                      pactuadas.                       condições contratadas.
+              preparação dos locais de instalação.
+                                                                                     Favorável se prevista no
+             Favorável. Garantia e assistência                                                                        Dependente do prestador. A
+Manutenção                                         Favorável. Apresenta as           contrato. O fornecedor pode
+             podem integrar cada item. Após a                                                                         continuidade está vinculada à
+e                                                  mesmas condições da aquisição     assumir manutenção e
+             garantia, a UFAM deve prever                                                                             sua capacidade de produção e ao
+continuidade                                       por SRP.                          substituição, com prazos de
+             manutenção e reposição de peças.                                                                         cumprimento dos prazos.
+                                                                                     atendimento definidos.
+                                                   Alta quando a demanda já
+               Alta quando o atendimento é                                                                            Mais adequada a demandas
+                                                   está definida. É adequada         Variável. Depende do custo
+Adequação      escalonado. Permite requisitar os                                                                      esporádicas. Para produção
+                                                   quando os quantitativos e o       das mensalidades, do nível de
+ao perfil da   quantitativos conforme a demanda                                                                       recorrente, o resultado depende
+                                                   calendário de implantação         utilização e da cobertura do
+demanda        se concretize, até o limite                                                                            do custo por serviço, dos
+                                                   podem ser confirmados desde o     suporte.
+               registrado.                                                                                            volumes e dos prazos exigidos.
+                                                   início.
+
+
+
+
+Conclusão
+
+Recomenda-se a aquisição por pregão eletrônico, com Sistema de Registro de Preços e adjudicação por item, por ser a estratégia mais indicada para
+o cenário de implantação escalonada. A aquisição permite à UFAM manter a produção internamente e estabelecer requisitos próprios para impressão
+Braille e produção gráfica digital. A adjudicação por item permite a participação de fornecedores especializados em cada categoria. O SRP, por sua vez,
+permite contratar as unidades à medida que as demandas forem confirmadas e os locais estiverem aptos a receber os equipamentos.
+
+Para fundamentar essa escolha nos autos, a equipe de planejamento deverá registrar a previsão de atendimento por unidade e indicar quais entregas
+poderão ocorrer em momentos distintos. Cada item deverá contemplar os componentes necessários ao seu funcionamento, incluindo, conforme aplicável,
+software, acessórios, instalação, configuração, testes, capacitação, garantia e assistência técnica.
+
+
+
+
+14. Registro de soluções consideradas inviáveis
+Registro de soluções consideradas inviáveis
+
+Em atendimento ao § 1º do art. 11 da Instrução Normativa SGD/ME nº 94/2022, registram-se as soluções consideradas inviáveis para o atendimento
+integral da demanda da UFAM por impressão em Braille e produção gráfica digital colorida de grande porte.
+
+   Solução                    Descrição                                                 Justificativa da inviabilidade
+             Disponibilização temporária de            O levantamento de mercado não demonstrou a existência de oferta de locação que atendesse
+Locação de   impressoras para operação nas             integralmente aos requisitos dos dois tipos de equipamento, incluindo compatibilidade com o
+equipamentos unidades da UFAM, mediante                software de transcrição Braille, recursos de acabamento gráfico e assistência técnica nas
+             pagamento periódico.                      unidades atendidas.
+              Contratação de prestador externo para    A solução não assegura a capacidade de produção interna necessária para que a UFAM priorize
+Terceirização produzir e entregar materiais em         demandas urgentes e ajuste a produção à rotina das unidades. O levantamento também não
+da produção Braille e impressos gráficos digitais,     demonstrou oferta que atendesse, de forma equivalente, aos requisitos de produção em Braille,
+              mediante solicitação.                    acabamento gráfico e prazo de entrega.
+
+Diante dessas limitações, fica dispensado o cálculo do Custo Total de Propriedade (TCO) das duas soluções acima, nos termos do dispositivo citado.
+
+A aquisição por pregão eletrônico sem Sistema de Registro de Preços permanece tecnicamente viável. O pregão eletrônico com Sistema de Registro de
+Preços é a estratégia recomendada por permitir que as aquisições ocorram por etapas, conforme a confirmação da demanda e a preparação das unidades
+para receber os equipamentos.
+
+
+                                                                                                                                                11 de 20
+15. Análise comparativa de custos (TCO)
+Comparação econômica pelo Custo Total de Propriedade (TCO)
+
+A comparação deve adotar o mesmo horizonte de análise, volume estimado de produção e nível de serviço para todas as alternativas. Para a aquisição, o
+TCO deve incluir o preço dos equipamentos, frete, instalação, configuração, testes, capacitação, licenças, insumos, energia, manutenção, peças e
+destinação final, conforme aplicável. Os componentes já incluídos no preço ofertado devem ser computados uma única vez.
+
+Alternativa     Componentes econômicos a comparar
+Aquisição       Preço das unidades efetivamente contratadas e custos de implantação, operação e manutenção ao longo do período. A vantagem
+com SRP         econômica potencial decorre da possibilidade de ajustar as aquisições à demanda e evitar compras antecipadas.
+Aquisição       Mesmas categorias de custo da aquisição com SRP, considerando os quantitativos e o cronograma assumidos no contrato. Com
+sem SRP         condições equivalentes de fornecimento e utilização, o custo por equipamento pode ser semelhante.
+                Mensalidades ao longo do período, instalação, franquias ou excedentes, insumos, licenças e serviços que não estejam incluídos na
+Locação
+                mensalidade.
+                Preço por página, lote ou serviço equivalente, multiplicado pelo volume projetado, acrescido de acabamento, logística e demais serviços
+Terceirização
+                cobrados à parte.
+
+A pesquisa de preços da aquisição fornece a base para estimar o desembolso inicial. A comparação monetária do TCO depende também de propostas
+equivalentes de locação e terceirização e de estimativas de operação e manutenção para cada tipo de impressora. Até que esses dados sejam
+consolidados, a vantagem econômica do SRP é potencial e está associada ao escalonamento das compras. A matriz sustenta a escolha pela adequação
+ao atendimento da demanda, sem quantificar economia entre as alternativas.
+
+
+
+
+16. Descrição da solução de TIC a ser contratada
+Descrição da solução de TIC a ser contratada
+
+A solução consiste no registro de preços, mediante pregão eletrônico, para a eventual aquisição de impressoras Braille e impressoras digitais
+coloridas de produção de grande porte, destinadas ao atendimento das demandas de acessibilidade e de produção gráfica da Universidade Federal do
+Amazonas (UFAM), no âmbito do Processo nº 23105.039647/2026-04.
+
+A contratação será estruturada em dois itens independentes, com adjudicação por item:
+
+                                    Quantidade
+Item          Equipamento                                                                        Finalidade
+                                     estimada
+                                                  Produção interna de materiais didáticos, acadêmicos e institucionais em Braille, com compatibilidade
+1      Impressora Braille           6 unidades
+                                                  com o software de transcrição adotado pela UFAM.
+       Impressora digital colorida                Produção interna de materiais gráficos institucionais, com impressão colorida e monocromática, frente
+2                                  2 unidades
+       de produção de grande porte                e verso, e recursos de digitalização e acabamento conforme as especificações do Termo de Referência.
+
+O fornecimento de cada item compreenderá, conforme aplicável, a entrega, os acessórios e as licenças necessários ao funcionamento, a instalação, a
+configuração, os testes de aceitação, a capacitação dos usuários, a garantia e a assistência técnica. As aquisições poderão ocorrer por etapas, conforme a
+demanda das unidades e a disponibilidade orçamentária, observados os quantitativos e as condições da ata.
+
+As impressoras 3D ficam excluídas do escopo desta contratação de TIC, conforme o Parecer nº 5 do CTIC (SEI nº 3451386).
+
+
+
+Assistência Técnica e Garantia
+A assistência técnica poderá ser prestada diretamente pela(s) contratada(s) ou por empresa(s) autorizada(s) pelo(s)
+fabricante(s). Não deverá ser exigida sede ou assistência técnica instalada em Manaus sem demonstração de sua
+indispensabilidade. Entretanto, todos os custos logísticos necessários ao atendimento da garantia deverão estar
+incluídos nas propostas.
+
+Cada equipamento deverá possuir garantia legal e garantia contratual mínima de 12 meses, ou prazo superior
+oferecido pelo fabricante, contado do primeiro dia útil subsequente ao recebimento definitivo. Se a garantia do
+fabricante for inferior, a Contratada deverá complementá-la sem custo adicional.
+Para a impressora de produção digital, deverá ser preservado o início do atendimento em até 2 dias úteis e a
+conclusão do reparo em até 10 dias úteis, salvo justificativa formal aceita pela Administração. A exigência de
+equipamento provisório compatível deverá ser avaliada no Termo de Referência segundo criticidade, viabilidade e
+
+
+
+                                                                                                                                                     12 de 20
+proporcionalidade.
+
+
+Sustentabilidade
+Além dos critérios de sustentabilidade eventualmente inseridos na descrição do objeto, deverão ser observados os requisitos ambientais aplicáveis à
+aquisição, considerando as características do equipamento e as disposições constantes do Guia Nacional de Contratações Sustentáveis, bem como da
+legislação ambiental pertinente.
+
+Nos termos do Decreto nº 2.783, de 17 de setembro de 1998, e da Resolução CONAMA nº 267, de 14 de novembro de 2000, não será admitida a oferta
+de produto ou equipamento que contenha ou faça uso de substâncias que destroem a Camada de Ozônio – SDO abrangidas pelo Protocolo de Montreal,
+quando aplicável ao equipamento e aos seus componentes.
+Quando houver regulamentação específica aplicável ao equipamento, deverão ser observados os requisitos de avaliação da
+conformidade, eficiência energética e etiquetagem estabelecidos pelo Instituto Nacional de Metrologia, Qualidade e Tecnologia – INMETRO e demais
+órgãos competentes.
+A Contratada deverá observar, no que couber, os critérios e práticas de sustentabilidade previstos na Instrução Normativa SLTI/MPOG nº 01, de 19 de
+janeiro de 2010, bem como as demais normas ambientais aplicáveis à fabricação, fornecimento, utilização, manutenção e descarte dos componentes do
+equipamento.
+Sempre que tecnicamente aplicável, deverão ser priorizadas soluções que apresentem eficiência energética, maior vida útil, possibilidade de manutenção
+e substituição de componentes, redução do consumo de insumos e adequada destinação ambiental dos resíduos decorrentes da operação e manutenção do
+equipamento.
+
+
+
+Indicação de marcas ou modelos
+Para fins de elaboração dos documentos técnicos da contratação impressora de produção digital colorida de grande porte, foi adotada como
+equipamento de referência a impressora de produção digital RISO ComColor FT 5430, considerando suas características de desempenho,
+capacidade produtiva, recursos de impressão e possibilidades de acabamento compatíveis com as necessidades identificadas pela Comissão Permanente
+de Concursos – COMPEC.
+
+A utilização da RISO ComColor FT 5430 como equipamento de referência possui caráter exclusivamente técnico e orientativo, tendo servido como
+parâmetro para a identificação das funcionalidades, características de desempenho, capacidade operacional e demais requisitos considerados necessários
+à solução pretendida, bem como para auxiliar na elaboração do Documento de Formalização da Demanda, do Estudo Técnico Preliminar, da pesquisa de
+preços e dos demais artefatos que instruem a contratação.
+
+A indicação da RISO ComColor FT 5430 não constitui exigência de marca ou modelo para a futura contratação. Não será obrigatória a
+apresentação ou o fornecimento do equipamento de referência, sendo admitida a oferta de impressora de produção digital de qualquer fabricante ou
+modelo que atenda integralmente às especificações técnicas mínimas estabelecidas no Termo de Referência.
+
+Dessa forma, eventual proposta de equipamento de marca ou modelo diverso da RISO ComColor FT 5430 deverá ser analisada exclusivamente quanto
+ao atendimento das especificações técnicas estabelecidas no Termo de Referência, não sendo admitida sua desclassificação pelo simples fato de não
+corresponder ao modelo utilizado como referência para o planejamento da contratação.
+
+A adoção de equipamento de referência não deverá ser interpretada como preferência ou direcionamento da contratação. A descrição definitiva do objeto
+será realizada mediante requisitos e especificações técnicas objetivamente definidos, de modo a permitir a participação de diferentes fabricantes e
+fornecedores e assegurar a observância dos princípios da isonomia, competitividade, economicidade e seleção da proposta mais vantajosa para a
+Administração Pública.
+
+
+De qualquer modo serão aceitos equipamentos similares, equivalentes ou de qualidade superior, independentemente da marca ou modelo, desde que
+comprovadamente atendam aos requisitos de capacidade, desempenho, produtividade, qualidade de impressão, formatos e gramaturas de papel, recursos
+de alimentação e acabamento, bem como às demais características técnicas estabelecidas nos documentos da contratação.
+
+
+
+
+17. Estimativa de custo total da contratação
+Valor (R$): 1.841.783,20
+
+Valor estimado da presente contratação foi obtido mediante pesquisa de preços realizada no âmbito do Relatório de Pesquisa de Preços nº 184/2026, em
+observância ao disposto no art. 23 da Lei nº 14.133/2021 e na Instrução Normativa SEGES/ME nº 65/2021.
+
+
+Para composição da estimativa foram obtidas algumas propostas comerciais junto a fornecedores atuantes no segmento de
+equipamentos gráficos e de produção, considerando equipamento com características técnicas compatíveis com aquelas estabelecidas nos documentos de
+planejamento da contratação.
+
+MAPA DE PREÇOS
+
+
+
+                                                                                                                                                 13 de 20
+Impressoras em Braille
+
+    FONTE DA             ORGÃO                                   VALOR
+                                                    QTD                                           LINK DA PESQUISA
+    PESQUISA          /FORNECEDOR                               UNITÁRIO
+                       Instituto Federal
+CONTRATAÇÕES
+                        de Educação –                1          R$ 48.447,20                Nota Fiscal (Link abaixo da tabela)
+  PUBLICAS
+                               ES
+                           Governo
+CONTRATAÇÕES
+                          do Estado                  1         R$ 63.283,33      https://pncp.gov.br/app/editais/25053083000108/2026/71
+  PUBLICAS
+                         do Tocantins
+                           UFSJ –
+                                                                                  https://www.instagram.com/reel/C_0zu-TKNSa/?
+    PORTAL               Universidade
+                                                     1          R$ 40.000,00 utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA%
+ INSTITUCIONAL          Federal de São
+                                                                                                      3D%3D
+                         João delRei
+                          Tecassistiva
+ COTAÇÃO COM
+                          Tecnologia                 1          R$58.900,00                    Cotação anexada ao Processo
+ O FORNECEDOR
+                        e Acessibilidade
+   PESQUISA DE                                                      R$
+                            UFAM                     1                                       Documento anexado ao Processo
+  PREÇO 184/2026                                                31.825,0000
+
+chrome-extension://efaidnbmnnnibpcajpcglclefindmkaj/https://contratos.sistema.gov.br/storage/arp/158154_07_00013_2024/adesao_solicitacao/154048
+/demonstracao/666ab9dc0599114d7fe1fe74ce10a198.pdf?utm_source
+
+Para a definição do valor estimado da aquisição de impressoras Braille, foram consideradas cinco referências de preços, obtidas por meio de
+contratações públicas, consulta a portal institucional, cotação direta com fornecedor especializado e Pesquisa de Preços nº 184/2026 da Universidade
+Federal do Amazonas.
+
+Os valores unitários pesquisados variaram entre R$ 31.825,00 e R$ 63.283,33, resultando em uma média aritmética de R$ 48.491,11 e uma
+mediana de R$ 48.447,20 e o coeficiente de variação amostral é 26,83%.
+
+Para fins de definição do valor estimado da contratação, adota-se a mediana, correspondente a R$ 48.447,20 por unidade.
+
+         ITEM                         QUANTIDADE                               VALOR UNITÁRIO                      VALOR TOTAL
+   IMPRESSORA EM
+                                                6                                 R$ 48.447,20                       R$ 290.683,20
+       BRAILE
+
+
+
+
+Impressora digital de produção colorida de grande porte
+
+     FONTE DA                  ORGÃO
+                                                          QTD             VALOR UNITÁRIO                       LINK DA PESQUISA
+     PESQUISA               /FORNECEDOR
+    COTAÇÃO
+     DIRETA                PURE Importação e
+                                                           1                   R$ 752.868,00              Documento Anexado ao Processo
+      COM                  Conveniência Ltda.
+   FORNECEDOR
+    COTAÇÃO
+     DIRETA
+                            Impressos Manôa                1                   R$ 775.550,00              Documento Anexado ao Processo
+      COM
+   FORNECEDOR
+    COTAÇÃO
+     DIRETA                  Copytec Serviços
+                                                           1                   R$ 800.500,00              Documento Anexado ao Processo
+      COM                     Gráficos Ltda.
+   FORNECEDOR
+  CONTRATAÇÃO
+                                  UFRGS                    1                   R$ 239.000,00                    Link abaixo da tabela
+    PUBLICA
+                                                                                                         https://cnetmobile.estaleiro.serpro.
+  CONTRATAÇÃO                UFVJM – PE nº
+                                                           1                   R$ 207.797,73               gov.br/comprasnet-web/public
+     PUBLICA                  90.030/2025
+                                                                                                                      /compras
+
+https://comprasnet.gov.br/ConsultaLicitacoes/download/download_editais_detalhe.asp?coduasg=153114&modprp=5&numprp=902292026&utm_source
+
+
+
+
+                                                                                                                                                  14 de 20
+Para a definição do valor estimado da aquisição da impressora digital de produção de grande porte, foram consideradas cinco
+referências de preços, sendo três obtidas mediante cotações diretas com fornecedores especializados e duas decorrentes de
+contratações públicas de objetos de natureza similar.
+
+Os preços unitários pesquisados variaram entre R$ 207.797,73 e R$ 800.500,00, resultando em média aritmética de R$ 555.143,15 e mediana de
+R$ 752.868,00.
+
+
+Verifica-se que a média aritmética foi significativamente influenciada pelos dois menores valores provenientes das contratações públicas, que se
+encontram em patamar consideravelmente inferior às três propostas comerciais obtidas para a configuração específica pretendida pela Administração. As
+cotações diretas apresentam maior concentração de preços, situando-se entre R$ 752.868,00 e R$ 800.500,00, indicando maior aderência entre si quanto
+ao valor de mercado da solução pesquisada.
+
+As duas referências de contratações públicas estão abaixo das três cotações diretas, o que reduz a média geral e explica a maior parte da dispersão. Para a
+pesquisa de preços, a diferença indica que é preciso verificar se os equipamentos e as condições de fornecimento são equivalentes, incluindo acessórios,
+instalação e garantia. A coluna das cotações diretas mostra o efeito dessa separação. A análise técnica justificar o uso apenas dessas três cotações, a
+mediana será de R$ 775.550,00 por unidade.
+
+
+
+Para estimar o valor unitário da impressora digital colorida de produção de grande porte, foram consideradas as três cotações diretas obtidas junto aos
+fornecedores PURE Importação e Conveniência Ltda., Impressos Manôa e Copytec Serviços Gráficos Ltda., nos valores de R$ 752.868,00, R$
+775.550,00 e R$ 800.500,00, respectivamente. As propostas foram obtidas para o objeto pretendido pela UFAM, sob condições comparáveis de
+fornecimento.
+
+As referências da UFRGS, no valor de R$ 239.000,00, e da UFVJM, no valor de R$ 207.797,73, foram mantidas no levantamento como referências de
+mercado. Para fins de cálculo, essas referências foram desconsideradas porque os documentos consultados não permitiram comprovar a equivalência
+com a solução pretendida pela UFAM.
+
+Considerando apenas as três cotações diretas com fornecedores (R$ 752.868,00, R$ 775.550,00 e R$ 800.500,00): Média aritmética: R$ 776.306,00
+por unidade. Mediana: R$ 775.550,00 por unidade.
+
+Assim, para fins de planejamento da contratação, estabelece-se o valor unitário estimado de R$ 775.550,00.
+
+           ITEM                      QUANTIDADE                       VALOR UNITÁRIO                         VALOR TOTAL
+ IMPRESSORA DIGITAL
+    COLORIDA DE
+                                             2                            R$ 775.550,00                         R$ 1.551.100
+      GRANDE
+       PORTE
+
+
+
+
+Resultado do levantamento
+O levantamento de mercado demonstrou a existência de soluções para diversas impressoras capazes de atender as necessidades da instituição, não se
+verificando, nesta etapa, a necessidade de desenvolvimento de solução específica ou de adoção de alternativa diversa da aquisição de equipamento
+permanente.
+
+A partir do levantamento realizado, considerando as contratações públicas similares, pesquisas de mercado, consultas em sítios
+eletrônicos especializados, propostas comerciais obtidas junto a fornecedores e os dados constantes da Pesquisa de Preços nº 184/2026, foram definidos
+os valores unitários estimados para cada grupo de equipamentos.
+
+                                                                            VALOR
+              ITEM                               QTD                                                          VALOR TOTAL
+                                                                           UNITÁRIO
+  IMPRESSORA EM BRAILLE                           6                        R$ 48.447,20                         R$ 290.683,20
+   IMPRESSORA DIGITAL
+   COLORIDA DE GRANDE                             2                       R$ 775.550,00                          R$ 1.551.100
+         PORTE
+                                        VALOR TOTAL                                                            R$ 1.841.783,20
+
+
+
+
+                                                                                                                                                    15 de 20
+18. Justificativa técnica da escolha da solução
+Justificativa técnica da escolha da solução
+
+A Universidade Federal do Amazonas (UFAM) optou pela aquisição de impressoras Braille e impressoras digitais coloridas de produção de grande
+porte, mediante pregão eletrônico com Sistema de Registro de Preços (SRP) e adjudicação por item. A aquisição permite manter a produção nas
+unidades da Universidade, com controle sobre a qualidade dos materiais, os prazos de entrega e a prioridade das demandas acadêmicas e institucionais.
+
+Para a impressão Braille, a compatibilidade com o software de transcrição utilizado pela UFAM permite aproveitar o fluxo de trabalho das equipes
+responsáveis pela preparação dos materiais acessíveis. A disponibilidade dos equipamentos nas unidades atendidas favorece a produção e a revisão de
+materiais didáticos em tempo compatível com o calendário acadêmico. Para a produção gráfica digital, a capacidade de impressão colorida e
+monocromática, frente e verso, e os recursos de acabamento previstos no Termo de Referência permitem executar internamente as etapas necessárias à
+entrega dos materiais institucionais.
+
+A adjudicação por item permite definir requisitos e critérios de aceitação próprios para cada categoria de equipamento e viabiliza a participação de
+fornecedores especializados. O SRP é adequado à implantação por etapas, pois permite programar as aquisições conforme a confirmação da demanda e a
+preparação dos locais de instalação.
+
+      Risco técnico identificado                                  Medida prevista                                          Benefício esperado
+Incompatibilidade entre o                                                                                      Confirmar o funcionamento antes do
+                                          Verificar os requisitos de instalação e realizar testes de aceitação
+equipamento e o software ou a                                                                                  recebimento definitivo e reduzir retrabalho na
+                                          com arquivos e rotinas representativos do uso da Universidade.
+infraestrutura da UFAM                                                                                         implantação.
+                                          Testar, conforme o item, a legibilidade dos pontos em Braille e a
+Desempenho ou qualidade de                                                                                  Receber equipamentos aptos a produzir os
+                                          qualidade de impressão, frente e verso e acabamento dos
+impressão abaixo do especificado                                                                            materiais exigidos em cada unidade.
+                                          materiais gráficos.
+                                                                                                      Reduzir o tempo de indisponibilidade e o
+Paralisação por falha do equipamento Definir condições de garantia, prazos de atendimento e cobertura
+                                                                                                      impacto sobre as atividades acadêmicas e
+ou dificuldade de assistência        de assistência técnica para os locais de instalação.
+                                                                                                      administrativas.
+                                       Coordenar a entrega com a preparação da infraestrutura e prever        Colocar os equipamentos em operação após o
+Atraso no início da operação por
+                                       instalação, configuração e capacitação dos usuários, conforme          recebimento e aproveitar os recursos
+falta de preparo do local ou da equipe
+                                       aplicável.                                                             contratados.
+
+
+
+19. Justificativa econômica da escolha da solução
+Justificativa econômica da escolha da solução
+
+A aquisição de impressoras Braille e de impressoras digitais coloridas de produção de grande porte, por meio de pregão eletrônico com Sistema de
+Registro de Preços (SRP), foi considerada a alternativa mais adequada sob o aspecto econômico para a implantação por etapas na Universidade Federal
+do Amazonas (UFAM). A estratégia permite ajustar o desembolso à demanda efetiva das unidades e à disponibilidade orçamentária.
+
+A estimativa foi elaborada com base nas medianas dos preços selecionados para cada item, conforme a análise crítica da pesquisa de preços.
+
+                                   Item                                       Quantidade estimada          Mediana unitária         Valor total estimado
+Impressora Braille                                                        6                              R$ 48.447,20            R$ 290.683,20
+Impressora digital colorida de produção de grande porte                   2                              R$ 775.550,00           R$ 1.551.100,00
+Total                                                                     8                                                      R$ 1.841.783,20
+
+Em relação à aquisição por pregão eletrônico sem SRP, a vantagem econômica está na possibilidade de contratar apenas as unidades necessárias em cada
+etapa. A título de exemplo, caso a demanda inicial seja de seis impressoras Braille e uma impressora digital, o desembolso estimado nessa etapa será de
+R$ 1.066.233,20, equivalente a 57,89% do valor global. Os R$ 775.550,00 correspondentes à segunda impressora digital, cerca de 42,11% do total
+estimado, somente serão desembolsados se a respectiva aquisição for efetivada.
+
+A locação e a terceirização foram consideradas inviáveis para o atendimento integral da demanda, conforme registrado neste estudo. A comparação
+econômica, portanto, concentra-se nas duas estratégias de aquisição. O valor de R$ 1.841.783,20 representa a estimativa para a compra de todas as
+unidades previstas. A economicidade do SRP decorre da possibilidade de evitar a aquisição antecipada de equipamentos e de programar os desembolsos
+conforme a necessidade de cada etapa.
+
+
+
+
+                                                                                                                                                       16 de 20
+20. Planejamento da Contratação
+A presente contratação encontra-se prevista no Plano de Contratações Anual — PCA 2026 da Fundação Universidade do Amazonas, publicado no Portal
+Nacional de Contratações Públicas — PNCP em 21 de maio de 2025, sob o identificador 04378626000197-0-000001/2026. A demanda está
+contemplada nos itens 1555 e 1556, vinculados às classes/grupos 7025 e 7020, e identificada como futura contratação nº 154039-149/2026.
+
+A aquisição está alinhada ao planejamento institucional e às necessidades de modernização da infraestrutura de impressão da Universidade, abrangendo
+soluções destinadas à acessibilidade e à produção digital colorida de grande porte. Contempla, assim, o atendimento às demandas de impressão Braille e
+da Comissão Permanente de Concursos — COMPEC, especialmente quanto à produção de materiais utilizados em concursos e processos seletivos,
+observados os requisitos de volume, qualidade, segurança e cumprimento dos prazos institucionais.
+
+
+
+
+21. Benefícios a serem alcançados com a contratação
+Benefícios a serem alcançados com a contratação
+
+A aquisição de impressoras Braille e de impressoras digitais coloridas de produção de grande porte ampliará a capacidade da Universidade Federal do
+Amazonas (UFAM) de produzir internamente materiais acessíveis e impressos institucionais. Esperam-se os seguintes resultados:
+
+          Benefício esperado                                             Resultado para a UFAM e o público atendido
+Ampliação do acesso a materiais         Disponibilizar materiais didáticos, acadêmicos e institucionais em formato acessível às pessoas cegas usuárias
+em Braille                              do sistema Braille, em prazo compatível com o calendário acadêmico.
+Maior autonomia na produção de          Permitir que as equipes da UFAM produzam, revisem e reimprimam materiais em Braille conforme as
+materiais acessíveis                    necessidades dos usuários, inclusive quando houver atualização de conteúdo ou demandas urgentes.
+Ampliação da capacidade de              Atender às demandas das unidades acadêmicas e administrativas com impressão digital colorida e recursos de
+produção gráfica interna                acabamento, com maior controle sobre a qualidade, os prazos e as prioridades de produção.
+Redução da dependência de               Absorver internamente as demandas de impressão compatíveis com a capacidade instalada, reduzindo a
+serviços externos                       necessidade de encaminhar esses serviços a fornecedores externos.
+Melhor aproveitamento dos
+                                        Programar a aquisição e a instalação conforme a demanda de cada unidade e a preparação dos locais, reduzindo
+equipamentos e dos recursos
+                                        o risco de ociosidade após a entrega.
+públicos
+
+Os resultados poderão ser acompanhados pelo número de materiais produzidos em Braille, pelo volume de demandas gráficas atendidas
+internamente e pelo percentual de solicitações concluídas no prazo acordado.
+
+
+
+
+22. Providências a serem Adotadas
+Providências a serem adotadas
+
+Para viabilizar a entrega, a instalação e o início da operação das impressoras Braille e das impressoras digitais coloridas de produção de grande porte, a
+Universidade Federal do Amazonas (UFAM) deverá adotar as providências a seguir, observadas as condições de cada unidade de destino e os requisitos
+de instalação do equipamento a ser fornecido.
+
+     Providência                                                         Ação a ser adotada pela UFAM
+Definição dos locais    Confirmar as unidades de destino, os endereços, os responsáveis locais e a previsão de entrega e instalação de cada
+e do cronograma         equipamento. Programar as aquisições por etapa, conforme a demanda e a preparação dos locais.
+Verificação do          Conferir as dimensões do local, as condições de acesso para descarga e movimentação, a capacidade de suporte do piso ou
+espaço físico e das     mobiliário e o espaço para operação e manutenção. Para as impressoras digitais de grande porte, verificar também as condições
+condições de acesso     de ventilação e climatização, conforme os requisitos do fabricante.
+Verificação da
+                        Conferir a tensão, a capacidade dos circuitos, as tomadas, o aterramento e as proteções necessárias. Providenciar os ajustes
+infraestrutura
+                        identificados antes da instalação.
+elétrica
+                        Disponibilizar os computadores, as interfaces e os pontos de rede necessários, conforme o item. Para as impressoras Braille,
+Preparação dos
+                        verificar a compatibilidade com o software de transcrição utilizado pela UFAM e preparar arquivos representativos para os
+recursos de TIC
+                        testes de impressão.
+Preparação das          Indicar os servidores que operarão os equipamentos e organizar sua participação na capacitação prevista no Termo de
+equipes e dos           Referência. Planejar a disponibilidade dos insumos que estiverem a cargo da UFAM, incluindo papel apropriado para impressão
+insumos                 Braille e materiais para produção gráfica.
+
+
+
+
+                                                                                                                                                       17 de 20
+Fiscalização e          Designar os responsáveis pelo acompanhamento contratual e organizar a verificação da instalação e dos testes de aceitação,
+recebimento             conforme o Termo de Referência. Registrar os resultados dos testes e as pendências a corrigir antes do recebimento definitivo.
+
+A UFAM deverá verificar as condições de cada local antes de programar a entrega. Caso sejam identificadas adequações, a unidade responsável deverá
+registrar a intervenção necessária, o prazo e, quando houver, o custo previsto. A instalação, a configuração e a capacitação previstas no Termo de
+Referência serão executadas pela contratada, com acompanhamento da UFAM.
+
+
+
+
+23. Justificativa para o Parcelamento ou não
+Considerando que o objeto da contratação compreende a aquisição de impressoras Braille e impressora de produção digital colorida de grande porte,
+recomenda-se o parcelamento da solução por item, tendo em vista que os equipamentos possuem características técnicas, funcionalidades, aplicações e
+mercados fornecedores distintos.
+
+
+O parcelamento mostra-se técnica e economicamente viável, pois permite a participação de empresas especializadas
+em cada segmento, amplia a competitividade do certame e favorece a obtenção da proposta mais vantajosa para a
+Administração. A reunião de todos os equipamentos em lote único poderia restringir indevidamente a
+competição, uma vez que nem todos os fornecedores comercializam simultaneamente as três categorias de
+impressoras.
+
+Nas contratações de TIC, a Instrução Normativa SGD/ME nº 94/2022 determina que a Equipe de Planejamento avalie o parcelamento da solução em
+tantos itens quantos se demonstrarem técnica e economicamente viáveis, visando ao melhor aproveitamento dos recursos disponíveis no mercado e à
+ampliação da competitividade, sem perda da economia de escala.
+
+Conforme o entendimento do Tribunal de Contas da União, através da Súmula 247:
+
+                                  É obrigatória a admissão da adjudicação por item e não por preço global, nos editais das licitações para a
+                                  contratação de obras, serviços, compras e alienações, cujo objeto seja divisível, desde que não haja prejuízo para o
+                                  conjunto ou complexo ou perda de economia de escala, tendo em vista o objetivo de propiciar a ampla participação de
+                                  licitantes que, embora não dispondo de capacidade para a execução, fornecimento ou aquisição da totalidade do
+                                  objeto, possam fazê-lo com relação a itens ou unidades autônomas, devendo as exigências de habilitação adequar-se a
+                                  essa divisibilidade.
+
+
+Assim, a adjudicação deverá ocorrer individualmente por item, permitindo que fornecedores distintos sejam
+contratados para cada equipamento, sem prejuízo da integração ou do funcionamento da solução. Os acessórios
+indispensáveis, softwares, instalação, configuração, treinamento e demais componentes necessários ao
+funcionamento de cada impressora deverão permanecer vinculados ao respectivo item, a fim de assegurar a
+compatibilidade técnica e a responsabilidade integral da contratada.
+
+
+
+
+Atendimento art. 3º, I, e 4º da IN SGD/ME nº 94/2022.
+
+O art. 3º determina que não pode haver mais de uma solução de TIC em um único contrato, remetendo aos §§ 2º e 3º do art. 12, que exigem avaliação do
+parcelamento e, quando adequado, contratações separadas para aproveitar melhor o mercado e ampliar a competitividade. O art. 4º trata do impedimento
+que a empresa que fornece a solução de TIC seja também contratada para avaliar, mensurar ou apoiar a fiscalização daquela mesma solução. A
+Administração registra que o objeto da presente contratação não se enquadra nas hipóteses vedadas pelos arts. 3º e 4º da Instrução Normativa SGD/ME
+nº 94/2022.
+
+Dessa forma, o parcelamento por item atende ao disposto no art. 40, inciso V, alínea “b”, e no art. 47, inciso II, da Lei
+nº 14.133/2021, preservando a economia de escala quando aplicável, ampliando a competitividade e evitando a
+concentração injustificada da contratação em um único fornecedor.
+
+
+
+
+24. Adesão da Ata de Registro de Preço
+A possibilidade de adesão de órgãos e entidades não participantes justifica-se pela aplicabilidade das soluções de impressão objeto desta contratação a
+necessidades de acessibilidade informacional e de produção gráfica institucional semelhantes às identificadas pela UFAM.
+
+As impressoras Braille destinam-se à produção de provas, materiais didáticos, comunicados e documentos acessíveis. Sua aquisição por outras
+instituições poderá atender a atividades equivalentes, desde que os equipamentos sejam compatíveis com os softwares de transcrição, os formatos de
+documentos e as condições de utilização dessas instituições.
+
+
+
+
+                                                                                                                                                  18 de 20
+As impressoras digitais coloridas de produção de grande porte destinam-se à produção gráfica de elevado volume, com requisitos de produtividade,
+qualidade e acabamento. Eventuais adesões deverão estar relacionadas a necessidades compatíveis com essas características, demonstradas pelo órgão
+interessado, incluindo a capacidade de operação e as condições de instalação dos equipamentos.
+
+A permissão de adesão possibilita o aproveitamento do procedimento de seleção de fornecedores para essas necessidades específicas, sem dispensar a
+demonstração, pelo interessado, da adequação da solução e da vantagem da contratação.
+
+A autorização de cada adesão ficará à aceitação do fornecedor e à preservação dos prazos e das obrigações assumidas perante a UFAM.
+
+A UFAM poderá rejeitar solicitações observados os requisitos e os limites legais aplicáveis. Devendo ser explicitadas as condições de avaliação das
+solicitações, considerando a compatibilidade das necessidades do interessado, a capacidade de fornecimento e de atendimento técnico, a aceitação do
+fornecedor e a preservação das demandas da UFAM.
+
+
+
+
+25. Declaração de Viabilidade
+Esta equipe de planejamento declara viável esta contratação.
+
+25.1. Justificativa da Viabilidade
+
+A contratação mostra-se tecnicamente e economicamente viável, considerando a necessidade institucional de aquisição, impressoras Braille e
+impressoras digitais coloridas de grande porte, bem como a existência de soluções disponíveis no mercado capazes de atender às especificações
+definidas.
+
+
+
+
+26. Responsáveis
+Todas as assinaturas eletrônicas seguem o horário oficial de Brasília e fundamentam-se no §3º do Art. 4º do Decreto nº 10.543, de 13 de novembro de
+2020.
+
+
+
+
+                                                         ISRAEL DE JESUS ROCHA
+                                                          Membro da comissão de contratação
+
+
+
+
+                                                         MICHEL DA SILVA SOUSA
+                                                          Membro da comissão de contratação
+
+                                                    Assinou eletronicamente em 01/12/2026 às 14:53:59.
+
+
+
+
+                                                      ARLENA CUNHA DE ALMEIDA
+                                                          Membro da comissão de contratação
+
+                                                    Assinou eletronicamente em 01/12/2026 às 15:10:44.
+
+
+
+
+                                                                                                                                                19 de 20
+  KELLEM DOS SANTOS SALES
+             Integrante Técnico
+
+Assinou eletronicamente em 01/12/2026 às 16:01:47.
+
+
+
+
+    DIOGO SOARES MOREIRA
+           Autoridade TIC- UFAM
+
+Assinou eletronicamente em 01/12/2026 às 15:47:30.
+
+
+
+
+                                                     20 de 20
+

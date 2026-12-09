@@ -1,0 +1,443 @@
+                                                                                                                                                   UASG 160011
+
+
+                                                    4 DIVISAO DE LEVANTAMENTO/MEX/AM
+
+
+                                    Mapa de Gerenciamento de Riscos 28/2026
+
+1. Informações Básicas
+
+Número do Mapa de Gerenciamento de Riscos                               Responsável pela Edição                                        Data de Criação
+28/2026                                                                 ALEXANDRE SILVA DAS VIRGENS                                    16/09/2026 11:01
+Status do Mapa de Gerenciamento de Riscos
+Assinado (Planejamento)
+Objeto do Mapa de Riscos
+Registro de preços para aquisição de materiais, componentes, periféricos, ferramentas e equipamentos de apoio à informática, equipamentos audiovisuais
+
+
+
+2. Histórico de Revisões
+
+
+Nenhuma Revisão encontrada.
+
+
+3. Riscos Identificados
+Número    Risco                   Causa do Risco                                    Fase           Alocado para           Nível do Risco (I x P) Nº Item
+                                  Alterações realizadas durante a fase de
+                                  planejamento sem correspondente atualização
+          DIVERGÊNCIA
+                                  dos demais artefatos; elevada quantidade e
+          ENTRE              OS
+R-01                              diversidade de itens; consolidação de demandas Planejamento      Administração                Extremo
+          ARTEFATOS          DA
+                                  de diferentes Organizações Militares; erros
+          CONTRATAÇÃO
+                                  materiais de numeração, descrição ou referência
+                                  cruzada.
+              Impactos
+  1           Pedidos de esclarecimento e impugnações ao edital por parte dos licitantes.
+  2           Dificuldade e insegurança para as empresas formularem suas propostas comerciais.
+  3           Julgamento equivocado de propostas pelo Agente de Contratação/Pregoeiro.
+             Ações Preventivas
+  P-01       Realizar conferência cruzada final entre ETP, TR, Edital, Anexo A, pesquisa de preços e Responsáveis: DIOGO LUIZ FERREIRA,
+             planilha consolidada, verificando especialmente descrição, numeração, quantitativos, cotas               ANDERSON MODESTO FALCAO,
+             reservadas, valores estimados e requisitos de aceitação.                                                 ALEXANDRE          SILVA    DAS
+                                                                                                                      VIRGENS, LUCAS DE MELO
+                                                                                                                      SILVA
+             Ações de Contingência
+  C-01       Identificada divergência antes da abertura da sessão, promover a correção dos artefatos e a Responsável: ANDERSON MODESTO FALCAO
+             republicação do edital com reabertura de prazos.
+  C-02       Caso identificada durante o certame, avaliar o saneamento sem alteração da substância ou Responsável: ANDERSON MODESTO FALCAO
+             promover a suspensão/cancelamento do item afetado.
+
+Número    Risco                    Causa do Risco                                   Fase              Alocado para          Nível do Risco (I x P) Nº Item
+          ESPECIFICAÇÕES
+          TÉCNICAS                 Diversidade de produtos; necessidade de
+          INADEQUADAS,             compatibilidade com parques existentes;
+R-02                                                                                Planejamento      Administração                 Alto
+          RESTRITIVAS         OU especificações elaboradas sem prévia validação
+          INCOMPATÍVEIS            com o mercado.
+          COM O MERCADO
+               Impactos
+  1            Redução da competitividade, apresentação de impugnações e elevação injustificada dos preços ofertados.
+  2            Ocorrência de itens desertos ou fracassados por ausência de fornecedores aptos.
+  3            Aquisição de produtos ineficazes que não atendem às necessidades operacionais das Organizações Militares.
+              Ações Preventivas
+  P-01        Validar as especificações com a área técnica e com produtos disponíveis no mercado, Responsáveis: ANDERSON MODESTO FALCAO,
+              preservando a possibilidade de produto equivalente ou similar mediante comprovação técnica.                LUCAS DE MELO SILVA
+              Ações de Contingência
+  C-01        Reavaliar a especificação do item afetado, promover diligência técnica e, se a alteração for Responsável: ANDERSON MODESTO FALCAO
+              substancial, cancelar o item para nova contratação ajustada.
+
+
+
+
+                                                                                                                                                          1 de 6
+Número   Risco                    Causa do Risco                                     Fase               Alocado para           Nível do Risco (I x P)   Nº Item
+         ESTIMATIVA          DE Oscilação de mercado; referências não
+         PREÇOS                   equivalentes; custos de frete diferenciados entre
+R-03                                                                                 Planejamento       Administração                  Alto
+         INCOMPATÍVEL             as OMs; intervalo temporal excessivo entre a
+         COM O MERCADO            pesquisa e o certame.
+              Impactos
+ 1            Risco de sobrepreço (onerando o Erário) ou subestimativa (gerando propostas inexequíveis).
+ 2            Ocorrência de licitação deserta ou fracasso dos itens por preços incompatíveis.
+ 3            Atrasos operacionais decorrentes da necessidade de refazer a pesquisa de preços e o certame.
+             Ações Preventivas
+ P-01        Conferir a equivalência técnica das referências, eliminar preços discrepantes e verificar se os Responsáveis: ALEXANDRE          SILVA      DAS
+             valores estimados contemplam frete para todos os locais de entrega, tributos e garantias.                     VIRGENS, LUCAS DE            MELO
+                                                                                                                           SILVA
+             Ações de Contingência
+ C-01        Atualizar a pesquisa de preços dos itens afetados, negociar com licitantes na sessão e, Responsáveis: ALEXANDRE                  SILVA      DAS
+             constatada incompatibilidade insanável, cancelar o item.                                                      VIRGENS, LUCAS DE            MELO
+                                                                                                                           SILVA
+
+Número   Risco                     Causa do Risco                                    Fase               Alocado para      Nível do Risco (I x P) Nº Item
+         DIMENSIONAMENTO Consolidação de demandas de diversas
+         INADEQUADO           OU unidades; alteração de necessidades durante a
+R-04                                                                                 Planejamento       Administração             Alto
+         DUPLICIDADE          DE instrução; ausência de conferência de estoques e
+         DEMANDAS                  saldos anteriores.
+              Impactos
+ 1            Formação de estoques excessivos, desperdício orçamentário e obsolescência de equipamentos.
+ 2            Desabastecimento de itens essenciais por subdimensionamento da real necessidade.
+ 3            Aquisição duplicada de materiais já em estoque e subutilização da Ata de Registro de Preços.
+             Ações Preventivas
+ P-01        Antes da emissão de cada Ordem de Fornecimento, conferir estoques, médias de consumo, Responsáveis: DIOGO LUIZ FERREIRA,
+             aquisições pendentes, saldos da ata e disponibilidade orçamentária da unidade.                           ALEXANDRE          SILVA    DAS
+                                                                                                                      VIRGENS
+             Ações de Contingência
+ C-01        Redimensionar aquisições futuras, não emitir ordens para quantidades desnecessárias e Responsáveis: ALEXANDRE               SILVA    DAS
+             remanejar saldos da Ata respeitando a legislação do SRP.                                                 VIRGENS, DIOGO LUIZ FERREIRA
+
+Número   Risco                    Causa do Risco                                    Fase              Alocado para         Nível do Risco (I x P)       Nº Item
+         AUSÊNCIA             DE
+         INFRAESTRUTURA Incompatibilidade elétrica; falta de espaço
+         O     U                  físico; ausência de pontos de rede lógica
+R-05                                                                                Planejamento      Administração                Alto
+         COMPATIBILIDADE /estruturada; incompatibilidade técnica com
+         PARA UTILIZAÇÃO equipamentos existentes.
+         DOS BENS
+             Impactos
+ 1           Equipamentos novos mantidos ociosos ou armazenados por impossibilidade técnica de instalação.
+ 2           Necessidade de despesas adicionais não previstas para adaptações emergenciais elétricas e prediais.
+ 3           Risco de danos elétricos/físicos aos bens e atraso no atendimento das necessidades da OM.
+             Ações Preventivas
+ P-01        As OMs destinatárias e a área técnica deverão vistoriar e atestar, antes da emissão da Ordem Responsável: DIOGO LUIZ FERREIRA
+             de Fornecimento, espaço físico, tensão elétrica, pontos de rede e compatibilidade.
+             Ações de Contingência
+ C-01        Suspender/reprogramar a entrega do item afetado e elaborar plano emergencial de adequação Responsável: DIOGO LUIZ FERREIRA
+             de infraestrutura com definição de prazos e custos.
+
+Número   Risco                    Causa do Risco                                      Fase                   Alocado para     Nível do Risco (I x P) Nº Item
+         REDUÇÃO             DA Exigências técnicas excessivas; requisitos
+         COMPETITIVIDADE documentais                desproporcionais;     mercado
+R-06                                                                                  Seleção do Fornecedor  Administração            Alto
+         OU FRACASSO DE fornecedor restrito; complexidade logística de
+         ITENS                    entrega em múltiplas OMs.
+              Impactos
+ 1            Ocorrência de itens desertos ou fracassados na sessão pública da licitação.
+ 2            Perda de ganho de escala e aumento dos custos administrativos para realização de novo certame.
+ 3            Retardo expressivo no cronograma de suprimento das Organizações Militares participantes.
+             Ações Preventivas
+ P-01        Manter a adjudicação por item, exigir apenas requisitos necessários e proporcionais e Responsáveis: DIOGO LUIZ FERREIRA,
+             verificar previamente a disponibilidade real dos produtos no mercado.                                       ALEXANDRE         SILVA      DAS
+                                                                                                                         VIRGENS
+             Ações de Contingência
+ C-01        Reavaliar as especificações dos itens fracassados/desertos, atualizar a pesquisa de mercado e Responsáveis: ANDERSON MODESTO FALCAO,
+             realizar novo procedimento licitatório.                                                                     LUCAS DE MELO SILVA
+
+Número   Risco                   Causa do Risco                                  Fase                       Alocado para        Nível do Risco (I x P) Nº Item
+         APLICAÇÃO
+
+
+
+                                                                                                                                                          2 de 6
+         INCORRETA         DAS Elevado número de itens; coexistência de cota
+R-07     COTAS                   principal e reservada; regras distintas de Seleção do Fornecedor   Administração         Alto
+         RESERVADAS OU enquadramento;                 falha    na    conferência
+         DA MARGEM DE documental.
+         PREFERÊNCIA
+             Impactos
+ 1           Erro no julgamento, classificação de propostas ou adjudicação do objeto licitado.
+ 2           Violação do princípio da isonomia e tratamento desigual entre os licitantes.
+ 3           Interposição de recursos, impugnações ou anulação dos atos da licitação.
+            Ações Preventivas
+ P-01       Manter quadro de controle identificando por item a incidência de cota principal, cota Responsáveis: ANDERSON MODESTO FALCAO,
+            reservada, exclusividade ME/EPP, margem de preferência e lista de documentos exigidos.              ALEXANDRE      SILVA DAS
+                                                                                                                VIRGENS
+            Ações de Contingência
+ C-01       Rever o julgamento do item antes da homologação, corrigindo eventual classificação e Responsável: ANDERSON MODESTO FALCAO
+            assegurando o contraditório e a ampla defesa.
+
+Número   Risco                    Causa do Risco                                  Fase                      Alocado para    Nível do Risco (I x P) Nº Item
+         ACEITAÇÃO            DE Ausência de amostras; documentação técnica
+         PRODUTO            QUE incompleta; catálogos comerciais genéricos;
+R-08                                                                              Seleção do Fornecedor     Administração         Extremo
+         NÃO ATENDA ÀS divergência entre o modelo ofertado e a ficha
+         ESPECIFICAÇÕES           técnica.
+              Impactos
+ 1            Adjudicação e recebimento de materiais incompatíveis, defeituosos ou de qualidade inferior.
+ 2            Recusa do material no recebimento com retrabalho em processos de troca e substituição.
+ 3            Comprometimento e paralisação de atividades técnicas e operacionais das OMs.
+             Ações Preventivas
+ P-01        Exigir identificação inequívoca de fabricante, marca e modelo, analisando catálogos e fichas Responsável: ANDERSON MODESTO FALCAO
+             técnicas com apoio da área especialista antes da aceitação.
+             Ações de Contingência
+ C-01        Promover diligência técnica formal; não sendo comprovado o atendimento, recusar a proposta Responsável: ANDERSON MODESTO FALCAO
+             e examinar a proposta subsequente na ordem de classificação.
+
+Número   Risco                   Causa do Risco                                    Fase                       Alocado para  Nível do Risco (I x P) Nº Item
+                                 Lances excessivamente reduzidos; erro de
+         PROPOSTA         COM
+                                 precificação da licitante; não inclusão de frete,
+R-09     INDÍCIOS            DE                                                    Seleção do Fornecedor      Administração       Extremo
+                                 tributos ou garantia; estratégia comercial
+         INEXEQUIBILIDADE
+                                 inviável.
+             Impactos
+ 1           Inadimplemento contratual e não entrega dos materiais por incapacidade financeira do fornecedor.
+ 2           Fornecimento de produtos adulterados, de baixa qualidade ou sem suporte de garantia.
+ 3           Necessidade de cancelamento da contratação e convocação de fornecedores remanescentes a preços superiores.
+            Ações Preventivas
+ P-01       Realizar diligência diante de indícios de inexequibilidade, exigindo planilha detalhada de Responsável: ANDERSON MODESTO FALCAO
+            custos, notas de aquisição, tributos e frete para comprovação da proposta.
+            Ações de Contingência
+ C-01       Não comprovada a exequibilidade, desclassificar a proposta mediante decisão fundamentada e Responsável: ANDERSON MODESTO FALCAO
+            analisar a proposta do licitante subsequente.
+
+Número   Risco                     Causa do Risco                                   Fase                   Alocado para    Nível do Risco (I x P) Nº Item
+         INDISPONIBILIDADE
+         DO PRODUTO OU
+                                   Descontinuidade de modelo; falta de estoque no
+         RECUSA               DO
+R-10                               mercado; erro de proposta; alteração nas Seleção do Fornecedor          Administração           Alto
+         FORNECEDOR           EM
+                                   condições comerciais da licitante.
+         FORMALIZAR             A
+         CONTRATAÇÃO
+              Impactos
+ 1            Recusa do adjudicatário em assinar a Ata de Registro de Preços ou aceitar a Nota de Empenho.
+ 2            Atraso expressivo no início do fornecimento de equipamentos para as Organizações Militares.
+ 3            Necessidade de convocar remanescentes do cadastro de reserva ou relicitar o item.
+             Ações Preventivas
+ P-01        Verificar a disponibilidade do produto no mercado durante o julgamento, formar cadastro de Responsáveis: DIOGO LUIZ FERREIRA,
+             reserva e convocar o adjudicatário na validade da proposta.                                              ALEXANDRE         SILVA      DAS
+                                                                                                                      VIRGENS
+             Ações de Contingência
+ C-01        Convocar licitantes remanescentes do Cadastro de Reserva e instaurar Processo Responsáveis: DIOGO LUIZ FERREIRA,
+             Administrativo Sancionatório contra o fornecedor desistente.                                             ALEXANDRE         SILVA      DAS
+                                                                                                                      VIRGENS
+
+Número   Risco                Causa do Risco                                  Fase                    Alocado para         Nível do Risco (I x P)   Nº Item
+                              Dificuldades logísticas e de transporte; grande
+         ATRASO            NA
+                              dispersão geográfica das OMs destinatárias;
+
+
+
+                                                                                                                                                      3 de 6
+R-11     ENTREGA           DOS falta de estoque do fornecedor; falha no Gestão de Contrato               Administração          Extremo
+         BENS                    planejamento produtivo.
+             Impactos
+ 1           Desabastecimento de componentes e materiais essenciais nas Organizações Militares.
+ 2           Manutenção forçada de equipamentos antigos, defeituosos ou obsoletos em operação.
+ 3           Comprometimento e paralisação do planejamento operacional e de geoinformação das OMs.
+            Ações Preventivas
+ P-01       Emitir Ordens de Fornecimento com identificação clara da OM, endereço, horários, Responsável: DIOGO LUIZ FERREIRA
+            quantitativos e responsável, acompanhando formalmente o prazo de 30 dias.
+            Ações de Contingência
+ C-01       Notificar formalmente o fornecedor ao término do prazo; inexistindo justificativa aceitável, Responsável: DIOGO LUIZ FERREIRA
+            aplicar multas moratórias e rescindir a nota de empenho.
+
+Número   Risco                      Causa do Risco                                  Fase               Alocado para       Nível do Risco (I x P) Nº Item
+         ENTREGA DE BEM
+                                    Erro de separação; transporte inadequado;
+         DANIFICADO,
+                                    substituição unilateral de modelo; falha do
+R-12     INCOMPLETO OU                                                              Gestão de Contrato Administração            Extremo
+                                    fornecedor; conferência insuficiente na
+         EM       DESACORDO
+                                    expedição.
+         COM A PROPOSTA
+              Impactos
+ 1            Impossibilidade de utilização imediata do bem recebido nas Organizações Militares.
+ 2            Retrabalho administrativo na emissão de termos de recusa e gestão de substituições.
+ 3            Atraso no recebimento definitivo e na liquidação/pagamento do processo financeiro.
+             Ações Preventivas
+ P-01        Realizar recebimento provisório com inspeção da quantidade, marca, modelo, integridade Responsáveis: DIOGO LUIZ FERREIRA,
+             física, acessórios e testes de funcionamento e compatibilidade.                                         ALEXANDRE         SILVA      DAS
+                                                                                                                     VIRGENS
+             Ações de Contingência
+ C-01        Recusar o bem mediante termo formal, determinar sua substituição sem ônus para a Responsáveis: DIOGO LUIZ FERREIRA,
+             Administração e suspender a liquidação financeira até a regularização.                                  ALEXANDRE         SILVA      DAS
+                                                                                                                     VIRGENS
+
+Número   Risco                     Causa do Risco                                     Fase                    Alocado para  Nível do Risco (I x P)    Nº Item
+         ACIDENTE            OU
+         ACESSO             NÃO
+                                   Intervenção elétrica sem observância das
+         AUTORIZADO
+                                   normas de segurança (NR-10); ingresso de
+R-13     DURANTE                                                                      Gestão de Contrato      Administração         Alto
+                                   prestadores não identificados; ausência de
+         ENTREGA,
+                                   acompanhamento por fiscais militares.
+         INSTALAÇÃO           OU
+         CONFIGURAÇÃO
+              Impactos
+ 1            Ocorrência de acidentes de trabalho com danos à integridade física de prestadores ou militares.
+ 2            Danos físicos ao patrimônio público, infraestrutura elétrica e de redes da OM.
+ 3            Risco de vazamento de dados ou comprometimento da segurança orgânica das instalações militares.
+             Ações Preventivas
+ P-01        Credenciar previamente a equipe do fornecedor, exigir identificação e cumprimento de normas Responsável: DIOGO LUIZ FERREIRA
+             de segurança (NR-10), acompanhando presencialmente todas as atividades.
+             Ações de Contingência
+ C-01        Paralisar imediatamente qualquer atividade insegura ou não autorizada, revogar acessos Responsável: DIOGO LUIZ FERREIRA
+             lógicos e instaurar apuração administrativa do incidente.
+
+Número   Risco                     Causa do Risco                                  Fase                     Alocado para       Nível do Risco (I x P) Nº Item
+         DESCUMPRIMENTO
+                                   Rede de assistência insuficiente; dificuldade
+         DAS OBRIGAÇÕES
+                                   logística; descontinuidade do fabricante;
+R-14     DE GARANTIA E                                                             Gestão de Contrato       Administração              Alto
+                                   falência do fornecedor; falta de controle dos
+         ASSISTÊNCIA
+                                   prazos.
+         TÉCNICA
+              Impactos
+ 1            Paralisação prolongada de equipamentos defeituosos sem o devido conserto ou substituição.
+ 2            Necessidade de reparo por terceiros gerando custos adicionais indevidos para a Administração.
+ 3            Prejuízo continuado ao funcionamento dos setores operacionais e técnicos das OMs.
+             Ações Preventivas
+ P-01        Cadastrar e acompanhar números de série, datas do Termo de Recebimento Definitivo, prazos Responsáveis: DIOGO LUIZ FERREIRA,
+             de garantia e canais formais de acionamento do fornecedor.                                                   ALEXANDRE         SILVA      DAS
+                                                                                                                          VIRGENS
+             Ações de Contingência
+ C-01        Notificar formalmente a empresa para o cumprimento da garantia no prazo regulamentar; Responsável: ALEXANDRE                   SILVA      DAS
+             persistindo a mora, aplicar sanções e buscar ressarcimento.                                                  VIRGENS
+
+Número   Risco                 Causa do Risco                             Fase                          Alocado para         Nível do Risco (I x P)   Nº Item
+         EXPOSIÇÃO          OU
+                               Envio de mídias/dispositivos à assistência
+         PERDA              DE
+
+
+
+                                                                                                                                                        4 de 6
+R-15      INFORMAÇÕES             técnica sem higienização prévia; descarte Gestão de Contrato              Administração   Alto
+          ARMAZENADAS             incorreto de HDs/SSDs; ausência de cópia de
+          EM EQUIPAMENTOS segurança (backup).
+              Impactos
+ 1            Perda irrecuperável de arquivos cartográficos, dados geográficos e documentos oficiais.
+ 2            Vazamento de dados institucionais sigilosos ou protegidos pela legislação de proteção de dados.
+ 3            Ocorrência de incidente grave de segurança da informação com prejuízos operacionais.
+             Ações Preventivas
+ P-01        Realizar backup completo e efetuar a descaracterização/formatação segura de dados das Responsável: DIOGO LUIZ FERREIRA
+             mídias antes de qualquer manutenção externa ou descarte.
+             Ações de Contingência
+ C-01        Isolar o equipamento/mídia afetado, comunicar formalmente o Oficial de Segurança da Responsável: DIOGO LUIZ FERREIRA
+             Informação e adotar procedimentos de mitigação de incidentes.
+
+Número    Risco                    Causa do Risco                                     Fase                    Alocado para       Nível do Risco (I x P) Nº Item
+          MANUSEIO,
+                                   Ausência de segregação; desconhecimento dos
+          ARMAZENAMENTO
+                                   procedimentos        de     logística    reversa;
+R-16      OU     DESTINAÇÃO                                                           Gestão de Contrato      Administração              Alto
+                                   armazenamento inadequado de resíduos
+          AMBIENTAL
+                                   perigosos.
+          INADEQUADOS
+               Impactos
+ 1             Contaminação ambiental e risco de acidentes/incêndios nos depósitos da Organização Militar.
+ 2             Descumprimento das diretrizes contratuais e legais de logística reversa e sustentabilidade.
+ 3             Possibilidade de responsabilização administrativa e danos à imagem institucional do Exército.
+              Ações Preventivas
+ P-01         Exigir comprovação de logística reversa do fornecedor para pilhas, baterias e eletrônicos e Responsáveis: DIOGO LUIZ FERREIRA,
+              manter a segregação adequada dos resíduos no almoxarifado.                                                    ALEXANDRE         SILVA      DAS
+                                                                                                                            VIRGENS
+              Ações de Contingência
+ C-01         Interromper a destinação inadequada, isolar os materiais e notificar o fornecedor para realizar Responsável: DIOGO LUIZ FERREIRA
+              a retirada de resíduos sob sua responsabilidade.
+
+Número    Risco                     Causa do Risco                                    Fase                 Alocado para       Nível do Risco (I x P) Nº Item
+          FISCALIZAÇÃO OU Sobrecarga de atribuições dos fiscais; falta de
+R-17      RECEBIMENTO               conhecimento técnico; dispersão geográfica das Gestão de Contrato      Administração            Extremo
+          INSUFICIENTE              OMs; ausência de checklists padronizados.
+               Impactos
+ 1             Recebimento definitivo e pagamento por produtos não conformes ou defeituosos.
+ 2             Perda de prazos legais para exigir reparações ou acionar garantias dos bens.
+ 3             Fragilidade na instrução processual para aplicação de sanções administrativas à contratada.
+              Ações Preventivas
+ P-01         Designar previamente gestores e fiscais capacitados, fornecendo TR, Anexo A e roteiros de Responsável: DIOGO LUIZ FERREIRA
+              verificação (checklists), exigindo relatório formal de fiscalização.
+              Ações de Contingência
+ C-01         Suspender a liquidação e o pagamento da nota fiscal caso a conformidade do bem não esteja Responsáveis: DIOGO LUIZ FERREIRA,
+              comprovada e realizar nova vistoria técnica.                                                               ALEXANDRE         SILVA      DAS
+                                                                                                                         VIRGENS
+
+Número    Risco                     Causa do Risco                                  Fase                   Alocado para       Nível do Risco (I x P) Nº Item
+          PERDA               D A Queda generalizada de preços no mercado de
+          VANTAJOSIDADE             TI; surgimento de novas gerações de
+R-18                                                                                Gestão de Contrato     Administração              Alto
+          DOS          PREÇOS equipamentos com melhor custo-benefício;
+          REGISTRADOS               longo período decorrido.
+               Impactos
+ 1             Realização de aquisições por valores superiores aos praticados no mercado.
+ 2             Perda da economicidade e ineficiência na aplicação dos recursos públicos.
+ 3             Aquisição de produtos com tecnologia defasada frente a soluções mais modernas disponíveis.
+              Ações Preventivas
+ P-01         Realizar obrigatoriamente pesquisa atualizada de mercado antes da emissão de novas ordens Responsáveis: ALEXANDRE            SILVA      DAS
+              de fornecimento expressivas ou de prorrogação da Ata.                                                      VIRGENS, LUCAS DE MELO
+                                                                                                                         SILVA
+              Ações de Contingência
+ C-01         Convocar o fornecedor registrado para negociar a redução do preço registrado; não aceitando, Responsável: ANDERSON MODESTO FALCAO
+              cancelar a ata para o item sem aplicação de penalidades.
+
+
+4. Acompanhamento das Ações de Tratamento de Riscos
+
+
+Nenhum acompanhamento incluído.
+
+
+
+
+                                                                                                                                                          5 de 6
+5. Responsáveis / Assinantes
+
+Equipe de Planejamento
+
+
+
+
+                                     DIOGO LUIZ FERREIRA
+                                          Integrante Requisitante
+
+                               Assinou eletronicamente em 11/11/2026 às 15:04:25.
+
+
+
+
+                               ALEXANDRE SILVA DAS VIRGENS
+                                         Integrante Administrativo
+
+                               Assinou eletronicamente em 11/11/2026 às 14:46:33.
+
+
+
+
+                                     LUCAS DE MELO SILVA
+                                            Integrante Técnico
+
+                               Assinou eletronicamente em 11/11/2026 às 14:49:20.
+
+
+
+
+                                                                                    6 de 6
+
