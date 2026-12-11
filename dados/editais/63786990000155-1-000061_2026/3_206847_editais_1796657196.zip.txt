@@ -1,0 +1,246 @@
+===== SEGUNDO AVISO DE PRORROGAÇÃO DE ABERTURA DE LICITAÇÃO.pdf =====
+                                                                                               Página |1
+
+
+
+
+                             SEGUNDO AVISO DE PRORROGAÇÃO DE ABERTURA DE LICITAÇÃO
+                                     PREGÃO ELETRÔNICO Nº 050/2026 - SUPEL
+                                           TIPO: MENOR PREÇO POR ITEM
+
+
+          O Município de Vale do Paraíso/RO, por meio da Superintendência Municipal de Compras e
+          Licitações, torna público, para conhecimento dos interessados, que a sessão de abertura do Pregão
+          Eletrônico nº 050/2026, cujo objeto trata de Contratação de Empresa especializada para
+          prestação de serviços de Transporte Escolar com fornecimento de veículos tipo, micro-ônibus
+          e ônibus, incluindo o abastecimento, limpeza e manutenção, fornecimento de motoristas e
+          monitores em toda a frota contratada, para executar o serviço por quilometragem percorrida
+          KM/MÊS, alunos matriculados no ensino público, destinados à educação básica da rede
+          Municipal Escola Centro Educacional Maria Matilde, Centro de Educação Infantil Pequeno
+          Paraíso, EMEF Professora Ivonete Venâncio, EMEIEF Jorge Teixeira e extensão da rede Estadual
+          de Ensino Escola Tubarão, cujo serviço é de natureza comum e de caráter continuado em
+          regime de dedicação exclusiva. O serviço de transporte é prioritário para atender aos alunos
+          residentes na Zona Rural do Distrito de Santa Rosa para a unidade escolar sediada na Zona
+          Rural do Município de Vale do Paraíso / RO, anteriormente prevista para o dia 23 de dezembro de
+          2026, foi prorrogada.
+
+          A nova data para abertura do certame será no dia 24 de DEZEMBRO de 2026, no mesmo horário e
+          condições estabelecidas no edital.
+
+          A prorrogação se faz necessária em razão da publicação do Primeiro Termo de Adendo
+          Modificador, sendo indispensável a readequação do cronograma para garantir a legalidade e a
+          ampla competitividade do certame.
+
+          As demais disposições do edital permanecem inalteradas.
+
+
+                                                              Vale do Paraiso/RO, 07 de dezembro de 2026.
+
+
+
+
+          RODRIGO DA SILVA SANTOS
+          Superint. de Compras e Lic. / Pregoeiro
+          Portaria nº 8.053/2026
+
+
+
+
+ID: 907888 e CRC: AA27C875
+                Município de Vale do Paraíso
+                63.786.990/0001-55
+                Av. Paraíso, 2601 - Centro
+                valedoparaiso.ro.gov.br
+
+                                      FICHA CADASTRAL DO DOCUMENTO ELETRÔNICO
+
+Tipo do Documento                                                             Identificação/Número                          Data
+Aviso                                                                          SEGUNDO AVISO DE PRORROGAÇÃO                 07/12/2026
+                                                                               DE ABERTURA
+ ID:           907888                                                                                 Processo                Documento
+
+ CRC:          AA27C875
+ Processo:     1-1182/2026
+ Usuário:      RODRIGO DA SILVA SANTOS
+ Criação:      07/12/2026 11:07:59       Finalização: 07/12/2026 11:10:02
+
+MD5:           6B6EC048624E587AD7CDCCA75F002B3C
+SHA256:        0208A094E8ECAD2B0B4526347C5A7496DD7F0241E54518C825C2CA22ADC246E1
+
+Súmula/Objeto:
+SEGUNDO AVISO DE PRORROGAÇÃO DE ABERTURA DE LICITAÇÃO
+
+
+                                                              INTERESSADOS
+SECRETARIA MUNI.DE EDUCACAO (SEMECE).                                              VALE DO PARAISO                  RO   07/12/2026 11:07:59
+
+                                                                   ASSUNTOS
+Contratação de empresa para prestação de serviços de transporte escolar                                                  07/12/2026 11:07:59
+
+                                                        ASSINATURAS ELETRÔNICAS
+
+                RODRIGO DA SILVA SANTOS                                   Superintendente de Compras e Licitações        07/12/2026 11:11:09
+
+
+Assinado na forma do Decreto Municipal nº 6.450/2020.
+
+A autenticidade deste documento pode ser conferida através do QRCode acima ou ainda através do site transparencia.valedoparaiso.ro.gov.br
+informando o ID 907888 e o CRC AA27C875.
+
+
+
+
+DigProc - Gestão Integrada de Documentos e Processos Eletrônicos                                                                   Página 1.
+
+===== PRIMEIRO TERMO DE ADENDO MODIFICADOR AO EDITAL.pdf =====
+                                                                                               Página |1
+
+
+
+
+                             PRIMEIRO TERMO DE ADENDO MODIFICADOR AO EDITAL
+
+
+          PREGÃO ELETRÔNICO Nº 050/2026
+          PROCESSO ADMINISTRATIVO Nº 1-1182/2026
+
+          O Município de Vale do Paraíso/RO, por intermédio da Superintendência Municipal de Compras e
+          Licitações – SUPEL, no uso de suas atribuições legais, torna público, para conhecimento dos
+          interessados, o PRIMEIRO TERMO DE ADENDO MODIFICADOR ao Edital do Pregão Eletrônico nº
+          050/2026, cujo objeto consiste na contratação de empresa especializada para prestação de
+          serviços de transporte escolar, nos termos da Lei Federal nº 14.133/2021, promovendo as seguintes
+          alterações:
+
+              1.   DA ALTERAÇÃO DO ITEM 5.9 DO EDITAL
+
+          Onde se lê:
+
+          5.9. O intervalo mínimo de diferença de valores ou percentuais entre os lances, que incidirá tanto
+          em relação aos lances intermediários quanto em relação à proposta que cobrir a melhor oferta será
+          de R$ 0,30 (Trinta Centavos).
+
+          Leia-se:
+
+          5.9. O intervalo mínimo de diferença de valores ou percentuais entre os lances, que incidirá tanto
+          em relação aos lances intermediários quanto em relação à proposta que cobrir a melhor oferta será
+          de R$ 0,01 (Um Centavo).
+
+              2.   DA INCLUSÃO DE EXIGÊNCIAS NA QUALIFICAÇÃO TÉCNICA
+
+          Ficam acrescidas ao item 15.2 – DOCUMENTAÇÃO RELATIVA À QUALIFICAÇÃO TÉCNICA do
+          instrumento convocatório as seguintes alíneas:
+
+          d) Declaração de disponibilidade dos veículos para a execução dos serviços assumidos pela
+          licitante, informando a marca, o modelo, o ano e a capacidade de transporte de passageiros de
+          cada veículo, DECLARANDO, AINDA, que os serviços serão prestados por motoristas devidamente
+          habilitados, portadores de Carteira Nacional de Habilitação – CNH, na categoria “D” ou “E”,
+          observadas as demais exigências da legislação de trânsito aplicável ao transporte escolar.
+
+          e) Fica a empresa vencedora obrigada a declarar que atenderá integralmente aos horários e
+          percursos previstos pela Secretaria Municipal de Educação, os quais constituem objeto da
+          presente licitação.
+
+
+
+
+ID: 907871 e CRC: 0413A6E1
+                                                                                                 Página |2
+
+
+
+
+              3. DA PUBLICIDADE DAS ALTERAÇÕES E DA PRORROGAÇÃO DA DATA DE ABERTURA DO
+                 CERTAME
+
+          Considerando que as alterações promovidas pelo presente Termo de Adendo Modificador serão
+          publicadas em 07 de dezembro de 2026, e visando assegurar a ampla publicidade e o prazo
+          necessário para que os interessados tomem conhecimento das modificações e promovam
+          eventuais adequações em suas propostas;
+
+          Considerando o disposto no art. 55, inciso II, alínea “a”, da Lei Federal nº 14.133/2021, que
+          estabelece o prazo mínimo de 10 (dez) dias úteis para apresentação de propostas e lances, nas
+          licitações cujo critério de julgamento seja o de menor preço para contratação de serviços comuns;
+
+          Considerando, ainda, o disposto no § 1º do referido artigo, que determina nova divulgação do edital,
+          na mesma forma de sua publicação inicial, quando as modificações realizadas puderem
+          comprometer a formulação das propostas;
+
+          Fica prorrogada a data de abertura da sessão pública para o dia 24 de dezembro de 2026, às
+          08h00min (horário de Brasília), permanecendo inalterado o local de realização e os demais
+          procedimentos previstos no instrumento convocatório.
+
+          Ressalta-se que o intervalo entre a publicação do presente adendo, prevista para 07 de dezembro
+          de 2026, e a nova data de abertura do certame assegura o cumprimento do prazo mínimo legal de
+          10 (dez) dias úteis, observadas as regras de contagem aplicáveis, resguardando os princípios da
+          publicidade, transparência, isonomia e competitividade.
+
+              4.   DAS DEMAIS DISPOSIÇÕES
+
+          Permanecem inalteradas e em pleno vigor as demais cláusulas, condições e exigências do edital e
+          seus anexos que não tenham sido expressamente modificadas pelo presente Termo de Adendo
+          Modificador, passando este a integrar o instrumento convocatório para todos os fins legais.
+
+                                                               Vale do Paraiso/RO, 07 de dezembro de 2026.
+
+
+          RODRIGO DA SILVA SANTOS
+          Superint. de Compras e Lic. / Pregoeiro
+          Portaria nº 8.053/2026
+
+
+          ELIETE DE OLIVEIRA
+          Secretária Municipal de Educação
+          Portaria 7.612/2025
+
+
+
+
+ID: 907871 e CRC: 0413A6E1
+                Município de Vale do Paraíso
+                63.786.990/0001-55
+                Av. Paraíso, 2601 - Centro
+                valedoparaiso.ro.gov.br
+
+                                      FICHA CADASTRAL DO DOCUMENTO ELETRÔNICO
+
+Tipo do Documento                                                             Identificação/Número                                Data
+Adendo                                                                         Modificador (1º)                                   07/12/2026
+
+ ID:           907871                                                                                               Processo        Documento
+
+ CRC:          0413A6E1
+ Processo:     1-1182/2026
+ Usuário:      RODRIGO DA SILVA SANTOS
+ Criação:      07/12/2026 10:59:34       Finalização: 07/12/2026 11:04:57
+
+MD5:           60A126FA749F572B305DD0ED55F2F5DF
+SHA256:        233C12085FC316622BB49CAF287FA4C50BB5D6F158572930C16B52073A193F57
+
+Súmula/Objeto:
+Primeiro Termo de Adendo Modificador
+
+
+                                                              INTERESSADOS
+SECRETARIA MUNI.DE EDUCACAO (SEMECE).                                              VALE DO PARAISO                   RO        07/12/2026 10:59:34
+
+                                                                   ASSUNTOS
+Contratação de empresa para prestação de serviços de transporte escolar                                                        07/12/2026 10:59:34
+
+                                                        ASSINATURAS ELETRÔNICAS
+
+                RODRIGO DA SILVA SANTOS                                   Superintendente de Compras e Licitações              07/12/2026 11:06:33
+
+
+Assinado na forma do Decreto Municipal nº 6.450/2020.
+                ELIETE DE OLIVEIRA                                        SECRETÁRIA MUNICIPAL DE EDUCAÇÃO,                    07/12/2026 11:14:54
+                                                                          CULTURA, ESPORTE
+Assinado na forma do Decreto Municipal nº 6.450/2020.
+
+A autenticidade deste documento pode ser conferida através do QRCode acima ou ainda através do site transparencia.valedoparaiso.ro.gov.br
+informando o ID 907871 e o CRC 0413A6E1.
+
+
+
+
+DigProc - Gestão Integrada de Documentos e Processos Eletrônicos                                                                         Página 1.
+

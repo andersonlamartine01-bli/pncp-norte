@@ -1,0 +1,2434 @@
+                                                                                                                                           UASG 154039
+
+
+                                          FUNDACAO UNIVERSIDADE DO AMAZONAS/AM
+
+
+                                      Estudo Técnico Preliminar 111/2026
+
+1. Informações Básicas
+Número do processo: 23105.027552/2026-30
+
+
+
+
+2. Especificações Técnicas para Contratação
+ESPECIFICAÇÕES TECNICAS RECOMENDADAS PARA OS EQUIPAMENTOS DESTA CONTRATAÇÃO.
+
+
+
+
+OBSERVÂNCIA À PORTARIA SGD/MGI nº 2.715/2023
+
+A presente contratação contempla, entre seus itens, a aquisição de desktops administrativos, notebooks, monitores, tablets, impressoras
+multifuncionais e impressoras 3D equipamentos enquadrados no conceito de estações de trabalho, razão pela qual deverão ser integralmente
+observadas, no planejamento, seleção do fornecedor e gestão da contratação, as disposições constantes da Portaria SGD/MGI nº 2.715, de 21 de junho
+de 2023, que institui o Modelo de Contratação e Gestão de Estações de Trabalho no âmbito dos órgãos e entidades integrantes do Sistema de
+Administração dos Recursos de Tecnologia da Informação – SISP.
+
+Nesse sentido, a definição dos requisitos técnicos, das configurações dos equipamentos, dos critérios de desempenho, garantia, suporte técnico, eficiência
+energética, sustentabilidade, segurança e demais condições pertinentes à solução deverá estar alinhada às diretrizes e parâmetros estabelecidos pela
+referida Portaria, de forma a assegurar padronização tecnológica, adequação às necessidades institucionais, economicidade e eficiência na
+aplicação dos recursos públicos.
+
+A Administração certifica que, para os itens caracterizados como estações de trabalho, foram consideradas as orientações estabelecidas pela Portaria SGD
+/MGI nº 2.715/2023, inclusive quanto ao dimensionamento da solução e à definição das especificações compatíveis com os perfis de utilização previstos
+para os usuários da Instituição.
+
+Registra-se que os desktops, notebooks e monitores que integram a presente contratação foram definidos a partir das necessidades das unidades
+administrativas e acadêmicas, buscando-se estabelecer configurações tecnicamente adequadas às atividades a serem desempenhadas, sem a inclusão de
+características excessivas ou desnecessárias que possam restringir injustificadamente a competitividade do certame.
+
+Quanto às impressoras multifuncionais, embora constituam bens de Tecnologia da Informação e Comunicação, não estão enquadradas como estações
+de trabalho para fins da Portaria SGD/MGI nº 2.715/2023, devendo sua especificação observar os demais normativos aplicáveis às contratações de
+soluções de TIC.
+
+Dessa forma, certifica-se que o planejamento da presente contratação observa as disposições da IN SGD/ME nº 94/2022 e, especificamente quanto à
+aquisição de desktops, notebooks e monitores, as diretrizes estabelecidas pela Portaria SGD/MGI nº 2.715/2023, tendo sido consideradas suas
+determinações na definição, dimensionamento e especificação da solução de estações de trabalho pretendida pela Administração.
+
+CONFIGURAÇÃO PARA DESKTOPS
+
+Processador
+
+Considerando as funcionalidades previstas e os diferentes perfis de utilização dos computadores desktop, contemplando execução simultânea de SEI,
+videoconferência e navegador com múltiplas abas concorrendo com suíte de escritório, foram estabelecidos requisitos mínimos de processamento
+compatíveis com as atividades administrativas a serem executadas nas unidades da UFAM.
+
+As especificações contemplam processadores fabricados pelas principais empresas atuantes no mercado, de modo a ampliar a competitividade do
+certame, evitar direcionamento de marca e permitir a participação de soluções tecnologicamente equivalentes.
+
+Serão admitidos processadores equivalentes ou superiores aos indicados, desde que apresentem desempenho compatível com o perfil definido para cada
+item e sejam plenamente compatíveis com os demais componentes do equipamento, com o sistema operacional e com as aplicações utilizadas pela
+Universidade.
+
+
+
+
+                                                                                                                                                     1 de 36
+O piso de desempenho adotado mostra-se adequado à execução simultânea das aplicações típicas do perfil administrativo, Sistema Eletrônico de
+Informações (SEI), navegador com múltiplas abas, suíte de escritório e ferramentas de videoconferência, garantindo desempenho satisfatório durante a
+vida útil estimada sem incorrer em superdimensionamento.
+
+Os processadores ofertados deverão estar em linha regular de produção e comercialização, não sendo aceitos modelos descontinuados, em fase de
+encerramento do ciclo de vida ou sem suporte ativo do fabricante. A definição desses requisitos busca assegurar desempenho adequado, eficiência
+energética, maior vida útil dos equipamentos e capacidade de atendimento às necessidades atuais e futuras da UFAM.
+
+                             PROCESSADOR                                           DESCRIÇÃO BÁSICA/REQUISITO
+                     Microcomputador com arquitetura x86
+                     corporativa, com suporte 32 e 64 bits,                     AMD Ryzen 5 ou Intel Core i5 ou superiores
+   utilização de sistemas operacionais de 64 bits e controlador de memória
+                     Processamento gráfico integrado ao
+                                                                                                 Obrigatório
+                               processador.
+                       Quantidade mínima de núcleos                                                   4
+                       Quantidade mínima de Threads                                                   8
+                        Sistema de dissipação de calor
+                         dimensionado para a perfeita
+                         refrigeração do processador,
+                         considerando que este esteja
+                    operando em sua capacidade máxima
+                                                                                                 Obrigatório
+                     ininterruptamente, em ambiente não
+                   refrigerado, e sistema de arrefecimento
+                   (cooler) com controle de velocidade de
+                      acordo com a temperatura (rotação
+                                  inteligente)
+   O processador deverá possuir tecnologia de gerenciamento dinâmico de
+  energia, capaz de ajustar automaticamente sua frequência de operação e o
+                                                                                                 Obrigatório
+     consumo energético conforme a carga de processamento, visando à
+      eficiência energética e ao adequado desempenho do equipamento.
+O processador deverá possuir suporte por hardware ao padrão de criptografia
+ AES, ou tecnologia equivalente ou superior, permitindo maior segurança e                        Obrigatório
+             desempenho nas operações de proteção de dados.
+                                                                                   65W em operações normais ( padrão ),
+                   TDP (Thermal Design Power) máximo                               excluindo condições de modo turbo de
+                                                                                             energia dissipada
+
+O modelo do processador ofertado deverá ser explicitado na proposta de fornecimento. O processador deverá estar em linha de produção pelo fabricante
+e ter sido lançado a partir de janeiro de 2023, inclusive.
+
+
+
+
+Memória RAM
+
+Considerando a evolução tecnológica dos sistemas operacionais, das aplicações corporativas e dos requisitos de segurança, bem como as referências
+observadas em contratações mais recentes realizadas por órgãos da Administração Pública, 8GB de RAM mostra-se insuficiente para garantir
+desempenho adequado durante toda a vida útil estimada dos equipamentos. Nesse sentido, para a presente contratação da UFAM, será exigida
+capacidade mínima de 16 GB de memória RAM para os desktops.
+
+A definição considera a necessidade de execução simultânea de sistemas institucionais, Sistema Eletrônico de Informações – SEI, navegadores com
+múltiplas abas, ferramentas de escritório, videoconferência, soluções de segurança, sistemas estruturantes do Governo Federal e demais aplicações
+utilizadas nas rotinas administrativas.
+
+                                                          MEMÓRIA RAM
+
+ Memória RAM instalada de, no mínimo, 16 GB, padrão DDR4, compatível
+                                                                                                DDR4 - 3200 Mhz
+           com o processador e a placa-mãe do equipamento.
+
+  A capacidade inicial poderá ser fornecida em um módulo de 16 GB ou em
+   dois módulos de 8 GB. Quando utilizados dois módulos, estes deverão                                16 GB
+            possuir a mesma capacidade, tecnologia e velocidade.
+
+
+
+
+                                                                                                                                                    2 de 36
+Armazenamento SSD
+
+A utilização de unidades de armazenamento em estado sólido — SSD — constitui solução adequada para os computadores destinados às atividades
+administrativas da Universidade Federal do Amazonas — UFAM, pois proporciona maior velocidade na inicialização do sistema operacional, abertura
+de arquivos e execução dos sistemas institucionais.
+
+Diferentemente dos discos rígidos convencionais, a tecnologia SSD não possui partes mecânicas móveis, apresentando menor incidência de falhas
+relacionadas a vibrações e impactos, menor consumo de energia, funcionamento silencioso e melhor desempenho geral do equipamento.
+
+Considerando que os desktops serão empregados predominantemente em atividades administrativas, tais como elaboração e edição de documentos,
+acesso a sistemas institucionais, navegação na internet, videoconferências e armazenamento de arquivos de trabalho, a capacidade mínima de 256 GB
+mostra-se compatível com a finalidade pretendida, sem gerar aumento desnecessário no custo da contratação.
+
+Dessa forma, será exigida, como unidade principal de armazenamento, unidade SSD com capacidade mínima de 256 GB, admitindo-se capacidade
+superior. Poderão ser ofertadas soluções com interface SATA ou PCIe/NVMe, desde que plenamente compatíveis com o equipamento e atendidos os
+demais requisitos de desempenho estabelecidos. Não será aceita solução composta exclusivamente por disco rígido mecânico — HDD.
+
+                                                    ARMAZENAMENTO SSD
+                 REQUISITO                                                ESPECÍFICAÇÕES MINIMAS
+                                                 Unidade interna de armazenamento em estado sólido 256GB — SSD, baseada em
+Tipo de armazenamento                            memória flash, não sendo aceita solução composta exclusivamente por disco
+                                                 rígido mecânico — HDD.
+                                                 Interface SATA III ou PCIe/NVMe, compatível com a placa-mãe do
+Interface
+                                                 equipamento, admitindo-se tecnologia equivalente ou superior.
+                                                 O SSD deverá apresentar desempenho compatível com a interface e com as
+Desempenho                                       atividades administrativas do equipamento, não sendo necessária a fixação de
+                                                 taxas mínimas específicas de leitura e escrita.
+Recursos                                         Suporte às tecnologias SMART e TRIM, ou funcionalidades equivalentes.
+
+
+
+
+Sistema operacional recomendado
+
+Considerando o encerramento do suporte regular ao Microsoft Windows 10 e a necessidade de utilização de sistema operacional atualizado, seguro e
+compatível com os sistemas institucionais, os desktops destinados às atividades administrativas da Universidade Federal do Amazonas — UFAM
+deverão ser fornecidos com o sistema operacional Microsoft Windows 11 Professional, arquitetura de 64 bits, ou versão mais recente que venha a
+substituí-lo.
+
+                                                 SISTEMA OPERACIONAL
+     O sistema operacional deverá ser fornecido em português do Brasil — PT-BR,
+  previamente instalado, configurado, ativado e pronto para utilização, acompanhado de
+                                                                                                      Obrigatório
+     todos os controladores de dispositivos necessários ao correto funcionamento do
+                                      equipamento.
+    A licença deverá ser original e destinada ao uso definitivo no equipamento, na
+ modalidade OEM ou outra modalidade legítima equivalente, sem cobrança periódica
+                                                                                                      Obrigatório
+   ou necessidade de aquisição posterior de licença para o funcionamento normal do
+                                  sistema operacional.
+  A licença deverá estar vinculada ao equipamento mediante chave digital registrada no
+   firmware, certificado de autenticidade ou outro mecanismo oficial de licenciamento
+                                                                                                      Obrigatório
+ adotado pelo fabricante, permitindo a reinstalação e a reativação do sistema operacional
+                                    quando necessário.
+    O sistema deverá ser entregue na versão estável mais recente disponibilizada e
+ suportada pelo fabricante na data da entrega, com todas as atualizações críticas e de                Obrigatório
+                      segurança disponíveis até aquele momento.
+ equipamento deverá atender integralmente aos requisitos oficiais do sistema operacional,
+   incluindo compatibilidade com arquitetura de 64 bits, firmware UEFI, Inicialização                 Obrigatório
+               Segura — Secure Boot — e módulo de segurança TPM 2.0.
+
+Contratações públicas realizadas em 2025 e 2026 vêm adotando especificações semelhantes, com exigência de Windows 11 Pro de 64 bits, em português
+do Brasil, original, licenciado, instalado e ativado, frequentemente na modalidade OEM.
+
+
+
+
+                                                                                                                                                3 de 36
+Segue uma relação não exaustiva de contratações e procedimentos públicos publicados em 2025 e 2026 que adotaram especificações semelhantes
+para o sistema operacional de desktops e notebooks.
+
+
+
+
+             Órgão/entidade              Contratação/documento                                   Especificação adotada
+                                                               Windows 11 Professional, 64 bits, uso corporativo, em português do Brasil,
+Universidade Federal dos Vales do       Adesão SRP nº 007/2025
+                                                               instalado e licenciado, modalidade OEM, com chave de ativação gravada na BIOS
+Jequitinhonha e Mucuri — UFVJM          — TR nº 81/2025
+                                                               e reconhecimento automático na reinstalação. (UFVJM)
+                                                               Windows 11 Professional 64 bits, PT-BR, modalidade OEM, com chave gravada
+UFVJM                                   Adesão SRP nº 008/2025 na memória flash da BIOS, ativação automática e documentação da licença.
+                                                               (UFVJM)
+                                        Estudo Técnico             Licença Microsoft Windows 11 Professional 64 bits, OEM, pré-instalada e com
+Câmara Municipal de Linhares/ES
+                                        Preliminar nº 22/2025      partição de recuperação do sistema. (CÂMARA MUNICIPAL DE LINHARES)
+                                        Procedimento de
+                                                                   Windows 11 Professional 64 bits instalado, com licença original e mecanismo para
+Prefeitura Municipal de Camaçari        aquisição de
+                                                                   restauração do equipamento ao estado original de fornecimento. (Arquivos
+/BA                                     equipamentos de
+                                                                   Camaçari)
+                                        informática de 2025
+                                                                   Windows 11 Professional 64 bits, devidamente licenciado e pré-instalado,
+Secretaria de Administração do
+                                        Edital e anexos de 2025    justificado pela compatibilidade com soluções corporativas e sistemas
+Estado do Piauí — SEAD/PI
+                                                                   institucionais. (Central de Compras)
+Consórcio Intermunicipal de Gestão Pregão Eletrônico para
+                                                           Windows 11 Pro 64 bits, em português do Brasil, OEM, licenciado para o
+Ampliada da Região Carbonífera — Registro de Preços nº 007
+                                                           fabricante do equipamento e acompanhado dos respectivos drivers. (PNCP)
+CIGA Carbonífera/RS                /2025
+
+
+
+
+Conectividade de Rede
+
+Considerando que os desktops serão utilizados em atividades administrativas nas diversas unidades da Universidade Federal do Amazonas — UFAM,
+inclusive em ambientes com diferentes infraestruturas de rede, os equipamentos deverão possuir solução de conectividade que permita o acesso à rede
+institucional por meio de conexão cabeada Ethernet ou, alternativamente, por rede sem fio.
+
+                                                 CONECTIVIDADE DE REDE
+                    REQUISITOS                                              ESPECIFICAÇÕES MINÍMAS
+
+                                                       O equipamento deverá possuir, no mínimo, uma das seguintes opções:
+
+                                                       a) controladora de rede Ethernet 10/100/1000 Mbps, com conector RJ-45;
+Conectividade de rede                                  ou
+
+                                                       b) controladora de rede sem fio Wi-Fi padrão IEEE 802.11ac, ou superior,
+                                                       compatível com as frequências de 2,4 GHz e 5 GHz (dual band).
+
+                                                       A controladora deverá ser integrada à placa-mãe ou instalada internamente
+Instalação
+                                                       no equipamento.
+                                                       Quando ofertado Wi-Fi, deverão ser fornecidas as antenas e demais
+Acessórios
+                                                       componentes necessários ao funcionamento.
+                                                       Não será aceito adaptador USB externo como única solução de
+Adaptadores externos
+                                                       conectividade.
+
+
+
+
+Placa Mãe (Motherboard)
+
+Placa-mãe nova deve ser sem uso, fabricada, customizada ou homologada para o modelo do equipamento ofertado, totalmente compatível com o
+processador, a memória RAM, o SSD, o gabinete e os demais componentes instalados. Deverá possuir socket e chipset compatíveis com o processador
+fornecido, suporte a memória DDR4, conforme a tecnologia ofertada, capacidade de expansão para, no mínimo, 32 GB de memória RAM e, no mínimo,
+dois slots para memória.
+
+                                                           PLACA MÃE
+             Requisito                                               Especificação recomendadas
+
+
+
+                                                                                                                                                 4 de 36
+                                  Placa-mãe nova, sem uso, compatível com o processador, a memória RAM, o SSD, o gabinete e os
+Compatibilidade
+                                  demais componentes do equipamento ofertado.
+                                  Deverá ser fabricada, customizada ou homologada para o modelo do equipamento ofertado, não
+Fabricação e homologação          sendo admitidas adaptações improvisadas que comprometam o funcionamento, a segurança ou a
+                                  garantia.
+                                  Deverá possuir socket e chipset totalmente compatíveis com o processador fornecido, permitindo o
+Processador
+                                  funcionamento de todos os seus recursos e desempenho nominal.
+                                  Compatível com memória DDR4, conforme a tecnologia ofertada, com suporte mínimo a 32 GB de
+Memória RAM
+                                  memória RAM e, no mínimo, dois slots para memória.
+                                  Deverá possuir interface compatível com o SSD fornecido, podendo ser SATA III ou M.2 PCIe
+Armazenamento
+                                  /NVMe, admitindo-se tecnologia superior.
+                                  BIOS/UEFI atualizável, com suporte à inicialização segura — Secure Boot —, gerenciamento da
+Firmware
+                                  ordem de inicialização e definição de senha administrativa.
+                                  Deverá possuir TPM 2.0, implementado por hardware ou firmware, devidamente habilitado ou
+Segurança
+                                  passível de habilitação.
+                                  Controladora de rede Ethernet Gigabit 10/100/1000 Mbps, com conector RJ-45, integrada à placa-
+Rede cabeada
+                                  mãe ou instalada internamente.
+                                  Quando fornecida, a conectividade Wi-Fi deverá ser integrada à placa-mãe ou implementada por
+Rede sem fio                      placa ou módulo interno compatível com Wi-Fi padrão IEEE 802.11ac, dual band (2.4 ou 5
+                                  Ghz), ou superior.
+                                  Controladora de áudio de alta definição integrada, com conectores compatíveis com o gabinete e os
+                                  periféricos fornecidos. Possuir interfaces para áudio estéreo de 16 bits (mic-in e lineout), sendo pelo
+Áudio
+                                  menos 01 (uma) mic-in e 01 (uma) lineout
+                                  na parte frontal do gabinete, podendo ser do tipo combo.
+                                  Possuir 1 (uma) interface de vídeo digital (HDMI ou DisplayPort) e outra
+                                  interface de vídeo (VGA, HDMI ou DisplayPort). Ambas devem
+Interfaces                        ser compatíveis com as interfaces disponíveis no monitor que acompanha o equipamento e devem
+                                  ser compatíveis para utilização do microcomputador com, no mínimo, 2 (dois) monitores
+                                  simultâneos, com opções para imagem duplicada e extensão da área de trabalho.
+                                  BIOS/UEFI, firmwares e drivers deverão ser disponibilizados pelo fabricante do equipamento ou
+Atualizações
+                                  dos componentes durante o período de garantia
+
+
+
+
+Controladora de Vídeo
+
+A controladora de vídeo é o componente responsável por gerar e processar as imagens exibidas no monitor, como a área de trabalho do Windows,
+documentos, planilhas, vídeos, apresentações e sistemas administrativos.
+
+Nos desktops, ela pode ser:
+
+Integrada: fica incorporada ao processador ou à placa-mãe e utiliza parte da memória RAM do computador. É suficiente para atividades administrativas
+e tem menor custo e consumo de energia.
+
+Dedicada: é uma placa de vídeo separada, com memória própria, utilizada em atividades mais pesadas, como projetos 3D, edição profissional de vídeos,
+jogos e aplicações de engenharia. Para o desktop administrativo da UFAM, não há necessidade de placa dedicada.
+
+                                                CONTROLADORA DE VÍDEO
+                  Requisito                                             Especificações Recomendadas
+Controladora de vídeo                       Integrada processador
+                                            Resolução gráfica mínima de 1920x1080 a 60 Hz e suporte a
+Resolução
+                                            todas as resoluções do monitor ofertado
+                                            Drivers compatíveis com o sistema operacional do equipamento (Windows 11 64
+Compatibilidade
+                                            bits e atualizações) e com o monitor ofertado
+                                            Suporte para utilização de, no mínimo, 2 (dois) monitores simultâneos, com opções
+Saída de vídeo
+                                            para imagem duplicada e extensão da área de trabalho.
+Suporte                                     Suporte aos padrões OPENGL 4.5 e DIRECTX 12, ou versões superiores
+
+
+
+
+                                                                                                                                               5 de 36
+Gabinete
+
+Considerando que os desktops serão destinados à execução de atividades administrativas nas diversas unidades da Universidade Federal do Amazonas —
+UFAM, o gabinete deverá apresentar características compatíveis com o ambiente institucional, assegurando adequada acomodação dos componentes,
+facilidade de instalação, segurança de uso, ventilação eficiente e acesso para manutenção.
+
+A definição do formato do gabinete deverá considerar a otimização do espaço físico nas estações de trabalho, sem comprometer o desempenho, a
+refrigeração, a vida útil dos componentes ou as possibilidades mínimas de manutenção e expansão. Dessa forma, poderão ser aceitos gabinetes do tipo
+Mini PC, Ultra Small Form Factor — USFF, Small Form Factor — SFF ou formato compacto equivalente, desde que atendam integralmente às
+especificações técnicas estabelecidas.
+
+
+
+
+                                                            GABINETE
+                  Requisitos                                               Especificações Recomendadas
+                                                Gabinete do tipo Mini PC, Ultra Small Form Factor — USFF, Small Form
+Formato do gabinete                             Factor — SFF ou formato compacto equivalente, compatível com todos os
+                                                componentes e requisitos do equipamento ofertado.
+                                                O gabinete deverá possuir dimensões adequadas para utilização em ambiente
+Dimensões                                       administrativo, com formato compacto e compatível com a instalação sobre ou sob a
+                                                mesa de trabalho.
+                                                Deverá apresentar acabamento em padrão corporativo, com aparência discreta e
+                                                adequada ao ambiente institucional. Não deverá possuir cantos, bordas ou superfícies
+Acabamento
+                                                cortantes, painéis transparentes, iluminação decorativa ou elementos destinados
+                                                exclusivamente à estética.
+                                                Deverá permitir acesso aos componentes internos para manutenção, substituição ou
+Acesso aos componentes                          expansão da memória e da unidade de armazenamento (caso necessário). Não serão
+                                                admitidas adaptações improvisadas ou desmontagem destrutiva do equipamento.
+                                                Deverá possuir sistema de refrigeração dimensionado para garantir o funcionamento
+Refrigeração                                    adequado do processador e dos demais componentes, inclusive durante períodos
+                                                prolongados de utilização.
+                                                Deverá possuir aberturas ou mecanismos de ventilação suficientes para assegurar a
+Ventilação
+                                                adequada circulação de ar e evitar o superaquecimento dos componentes.
+                                                Possuir botão físico de ligar e desligar em local de fácil acesso, acompanhado de
+Botão de acionamento e indicadores              indicador luminoso ou sinalização visual que permita identificar que o equipamento
+                                                está ligado.
+                                                Possuir conectores frontais para headphone e microfone sendo aceita interface tipo
+Conectores de áudio frontais
+                                                combo.
+                                                Possuir alto-falante integrado ao gabinete ou placa mãe, interno ao gabinete, com
+                                                capacidade de reproduzir os sons do sistema e áudios MP3. WMA, entre outros
+Alto-falante interno                            provenientes de arquivos, mídias e internet. O alto-falante deverá se desligar
+                                                automaticamente, sem qualquer tipo de interferência do usuário, quando da conexão
+                                                de um fone de ouvido ou caixas de som externas
+                                                Possuir fonte de alimentação interna ou adaptador externo, conforme o projeto do
+                                                fabricante, dimensionado para suportar todos os componentes instalados. Deverá
+Fonte de alimentação                            possuir entrada automática de 100 a 240 V, frequência de 50/60 Hz, sem necessidade
+                                                de seleção manual de tensão. Deverá ser fornecido cabo de alimentação com plugue
+                                                compatível com o padrão brasileiro ABNT.
+                                                Quando utilizada fonte interna, deverá apresentar eficiência energética mínima de
+                                                80%, admitindo-se certificação 80 PLUS ou equivalente. Para equipamentos com
+Eficiência energética da fonte
+                                                adaptador externo, será aceita fonte com eficiência energética compatível com as
+                                                normas aplicáveis e com o projeto homologado pelo fabricante.
+                                                O equipamento deverá apresentar nível de ruído compatível com ambientes
+Nível de ruído                                  administrativos, sem emissão de ruídos excessivos ou anormais durante seu
+                                                funcionamento.
+                                                O equipamento deverá possuir certificação ambiental ou de eficiência energética
+Sustentabilidade e certificação
+                                                reconhecida, como EPEAT, ENERGY STAR ou certificação equivalente,
+                                                Todos os recursos, fontes, conectores, dispositivos de áudio, mecanismos de
+                                                segurança e componentes internos deverão integrar o projeto original ou homologado
+Compatibilidade e integração
+                                                pelo fabricante, não sendo admitidas adaptações improvisadas que comprometam a
+                                                segurança, o desempenho ou a garantia.
+
+
+
+                                                                                                                                                 6 de 36
+                                                 Possuir, no mínimo, 2 (duas) interfaces USB frontais, com
+                                                 pelo menos a versão 3.0, e, no mínimo, 4 (quatro) USB traseiras. Das USB frontais,
+                                                 pelo menos uma deverá ser do tipo C. Das USB traseiras, pelo
+USB
+                                                 menos 2 (duas) deverão ser USB 3.0 Tipo A (padrão) ou superiores, e as outras 2
+                                                 (duas) pelo menos USB 2.0. Não será admitida a utilização
+                                                 de hubs ou adaptadores.
+
+
+
+
+MONITOR
+
+Considerando que os desktops serão destinados à execução de atividades administrativas nas unidades da Universidade Federal do Amazonas — UFAM,
+cada equipamento deverá ser fornecido acompanhado de monitor com tamanho nominal de aproximadamente 24 polegadas, adequado à visualização de
+documentos, planilhas, sistemas institucionais, videoconferências e demais aplicações de escritório.
+
+O monitor deverá apresentar resolução e qualidade de imagem compatíveis com o uso prolongado em ambiente administrativo, possuir conexões
+compatíveis com o desktop ofertado e integrar solução completa, garantindo funcionamento imediato e sem necessidade de aquisição de adaptadores
+adicionais. A especificação deverá priorizar ergonomia, eficiência energética, durabilidade e ampla disponibilidade no mercado, sem exigir recursos
+destinados a jogos ou aplicações gráficas profissionais que possam encarecer desnecessariamente a contratação.
+
+                                                              MONITOR
+                      REQUISITO                                           ESPECIFICAÇÕES RECOMENDADAS
+                                                       Cada desktop deverá ser fornecido/acompanhado de 1 (um) monitor de vídeo,
+Quantidade
+                                                       novo, sem uso e plenamente compatível com o equipamento ofertado.
+                                                       Monitor com tela plana de tecnologia LCD com retroiluminação LED, painel
+                                                       IPS, VA ou tecnologia equivalente ou superior, tamanho nominal de 23,8 a 24
+Tecnologia e tamanho da tela
+                                                       polegadas, comercialmente classificado como 24 polegadas, formato widescreen
+                                                       16:9 e superfície antirreflexo.
+Acionamento                                            Possuir chave liga/desliga (botão ou touch).
+                                                       Possuir luz de indicação para estados. ligado/desligado, na
+Indicador de funcionamento
+                                                       parte frontal do monitor.
+                                                       Possuir controles para ajuste de brilho, contraste, seleção da fonte de entrada e
+                                                       demais configurações básicas, por meio de botões, joystick ou recurso
+Controles e configuração
+                                                       equivalente. O menu de configuração deverá estar disponível em português ou
+                                                       inglês.
+                                                       Possuir resolução nativa mínima de 1.920 × 1.080 pixels — Full HD, frequência
+Resolução e desempenho                                 de atualização mínima de 60 Hz, Drivers compatíveis com o sistema
+                                                       operacional Windows 11 64 bits).
+                                                       Possuir, no mínimo, 1 (uma) entrada digital HDMI ou DisplayPort,
+                                                       compatível com a saída de vídeo do desktop ofertado. Deverá ser fornecido o
+Interfaces de vídeo
+                                                       respectivo cabo de vídeo, sem necessidade de aquisição de adaptadores
+                                                       adicionais pela UFAM.
+                                                       Possuir base estável com ajuste de inclinação da tela, permitindo posicionamento
+Ajuste ergonômico
+                                                       adequado ao usuário.
+                                                       Possuir alimentação elétrica compatível com tensão de 100 a 240 V e frequência
+Alimentação elétrica                                   de 50/60 Hz, com seleção automática de tensão. Deverá acompanhar cabo de
+                                                       alimentação compatível com o padrão brasileiro.
+                                                       O monitor deverá ser entregue com todos os cabos e acessórios necessários ao
+Integração e funcionamento                             seu pleno funcionamento, devendo permitir sua conexão imediata ao desktop
+                                                       fornecido.
+                                                       O monitor deverá possuir certificação EPEAT (Eletronic Product Environmental
+                                                       Assessment Tool) ou Certificação EnergyStar vigente ou Rótulo Ecológico de
+Certificação
+                                                       acordo com as normas Brasileiras ABNT NBR ISO 14020 e ABNT NBR ISO
+                                                       14024 OU equivalentes OU superiores, no mínimo.
+
+O monitor deverá ser predominantemente da mesma cor do conjunto ofertado, deverá possuir todos os cabos e acessórios para interconexão com o
+equipamento ofertado. O monitor deverá possuir base com regulagem de inclinação, conforme normas de ergonometria vigentes.
+
+
+
+
+                                                                                                                                                  7 de 36
+MOUSE E TECLADO
+
+Possuir teclado padrão ABNT- 2 com ajuste de inclinação e conexão USB, integralmente compatível com o computador ofertado. A impressão sobre as
+teclas deverá ser do tipo permanente, não podendo apresentar desgaste por abrasão ou uso
+prolongado.
+
+Possuir mouse com tecnologia óptica OU laser de conformação ambidestra (simétrico), com botões esquerdo, direito e scroll
+central (próprio para rolagem) e conexão USB, compatível com o computador ofertado. Deve ser acompanhado de
+mouse pad com superfície adequada para operação. Resolução mínima de 800 dpi;
+
+Todos os equipamentos deverão ser entregues devidamente acondicionadas em embalagens individuais adequadas, de forma a garantir a máxima
+proteção durante o transporte e a armazenagem.
+
+
+
+
+CONFIGURAÇÃO PARA O NOTEBOOKS
+
+Para atender às necessidades administrativas da Universidade Federal do Amazonas — UFAM, foi definido um perfil de notebook de configuração
+básica, adequado à execução de atividades como elaboração de documentos e planilhas, acesso a sistemas institucionais, navegação na internet,
+videoconferências e demais aplicações de escritório.
+
+As especificações técnicas foram estabelecidas com base nas necessidades de uso, em padrões tecnológicos atuais e na disponibilidade de equipamentos
+no mercado, buscando assegurar desempenho, mobilidade, segurança, durabilidade e economicidade, sem a inclusão de recursos que possam encarecer
+desnecessariamente a contratação.
+
+Para preservar a competitividade e a neutralidade tecnológica, serão admitidos processadores de diferentes fabricantes, desde que atendam integralmente
+aos requisitos mínimos de desempenho definidos para o equipamento, não sendo exigida marca, modelo, arquitetura comercial ou tecnologia exclusiva
+de determinado fabricante.
+
+Os notebooks deverão constituir solução completa e integrada, acompanhados de sistema operacional, memória, armazenamento, tela, bateria,
+conectividade, fonte de alimentação e demais componentes necessários ao pleno funcionamento, observadas as especificações mínimas estabelecidas
+neste documento.
+
+
+
+
+                               DESCRIÇÃO DOS REQUISITOS MÍNIMOS PARA NOTEBOOKS
+                            REQUISITOS                                            ESPECIFICAÇÕES RECOMENDADAS
+PROCESSADOR – com arquitetura x86 corporativa, com suporte 32
+e 64 bits, utilização de sistemas operacionais de 64 bits e controlador         AMD Ryzen 5 ou Intel Core i5 ou superiores
+              de memória, com extensões de virtualização
+                        Quantidade de Núcleos                                                         4
+                        Quantidade de Threads                                                         8
+        O modelo do processador ofertado deverá ser explicitado
+        na proposta de fornecimento. O processador deverá estar
+        em linha de produção pelo fabricante e ter sido lançado a                                Obrigatório
+ partir de janeiro de 2023, inclusive. Não serão aceitos processadores
+                             descontinuados.
+                                                                              55W em operações normais ( padrão ), excluindo
+                TDP (Thermal Design Power) máximo
+                                                                               condições de modo turbo de energia dissipada
+      Memória SDRAM Tipo DDR4 frequência mínima de MHz                                    DDR4 - 3200 ou superior
+                          Tamanho mínimo                                                           16 GB
+   ARMAZENAMENTO- Unidade de armazenamento de estado
+                                                                                                 Obrigatório
+          sólido SSD (Solid State Drive) interna
+             Capacidade nominal de armazenamento em
+                                                                                                   256 GB
+                              SSD
+                                                                             Possuir instalado e licenciado o sistema operacional
+                                                                             Microsoft® Windows 11 Professional 64 bits, para
+                                                                            uso corporativo, em Português do Brasil (PT-BR), na
+                                                                                modalidade OEM, com a respectiva chave de
+
+
+
+                                                                                                                                                  8 de 36
+     SISTEMA OPERACIONAL                  ativação gravada na memória flash da BIOS,
+                                         reconhecida automaticamente na instalação do
+                                       Sistema Operacional e acompanhado da respectiva
+                                                         documentação
+                                    Teclado retro-iluminado, alfanumérico com 12 teclas de
+                                  função. Padrão ABNT-2, com todos os caracteres da língua
+                                 portuguesa, inclusive “ç.”. A impressão sobre as teclas deverá
+           TECLADO               ser do tipo permanente, não podendo apresentar desgaste por
+                                  abrasão ou uso prolongado. Teclado deverá ser resistente a
+                                                    derramamento de líquidos
+                                                    em pequenas quantidades
+                                    Dispositivo apontador do tipo touchpad, multi-touch, com
+          TOUCHPAD
+                                             dois botões além de função de rolagem;
+                                                             Não será
+                                            aceita solução USB para as interfaces de
+                                 conectividade. Bluetooth 4.0 ou superior; Controladora de rede
+                                               de interface RJ-45 compatível com
+      INTERFACES DE REDE
+                                   os padrões Ethernet, Fast-Ethernet e Gigabit Ethernet, além
+                                        da controladora de rede wireless com suporte para
+                                   padrão 802.11ac, dual band (2.4Ghz ou 5Ghz) integrada ao
+                                                            gabinete.
+                                    Controladora de áudio estéreo de, no mínimo, 16 bits, full
+                                      duplex, com conectores para mic-in e line-out, sendo
+     INTERFACES DE ÁUDIO
+                                    aceito conector do tipo combo (headset); Não será aceita
+                                             solução USB para interfaces de áudio.
+                                   Controladora de vídeo Integrado. Resolução mínima da tela
+                                  suportada pelo equipamento 1920x1080. Suporte a resolução
+                                                mínima com profundidade de cores
+                                     de 32 bits de forma independente (imagens diferentes em
+    INTERFACES DE GRÁFICOS
+                                     cada monitor), com taxa de atualização mínima de 60 Hz
+                                 e padrão plug-and-play; suporte à API Microsoft DirectX 12 ou
+                                  superior. Driver de vídeo compatível com WDDM (Windows
+                                                      Display Driver Model);
+                                   Mínimo de 3 (três) portas USB sendo pelo menos 2 (duas)
+                                     porta USB 3.0 Tipo A ou superior e 1 (uma) USB 3.1
+                                    Tipo C; HDMI ou USB tipo C com suporte ao Display
+          CONEXÕES
+                                  Port; Conexão de áudio descrita no item INTERFACES DE
+                                 ÁUDIO; Conexão de rede descrita no item INTERFACES DE
+                                                            REDE;
+                                        A fonte deverá aceitar tensões de 110/220 Volts,
+                                   chaveada automaticamente, com capacidade para suportar
+                                       a máxima configuração permitida pela placa mãe,
+FONTE DE ALIMENTAÇÃO E BATERIA   possuindo potência de 90 Watts ou menos. A bateria deverá ter
+                                              capacidade de carga de pelo menos
+                                 40Wh. A fonte de alimentação poderá utilizar a interface USB
+                                           3.1 Tipo C para energizar o equipamento
+                                  Tela (dimensão mínima) 14” Polegadas Peso máximo 1,8 kg
+          DIMENSÕES
+                                       inclusos a bateria principal (sem contar acessórios).
+                                     Deverá ser fornecido 01 (um) Kit de áudio composto por
+                                 no mínimo 01 Controladora de som onboard e 02 Altofalantes e
+                                  01 Microfone por notebook. A controladora de som deverá ser
+                                                       onboard, contendo 01
+                                     (uma) saída amplificada para canais estéreos e 01 (uma)
+     KIT DE ÁUDIO E VÍDEO          entrada para microfone ou combo de áudio única saída). Os
+                                       Alto falantes deverão estar integrados ao gabinete do
+                                 notebook com amplificador de sinal. O Microfone deverá estar
+                                   integrado ao gabinete do notebook. Deverá ser fornecido 01
+                                                   (uma) Webcam integrada ao
+                                                       gabinete do notebook
+                                  A Webcam deverá possuir resolução mínima 0.92 Megapixel
+           WEBCAM
+                                                           (720p)
+                                       Possuir instruções que implementem extensões de
+
+
+
+
+                                                                                                  9 de 36
+                                                                         virtualização de I/O; Suporte ao Módulo de Plataforma
+                        PLACA PRINCIPAL
+                                                                                            Confiável (TPM),
+                                                                            versão 2.0 ou superior. Serão aceitas as formas de
+                                                                       implementação do TPM: hardware ou integrado ao firmware.
+                                                                               O equipamento testado deverá possuir todos os
+                                                                         componentes e as mesmas características do equipamento
+                                                                              ofertado no edital, sendo aceitos componentes e
+                                                                      especificações superiores; Não serão admitidos configurações e
+                                                                                                 ajustes que
+                       OBSERVAÇÕES GERAIS                                  impliquem no funcionamento do equipamento fora as
+                                                                           condições normais recomendadas pelo fabricante, ou
+                                                                          dos componentes, tais como, alterações de frequência de
+                                                                         clock (overclock), características de disco ou de memória,
+                                                                               e drivers não recomendados pelo fabricante do
+                                                                                                equipamento.
+                                                                             O período de Garantia Técnica, deve ter o mínimo
+                                                                                 de 48 (quarenta e oito) meses meses onsite
+                                                                               e 3 (TRÊS) anos/ 36 (trinta e seis) meses para
+                                                                            bateria. Caso o vencedor do certame seja, também, o
+                             GARANTIA
+                                                                          fabricante dos equipamentos, os serviços relacionados à
+                                                                          garantia e assistência técnica poderão ser executados por
+                                                                         sua rede credenciada, permanecendo a licitante vencedora
+                                                                                  totalmente responsável por tais serviços;
+
+
+
+
+CONFIGURAÇÃO PARA O MONITOR DE VÍDEO SOBRESSALENTE
+
+Embora os desktops sejam adquiridos com todos os seus componentes, o monitor possui vida útil, condições de utilização e possibilidade de avaria
+próprias, podendo necessitar de substituição sem que haja comprometimento dos demais componentes do conjunto computacional. Ressalta-se, ainda,
+que a aquisição separada de monitores sobressalentes apresenta maior economicidade, uma vez que evita a necessidade de aquisição de um conjunto
+completo de desktop quando apenas o monitor estiver danificado ou indisponível.
+
+                                                             MONITOR
+                      REQUISITO                                          ESPECIFICAÇÕES RECOMENDADAS
+                                                      Monitor com tela plana de tecnologia LCD com retroiluminação LED, painel
+                                                      IPS, VA ou tecnologia equivalente ou superior, tamanho nominal de 23,8 a 24
+Tecnologia e tamanho da tela
+                                                      polegadas, comercialmente classificado como 24 polegadas, formato widescreen
+                                                      16:9 e superfície antirreflexo.
+Acionamento                                           Possuir chave liga/desliga (botão ou touch).
+                                                      Possuir luz de indicação para estados. ligado/desligado, na
+Indicador de funcionamento
+                                                      parte frontal do monitor.
+                                                      Possuir controles para ajuste de brilho, contraste, seleção da fonte de entrada e
+                                                      demais configurações básicas, por meio de botões, joystick ou recurso
+Controles e configuração
+                                                      equivalente. O menu de configuração deverá estar disponível em português ou
+                                                      inglês.
+                                                      Possuir resolução nativa mínima de 1.920 × 1.080 pixels — Full HD, frequência
+Resolução e desempenho                                de atualização mínima de 60 Hz, Drivers compatíveis com o sistema
+                                                      operacional Windows 11 64 bits).
+                                                      Possuir, no mínimo, 1 (uma) entrada digital HDMI ou DisplayPort,
+                                                      compatível com a saída de vídeo do desktop ofertado. Deverá ser fornecido o
+Interfaces de vídeo
+                                                      respectivo cabo de vídeo, sem necessidade de aquisição de adaptadores
+                                                      adicionais pela UFAM.
+                                                      Possuir base estável com ajuste de inclinação da tela, permitindo posicionamento
+Ajuste ergonômico
+                                                      adequado ao usuário.
+                                                      Possuir alimentação elétrica compatível com tensão de 100 a 240 V e frequência
+Alimentação elétrica                                  de 50/60 Hz, com seleção automática de tensão. Deverá acompanhar cabo de
+                                                      alimentação compatível com o padrão brasileiro.
+                                                      O monitor deverá ser entregue com todos os cabos e acessórios necessários ao
+Integração e funcionamento                            seu pleno funcionamento, devendo permitir sua conexão imediata ao desktop
+
+
+
+                                                                                                                                             10 de 36
+                                                       fornecido.
+                                                       O monitor deverá possuir certificação EPEAT (Eletronic Product Environmental
+                                                       Assessment Tool) ou Certificação EnergyStar vigente ou Rótulo Ecológico de
+Certificação
+                                                       acordo com as normas Brasileiras ABNT NBR ISO 14020 e ABNT NBR ISO
+                                                       14024 OU equivalentes OU superiores, no mínimo.
+
+
+
+
+CONFIGURAÇÕES PARA IMPRESSORAS MULTIFUNCIONAIS
+
+A aquisição de impressoras multifuncionais destina-se ao atendimento das necessidades administrativas das unidades da Universidade Federal do
+Amazonas – UFAM, localizadas em Manaus e nos municípios do interior do Estado, garantindo condições adequadas para impressão, cópia e
+digitalização de documentos necessários à execução das atividades institucionais.
+
+Embora a Universidade utilize processos eletrônicos e sistemas digitais, permanecem situações que exigem a produção, reprodução e digitalização de
+documentos físicos, tais como expedientes administrativos, declarações, relatórios, formulários, documentos acadêmicos, comunicações oficiais,
+materiais de apoio e documentos recebidos de usuários externos. A função de digitalização também é indispensável para a inserção de documentos
+físicos no Sistema Eletrônico de Informações – SEI e em outros sistemas institucionais.
+
+                       ESPECIFICAÇÕES TÉCNICAS DA IMPRESSORA MULTIFUNCIONAL
+REQUISITOS                                                 ESPECIFICAÇÕES MÍNIMAS
+                                                           Impressora multifuncional com tecnologia de impressão a laser ou
+Tipo do equipamento                                        LED, colorida, nova, de primeiro uso e pertencente à linha
+                                                           profissional ou corporativa do fabricante.
+Funções                                                    Impressão, cópia e digitalização.
+Velocidade de impressão monocromática                      Mínimo de 45 páginas por minuto – ppm, em papel A4 ou Carta.
+                                                           Mínimo de 40 ou (superior) páginas por minuto – ppm, em
+Velocidade de impressão colorida
+                                                           papel A4 ou Carta.
+                                                           Mínimo de 1.200 × 1.200 dpi ou tecnologia equivalente que
+Resolução de impressão
+                                                           proporcione qualidade igual ou superior.
+Impressão frente e verso                                   Impressão automática em frente e verso — duplex automático.
+Velocidade de cópia monocromática                          Mínimo de 42 cópias por minuto – cpm.
+Velocidade de cópia colorida                               Mínimo de 40 cópias por minuto – cpm.
+Resolução de cópia                                         Mínimo de 600 × 600 dpi.
+Redução e ampliação                                        Faixa mínima de redução e ampliação de 25% a 400%.
+Resolução do scanner                                       Resolução óptica mínima de 600 × 600 dpi.
+                                                           Alimentador automático para digitalização e cópia de documentos
+Alimentador automático de documentos – ADF                 com múltiplas páginas, compatível com o porte e a velocidade do
+                                                           equipamento.
+                                                           Capacidade total mínima de 550 folhas, considerando as bandejas
+Capacidade de entrada de papel
+                                                           de entrada.
+Formatos de papel                                          Compatibilidade, no mínimo, com os formatos A4, Carta e Ofício.
+                                                           Papel comum, reciclado, timbrado, envelopes e demais mídias
+Tipos de papel
+                                                           compatíveis com a categoria do equipamento.
+                                                           No mínimo, interface USB e conexão de rede Ethernet. Conexão
+Conectividade
+                                                           Wi-Fi poderá ser aceita como recurso adicional.
+                                                           Compatibilidade com TCP/IP e com os protocolos necessários
+Protocolos de rede
+                                                           para impressão e digitalização em rede.
+                                                           Possibilidade de digitalização para computador, pasta de rede, e-
+Digitalização                                              mail ou dispositivo USB, conforme os recursos do modelo
+                                                           ofertado.
+                                                           Compatível com os sistemas operacionais utilizados pela UFAM,
+Compatibilidade                                            incluindo versões atuais do Microsoft Windows. Quando
+                                                           aplicável, deverá possuir drivers para Linux e macOS.
+                                                           Painel integrado com visor e comandos que permitam o acesso às
+Painel de operação                                         funções de impressão, cópia, digitalização, configuração e
+                                                           consulta do estado do equipamento.
+                                                           Capacidade de memória e processamento suficiente para suportar
+
+
+
+
+                                                                                                                                                11 de 36
+Memória e processamento                                      as velocidades e as funcionalidades especificadas, sem perda
+                                                             significativa de desempenho.
+                                                             127 V ou bivolt automático compatível com 127 V, frequência
+Tensão de alimentação
+                                                             de 60 Hz.
+                                                             Possuir modo de economia de energia, repouso e desligamento
+Eficiência energética                                        automático, além de certificação de eficiência energética aplicável
+                                                             à categoria do equipamento.
+                                                             Deverá ser fornecida com todos os cartuchos, toners, cilindros ou
+                                                             unidades de imagem necessários à instalação e ao funcionamento
+Suprimentos iniciais
+                                                             inicial. Os suprimentos deverão ser novos e originais do fabricante
+                                                             do equipamento.
+                                                             Fornecimento de cabo de alimentação, cabo USB quando
+Cabos e acessórios                                           necessário, manuais, mídias ou endereço eletrônico para obtenção
+                                                             dos drivers e demais acessórios indispensáveis ao funcionamento.
+                                                             Garantia técnica mínima de 36 meses, preferencialmente na
+                                                             modalidade on-site, abrangendo peças, componentes, mão de obra,
+Garantia
+                                                             deslocamentos, fretes, retirada e devolução, sem custos adicionais
+                                                             para a UFAM.
+                                                             Não serão aceitos equipamentos usados, recondicionados,
+Condição do equipamento                                      remanufaturados, de mostruário, descontinuados ou em fase de
+                                                             encerramento do ciclo de produção
+                                                             O atendimento às especificações deverá ser comprovado por
+Comprovação técnica                                          catálogo, ficha técnica, manual ou documento oficial emitido pelo
+                                                             fabricante, em língua portuguesa ou acompanhado de tradução.
+
+
+
+
+CONFIGURAÇÕES PARA OS TABLETS
+
+A aquisição de tablets justifica-se pela necessidade de modernização e ampliação dos recursos tecnológicos utilizados nas atividades acadêmicas e
+laboratoriais da Universidade Federal do Amazonas – UFAM. Os equipamentos permitirão maior mobilidade no acesso a plataformas institucionais,
+conteúdos didáticos, bases de dados, artigos científicos e sistemas acadêmicos, além de apoiar aulas práticas, pesquisas de campo, coleta e registro de
+dados, aplicação de formulários, consulta a protocolos e acompanhamento de experimentos.
+
+A disponibilização dos tablets contribuirá para a melhoria da infraestrutura de ensino, pesquisa e extensão, proporcionando maior agilidade, precisão e
+integração das informações produzidas nos laboratórios e demais ambientes acadêmicos. A solução também favorecerá metodologias de ensino mais
+interativas, o compartilhamento de conteúdos e a execução simultânea de aplicações especializadas, atendendo às necessidades institucionais com
+eficiência, segurança e compatibilidade tecnológica.
+
+                                        ESPECIFICAÇÕES TÉCNICAS DOS TABLETS
+                         REQUISITOS                                                ESPECIFICAÇÕES MÍNIMAS
+                                                                  Tablet corporativo, novo, de primeiro uso, pertencente à linha
+Tipo do equipamento
+                                                                  profissional ou corporativa do fabricante.
+                                                                  Tela sensível ao toque, capacitiva e multitoque, com tamanho
+Tela
+                                                                  superior a 10 polegadas.
+                                                                  Android em versão atual, com interface e recursos de segurança
+Sistema operacional
+                                                                  disponibilizados pelo fabricante.
+                                                                  Mínimo de 2.880 × 1.800 pixels — WQXGA+, com suporte a
+Resolução da tela
+                                                                  aproximadamente 16 milhões de cores.
+Taxa de atualização                                               Mínimo de 90 Hz.
+                                                                  Processador Exynos 1580, ou processador tecnicamente
+Processador
+                                                                  equivalente ou superior.
+Memória RAM                                                       Mínimo de 8 GB.
+Armazenamento interno                                             128 GB ou superior
+                                                                  Suporte a cartão microSD de até 2 TB. A expansão será
+Armazenamento externo                                             considerada recurso adicional e não substituirá o armazenamento
+                                                                  interno mínimo.
+Câmera traseira                                                   Resolução mínima de 12 MP, com foco automático.
+Câmera frontal                                                    Resolução mínima de 12 MP.
+
+
+
+
+                                                                                                                                                    12 de 36
+Rede móvel                                                        Compatibilidade com redes 5G, 4G LTE, 3G, 2G entre outras,
+                                                                  conforme disponibilidade da operadora.
+                                                                  Compatibilidade com Nano-SIM e eSIM, podendo admitir
+SIM Card
+                                                                  configuração Dual SIM.
+Bluetooth                                                         Versão 5.3 ou superior.
+                                                                  Porta USB Tipo-C para carregamento, transferência de dados e
+Interface física
+                                                                  conexão de acessórios.
+Bateria                                                           Capacidade mínima de 10.000 mAh
+                                                                  Dimensões aproximadas máximas de 301 × 195 × 6,5 mm,
+Dimensões                                                         admitidas pequenas variações que não prejudiquem a
+                                                                  portabilidade.
+                                                                  Peso máximo aproximado de 680 g, admitidas pequenas
+Peso
+                                                                  variações que não prejudiquem a portabilidade.
+                                                                  Caneta digital, capa protetora, cabo USB, adaptador de
+Acessórios                                                        alimentação compatível com a rede elétrica brasileira e demais
+                                                                  acessórios necessários ao funcionamento.
+                                                                  O fabricante deverá manter atualizações de segurança e do
+Atualizações                                                      sistema operacional por período mínimo de cinco anos, contado
+                                                                  da entrega.
+                                                                  Garantia mínima de 12 meses, prestada pelo fabricante ou por
+Garantia
+                                                                  assistência técnica autorizada no Brasil.
+                                                                  Para a definição das especificações técnicas, foi utilizado como
+                                                                  referência o modelo Samsung Galaxy Tab S10 FE+ 5G 128 GB
+                                                                  , exclusivamente como parâmetro de desempenho, funcionalidade
+                                                                  e qualidade, não representando indicação, preferência ou
+                                                                  direcionamento para determinada marca ou fabricante. A
+                                                                  contratação deverá assegurar ampla competitividade, admitindo-
+Modelo de referencia
+                                                                  se o fornecimento de equipamentos de outras marcas e modelos,
+                                                                  desde que apresentem especificações equivalentes ou superiores
+                                                                  às estabelecidas, atendam integralmente aos requisitos técnicos e
+                                                                  funcionais exigidos e tenham sua equivalência devidamente
+                                                                  comprovada por meio de catálogos, fichas técnicas ou
+                                                                  documentos oficiais do fabricante.
+
+
+
+
+CONFIGURAÇÕES PARA AS IMPRESSORAS 3D
+
+As especificações foram consolidadas a partir das características recorrentes dos modelos pesquisados e dos requisitos identificados nas contratações
+públicas analisadas. Os parâmetros foram definidos conforme o código do catálogo de materiais do Governo Federal (catmat) 625259.
+
+Modelo de referência: impressora 3D FFF/FDM de gabinete fechado, com volume de impressão mínimo de 300 × 300 × 300 mm, ou equipamento
+equivalente ou superior.
+
+                                      ESPECIFICAÇÕES TÉCNICAS DAS IMPRESSORAS 3D
+                    REQUISITOS                                                   ESPECIFICAÇÕES MÍNIMAS
+                                                        Impressora 3D de mesa, destinada a atividades acadêmicas, laboratoriais,
+Tipo do equipamento                                     prototipagem, pesquisa, desenvolvimento de modelos e fabricação de peças
+                                                        funcionais.
+                                                        Fabricação por filamento fundido — FFF/FDM, ou tecnologia equivalente ou
+Tecnologia de impressão
+                                                        superior.
+Volume útil de impressão                                Mínimo de 300 × 300 × 300 mm, admitidas dimensões superiores.
+                                                        Gabinete totalmente fechado, com portas ou painéis transparentes que permitam
+Gabinete
+                                                        a visualização da impressão.
+                                                        Estrutura rígida e resistente, construída predominantemente em perfis de
+Material do gabinete                                    alumínio, metal, vidro, policarbonato ou materiais de qualidade equivalente
+                                                        ou superior.
+                                                        Câmara fechada, adequada à manutenção da estabilidade térmica, redução de
+
+
+
+
+                                                                                                                                                   13 de 36
+Câmara de impressão                                    deformações e maior segurança durante a operação.
+                                                       Mesa aquecida, com superfície apropriada para aderência e remoção das peças,
+Plataforma de impressão
+                                                       preferencialmente flexível ou removível.
+                                                       Sistema de nivelamento automático, com compensação das irregularidades da
+Nivelamento da mesa
+                                                       plataforma de impressão.
+Padrão Filamentos                                      Abs, Pla, Petg, Pet, Tpu, Pa, Abs, Asa
+Velocidade de impressão                                Velocidade máxima nominal de 600 mm/s ou superior.
+                                                       Tela integrada, colorida e sensível ao toque ou tecnologia equivalente, que permita
+Interface de operação
+                                                       configurar, iniciar, pausar, acompanhar e cancelar impressões.
+                                                       Alimentação bivolt automática — 100 a 240 V, 50/60 Hz, ou tensão compatível
+Alimentação elétrica
+                                                       com a rede elétrica da unidade de destino.
+                                                       Cabos, adaptador de alimentação, suporte para filamento, ferramentas,
+Acessórios                                             componentes para montagem e manutenção básica e demais acessórios
+                                                       indispensáveis ao funcionamento.
+                                                       Fornecimento de, no mínimo, um carretel ou amostra de filamento compatível,
+Suprimento inicial                                     suficiente para instalação, configuração, treinamento básico e teste de
+                                                       funcionamento.
+                                                       Manual de operação em português ou acompanhado de tradução, disponibilizado
+Manual
+                                                       em formato impresso ou digital.
+                                                       Serão aceitos equipamentos de qualquer marca ou fabricante, desde que
+Equivalência                                           atendam às especificações mínimas ou apresentem desempenho e qualidade
+                                                       superiores.
+
+
+
+
+Serão aceitos equipamentos com especificações equivalentes ou superiores às exigidas, desde que preservadas a compatibilidade, a funcionalidade e o
+desempenho mínimo requerido. A indicação de tecnologia, resolução, velocidade e capacidade possui caráter de requisito mínimo e não implica
+direcionamento a marca ou modelo específico.
+
+Todos os cabos e acessórios dos equipamento deverão vir necessariamente dentro de sua respectiva caixa ou afixados (à sua caixa), não sendo aceitas
+entregas fracionadas dos acessórios que compõem os equipamentos (Desktops, Notebooks, Monitores, Tablets e Impressoras multifuncionais e 3D);
+
+As unidades do equipamento deverão ser entregues devidamente acondicionadas em embalagens individuais adequadas, que utilizem preferencialmente
+materiais recicláveis, de forma a garantir a máxima proteção durante o transporte e a armazenagem;
+
+
+
+
+                                                                                                                                                14 de 36
+3. Descrição da necessidade
+2.1. Aquisição de computadores do tipo desktop destinados à execução de trabalhos administrativos, notebooks do tipo básico, tablets para
+atividades administrativas e impressoras para atendimento dos setores administrativos da Instituição, este processo visa atender à necessidade de
+modernização, renovação e padronização do parque tecnológico da Universidade Federal do Amazonas – UFAM, medida que abrangendo as unidades
+localizadas na capital e nos campi fora da sede, conforme demanda registrada no Documento de Formalização da Demanda nº 361 (2824469).
+
+2.2. A aquisição ora proposta enquadra-se como contratação de solução de Tecnologia da Informação e Comunicação – TIC, nos termos da Instrução
+Normativa SGD/ME nº 94, de 23 de dezembro de 2022. O art. 2º, inciso VII, da referida Instrução Normativa define solução de TIC como o conjunto de
+bens e/ou serviços que apoiam processos de negócio mediante a conjugação de recursos de TIC, conforme as premissas estabelecidas em seu Anexo II.
+Nesse sentido, a alínea “a” do subitem 1.1 do Anexo II classifica como materiais e equipamentos de TIC os dispositivos baseados em técnica digital com
+funções de coleta, tratamento, estruturação, armazenamento, transmissão, recuperação ou apresentação da informação, incluindo expressamente
+desktops, notebooks, monitores sobressalentes, tablets e impressoras multifuncionais e impressoras 3d.
+
+2.3. A contratação pretende disponibilizar equipamentos adequados e atualizados para o desempenho das atividades administrativas da UFAM,
+proporcionando melhores condições de trabalho, maior produtividade, mobilidade aos servidores que necessitam executar atividades fora de suas
+estações fixas e atendimento das demandas de impressão dos setores administrativos.
+
+2.4. Assim, o presente Estudo Técnico Preliminar tem por objetivo identificar e analisar as alternativas disponíveis para o atendimento da demanda,
+avaliar a viabilidade técnica e econômica das soluções identificadas, dimensionar adequadamente os quantitativos necessários e fornecer as informações
+indispensáveis à tomada de decisão e ao prosseguimento do processo de contratação, em conformidade com o inciso XI do art. 2º e com o art. 11 da
+Instrução Normativa SGD/ME nº 94/2022.
+
+2.5. A escolha da solução deverá ser fundamentada em critérios objetivos, considerando, entre outros aspectos, sua capacidade de atendimento às
+necessidades institucionais, viabilidade técnica, adequação funcional, durabilidade, garantia, suporte, padronização, economicidade e custo total de
+propriedade. A análise deverá abranger não somente o preço de aquisição, mas também, quando aplicável, os custos relacionados à implantação,
+operação, manutenção, suporte e utilização dos equipamentos durante sua vida útil.
+
+2.6. O processo de desenvolvimento desse Estudo Técnico Preliminar é feito com as bases e diretrizes do Instrumentos de Padronização dos
+Procedimentos de Contratação de soluções de Tecnologia da Informação e Comunicação (IPPC - TIC) em todas as suas etapas.
+
+
+
+
+                                                                                                                                             O parque
+                                                                                                                                             tecnológico
+                                                                                                                                             atualmente
+                                                                                                                                             utilizado
+                                                                                                                                             pela
+
+
+
+
+                                                                                                                                             Universidade Feder
+
+Os principais problemas identificados são:
+
+
+
+
+                                                                                                                                                       15 de 36
+Obsolescência tecnológica: parcela considerável dos desktops, notebooks e impressoras multifuncionais em uso possui idade avançada e apresenta
+defasagem tecnológica. Muitos desses equipamentos encontram-se fora de linha de produção, dificultando ou inviabilizando a aquisição de peças,
+suprimentos e componentes compatíveis, bem como a manutenção de um padrão tecnológico mínimo no âmbito da Universidade.
+
+Baixo desempenho dos equipamentos de informática: os desktops e notebooks antigos apresentam lentidão na inicialização, no processamento de
+dados, na execução simultânea de aplicações e no acesso aos sistemas institucionais. Essas limitações afetam diretamente atividades administrativas
+rotineiras, como elaboração de documentos, utilização de planilhas eletrônicas, participação em videoconferências, acesso a sistemas acadêmicos e
+administrativos, tramitação de processos eletrônicos e atendimento às demandas institucionais.
+
+Limitações de mobilidade: a quantidade insuficiente de notebooks em condições adequadas de uso dificulta a realização de atividades que exigem
+mobilidade, como reuniões, capacitações, apresentações, trabalhos externos, atividades em unidades descentralizadas e situações que demandem a
+continuidade dos serviços fora do posto fixo de trabalho. A aquisição de notebooks básicos permitirá maior flexibilidade às equipes, sem a necessidade
+de configurações de elevado desempenho para atividades predominantemente administrativas.
+
+Deficiência dos equipamentos de impressão e digitalização: parte das impressoras atualmente utilizadas apresenta falhas recorrentes, baixa
+velocidade, consumo elevado de suprimentos, indisponibilidade de peças e ausência de funcionalidades importantes, como impressão frente e verso
+automática, digitalização de documentos, cópia e conectividade em rede. Essas limitações prejudicam a instrução de processos, a digitalização de
+documentos, a emissão de relatórios e outras atividades administrativas que ainda dependem de recursos de impressão e reprodução documental.
+
+Custos elevados de manutenção: a manutenção corretiva de computadores e impressoras obsoletos, fora do período de garantia, representa um custo
+recorrente e crescente para a UFAM. Em muitos casos, o custo com peças, mão de obra e sucessivos reparos aproxima-se ou supera o valor de aquisição
+de um equipamento novo, tornando a continuidade da manutenção antieconômica.
+
+Incompatibilidade com sistemas e aplicações atuais: equipamentos antigos podem apresentar dificuldades ou impossibilidade de executar versões
+atualizadas de sistemas operacionais, navegadores de internet, ferramentas de segurança, suítes de escritório, sistemas de videoconferência e soluções de
+gestão acadêmica e administrativa utilizadas pela Universidade. Essa incompatibilidade ocasiona falhas de funcionamento, indisponibilidade de recursos
+e limitações no acesso aos sistemas corporativos.
+
+Riscos à segurança da informação: a impossibilidade de atualização dos sistemas operacionais e programas instalados torna os equipamentos mais
+suscetíveis a vírus, programas maliciosos, ransomware, acesso indevido e perda de informações. Além disso, muitos computadores legados não possuem
+recursos modernos de segurança baseados em hardware, como o Módulo de Plataforma Confiável – TPM 2.0, inicialização segura e suporte adequado à
+criptografia de dados, ampliando os riscos relacionados à proteção das informações institucionais.
+
+Ausência de garantia e suporte técnico: número significativo de equipamentos já ultrapassou o prazo de garantia fornecido pelos fabricantes. Dessa
+forma, qualquer falha implica custos diretos para a Universidade e maior tempo de indisponibilidade, especialmente quando há dificuldade na
+localização de peças ou de assistência técnica compatível.
+
+Consumo elevado de energia e suprimentos: equipamentos antigos, em regra, apresentam menor eficiência energética quando comparados às soluções
+atuais. No caso das impressoras, modelos obsoletos também podem apresentar consumo excessivo de tinta ou toner, maior frequência de substituição de
+suprimentos e geração elevada de resíduos, aumentando os custos operacionais e os impactos ambientais.
+
+Despadronização do parque tecnológico: a existência de diversos modelos, marcas, configurações e períodos de fabricação dificulta a gestão dos
+ativos de TIC, a manutenção, o suporte técnico, a aquisição de peças e suprimentos e a aplicação uniforme das políticas de segurança da informação. A
+aquisição de equipamentos com requisitos padronizados contribuirá para maior eficiência na gestão e no atendimento técnico.
+
+Diante desse cenário, a aquisição de novos desktops destinados às atividades administrativas, notebooks básicos e impressoras multifuncionais não
+representa apenas uma atualização do parque tecnológico, mas uma medida estratégica para assegurar a continuidade, a eficiência, a segurança e a
+qualidade dos serviços prestados pela UFAM.
+
+A substituição gradual dos equipamentos obsoletos permitirá reduzir interrupções, custos de manutenção, riscos de segurança e limitações operacionais,
+além de proporcionar melhores condições de trabalho aos servidores e colaboradores. A manutenção exclusiva do parque atual, por outro lado,
+representa um passivo crescente, tanto sob o aspecto financeiro quanto em relação à perda de produtividade, à indisponibilidade dos serviços e à
+exposição das informações institucionais a riscos tecnológicos.
+
+
+
+
+4. Área requisitante
+                             Área Requisitante                                                               Responsável
+PROADM                                                                       ANA CLAUDIA FERNANDES NOGUEIRA
+
+
+
+
+                                                                                                                                                    16 de 36
+5. Necessidades de Negócio
+A contratação deverá atender às seguintes necessidades de negócio:
+
+a) assegurar a continuidade das atividades administrativas da UFAM, evitando interrupções decorrentes da indisponibilidade, insuficiência ou
+obsolescência dos equipamentos atualmente utilizados;
+
+b) disponibilizar estações de trabalho adequadas para a execução de atividades administrativas, tais como elaboração e tramitação de documentos,
+utilização de sistemas institucionais, acesso a plataformas governamentais, produção de planilhas, relatórios, apresentações, consultas, comunicações
+eletrônicas e demais rotinas de apoio administrativo;
+
+c) proporcionar maior eficiência, produtividade e agilidade na execução dos processos administrativos, mediante a utilização de equipamentos com
+desempenho compatível com as aplicações e sistemas empregados pela Instituição;
+
+d) atender às necessidades de mobilidade dos servidores e colaboradores que executam atividades em diferentes ambientes institucionais, reuniões, ações
+externas, viagens a serviço ou outras situações que demandem o uso de notebooks;
+
+e) garantir condições adequadas para impressão, digitalização e cópia de documentos administrativos, mediante a disponibilização de impressoras
+multifuncionais compatíveis com o volume e com a natureza das demandas dos setores beneficiados;
+
+f) promover a padronização do parque tecnológico, facilitando os procedimentos de instalação, configuração, suporte técnico, manutenção,
+gerenciamento, controle patrimonial e reposição dos equipamentos;
+
+g) reduzir os custos indiretos relacionados à manutenção recorrente de equipamentos antigos, ao tempo de inatividade dos usuários e à perda de
+produtividade decorrente de falhas ou baixo desempenho;
+
+h) substituir, de forma planejada, equipamentos que tenham alcançado o final de sua vida útil, que não disponham de suporte adequado ou que não
+atendam aos requisitos mínimos para utilização dos sistemas institucionais;
+
+i) ampliar a disponibilidade de recursos tecnológicos nos setores administrativos que apresentem deficiência, insuficiência ou ausência de equipamentos
+adequados;
+
+j) assegurar maior confiabilidade, disponibilidade e segurança no processamento, armazenamento, acesso e apresentação das informações institucionais;
+
+k) proporcionar condições tecnológicas adequadas para o cumprimento das competências institucionais da UFAM e para o atendimento das demandas
+administrativas das unidades situadas na capital e fora da sede;
+
+l) promover o uso eficiente dos recursos públicos, mediante a escolha de solução que apresente desempenho, durabilidade, garantia, suporte e custo
+compatíveis com as necessidades institucionais.
+
+
+
+
+6. Necessidades Tecnológicas
+Esta seção apresenta os requisitos técnicos mínimos, balizados pela Portaria SGD/MGI nº 2.715, de 21 de junho de 2023, desejáveis dos
+equipamentos a serem adquiridos pela Universidade Federal do Amazonas – UFAM, compreendendo computadores do tipo desktop destinados à
+execução de atividades administrativas, notebooks de configuração básica e impressoras multifuncionais.
+
+Os equipamentos a serem adquiridos deverão atender, no mínimo, às especificações técnicas estabelecidas para cada item. Tais especificações foram
+elaboradas a partir da análise das demandas institucionais, de contratações similares realizadas por órgãos e entidades da Administração Pública Federal
+e das diretrizes aplicáveis às contratações de soluções de TIC, incluindo, quando pertinente, as disposições da Portaria SGD/MGI nº 2.715/2023.
+
+A definição dos requisitos busca garantir desempenho, durabilidade, segurança, sustentabilidade, economicidade e a melhor relação custo-benefício para
+a UFAM. Para os computadores, será admitida a oferta de processadores de diferentes fabricantes, desde que atendidos os parâmetros mínimos de
+desempenho estabelecidos, podendo ser utilizados benchmarks reconhecidos de mercado como referência, de forma devidamente justificada e sem
+restringir indevidamente a competitividade.
+
+Para as impressoras multifuncionais, as especificações deverão ser formuladas de maneira funcional e objetiva, evitando a indicação injustificada de
+marca ou modelo e permitindo a participação de diferentes fabricantes, desde que os equipamentos ofertados atendam integralmente às funcionalidades,
+ao desempenho, à compatibilidade, ao rendimento e aos demais requisitos mínimos definidos pela Administração.
+
+Serão aceitas propostas com especificações superiores às mínimas exigidas, tanto para os desktops e notebooks quanto para as impressoras
+multifuncionais, desde que os componentes e funcionalidades sejam compatíveis com o conjunto da solução, não comprometam a padronização, a
+segurança ou a eficiência dos equipamentos e não resultem em custos adicionais para a
+
+5.1. As necessidades tecnológicas a serem atendidas por meio desta contratação compreendem:
+
+
+
+
+                                                                                                                                                   17 de 36
+a. Disponibilizar equipamentos com desempenho computacional compatível com as atividades administrativas, acadêmicas e institucionais
+desenvolvidas pelas unidades da Universidade Federal do Amazonas – UFAM, abrangendo, entre outras, a utilização de sistemas corporativos, sistemas
+estruturantes do Governo Federal, Sistema Eletrônico de Informações – SEI, aplicações web, ferramentas de comunicação e videoconferência, editores
+de texto, planilhas eletrônicas, apresentações, sistemas de gestão e demais aplicações necessárias à execução das rotinas institucionais;
+
+b. Assegurar desempenho adequado para execução simultânea de aplicações administrativas, navegação em múltiplas páginas, processamento de
+documentos, acesso a sistemas institucionais e realização de reuniões virtuais, sem perda significativa de desempenho;
+
+c. Maximizar a eficiência energética dos recursos computacionais e de impressão, mediante a aquisição de equipamentos que possuam mecanismos de
+gerenciamento de energia, modos de economia, desligamento automático e certificações de eficiência energética aplicáveis;
+
+d. Priorizar equipamentos cujos componentes, tecnologias e modelos se encontrem em fase de comercialização regular e com suporte ativo pelo
+fabricante, evitando produtos descontinuados, em fase de substituição ou próximos do encerramento de seu ciclo de vida;
+
+5.2. Para os computadores do tipo desktop:
+
+a. Possuir configuração adequada à realização de trabalhos administrativos, incluindo processamento de documentos, utilização de planilhas, sistemas
+corporativos, navegação na internet, videoconferências e execução simultânea de aplicações;
+
+b. Apresentar capacidade de processamento, memória e armazenamento suficientes para garantir desempenho satisfatório durante a vida útil estimada do
+equipamento;
+
+c. Permitir manutenção, atualização e substituição de componentes, quando tecnicamente aplicável, contribuindo para a continuidade do uso e para a
+ampliação da vida útil do equipamento;
+
+d. Ser fornecido com monitor, teclado, mouse, sistema operacional, cabos, conectores e demais acessórios necessários ao seu pleno funcionamento,
+conforme as condições definidas no Termo de Referência;
+
+e. Possuir interfaces de conexão em quantidade suficiente para atender aos periféricos normalmente utilizados nas atividades administrativas da UFAM;
+
+
+
+5.3. Para os computadores portáteis do tipo notebook:
+
+a. Possuir desempenho compatível com as atividades administrativas realizadas em ambiente interno ou durante deslocamentos institucionais;
+
+b. Apresentar autonomia de bateria adequada à jornada de utilização, considerando a realização de reuniões, atividades externas e situações em que não
+haja disponibilidade imediata de tomada elétrica;
+
+c. Possuir peso e dimensões compatíveis com a mobilidade e o transporte frequente do equipamento;
+
+d. Disponibilizar tela com tamanho, resolução, brilho e qualidade de imagem adequados às atividades administrativas, proporcionando condições
+satisfatórias de visualização e ergonomia;
+
+e. Possuir câmera, microfone, alto-falantes e recursos de conectividade adequados à realização de reuniões virtuais e atividades remotas;
+
+f. Ser fornecido com fonte de alimentação, sistema operacional e demais acessórios necessários ao pleno funcionamento.
+
+
+
+5.4. Para as impressoras multifuncionais:
+
+a. Permitir a execução das funções de impressão, cópia e digitalização necessárias ao desenvolvimento das atividades administrativas da UFAM;
+
+b. Possuir velocidade de impressão, resolução, capacidade de processamento e ciclo mensal compatíveis com o volume estimado de utilização das
+unidades demandantes;
+
+c. Possuir impressão automática em frente e verso, quando prevista na especificação, contribuindo para a redução do consumo de papel;
+
+d. Disponibilizar alimentador automático de documentos, quando aplicável, de modo a permitir a digitalização e a cópia de documentos com múltiplas
+páginas;
+
+e. Possibilitar a digitalização de documentos em formatos compatíveis com os sistemas utilizados pela UFAM, inclusive para inserção em processos
+administrativos eletrônicos;
+
+f. Possuir conectividade compatível com a infraestrutura institucional, incluindo conexão USB, rede Ethernet e, quando tecnicamente necessária,
+conexão sem fio;
+
+
+
+
+                                                                                                                                                  18 de 36
+g. Ser compatível com os sistemas operacionais e ambientes computacionais adotados pela Universidade;
+
+h. Apresentar disponibilidade regular de suprimentos, peças de reposição e assistência técnica durante a vida útil estimada do equipamento;
+
+i. Possuir recursos de economia de energia, gerenciamento de consumo e redução da utilização de papel e suprimentos;
+
+j. Ser fornecida com cabos, componentes, suprimentos iniciais e demais acessórios necessários à instalação, configuração e realização dos testes de
+funcionamento.
+
+
+
+5.5. Suporte técnico e garantia
+
+a. Os equipamentos deverão contar com suporte técnico prestado pelo fabricante, por assistência técnica autorizada ou por empresa devidamente
+capacitada, conforme as condições estabelecidas no Termo de Referência;
+
+b. O suporte técnico e a assistência deverão contemplar os equipamentos instalados nas unidades da UFAM localizadas na capital e nos municípios do
+interior do Estado do Amazonas, sem custos adicionais para a Universidade, inclusive quanto a deslocamentos, transporte, frete, retirada e devolução dos
+equipamentos, quando necessários;
+
+c. Recomenda-se garantia mínima de 48 meses para notebooks e de 60 meses para desktops e monitores, preferencialmente na modalidade on-site.
+Para as impressoras multifuncionais, o prazo e a modalidade da garantia deverão ser definidos no Termo de Referência conforme a vida útil estimada, a
+disponibilidade de assistência técnica e as condições praticadas pelo mercado
+
+
+
+
+7. Demais requisitos necessários e suficientes à escolha da solução de TIC
+
+6.1. Requisitos gerais da solução de TIC
+A contratação deverá observar as normas e diretrizes aplicáveis às contratações de soluções de Tecnologia da Informação e Comunicação, contemplando
+o fornecimento de computadores desktop, notebooks, tablets, monitores e impressoras multifuncionais e impressoras 3D destinados às atividades
+administrativas das unidades da UFAM localizadas em Manaus e nos municípios do interior do Estado do Amazonas.
+
+6.1.1. Natureza dos bens
+
+Os equipamentos são classificados como bens comuns de TIC, uma vez que seus padrões de desempenho, qualidade e funcionamento podem ser
+definidos objetivamente por meio de especificações usuais de mercado.
+
+6.1.2. Linha corporativa ou empresarial
+
+Os desktops, notebooks, tablets e monitores deverão ser, preferencialmente, de linha corporativa ou empresarial do fabricante, adequada ao uso contínuo
+em ambiente institucional, com maior durabilidade, segurança, facilidade de gerenciamento, disponibilidade de peças e suporte técnico durante sua vida
+útil.
+
+As impressoras multifuncionais deverão pertencer a linhas destinadas ao uso profissional ou corporativo, com capacidade compatível com o volume de
+impressão das unidades demandantes.
+
+6.1.3. Condição dos bens
+
+Todos os equipamentos deverão ser novos, de primeiro uso, entregues em perfeito estado de conservação e funcionamento, não sendo admitidos
+produtos usados, recondicionados, remanufaturados ou anteriormente utilizados para demonstração.
+
+6.1.4. Modelos atuais e em linha de produção
+
+Os equipamentos deverão corresponder a modelos atuais e estar em linha regular de produção e comercialização pelo fabricante na data da apresentação
+da proposta. Não serão aceitos produtos descontinuados, em final de vida útil ou sem disponibilidade regular de peças, atualizações e suporte.
+
+6.1.5. Compatibilidade e interoperabilidade
+
+Deverá ser assegurada a compatibilidade entre os componentes de hardware, sistema operacional, drivers, periféricos, redes e sistemas institucionais
+utilizados pela UFAM.
+
+As impressoras multifuncionais deverão ser compatíveis com os sistemas operacionais adotados pela Universidade e permitir conexão à infraestrutura de
+rede existente.
+
+
+
+
+                                                                                                                                                      19 de 36
+6.1.6. Fornecimento completo
+
+Os equipamentos deverão ser fornecidos completos e prontos para utilização, incluindo sistema operacional, cabos, fontes de alimentação, teclado,
+mouse, monitor e demais acessórios previstos para cada item.
+
+As impressoras multifuncionais deverão incluir cabos, componentes e suprimentos iniciais necessários à instalação, configuração e realização dos testes
+de funcionamento.
+
+6.1.7. Fabricantes e componentes
+
+Serão admitidos equipamentos e componentes de diferentes fabricantes, desde que atendam integralmente às especificações técnicas, aos requisitos de
+compatibilidade, desempenho, segurança, garantia e suporte definidos no Termo de Referência.
+
+Não será permitida a utilização de componentes sem identificação de fabricante, procedência ou modelo, quando essas informações forem necessárias à
+comprovação do atendimento às especificações.
+
+6.1.8. Perfis dos equipamentos
+
+A adoção dos perfis retromenecionado de equipamentos considerara as necessidades das unidades demandantes, doravante a necessidade de
+equipamentos de nível 1, incluindo desktops e notebooks para atividades administrativas rotineiras.
+
+As impressoras multifuncionais deverão ser dimensionadas conforme o volume estimado de impressão, cópia e digitalização de cada unidade.
+
+6.1.9. Garantia e suporte técnico
+
+A garantia e o suporte técnico deverão abranger todas as unidades da UFAM localizadas na capital e no interior do Estado, incluindo peças,
+componentes, mão de obra, deslocamentos, transporte, retirada e devolução dos equipamentos, sem custos adicionais para a Universidade.
+
+6.1.10. Sustentabilidade e eficiência energética
+
+Os equipamentos deverão possuir recursos de economia de energia e atender aos requisitos ambientais e de eficiência energética aplicáveis, priorizando-
+se soluções que reduzam o consumo de energia, papel, toner, tinta e demais insumos.
+
+
+
+
+6.2. Requisitos de Garantia Técnica On-site
+Os prazos e as condições de garantia são necessários para assegurar a continuidade das atividades administrativas da UFAM, reduzir a indisponibilidade
+dos equipamentos e minimizar os custos de manutenção durante sua vida útil. As condições estabelecidas abrangem os notebooks, desktops, impressoras
+multifuncionais e monitores sobressalentes, tablets e impressoras 3D objeto da contratação.
+
+6.2.1. Condições da garantia on-site
+
+    1. Notebooks: garantia mínima de 48 meses para o equipamento e de 36 meses para a bateria;
+    2. Desktops: garantia mínima de 60 meses;
+    3. Monitores sobressalentes: garantia mínima de 60 meses, contemplando painel, fonte de alimentação, base, conexões, componentes internos e
+       demais acessórios fornecidos com o equipamento;
+    4. Tablets: garantia mínima de 12 meses, abrangendo o equipamento, a bateria, a caneta digital e os acessórios fornecidos;
+    5. Impressoras multifuncionais e Impressoras 3D: garantia mínima de 36 meses, salvo prazo distinto devidamente justificado na especificação
+       técnica do respectivo item;
+    6. A garantia deverá ser prestada pelo fabricante, por sua rede de assistência técnica autorizada ou por empresa devidamente credenciada,
+       abrangendo os equipamentos instalados nas unidades da UFAM localizadas em Manaus e nos municípios do interior do Estado do Amazonas;
+    7. A garantia deverá cobrir integralmente defeitos de fabricação ou funcionamento, incluindo peças, componentes, painéis, fontes, cabos,
+       acessórios, mão de obra, deslocamentos, transporte, frete, retirada e devolução dos equipamentos, sem custos adicionais para a UFAM;
+    8. O atendimento deverá ocorrer, preferencialmente, no local de instalação do equipamento. O diagnóstico inicial deverá ser realizado em até 8
+       horas úteis após a abertura do chamado;
+    9. Quando necessária a presença de técnico, o atendimento deverá ocorrer em até 3 dias úteis em Manaus e em até 5 dias úteis nas unidades do
+       interior, contados da conclusão do diagnóstico inicial;
+   10. O reparo ou a substituição do equipamento deverá ser concluído em até 7 dias úteis após o atendimento técnico. Caso o reparo não possa ser
+       realizado nesse prazo, deverá ser disponibilizado equipamento substituto, novo ou em perfeitas condições de uso, com características iguais ou
+       superiores, sem ônus para a UFAM;
+   11. No caso dos monitores sobressalentes, a substituição deverá abranger situações como falhas no painel, ausência ou instabilidade de imagem,
+       defeitos de iluminação, problemas nas conexões, fonte de alimentação, base ou demais componentes que comprometam sua utilização;
+   12. Os canais de suporte técnico, como telefone, correio eletrônico e portal de atendimento, deverão estar disponíveis, no mínimo, durante o horário
+       comercial, por cinco dias da semana;
+
+
+
+
+                                                                                                                                                    20 de 36
+    13. Os equipamentos deverão ser entregues no Departamento de Material/Coordenação de Patrimônio da Universidade Federal do Amazonas
+        – UFAM, localizado no Campus Universitário Senador Arthur Virgílio Filho, Avenida General Rodrigo Octávio Jordão Ramos, nº
+        6.200, Coroado I, Setor Sul, Manaus/AM, CEP 69077-000, em dias e horários previamente definidos pela Administração;
+    14. Os monitores sobressalentes deverão ser entregues completos, acompanhados de base, suporte, cabos de energia, cabos de vídeo, adaptadores e
+        demais acessórios necessários ao pleno funcionamento, conforme a especificação técnica do item;
+    15. A entrega centralizada no setor de Patrimônio não afasta a obrigação da contratada de prestar garantia e assistência técnica nos locais de
+        instalação dos equipamentos, inclusive nas unidades da UFAM situadas no interior do Estado;
+    16. A contratada deverá manter registro dos chamados, diagnósticos, reparos, substituições e peças utilizadas, disponibilizando essas informações à
+        fiscalização da contratação sempre que solicitado.
+
+
+
+
+8. Estimativa da demanda - quantidade de bens e serviços
+A estimativa da demanda para a futura contratação compreende 1.230 computadores desktop destinados às atividades administrativas, 770 notebooks
+básicos, 200 monitores sobressalentes, 500 impressoras multifuncionais, entre outros itens de TIC, totalizando 3.150 bens permanentes de TIC.
+
+Os quantitativos foram definidos para permitir a substituição gradual de máquinas obsoletas, inservíveis, sem garantia ou com desempenho incompatível
+com os sistemas atualmente utilizados pela UFAM; atender futuras ampliações, reorganizações e criação de unidades e postos de trabalho; suportar
+eventuais nomeações decorrentes de concursos públicos; e manter capacidade de reposição para reduzir a indisponibilidade das atividades.
+
+A estimativa quantitativa foi estruturada a partir da consolidação das necessidades institucionais informadas para a futura contratação, considerando a
+substituição gradual de equipamentos obsoletos ou sem suporte, a ampliação e reorganização de unidades administrativas e acadêmicas, a implantação de
+novos postos de trabalho e o atendimento de possíveis nomeações decorrentes de concursos públicos. Também foi considerada a necessidade de
+equipamentos de reposição, especialmente monitores sobressalentes, e de impressoras multifuncionais para assegurar as atividades administrativas de
+impressão, cópia e digitalização na capital e no interior. Os quantitativos representam limites máximos estimados para o Sistema de Registro de Preços e
+não implicam obrigação de aquisição integral.
+
+A demanda contempla as unidades situadas em Manaus e nos municípios do interior do Estado do Amazonas. Por se tratar de Sistema de Registro de
+Preços, os quantitativos constituem limites máximos estimados e não obrigam a Administração à aquisição integral, devendo as contratações ocorrer de
+forma parcelada, conforme a necessidade efetiva, a prioridade institucional e a disponibilidade orçamentária. A entrega, a garantia técnica, o suporte e a
+assistência on-site serão obrigações acessórias do fornecimento, abrangendo a totalidade dos bens adquiridos, sem remuneração autônoma.
+
+
+
+
+                                        QUADRO DEMANDA CONSOLIDADADA
+
+                                                                   %
+ITEM DESCRIÇÃO RESUMIDA                   QTD.     UNIDADE                             FINALIDADE PREDOMINANTE
+                                                                 TOTAL
+        Desktop para atividades                                            Substituição de máquinas obsoletas, ampliação de unidades
+1                                         1.230   UNIDADE        39,05%
+        administrativas                                                    e novos postos de trabalho.
+                                                                           Mobilidade institucional, substituições, expansão e
+2       Notebook básico                   770     UNIDADE        24,44%
+                                                                           possíveis nomeações futuras.
+                                                                           Reposição de monitores defeituosos e adequação de postos
+3       Monitor sobressalente             200     UNIDADE        6,35%
+                                                                           de trabalho.
+                                                                           Apoio às atividades acadêmicas e laboratoriais, com
+4       Tablets                           300     UNIDADE        9,52%     mobilidade para acesso a conteúdos, coleta de dados,
+                                                                           pesquisas de campo e utilização de aplicações institucionais.
+                                                                           Atendimento das rotinas administrativas da capital e dos
+5       Impressora multifuncional         500     UNIDADE        15,87%
+                                                                           campi do interior.
+                                                                           Apoio ao ensino, à pesquisa e à extensão, mediante
+                                                                           prototipagem, produção de modelos didáticos, peças
+6       Impressoras 3D                    150     UNIDADE        4,76%
+                                                                           experimentais e componentes para atividades acadêmicas e
+                                                                           laboratoriais.
+TOTAL DE BENS                             3150    UNIDADES 100%            Quantidade máxima estimada para a vigência da ata
+
+O levantamento das quantidades leva em consideração o estudo levantado com as aquisições da instituição entre o ano de 2018 a 2025, ao qual mostra a
+defasagem do parque tecnológico da instituição ao longo do período. O arquivo está disponivel no Anexo I deste ETP,
+(Consolidado_UFAM_Estimativa).
+
+A estimativa quantitativa foi estruturada a partir da consolidação das necessidades institucionais informadas para a futura contratação, considerando a
+substituição gradual de equipamentos obsoletos ou sem suporte, a ampliação e reorganização de unidades administrativas e acadêmicas, a implantação de
+novos postos de trabalho e o atendimento de possíveis nomeações decorrentes de concursos públicos. Também foram consideradas a necessidade de
+
+
+
+                                                                                                                                                     21 de 36
+equipamentos de reposição, especialmente monitores sobressalentes; de impressoras multifuncionais para as atividades administrativas; de tablets para
+atividades acadêmicas, laboratoriais, pesquisas de campo e coleta de dados; e de impressoras 3D para ensino, pesquisa, extensão e prototipagem. Os
+quantitativos representam limites máximos estimados para o Sistema de Registro de Preços e não implicam obrigação de aquisição integral.
+
+
+
+
+9. Levantamento de soluções
+Para atendimento da necessidade de renovação e ampliação do parque tecnológico da Universidade Federal do Amazonas – UFAM, foram analisadas as
+alternativas disponíveis no mercado para o provimento de desktops, notebooks e impressoras multifuncionais.
+
+A análise considerou, entre outros aspectos, o perfil dos usuários, a continuidade das atividades administrativas, a distribuição geográfica das unidades
+da Universidade, a infraestrutura tecnológica existente, os custos de aquisição e manutenção, a necessidade de suporte técnico, a disponibilidade
+orçamentária e o Custo Total de Propriedade – TCO durante o ciclo de vida da solução.
+
+Para as estações de trabalho, a Portaria SGD/MGI nº 2.715/2023 prevê como modalidades de disponibilização a aquisição, a virtualização e a utilização
+de estações de trabalho como serviço, admitindo a adoção de uma ou mais modalidades conforme a realidade e as necessidades do órgão.
+
+8.1. Solução 1 – Aquisição de desktops, notebooks, tablets, impressoras multifuncionais e 3D
+
+A primeira alternativa consiste na aquisição definitiva dos equipamentos, acompanhada de garantia técnica, suporte, instalação, configuração e demais
+serviços necessários ao seu funcionamento.
+
+Nesta modalidade, os equipamentos passam a integrar o patrimônio da UFAM e podem ser utilizados durante todo o ciclo de vida útil estimado,
+permitindo à Instituição realizar sua distribuição, movimentação, reaproveitamento e realocação entre as unidades administrativas e acadêmicas,
+conforme as necessidades institucionais.
+
+A aquisição apresenta como principais vantagens:
+
+        incorporação dos equipamentos ao patrimônio da Universidade;
+        utilização dos bens durante todo o ciclo de vida útil;
+        maior autonomia para distribuição e remanejamento;
+        padronização das configurações;
+        possibilidade de reaproveitamento em atividades de menor exigência;
+        previsibilidade dos custos de aquisição;
+        redução da dependência contínua de prestadores de serviços;
+        possibilidade de contratação de garantia compatível com a vida útil dos equipamentos.
+
+A Portaria SGD/MGI nº 2.715/2023 caracteriza a aquisição como a abordagem tradicional, consistente na compra, instalação e configuração dos
+equipamentos, associada a serviços de suporte, garantia ou manutenção necessários à sua utilização.
+
+
+
+
+8.2. Solução 2 – Virtualização das estações de trabalho
+
+A virtualização consiste na disponibilização de ambientes computacionais hospedados em infraestrutura centralizada ou em nuvem, acessados pelos
+usuários por meio de equipamentos locais. Entre as soluções existentes destacam-se o Virtual Desktop Infrastructure – VDI e o Desktop as a Service –
+DaaS.
+
+Essa alternativa pode proporcionar centralização do gerenciamento, padronização dos ambientes, maior controle dos dados e simplificação de algumas
+atividades de atualização e suporte. Entretanto, sua implantação depende de infraestrutura robusta de servidores, armazenamento, licenciamento,
+segurança da informação e conectividade.
+
+Além disso, a virtualização não elimina completamente a necessidade de equipamentos físicos, pois os usuários continuam necessitando de terminais
+para acesso aos ambientes virtuais. Considerando a existência de unidades da UFAM na capital e no interior do Estado, a adoção dessa solução como
+modalidade principal poderia ampliar a dependência da disponibilidade e da qualidade das conexões de rede o que se mostra ineficiente em algumas
+unidades do interior da capital.
+
+Dessa forma, embora a virtualização possa ser adequada para determinados laboratórios, ambientes compartilhados ou grupos específicos de usuários,
+não foi considerada a solução mais apropriada para atendimento integral da presente necessidade.
+
+
+
+
+                                                                                                                                                     22 de 36
+8.3. Solução 3 – Estações de trabalho como serviço – PCaaS
+
+A modalidade denominada PC as a Service – PCaaS consiste na disponibilização dos equipamentos por empresa contratada, acompanhada de serviços
+agregados de gerenciamento, monitoramento, manutenção, suporte, configuração, atualização e substituição dos equipamentos durante a vigência
+contratual.
+
+Nessa alternativa, a UFAM realizaria pagamentos periódicos pela disponibilização e pelo gerenciamento dos equipamentos, sem que necessariamente
+ocorresse a incorporação dos bens ao patrimônio da Universidade.
+
+A solução pode reduzir o investimento inicial e transferir parte das atividades de suporte e manutenção à empresa contratada. Entretanto, implica
+despesas continuadas durante toda a vigência do contrato, dependência operacional da contratada e necessidade de definição rigorosa dos níveis mínimos
+de serviço.
+
+Porém o modelo exige pagamentos mensais contínuos e devido aos constantes contingenciamentos e cortes no orçamento das instituições públicas,
+prever essa despesa a longo prazo pode gerar riscos de interrupção do serviço.
+
+Também devem ser considerados os custos associados à gestão contratual, à eventual substituição da empresa, à devolução dos equipamentos ao final da
+contratação e à continuidade das atividades durante uma possível transição contratual.
+
+Outro ponto em questão seria o controle patrimonial dos ativos de TIC, o setor público possui regras severas de tombamento de bens. O modelo de
+assinatura exige adaptações contábeis e jurídicas, já que o equipamento não pertence à instituição e deve ser devolvido ao fim do ciclo de vida útil.
+
+Embora seja uma alternativa tecnicamente possível, sua adoção somente se justificaria caso a análise do Custo Total de Propriedade demonstrasse
+vantagem econômica e operacional em relação à aquisição.
+
+
+
+
+8.4- Participação em contratação centralizada ou Intenção de Registro de Preços Federal
+
+Em observância ao art. 3º do Decreto nº 10.947/2022 e aos arts. 3º e 4º da Portaria SEGES/ME nº 938/2022, procedeu-se à verificação do acervo de
+compras centralizadas da Central de Compras, destacando-se a Ata de Registro de Preços (ARP) decorrente do Pregão Eletrônico nº 90.001/2025 para
+aquisição de computadores, notebooks e monitores. Identificou-se que as ARPs vigentes (07/2025, 08/2025, 09/2025 e 10/2025) pulverizam os itens
+entre diferentes fornecedores . Ademais, as especificações e garantias oferecidas impedem a padronização do parque tecnológico e inviabilizam o
+suporte integrado necessário à gestão do ciclo de vida dos equipamentos. Desse modo, a adesão a tais ARPs revela-se incompatível com as demandas da
+instituição.
+
+Avaliou-se também a conformidade do processo com a Portaria SGD/MGI nº 2.715/2023, que disciplina a gestão de estações de trabalho no SISP.
+Verificou-se que o modelo integrado adotado (composto por desktops, workstations, monitores e notebooks) atende rigorosamente às diretrizes de
+padronização, redução de disparidades tecnológicas, centralização da gestão e otimização dos recursos públicos.
+
+O detalhamento técnico dos itens atendeu aos parâmetros mínimos da Portaria nº 2.715/2023, considerando aspectos como vida útil, planejamento de
+substituição, uniformidade tecnológica, suporte e garantia estendida. A UFAM demanda garantia ampliada e atendimento on-site para resguardar a
+continuidade das atividades institucionais. Como as ARPs Centralizadas não asseguram essas condições de maneira unificada para todas as categorias
+necessárias, a contratação própria torna-se indispensável.
+
+
+
+
+8.5.Solução 5 – Locação de impressoras com franquia ou quantidade de impressões
+
+Para as impressoras multifuncionais, foi analisada a contratação de serviço de outsourcing de impressão, também denominada locação de impressoras
+com pagamento baseado em franquia ou quantidade de páginas impressas.
+
+Nessa modalidade, a contratada disponibiliza as impressoras e poderá ficar responsável pela instalação, configuração, manutenção preventiva e corretiva,
+reposição de peças, fornecimento de suprimentos, monitoramento e substituição dos equipamentos. A remuneração pode ser estruturada por franquia
+mensal de impressões, por página efetivamente produzida ou por combinação entre parcela fixa e excedente de páginas.
+
+O dimensionamento da solução deve considerar separadamente:
+
+        impressão monocromática e colorida;
+        tamanho e tipo do papel;
+        volume mensal estimado por equipamento ou unidade;
+        quantidade mínima incluída na franquia;
+        valor das páginas excedentes;
+        compensação entre meses com produção inferior ou superior à franquia;
+        digitalizações, quando mensuradas;
+        fornecimento de toner, tinta, cilindros, fusores e demais suprimentos;
+        prazo para manutenção e substituição;
+        atendimento às unidades localizadas no interior;
+
+
+                                                                                                                                                        23 de 36
+        responsabilidade pelo fornecimento do papel.
+
+Essa alternativa pode proporcionar maior previsibilidade do custo por página, atualização periódica dos equipamentos e transferência da manutenção e
+da reposição de suprimentos à contratada. Por outro lado, exige estimativa precisa do volume de impressão, pois franquias superdimensionadas podem
+gerar pagamento por páginas não utilizadas, enquanto franquias insuficientes podem aumentar os custos com páginas excedentes.
+
+
+
+
+10. Análise comparativa de soluções
+Comparação das alternativas e escolha da melhor solução
+
+A análise das soluções deve considerar os custos diretos e indiretos durante todo o ciclo de vida, abrangendo aquisição ou mensalidades, instalação,
+configuração, garantia, manutenção, suporte, licenças, consumo energético, suprimentos, logística, indisponibilidade, gestão contratual, desfazimento e
+eventual valor residual dos equipamentos.
+
+A aquisição por meio de um Pregão Eletrônico (SRP) apresenta maior aderência às necessidades da UFAM por se tratar de demanda permanente,
+relacionada à execução continuada das atividades administrativas, acadêmicas e institucionais. Também proporciona autonomia na gestão do parque,
+possibilidade de reaproveitamento dos equipamentos e incorporação dos bens ao patrimônio da Universidade.
+
+A necessidade de desktops, notebooks e impressoras multifuncionais possui caráter recorrente, decorrente da substituição de equipamentos obsoletos ou
+inservíveis, da ampliação do parque tecnológico, do ingresso ou da movimentação de servidores, da criação de novos ambientes de trabalho e do
+atendimento de demandas supervenientes das unidades administrativas e acadêmicas.
+
+Apesar de ser possível estimar os quantitativos máximos, não é possível determinar com absoluta precisão o momento em que cada unidade necessitará
+dos equipamentos, uma vez que as aquisições dependerão das prioridades institucionais.
+
+A utilização do SRP permitirá que a UFAM realize as contratações de forma gradual, conforme a necessidade efetivamente identificada, sem a obrigação
+de receber todos os equipamentos simultaneamente. Essa sistemática reduz os riscos de armazenamento inadequado, demora na distribuição, início do
+prazo de garantia antes da efetiva utilização e obsolescência tecnológica de equipamentos mantidos em estoque.
+
+Dessa forma, a aquisição mediante SRP mostra-se adequada em razão:
+
+        da recorrência das necessidades;
+        da possibilidade de fornecimentos parcelados;
+        da variação do momento de atendimento de cada unidade;
+        da existência de unidades na capital e no interior;
+        da necessidade de compatibilização com a disponibilidade orçamentária;
+        da padronização dos equipamentos;
+        da economia de escala;
+        da redução dos custos administrativos;
+        da diminuição dos riscos de armazenamento e obsolescência;
+        da inexistência de obrigação de aquisição integral dos quantitativos registrados.
+
+Conclui-se, portanto, que a aquisição de desktops, notebooks básicos, tablets, impressoras multifuncionais e impressoras 3D mediante Sistema de
+Registro de Preços é a solução que, neste momento, apresenta maior adequação técnica, econômica e operacional para atendimento das necessidades da
+UFAM.
+
+
+
+
+11. Registro de soluções consideradas inviáveis
+Durante o levantamento das alternativas disponíveis no mercado, foram analisadas diferentes formas de atendimento às necessidades da Universidade
+Federal do Amazonas – UFAM para o fornecimento de computadores desktop, notebooks, monitores e impressoras multifuncionais destinados às
+unidades localizadas em Manaus e nos municípios do interior do Estado.
+
+Após análise técnica, econômica, operacional e logística, algumas soluções foram consideradas menos adequadas quando comparadas à realização de
+contratação própria e centralizada pela UFAM, por meio de pregão eletrônico para Sistema de Registro de Preços, com adjudicação por item.
+
+
+
+a) Aquisição descentralizada por unidade acadêmica ou administrativa
+
+
+
+                                                                                                                                                   24 de 36
+A realização de procedimentos licitatórios independentes por campus, instituto, faculdade ou unidade administrativa foi considerada inadequada, pois
+poderia resultar na adoção de especificações distintas, prazos de garantia divergentes, multiplicidade de fornecedores e perda de padronização do parque
+tecnológico.
+
+Além disso, essa alternativa aumentaria os custos administrativos, repetiria atividades de planejamento e fiscalização e dificultaria a gestão integrada dos
+equipamentos distribuídos entre Manaus e os municípios do interior do Estado.
+
+
+
+b) Realização de contratações separadas para cada categoria de equipamento
+
+Também foi avaliada a possibilidade de realizar procedimentos distintos para desktops, notebooks, monitores e impressoras multifuncionais. Contudo, a
+multiplicação de processos acarretaria maior esforço administrativo, aumento do tempo necessário para conclusão das aquisições e maior complexidade
+na gestão das atas, entregas, garantias e contratos.
+
+A separação dos equipamentos em itens ou grupos dentro de um mesmo procedimento mostrou-se mais adequada, pois preserva a competitividade sem
+exigir a realização de diversos processos licitatórios independentes.
+
+
+
+c) Participação em Intenção de Registro de Preços – IRP de outro órgão federal
+
+A participação da UFAM em contratação centralizada promovida por outro órgão federal foi considerada potencialmente viável, especialmente pela
+possibilidade de obtenção de preços decorrentes de maior escala. Entretanto, essa alternativa não foi selecionada como solução principal em razão da
+dependência do cronograma, das especificações, dos quantitativos e das condições estabelecidas pelo órgão gerenciador.
+
+Também existe o risco de as condições de entrega, garantia e assistência técnica não contemplarem adequadamente as particularidades logísticas da
+UFAM, especialmente quanto ao atendimento das unidades localizadas no interior do Amazonas.
+
+
+
+d) Adesão a atas de registro de preços de outros órgãos federais
+
+A adesão a atas federais, na condição de órgão não participante, foi analisada como alternativa de maior celeridade. Entretanto, sua utilização depende da
+existência de ata vigente, saldo disponível, autorização do órgão gerenciador, aceitação do fornecedor e demonstração da compatibilidade dos preços
+com os valores praticados no mercado.
+
+Além disso, as especificações registradas podem não atender integralmente às necessidades da UFAM, especialmente quanto aos perfis dos
+equipamentos, prazo de garantia, suporte on-site, entrega centralizada no setor de Patrimônio e assistência técnica nas unidades do interior.
+
+Por essas razões, a adesão não foi adotada como solução principal, podendo ser utilizada apenas de maneira complementar ou contingencial, desde que
+demonstradas a vantajosidade, a compatibilidade técnica e a capacidade de atendimento no Estado do Amazonas.
+
+
+
+e) Locação de equipamentos de informática
+
+A locação convencional de desktops e notebooks, embora possa facilitar a manutenção e substituição de equipamentos, não se mostrou economicamente
+mais vantajosa diante da vida útil estimada dos bens e da intenção institucional de incorporá-los ao patrimônio da Universidade.
+
+A solução implicaria pagamento continuado, ausência de formação patrimonial e maior dependência operacional da contratada.
+
+
+
+f) Contratação de serviços de impressão – outsourcing
+
+Para as impressoras multifuncionais, foi considerada a contratação de serviços de impressão com cessão dos equipamentos, fornecimento de
+suprimentos, manutenção e cobrança por franquia ou página impressa.
+
+Embora esse modelo possa ser vantajoso para unidades com grande volume de impressão, sua adoção generalizada não se mostrou adequada para a
+presente contratação, pois as demandas das unidades da UFAM são distintas e parte delas apresenta baixo ou médio volume de impressão.
+
+Também foram identificados riscos relacionados à estimativa inadequada das franquias, pagamento por páginas excedentes, dependência da contratada
+para reposição de suprimentos e dificuldade de atendimento tempestivo às unidades do interior.
+
+
+
+
+                                                                                                                                                      25 de 36
+Dessa forma, considera-se mais adequada a realização de contratação própria e centralizada pela UFAM, mediante pregão eletrônico para Sistema
+de Registro de Preços, contemplando desktops, notebooks, monitores e impressoras multifuncionais, com adjudicação por item ou por grupos
+tecnicamente justificados.
+
+A solução permitirá aquisições parceladas conforme a efetiva necessidade, a disponibilidade orçamentária e as demandas das unidades da capital e do
+interior, sem obrigatoriedade de contratação integral dos quantitativos estimados.
+
+A solução selecionada proporciona maior controle sobre as especificações, prazos de entrega, garantia técnica, suporte on-site, logística, padronização e
+compatibilidade dos equipamentos, além de favorecer a competitividade e a obtenção de economia de escala.
+
+
+
+
+12. Análise comparativa de custos (TCO)
+A análise comparativa de custos das soluções consideradas técnica e funcionalmente viáveis foi realizada em conformidade com o art. 11, inciso III, da
+Instrução Normativa SGD/ME nº 94, de 23 de dezembro de 2022, considerando o Custo Total de Propriedade — TCO durante o ciclo de vida dos bens e
+serviços integrantes de cada alternativa.
+
+Também foram observados os arts. 11, inciso I, 18, § 1º, incisos V, VI, VII e IX, e 34, § 1º, da Lei nº 14.133/2021; o art. 9º, inciso III, da Instrução
+Normativa SEGES nº 58/2022; a Portaria SGD/MGI nº 2.715/2023, aplicável aos desktops, notebooks e monitores; a Portaria SGD/MGI nº 370/2023,
+aplicável à análise das alternativas de aquisição e outsourcing de impressão; e a Instrução Normativa SEGES/ME nº 65/2021, quanto à obtenção e ao
+tratamento dos preços referenciais.
+
+Para cada solução viável, foram considerados os custos diretos e indiretos relacionados à aquisição ou disponibilização dos equipamentos, garantia,
+manutenção, suporte, instalação, configuração, licenças, insumos, consumo de energia, logística, atendimento às unidades da UFAM localizadas na
+capital e no interior, treinamento, depreciação e descarte. Os valores utilizados encontram-se acompanhados das respectivas fontes e memórias de
+cálculo, permitindo a verificação da origem dos dados.
+
+As soluções consideradas técnica ou funcionalmente inviáveis foram registradas no ETP, ficando dispensadas do cálculo do Custo Total de Propriedade,
+conforme o § 1º do art. 11 da Instrução Normativa SGD/ME nº 94/2022.
+
+
+
+
+13. Descrição da solução de TIC a ser contratada
+A solução de TIC consiste na aquisição centralizada e parcelada de equipamentos de informática, por meio de pregão eletrônico para Sistema de
+Registro de Preços, destinados ao atendimento das atividades administrativas da Universidade Federal do Amazonas – UFAM, abrangendo as unidades
+localizadas em Manaus e nos municípios do interior do Estado do Amazonas.
+
+A contratação será realizada em procedimento único, com adjudicação por item de modo a preservar a competitividade, ampliar a participação de
+fornecedores e evitar a formação de lote único que reúna equipamentos de naturezas ou mercados distintos.
+
+O objeto compreenderá o registro de preços para eventual aquisição dos seguintes equipamentos:
+
+a. computadores do tipo desktop, destinados às atividades administrativas;
+
+b. computadores portáteis do tipo notebook básico;
+
+c. monitores sobressalentes;
+
+d. impressoras multifuncionais destinadas às atividades administrativas;
+
+Além disso na aquisição deverá incluir: sistemas operacionais, cabos, fontes, periféricos, acessórios, suprimentos iniciais e demais componentes
+necessários ao pleno funcionamento de cada equipamento, conforme as especificações do Termo de Referência e Estudo Técnico Preliminar.
+
+A contratação será realizada pelo Sistema de Registro de Preços em razão da necessidade de aquisições parceladas, da existência de demandas
+provenientes de diferentes unidades e da impossibilidade de definição exata do momento em que cada equipamento será efetivamente adquirido.
+
+A ata de registro de preços terá vigência de um ano, contado na forma regulamentar, e poderá ser prorrogada por igual período, desde que comprovada a
+manutenção da vantajosidade dos preços registrados. A existência da ata não obriga a UFAM a contratar integralmente os quantitativos estimados,
+devendo as aquisições ocorrer conforme a necessidade institucional e a disponibilidade orçamentária.
+
+A aquisição é tratada como um investimento, alinhado ao planejamento plurianual e à natureza de bens permanentes. Este modelo permite um
+planejamento cíclico para a renovação tecnológica, em total conformidade com os princípios da Lei de Responsabilidade Fiscal.
+
+
+
+
+                                                                                                                                                     26 de 36
+Sustentabilidade
+
+Os equipamentos deverão atender aos requisitos ambientais e de eficiência energética aplicáveis, incluindo mecanismos de economia de energia, modos
+de repouso e desligamento automático.
+
+As impressoras multifuncionais deverão possuir recursos voltados à redução do consumo de papel e suprimentos, como impressão automática em frente
+e verso, quando prevista para o respectivo item, e funções de digitalização documental.
+
+Deverá ser prevista, quando aplicável, a destinação ambientalmente adequada de embalagens, peças, componentes, cartuchos, recipientes de tinta e
+equipamentos inservíveis.
+
+
+
+
+14. Estimativa de custo total da contratação
+Valor (R$): 18.250.563,30
+
+Não há previsão de item autônomo de serviço remunerado separadamente. A entrega, os testes de funcionamento, a garantia técnica on-site, o suporte, a
+manutenção durante a garantia, os deslocamentos, os fretes, a retirada e a devolução dos equipamentos constituirão obrigações acessórias do
+fornecimento e deverão estar incluídos nos preços unitários dos bens. A cobertura de garantia e suporte acompanhará a totalidade dos 3.150
+equipamentos estimados, observados os prazos específicos definidos para desktops, notebooks, monitores e impressoras.
+
+A estimativa do custo da contratação foi elaborada com base no levantamento de preços realizado para os equipamentos de tecnologia da informação e
+comunicação, contemplando contratações similares efetuadas por órgãos e entidades da Administração Pública, registradas no Compras.gov.br, bem
+como pesquisas complementares de produtos disponíveis no mercado com características iguais, equivalentes ou superiores às especificações
+estabelecidas.
+
+Para definição dos preços unitários estimados, adotou-se a os critérios definidos na IN 65/2021 juntamente com o conjuntos dos valores válidos
+obtidos dos mapas de preço de cada equipamento, considerando-se que esse parâmetro reduz a influência de valores extremos e se mostra mais
+representativo diante da dispersão verificada nas amostras. Os mapas de preços individualizados, as pesquisas de produtos equivalentes e os respectivos
+documentos comprobatórios integram o processo e conferem rastreabilidade à formação dos valores.
+
+A pesquisa /mapa de preço encontra-se nos anexos do ETP
+
+      ITEM               EQUIPAMENTO                  QTD ESTIMADA            VALOR UNITÁRIO (R$)                 VALOR TOTAL (R$)
+        1                     Desktop                        1.230                    R$ 6.518,94                     R$ 8.018.296,20
+
+                              Notebook
+        2                                                     770                     R$ 6.392,73                     R$ 4.922.402,10
+
+
+
+        3              Monitor sobressalente                  200                      R$ 975,18                       R$ 195.036,00
+        4            Impressora multifuncional                500                     R$ 4.104,81                     R$ 2.052.405,00
+        5                      Tablet                         300                     R$ 5.384,98                     R$ 1.615.494,00
+        6                   Impressora 3D                     150                     R$ 9.646,20                     R$ 1.446.930,00
+                                            VALOR GLOBAL                                                             R$ 18.250.563,30
+
+
+
+
+15. Justificativa técnica da escolha da solução
+A escolha pela aquisição dos equipamentos de TIC, em detrimento de outras modalidades como a locação e virtualização do ambiente computacional, é
+tecnicamente mais viável e é fundamentada na busca por maior controle, autonomia, segurança, adequação às normativas e capacidade de customização
+para atender às diversas e complexas necessidades da Fundação Universidade do Amazonas.
+
+A solução permite realizar aquisições parceladas durante a vigência da ata, de acordo com a demanda efetiva das unidades, as prioridades institucionais e
+a disponibilidade orçamentária, sem obrigar a Administração a adquirir integralmente os quantitativos estimados.
+
+contratação será conduzida de forma centralizada, em procedimento único, com adjudicação por item. Essa estrutura possibilita a padronização dos
+requisitos mínimos, preserva a competitividade e evita a formação de lote único com equipamentos pertencentes a segmentos distintos do mercado.
+
+As especificações técnicas foram definidas conforme o perfil de utilização de cada equipamento:
+
+
+
+                                                                                                                                                   27 de 36
+a. Desktops administrativos: destinados à execução de sistemas corporativos, Sistema Eletrônico de Informações – SEI, ferramentas de escritório,
+aplicações web, videoconferências e demais atividades administrativas da Universidade;
+
+b. Notebooks básicos: destinados às atividades que exijam mobilidade, participação em reuniões, deslocamentos institucionais e execução de trabalhos
+administrativos fora dos postos fixos;
+
+c. Monitores sobressalentes: destinados à substituição de equipamentos defeituosos e à adequação dos postos de trabalho, reduzindo a indisponibilidade
+dos usuários;
+
+d. Impressoras multifuncionais: destinadas às atividades de impressão, cópia e digitalização de documentos, inclusive para inserção em processos
+administrativos eletrônicos e utilização nos sistemas institucionais.
+
+e. Tablets: destinados à apoio às atividades acadêmicas e laboratoriais, com mobilidade para acesso a conteúdos, coleta de dados, pesquisas de campo e
+aplicações institucionais.
+
+f. Impressoras 3D: destinados ao apoio ao ensino, à pesquisa e à extensão, mediante prototipagem, produção de modelos didáticos, peças experimentais
+e componentes para atividades acadêmicas e laboratoriais.
+
+A participação em Intenções de Registro de Preços e a adesão a atas federais foram consideradas alternativas possíveis, mas não foram selecionadas
+como solução principal porque dependem da existência de atas vigentes, saldo disponível, compatibilidade das especificações, autorização do órgão
+gerenciador e aceitação do fornecedor, além da comprovação de atendimento às unidades da UFAM no Estado do Amazonas.
+
+A solução escolhida também contribui para:
+
+a. redução da obsolescência tecnológica;
+
+b. diminuição de falhas e períodos de indisponibilidade;
+
+c. melhoria da produtividade dos servidores;
+
+d. fortalecimento da segurança da informação;
+
+e. simplificação da manutenção e do suporte técnico;
+
+f. padronização e controle do inventário de bens de TIC;
+
+g. planejamento da renovação tecnológica com base no ciclo de vida dos equipamentos;
+
+h. atendimento mais uniforme às unidades da capital e do interior.
+
+Dessa forma, conclui-se que a aquisição centralizada, mediante Sistema de Registro de Preços, é técnicamente adequada às necessidades da UFAM, pois
+possibilita o fornecimento gradual de equipamentos padronizados, com garantia, suporte técnico e condições de atendimento compatíveis com a
+distribuição geográfica das unidades da Universidade, promovendo maior desempenho, segurança, continuidade operacional e eficiência na utilização
+dos recursos públicos.
+
+
+
+
+16. Justificativa econômica da escolha da solução
+A escolha pela aquisição centralizada e padronizada fundamenta-se em critérios de economicidade e eficiência orçamentária, buscando o menor custo
+total de propriedade (TCO) ao longo da vida útil dos equipamentos e o melhor aproveitamento dos recursos públicos.
+
+1A adoção de configurações uniformes e a centralização da compra proporcionam economia de escala, resultando em valores unitários mais vantajosos e
+na redução de despesas administrativas e de suporte técnico. A consolidação de um único processo licitatório também diminui custos operacionais
+relacionados a logística, gestão de contratos, entregas e controle patrimonial.
+
+
+O investimento inicial, estimado em R$ R$ 18.250.563,30, considera a atualização de 1/5 do parque institucional, em consonância com o planejamento
+da contratação e o gerenciamento do ciclo de vida dos ativos de TIC, nos termos da Instrução Normativa nº 94/2022, da Secretaria de Governo Digital, e
+das boas práticas de gestão de ativos de tecnologia da informação.
+
+Os equipamentos registrados também serão destinados, prioritariamente, à substituição gradual de máquinas obsoletas, com desempenho insuficiente,
+elevados custos de manutenção, incompatibilidade com sistemas atuais ou ausência de suporte pelo fabricante.
+
+Também poderão ser utilizados para atender futuras ampliações das unidades administrativas e acadêmicas, criação de novos setores, reorganização de
+ambientes de trabalho e instalação de postos necessários ao exercício das atividades de servidores que venham a ser nomeados em decorrência de
+concursos públicos.
+
+
+
+
+                                                                                                                                                 28 de 36
+Essa estratégia evita a realização de contratações emergenciais ou isoladas para cada nova demanda, possibilitando o atendimento mais rápido e
+padronizado durante a vigência da ata.
+
+A vida útil média superior a cinco anos, aliada à garantia on-site de 60 meses, reduz significativamente o custo de manutenção corretiva e o tempo de
+inatividade dos equipamentos, evitando recompras precoces e contribuindo para o uso racional dos recursos públicos.
+
+
+Em comparação com as alternativas avaliadas, como adesão a atas de outros órgãos, contratações descentralizadas ou locação de equipamentos, a
+solução proposta apresenta:
+
+
+a. Menor custo global, em razão da eliminação de redundâncias e da obtenção de preços médios inferiores;
+b. Maior retorno sobre o investimento, devido à durabilidade e confiabilidade dos equipamentos;
+c. Redução de custos indiretos, com menor gasto energético e logístico;
+d. Aprimoramento da governança de TIC, evitando dispersão orçamentária e garantindo transparência na aplicação dos recursos.
+
+
+Assim, a aquisição centralizada e padronizada representa a alternativa economicamente mais vantajosa para a UFAM, em conformidade com os
+princípios da Lei nº 14.133/2021, assegurando sustentabilidade financeira, eficiência na gestão e racionalização dos gastos públicos.
+
+
+
+
+17. Justificativa de Parcelamento
+1. Fundamentação legal
+
+A presente contratação será parcelada mediante a divisão do objeto em itens autônomos, observada a viabilidade técnica e a vantajosidade econômica. A
+Lei nº 14.133/2021 determina que o Estudo Técnico Preliminar apresente as justificativas para o parcelamento ou não da contratação e estabelece, para
+as compras, a aplicação do princípio do parcelamento quando tecnicamente viável e economicamente vantajoso. Na decisão, devem ser considerados a
+divisibilidade do objeto, as características do mercado, a ampliação da competição, a preservação da qualidade e a prevenção da concentração de
+fornecedores.
+
+Nas contratações de TIC, a Instrução Normativa SGD/ME nº 94/2022 determina que a Equipe de Planejamento avalie o parcelamento da solução em
+tantos itens quantos se demonstrarem técnica e economicamente viáveis, visando ao melhor aproveitamento dos recursos disponíveis no mercado e à
+ampliação da competitividade, sem perda da economia de escala.
+
+Conforme o entendimento do Tribunal de Contas da União, através da Súmula 247:
+
+          É obrigatória a admissão da adjudicação por item e não por preço global, nos editais das licitações para a contratação de obras, serviços,
+          compras e alienações, cujo objeto seja divisível, desde que não haja prejuízo para o conjunto ou complexo ou perda de economia de escala,
+          tendo em vista o objetivo de propiciar a ampla participação de licitantes que, embora não dispondo de capacidade para a execução,
+          fornecimento ou aquisição da totalidade do objeto, possam fazê-lo com relação a itens ou unidades autônomas, devendo as exigências de
+          habilitação adequar-se a essa divisibilidade.
+
+
+
+
+2. Divisibilidade técnica do objeto
+
+Os equipamentos contemplados na contratação — desktops para atividades administrativas, notebooks básicos, monitores sobressalentes e impressoras
+multifuncionais — possuem funcionalidades, características técnicas, processos de fabricação, cadeias de fornecimento e condições de assistência
+técnica distintas.
+
+Embora todos contribuam para o atendimento das necessidades administrativas da UFAM, não existe dependência técnica que obrigue o fornecimento de
+todas as categorias por uma única empresa. Cada equipamento possui utilidade própria, pode ser recebido, testado, tombado, distribuído e utilizado
+independentemente dos demais.
+
+
+
+
+3. Estrutura proposta para o parcelamento
+
+Recomenda-se que a licitação seja realizada em procedimento único, por meio de pregão eletrônico para Sistema de Registro de Preços, com adjudicação
+por item, conforme a seguinte estrutura:
+
+     1. Desktop para atividades administrativas, incluindo unidade de processamento, teclado, mouse, sistema operacional e demais componentes
+        indispensáveis ao seu funcionamento;
+     2. Notebook básico, incluindo fonte de alimentação, sistema operacional e demais acessórios definidos na especificação;
+     3. Monitor sobressalente, acompanhado de base, cabos de energia, cabos de vídeo e demais acessórios;
+
+     4.
+
+                                                                                                                                                  29 de 36
+     4. Impressora multifuncional, incluindo cabos, suprimentos iniciais, componentes e acessórios necessários à instalação e ao funcionamento.
+
+Os componentes indispensáveis ao funcionamento de cada equipamento não deverão ser licitados separadamente. Assim, teclado, mouse, fonte, cabos,
+sistema operacional, garantia e acessórios deverão integrar o respectivo item, preservando a responsabilidade integral do fornecedor pelo funcionamento
+e pela assistência técnica do equipamento,
+
+
+
+
+4. Ampliação da competitividade
+
+A adjudicação conjunta de desktops, notebooks, monitores e impressoras em lote único poderia restringir a participação de empresas especializadas em
+apenas uma ou algumas dessas categorias. Determinados fornecedores atuam predominantemente no segmento de estações de trabalho e notebooks,
+enquanto outros concentram sua atividade no mercado de impressão, suprimentos ou monitores.
+
+O parcelamento permitirá a participação de fabricantes, distribuidores, revendedores e integradores especializados em cada segmento, inclusive empresas
+que possuam capacidade para fornecer apenas parte dos equipamentos. Essa ampliação do universo de participantes tende a aumentar a disputa e reduzir
+o risco de concentração da contratação em poucos fornecedores, finalidade destacada nas orientações do TCU.
+
+
+
+
+5. Atendimento art. 3º, I, e 4º da IN SGD/ME nº 94/2022.
+
+O art. 3º determina que não pode haver mais de uma solução de TIC em um único contrato, remetendo aos §§ 2º e 3º do art. 12, que exigem avaliação do
+parcelamento e, quando adequado, contratações separadas para aproveitar melhor o mercado e ampliar a competitividade.
+
+O art. 4º trata do impedimento que a empresa que fornece a solução de TIC seja também contratada para avaliar, mensurar ou apoiar a fiscalização
+daquela mesma solução.
+
+A Administração registra que o objeto da presente contratação não se enquadra nas hipóteses vedadas pelos arts. 3º e 4º da Instrução
+Normativa SGD/ME nº 94/2022.
+
+A contratação destina-se ao provimento e à renovação da infraestrutura de Tecnologia da Informação e Comunicação da Instituição, compreendendo a
+aquisição de desktops administrativos, notebooks, monitores sobressalentes e impressoras multifuncionais.
+
+Quanto ao disposto no art. 3º, inciso I, da IN SGD/ME nº 94/2022, será observado o adequado parcelamento da contratação, nos termos dos §§ 2º e 3º do
+art. 12 da referida Instrução Normativa, considerando a natureza e a autonomia funcional dos diferentes equipamentos que compõem o objeto.
+
+Os desktops, notebooks e monitores integram a solução de infraestrutura computacional de estações de trabalho, em conformidade com o Modelo de
+Contratação e Gestão de Estações de Trabalho estabelecido pela Portaria SGD/MGI nº 2.715/2023. As impressoras multifuncionais, embora classificadas
+como recursos de TIC nos termos do Anexo II da IN SGD/ME nº 94/2022, possuem finalidade funcional própria relacionada à infraestrutura de
+impressão.
+
+Dessa forma, a licitação será estruturada em itens independentes, admitindo-se a adjudicação e a formalização contratual de forma individualizada,
+preservando-se a autonomia de cada solução e evitando a reunião de mais de uma solução de TIC em um único contrato, além de favorecer a
+competitividade, o aproveitamento do mercado e a obtenção da proposta mais vantajosa para a Administração.
+
+Quanto ao art. 4º da IN SGD/ME nº 94/2022, a vedação não incide sobre a presente contratação, uma vez que não integra o objeto a contratação de
+serviços de avaliação, mensuração ou apoio à fiscalização das soluções fornecidas. As atividades de acompanhamento, fiscalização, recebimento e
+avaliação da conformidade dos bens serão desempenhadas pela Administração, por meio dos agentes formalmente designados.
+
+Registra-se, ainda, que o objeto não contempla os serviços vedados pelo inciso II do art. 3º da IN SGD/ME nº 94/2022, tratando-se predominantemente
+de aquisição de bens de TIC, acompanhados, quando aplicável, dos respectivos serviços de garantia e suporte técnico.
+
+
+
+
+6. Conclusão
+
+Diante da divisibilidade técnica do objeto, da autonomia funcional dos equipamentos, da existência de mercados fornecedores distintos e da
+possibilidade de preservação da economia de escala em cada categoria, conclui-se que o parcelamento da contratação por itens é técnica e
+economicamente adequado.
+
+A solução deverá ser licitada em procedimento único, por meio de Sistema de Registro de Preços, com adjudicação individual dos itens ou perfis de
+equipamentos. Essa estrutura:
+
+        amplia a competitividade;
+        permite a obtenção do melhor preço para cada categoria;
+        evita concentração de mercado;
+        favorece a participação de fornecedores especializados;
+
+
+
+                                                                                                                                                     30 de 36
+        preserva a padronização das especificações;
+        mantém a responsabilidade integral pela garantia de cada equipamento;
+        facilita aquisições parceladas conforme a demanda da UFAM;
+        não compromete a compatibilidade ou o funcionamento da solução.
+
+O parcelamento ora proposto não se confunde com fracionamento indevido da despesa, uma vez que todos os itens integrarão o mesmo planejamento e
+procedimento licitatório, sendo considerados conjuntamente para fins de estimativa da contratação, definição da modalidade e observância dos limites
+legais.
+
+A Administração registra que o objeto da presente contratação não se enquadra nas hipóteses vedadas pelos arts. 3º e 4º da Instrução Normativa SGD
+/ME nº 94/2022.
+
+Dessa forma, a licitação será estruturada em itens independentes, admitindo-se a adjudicação e a formalização contratual de forma individualizada,
+preservando-se a autonomia de cada solução e evitando a reunião de mais de uma solução de TIC em um único contrato, além de favorecer a
+competitividade, o aproveitamento do mercado e a obtenção da proposta mais vantajosa para a Administração.
+
+
+
+
+18. Adesão de Ata
+
+
+Possibilidade de adesão à ata por órgãos ou entidades não participantes
+
+Considerando que a contratação será realizada por meio do Sistema de Registro de Preços, a ata decorrente do procedimento licitatório poderá ser
+utilizada por órgãos ou entidades da Administração Pública que não tenham participado da Intenção de Registro de Preços – IRP, mediante
+adesão na condição de não participantes, durante o período de sua vigência.
+
+A possibilidade de adesão deverá constar expressamente do edital e da ata de registro de preços e será submetida à análise e à autorização da
+Universidade Federal do Amazonas – UFAM, na qualidade de órgão gerenciador, observadas as disposições do art. 86 da Lei nº 14.133/2021 e dos arts.
+31 e 32 do Decreto nº 11.462/2023.
+
+A permissão de adesão à futura ata mostra-se adequada em razão da natureza comum e padronizável dos bens a serem registrados — desktops para
+atividades administrativas, notebooks básicos, monitores sobressalentes e impressoras multifuncionais —, os quais também são usualmente demandados
+por outros órgãos e entidades públicas.
+
+A admissão de adesões não implicará obrigação de atendimento automático de qualquer solicitação, nem poderá comprometer os quantitativos, os prazos
+de entrega ou as obrigações assumidas pelo fornecedor perante a UFAM e os órgãos participantes.
+
+
+
+
+Requisitos para autorização
+
+A eventual adesão dependerá da apresentação, pelo órgão ou entidade interessado, dos seguintes elementos:
+
+a. justificativa da vantagem administrativa e econômica da adesão;
+
+b. demonstração de que as especificações constantes da ata são compatíveis com sua necessidade;
+
+c. comprovação de que os preços registrados permanecem compatíveis com os valores praticados no mercado;
+
+d. indicação do item, do quantitativo pretendido, do local de entrega e das condições necessárias ao fornecimento;
+
+e. disponibilidade de saldo para adesão;
+
+f. consulta prévia à UFAM, na condição de órgão gerenciador;
+
+g. aceitação prévia do fornecedor registrado;
+
+h. demonstração de que a adesão não prejudicará as obrigações presentes e futuras assumidas com a UFAM e com os órgãos participantes.
+
+A autorização da UFAM somente poderá ser concedida após a manifestação favorável do fornecedor beneficiário da ata.
+
+Diante da natureza padronizável dos equipamentos e da possibilidade de aproveitamento da futura ata por outros órgãos públicos, considera-se
+tecnicamente viável e administrativamente conveniente permitir adesões por órgãos e entidades não participantes.
+
+A autorização de cada adesão permanecerá condicionada à demonstração de sua vantajosidade, à compatibilidade dos preços com o mercado, à
+existência de saldo, à aceitação do fornecedor e à inexistência de prejuízo ao atendimento das necessidades da UFAM e dos órgãos participantes.
+
+
+
+                                                                                                                                                     31 de 36
+19. Catálogo Eletrônico de Padronização
+Da verificação dos Catálogos de Soluções de TIC e da não aplicação à contratação
+
+Em atendimento às disposições aplicáveis às contratações de Tecnologia da Informação e Comunicação, especialmente ao art. 4º da Portaria SGD/MGI
+nº 2.715, de 21 de junho de 2023, a Equipe de Planejamento da Contratação procedeu à consulta aos instrumentos de padronização disponibilizados
+pelo Governo Federal, com o objetivo de verificar a existência de solução padronizada aplicável ao objeto da presente contratação.
+
+Foi realizada consulta ao portal de Catálogos de Soluções de TIC com Condições Padronizadas, mantido pela Secretaria de Governo Digital – SGD
+/MGI. Verificou-se que os catálogos nele disponibilizados são estruturados a partir de soluções ofertadas por fabricantes específicos e abrangem,
+predominantemente, licenciamento e subscrição de softwares, plataformas, serviços tecnológicos e respectivos serviços associados, incluindo
+soluções de fabricantes como Microsoft, Google, Adobe, Autodesk, Red Hat, VMware, Qlik, Esri, SUSE, TeamViewer, Graebert, entre outros.
+
+Após confrontar as soluções atualmente disponibilizadas no referido ambiente com os itens previstos neste Estudo Técnico Preliminar, não foi
+identificada solução padronizada que corresponda à aquisição de desktops, notebooks, monitores ou impressoras multifuncionais nas condições
+pretendidas pela Administração.
+
+Os catálogos atualmente disponibilizados concentram-se em soluções de software, licenciamento, subscrições, plataformas e serviços associados de
+fabricantes específicos, não contemplando os equipamentos físicos pretendidos na forma desta contratação. Assim, sua não adoção decorre da ausência
+de correspondência entre as soluções catalogadas e o objeto a ser contratado, restando caracterizada a inaplicabilidade do instrumento ao caso concreto.
+
+
+
+
+      Item pretendido                            Natureza                                    Enquadramento nos catálogos consultados
+Desktops administrativos      Equipamento físico / estação de trabalho         Não identificado catálogo aplicável à aquisição do equipamento
+Notebooks                     Equipamento físico / estação de trabalho         Não identificado catálogo aplicável à aquisição do equipamento
+                              Equipamento físico integrante da infraestrutura
+Monitores sobressalentes                                                      Não identificado catálogo aplicável
+                              computacional
+Impressoras
+                              Equipamento físico de TIC                        Não identificado catálogo aplicável
+multifuncionais e 3D
+                              Equipamento físico de TIC / estação de           Não identificado item aplicável nos Catálogos de Soluções de TIC com
+Tablets
+                              trabalho portátil                                Condições Padronizadas.
+Licenciamento de software
+                              Software/subscrição                              Não integra o objeto da presente contratação
+autônomo
+
+
+
+
+20. Compras Centralizadas
+O Pregão Eletrônico SRP nº 90.001/2025, conduzido pela Central de Compras, teve por objeto o registro de preços para aquisição de desktops,
+notebooks e monitores sobressalentes, constituindo, portanto, contratação centralizada parcialmente relacionada à solução atualmente pretendida pela
+Instituição.
+
+Todavia, a existência de contratação centralizada com objeto semelhante não implica, por si só, obrigatoriedade de sua utilização, uma vez que o
+próprio art. 3º da Portaria SGD/MGI nº 2.715/2023 estabelece que tais contratações deverão ser consideradas “sempre que possível”, exigindo que sua
+adoção seja compatível com as efetivas necessidades técnicas, quantitativas, temporais e econômicas do órgão.
+
+No caso concreto, verificou-se que a solução objeto do PE SRP nº 90.001/2025 não apresenta aderência integral à necessidade atualmente
+identificada, uma vez que o planejamento institucional contempla, além de desktops, notebooks e monitores sobressalentes, a aquisição de impressoras
+multifuncionais, categoria não abrangida pelo referido procedimento centralizado.
+
+Além disso, a presente contratação foi dimensionada a partir das necessidades atuais das unidades demandantes, do parque tecnológico existente,
+dos equipamentos que necessitam de substituição, dos perfis de utilização e das condições específicas de infraestrutura e operação da Instituição
+, aspectos que devem prevalecer na definição da solução a ser contratada.
+
+Dessa forma, a contratação centralizada foi efetivamente considerada no levantamento de alternativas, em cumprimento à Portaria SGD/MGI nº 2.715
+/2023, porém não foi selecionada como solução para atendimento da demanda institucional, tendo em vista que a contratação própria possibilita
+adequar as especificações, quantitativos, condições de fornecimento e demais requisitos às necessidades atualmente levantadas pela Administração.
+
+
+
+                                                                                                                                                   32 de 36
+21. Renovação da Ata e Quantitativos
+Considerando que a presente contratação tem por objeto o registro de preços para aquisição de equipamentos de Tecnologia da Informação e
+Comunicação – TIC, destinados ao atendimento das demandas institucionais, justifica-se a previsão de prorrogação da vigência da Ata de Registro de
+Preços, por igual período, acompanhada da renovação dos quantitativos originalmente registrados, observados os limites, requisitos e condições
+estabelecidos na legislação e nos instrumentos da contratação.
+
+Será possível a prorrogação da Ata de Registro de Preços por mais 1 (um) ano, com renovação dos quantitativos originalmente registrados até o
+limite estabelecido para cada item, desde que, no momento da prorrogação, sejam cumulativamente comprovados o interesse da Administração, a
+permanência da necessidade, a atualidade tecnológica da solução, a vantajosidade dos preços, a concordância do fornecedor e o atendimento das demais
+condições legais e regulamentares aplicáveis.
+
+
+
+
+22. Benefícios a serem alcançados com a contratação
+Entre os principais benefícios esperados com a contratação, destacam-se:
+
+a. Padronização do parque tecnológico, mediante a adoção de equipamentos com configurações compatíveis e requisitos mínimos uniformes,
+facilitando a instalação, o gerenciamento, a manutenção e o suporte técnico nas unidades da capital e do interior;
+
+b. Modernização da infraestrutura de TIC, com a substituição gradual de equipamentos obsoletos, de baixo desempenho ou com elevados custos de
+manutenção, reduzindo a ocorrência de falhas e interrupções nas atividades institucionais;
+
+c. Aumento da eficiência administrativa e operacional, por meio da disponibilização de desktops e notebooks com capacidade adequada para
+execução simultânea de sistemas corporativos, Sistema Eletrônico de Informações – SEI, editores de texto, planilhas, aplicações web, videoconferências
+e demais ferramentas utilizadas nas rotinas da Universidade;
+
+d. Ampliação da mobilidade institucional, mediante o fornecimento de notebooks adequados à realização de reuniões, atividades externas, viagens e
+deslocamentos entre as unidades da UFAM, favorecendo a continuidade das atividades administrativas fora dos postos fixos de trabalho;
+
+e. Melhoria das atividades de impressão e digitalização, com a disponibilização de impressoras multifuncionais capazes de executar impressão, cópia
+e digitalização de documentos, contribuindo para a instrução de processos administrativos e para a utilização dos sistemas eletrônicos institucionais;
+
+f. Disponibilidade de monitores sobressalentes, permitindo a substituição mais célere de equipamentos defeituosos e a ampliação ou adequação dos
+postos de trabalho, reduzindo o tempo de inatividade dos usuários;
+
+g. Redução dos custos de manutenção e suporte, em razão da aquisição de equipamentos novos, em linha de produção e cobertos por garantia técnica,
+preferencialmente na modalidade on-site, incluindo atendimento às unidades localizadas no interior do Estado;
+
+h. Maior continuidade dos serviços institucionais, com redução do tempo de indisponibilidade e previsão de reparo ou substituição dos equipamentos
+dentro dos níveis de serviço estabelecidos no Termo de Referência;
+
+i. Racionalização dos gastos públicos, mediante contratação centralizada pelo Sistema de Registro de Preços, obtenção de economia de escala e
+realização de aquisições parceladas conforme a demanda efetiva e a disponibilidade orçamentária da UFAM;
+
+j. Melhor aproveitamento dos recursos orçamentários, considerando que o Sistema de Registro de Preços não obriga a aquisição integral dos
+quantitativos estimados, permitindo o atendimento gradual das unidades demandantes durante a vigência da ata;
+
+k. Melhoria das condições de trabalho dos servidores, com equipamentos mais rápidos, confiáveis e ergonômicos, adequados às atividades
+administrativas, acadêmicas e institucionais;
+
+l. Maior eficiência energética, mediante a utilização de equipamentos com recursos de economia de energia, gerenciamento de consumo e desligamento
+automático, reduzindo os custos operacionais ao longo de sua vida útil;
+
+m. Redução do consumo de papel e suprimentos, especialmente pela adoção de impressoras multifuncionais com impressão automática em frente e
+verso, digitalização de documentos e recursos de gerenciamento de impressão;
+
+n. Promoção da sustentabilidade ambiental, por meio da aquisição de equipamentos energeticamente eficientes, com maior durabilidade,
+disponibilidade de peças e possibilidade de destinação ambientalmente adequada de embalagens, componentes e suprimentos;
+
+o. Fortalecimento da segurança da informação, mediante equipamentos compatíveis com os sistemas operacionais, recursos de proteção, atualizações
+de firmware, drivers e soluções de segurança adotadas pela Universidade;
+
+
+
+
+                                                                                                                                                 33 de 36
+p. Aprimoramento da governança de TIC, com controle centralizado dos equipamentos, registro patrimonial, acompanhamento dos números de série,
+garantias, chamados técnicos e planejamento da substituição baseado no ciclo de vida dos bens;
+
+q. Atendimento mais uniforme às unidades da capital e do interior, reduzindo diferenças na disponibilidade e na qualidade dos recursos tecnológicos
+utilizados pelas diversas unidades acadêmicas e administrativas da UFAM;
+
+r. Conformidade com as normas aplicáveis às contratações públicas de TIC, especialmente com a Lei nº 14.133/2021, a Instrução Normativa SGD
+/ME nº 94/2022, a Instrução Normativa SEGES nº 58/2022 e os modelos de contratação estabelecidos pela Secretaria de Governo Digital.
+
+
+
+A solução também permitirá atender de forma planejada e gradual às necessidades das unidades situadas em Manaus e nos municípios do interior do
+Estado, proporcionando melhores condições para a execução das atividades administrativas e para o suporte às ações de ensino, pesquisa, extensão e
+gestão universitária.
+
+
+
+
+23. Providências a serem Adotadas
+Para viabilizar a contratação de computadores do tipo desktop destinados às atividades administrativas, notebooks básicos, monitores sobressalentes e
+impressoras multifuncionais para atendimento das unidades da Universidade Federal do Amazonas – UFAM, localizadas em Manaus e nos municípios
+do interior do Estado, deverão ser adotadas as seguintes providências administrativas, técnicas e operacionais:
+
+a. Aprovação do Estudo Técnico Preliminar – ETP e elaboração do Termo de Referência, contemplando as especificações técnicas, quantitativos
+estimados, critérios de sustentabilidade, requisitos de garantia, suporte técnico, condições de entrega, obrigações da contratada e critérios de recebimento
+dos equipamentos;
+
+b. Verificação da compatibilidade da contratação com o planejamento institucional, com o Plano de Contratações Anual, com o planejamento de
+Tecnologia da Informação e Comunicação da UFAM e com a disponibilidade orçamentária para as futuras aquisições;
+
+c. Encaminhamento do processo à unidade competente de Compras e Licitações para realização de pregão eletrônico, mediante Sistema de Registro de
+Preços, observada a adjudicação por item ou por grupos tecnicamente justificados;
+
+d. Designação formal da equipe responsável pelo planejamento, gestão e fiscalização da contratação, incluindo representantes da área de TIC, do setor de
+Patrimônio e das demais unidades administrativas envolvidas;
+
+e. Consolidação e atualização dos quantitativos demandados pelas unidades da UFAM, considerando as necessidades da capital e dos campi e institutos
+localizados no interior do Estado, bem como a disponibilidade orçamentária durante a vigência da ata;
+
+f. Planejamento das aquisições de forma parcelada e escalonada, conforme a demanda efetiva, a prioridade institucional, a disponibilidade de recursos e a
+capacidade de recebimento, tombamento e distribuição dos equipamentos;
+
+g. Verificação prévia da infraestrutura física e tecnológica dos locais de instalação, abrangendo disponibilidade de espaço, rede elétrica, tomadas,
+cabeamento, conectividade, acesso à rede institucional e demais condições necessárias ao funcionamento dos equipamentos;
+
+h. Organização do recebimento dos bens no Departamento de Material/Coordenação de Patrimônio da UFAM, localizado no Campus Universitário
+Senador Arthur Virgílio Filho, Avenida General Rodrigo Octávio Jordão Ramos, nº 6.200, Coroado I, Setor Norte, Centro Administrativo, Manaus/AM,
+CEP 69077-000, em dias e horários previamente definidos pela Administração;
+
+i. Realização do recebimento provisório e definitivo dos equipamentos, mediante conferência quantitativa e qualitativa, incluindo verificação da marca,
+modelo, número de série, configuração, sistema operacional, acessórios, suprimentos iniciais, garantia e documentação técnica;
+
+j. Execução de testes de funcionamento e conformidade técnica, especialmente quanto ao desempenho, memória, armazenamento, conectividade,
+resolução dos monitores, funções de impressão, cópia e digitalização, compatibilidade com os sistemas institucionais e demais requisitos previstos no
+Termo de Referência;
+
+k. Registro, tombamento e incorporação dos equipamentos ao patrimônio da UFAM antes de sua distribuição às unidades demandantes, com atualização
+dos respectivos sistemas de controle patrimonial;
+
+l. Planejamento da distribuição dos equipamentos para as unidades da capital e do interior, com definição dos responsáveis pelo recebimento, instalação,
+guarda e utilização dos bens em cada localidade;
+
+m. Definição de procedimentos para abertura, acompanhamento e encerramento dos chamados de garantia, inclusive para os equipamentos instalados
+nos municípios do interior, assegurando o cumprimento dos prazos de diagnóstico, atendimento, reparo ou substituição;
+
+n. Manutenção de registro atualizado das garantias, números de série, chamados técnicos, substituições de peças e equipamentos, de modo a permitir o
+acompanhamento do desempenho dos fornecedores e da disponibilidade do parque tecnológico;
+
+
+
+                                                                                                                                                       34 de 36
+o. Orientação aos usuários quanto ao uso adequado, à conservação, à segurança da informação, à economia de energia e, no caso das impressoras
+multifuncionais, à utilização racional de papel, tinta e demais suprimentos;
+
+p. Adoção de procedimentos ambientalmente adequados para recolhimento e destinação de embalagens, componentes, cartuchos, recipientes de tinta e
+equipamentos inservíveis, quando aplicável;
+
+q. Avaliação periódica dos resultados da contratação, considerando o atendimento das demandas, o desempenho dos equipamentos, a redução da
+obsolescência, a disponibilidade dos serviços, os custos de manutenção e os benefícios alcançados pelas unidades da UFAM;
+
+r. Utilização das informações obtidas durante a execução da ata e o período de garantia para subsidiar futuros planejamentos de renovação, expansão e
+padronização do parque tecnológico institucional.
+
+
+
+
+24. Declaração de Viabilidade
+Esta equipe de planejamento declara viável esta contratação.
+
+24.1. Justificativa da Viabilidade
+
+A contratação mostra-se técnica, operacional e economicamente viável, considerando a necessidade de modernização e ampliação da infraestrutura
+tecnológica da Universidade Federal do Amazonas – UFAM. A solução contempla desktops, notebooks, monitores, tablets, impressoras multifuncionais
+e impressoras 3D, destinados ao atendimento das atividades administrativas, acadêmicas, laboratoriais, de ensino, pesquisa e extensão, incluindo as
+unidades situadas em Manaus e nos campi do interior. A utilização do Sistema de Registro de Preços mostra-se adequada em razão da diversidade das
+unidades beneficiárias, da possibilidade de entregas parceladas e da impossibilidade de definir previamente o momento exato de cada aquisição.
+
+
+
+
+25. Responsáveis
+Todas as assinaturas eletrônicas seguem o horário oficial de Brasília e fundamentam-se no §3º do Art. 4º do Decreto nº 10.543, de 13 de novembro de
+2020.
+
+
+
+
+                                               ANA CLAUDIA FERNANDES NOGUEIRA
+                                                                Autoridade competente
+
+
+
+
+                                          HELEN CARMEM FERREIRA REBOUCAS NERI
+                                                          Membro da comissão de contratação
+
+
+
+
+                                                       RAFAEL DA SILVA COELHO
+                                                          Membro da comissão de contratação
+
+                                                    Assinou eletronicamente em 01/09/2026 às 12:26:51.
+
+
+
+
+                                                                                                                                                 35 de 36
+    MICHEL DA SILVA SOUSA
+     Membro da comissão de contratação
+
+Assinou eletronicamente em 01/09/2026 às 12:25:28.
+
+
+
+
+    DIOGO SOARES MOREIRA
+              Equipe de apoio
+
+
+
+
+                                                     36 de 36
+

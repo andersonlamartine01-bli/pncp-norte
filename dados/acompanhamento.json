@@ -166,5 +166,173 @@
   "ano": 2026,
   "seq": 433,
   "encerramento": "2026-12-14T09:00:00"
+ },
+ {
+  "controle": "04378626000197-1-000125/2026",
+  "nome": "FUNDACAO UNIVERSIDADE DO AMAZONAS 149/2026",
+  "cnpj": "04378626000197",
+  "ano": 2026,
+  "seq": 125,
+  "encerramento": "2026-12-17T10:00:00"
+ },
+ {
+  "controle": "04278818000121-1-000035/2026",
+  "nome": "MUNICIPIO DE NOVO ARIPUANA 023/2026",
+  "cnpj": "04278818000121",
+  "ano": 2026,
+  "seq": 35,
+  "encerramento": "2026-12-21T09:00:00"
+ },
+ {
+  "controle": "04378626000197-1-000128/2026",
+  "nome": "FUNDACAO UNIVERSIDADE DO AMAZONAS 163/2026",
+  "cnpj": "04378626000197",
+  "ano": 2026,
+  "seq": 128,
+  "encerramento": "2026-12-22T10:00:00"
+ },
+ {
+  "controle": "04241980000175-1-000084/2026",
+  "nome": "MUNICIPIO DE ITACOATIARA 050/2026",
+  "cnpj": "04241980000175",
+  "ano": 2026,
+  "seq": 84,
+  "encerramento": "2026-12-21T14:00:00"
+ },
+ {
+  "controle": "14720662000140-1-000001/2026",
+  "nome": "FUNDO MUNICIPAL DE PREVIDENCIA SOCIAL DO MUNICIPIO DE BERURI - AM 01/2026",
+  "cnpj": "14720662000140",
+  "ano": 2026,
+  "seq": 1,
+  "encerramento": "9999"
+ },
+ {
+  "controle": "00697295009587-1-000083/2026",
+  "nome": "SECRETARIA DE ESTADO DA SAUDE - SUSAM RDL 080/2026",
+  "cnpj": "00697295009587",
+  "ano": 2026,
+  "seq": 83,
+  "encerramento": "9999"
+ },
+ {
+  "controle": "04034450000156-1-000020/2027",
+  "nome": "MINISTERIO PUBLICO DO ESTADO DO ACRE 23/2027",
+  "cnpj": "04034450000156",
+  "ano": 2027,
+  "seq": 20,
+  "encerramento": "2026-12-22T11:00:00"
+ },
+ {
+  "controle": "63606479000124-1-000685/2026",
+  "nome": "ESTADO DO ACRE 0039.007059.00053/2026-50/2026",
+  "cnpj": "63606479000124",
+  "ano": 2026,
+  "seq": 685,
+  "encerramento": "2026-12-14T02:00:00"
+ },
+ {
+  "controle": "14794749000162-1-000002/2026",
+  "nome": "CONSELHO DE ARQUITETURA E URBANISMO DO ACRE 2/2026",
+  "cnpj": "14794749000162",
+  "ano": 2026,
+  "seq": 2,
+  "encerramento": "9999"
+ },
+ {
+  "controle": "05896444000170-1-000023/2026",
+  "nome": "CONSELHO REGIONAL DE ODONTOLOGIA DE RONDONIA 27/2026",
+  "cnpj": "05896444000170",
+  "ano": 2026,
+  "seq": 23,
+  "encerramento": "2026-12-22T09:00:00"
+ },
+ {
+  "controle": "00059311000126-1-000450/2024",
+  "nome": "FUNDACAO NACIONAL DO INDIO 44/2024",
+  "cnpj": "00059311000126",
+  "ano": 2024,
+  "seq": 450,
+  "encerramento": "9999"
+ },
+ {
+  "controle": "84306455000120-1-000009/2026",
+  "nome": "MUNICIPIO DE RODRIGUES ALVES 7/2026",
+  "cnpj": "84306455000120",
+  "ano": 2026,
+  "seq": 9,
+  "encerramento": "2026-12-14T08:00:00"
+ },
+ {
+  "controle": "63786990000155-1-000061/2026",
+  "nome": "MUNICIPIO DE VALE DO PARAISO 050/2026",
+  "cnpj": "63786990000155",
+  "ano": 2026,
+  "seq": 61,
+  "encerramento": "2026-12-24T08:00:00"
+ },
+ {
+  "controle": "04628111000106-1-000056/2026",
+  "nome": "MUNICIPIO DE BERURI 030/2026",
+  "cnpj": "04628111000106",
+  "ano": 2026,
+  "seq": 56,
+  "encerramento": "2026-12-21T09:30:00"
+ },
+ {
+  "controle": "84306620000143-1-000029/2026",
+  "nome": "MUNICIPIO DE BUJARI 019/2026",
+  "cnpj": "84306620000143",
+  "ano": 2026,
+  "seq": 29,
+  "encerramento": "2026-12-18T10:00:00"
+ },
+ {
+  "controle": "00489828000155-1-000840/2026",
+  "nome": "MINISTERIO DA GESTAO E DA INOVACAO EM SERVICOS PUBLICOS 58/2026",
+  "cnpj": "00489828000155",
+  "ano": 2026,
+  "seq": 840,
+  "encerramento": "2026-12-11T10:00:00"
+ },
+ {
+  "controle": "63761902000160-1-000163/2026",
+  "nome": "MUNICIPIO DE CANDEIAS DO JAMARI 030/2026",
+  "cnpj": "63761902000160",
+  "ano": 2026,
+  "seq": 163,
+  "encerramento": "2026-12-23T10:00:00"
+ },
+ {
+  "controle": "04628020000162-1-000071/2026",
+  "nome": "MUNICIPIO DE ANAMA 028/2026",
+  "cnpj": "04628020000162",
+  "ano": 2026,
+  "seq": 71,
+  "encerramento": "9999"
+ },
+ {
+  "controle": "04628020000162-1-000070/2026",
+  "nome": "MUNICIPIO DE ANAMA 030/2026",
+  "cnpj": "04628020000162",
+  "ano": 2026,
+  "seq": 70,
+  "encerramento": "2026-12-11T13:59:00"
+ },
+ {
+  "controle": "04628020000162-1-000069/2026",
+  "nome": "MUNICIPIO DE ANAMA 029/2026",
+  "cnpj": "04628020000162",
+  "ano": 2026,
+  "seq": 69,
+  "encerramento": "2026-12-11T11:59:00"
+ },
+ {
+  "controle": "04092672000125-1-000534/2026",
+  "nome": "MUNICIPIO DE JI-PARANA 132/2026",
+  "cnpj": "04092672000125",
+  "ano": 2026,
+  "seq": 534,
+  "encerramento": "2026-12-22T09:30:00"
  }
 ]

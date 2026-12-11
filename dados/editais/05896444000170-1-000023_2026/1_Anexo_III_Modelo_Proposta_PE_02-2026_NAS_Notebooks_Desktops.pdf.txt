@@ -1,0 +1,141 @@
+                  ANEXO III DO EDITAL DO PREGÃO ELETRÔNICO Nº 02/2026
+
+                            MODELO DE PROPOSTA DE PREÇOS
+                                         (em papel timbrado do licitante)
+
+Ao Conselho Regional de Odontologia de Rondônia – CRO-RO
+Ref.: Pregão Eletrônico nº 02/2026 – Processo Administrativo nº 025/2026
+Apresentamos nossa proposta para o fornecimento do(s) grupo(s) abaixo indicado(s), objeto do
+Pregão Eletrônico em referência, nas condições estabelecidas no Edital e no Termo de
+Referência (Anexo I do Edital), ajustada ao último lance ofertado após a negociação, conforme
+a seguir:
+       1. IDENTIFICAÇÃO DO LICITANTE
+                     Campo                                                     Informação
+Razão social
+CNPJ
+Enquadramento (ME / EPP)
+Endereço completo
+Telefone
+E-mail para comunicações e notificações
+Representante legal (nome, cargo e CPF)
+
+
+
+
+       2. DADOS PARA PAGAMENTO (subitem 8.21 do Termo de Referência)
+                     Campo                                                     Informação
+Forma de pagamento                                  ( ) boleto bancário ( ) crédito em conta corrente
+Banco (preferencialmente Banco do Brasil S.A.)
+Agência
+Conta corrente (de titularidade do licitante)
+
+
+
+
+                            Rua Duque de Caxias, 508 - Caiari - 76.801-170 - Porto Velho-RO
+                              E-mail: compraslicitacao@cro-ro.org.br - tel. 69 99229-4578
+       3. PROPOSTA DE PREÇOS
+Preencher apenas o(s) grupo(s) para o(s) qual(is) o licitante foi o mais bem classificado,
+cotando todos os itens do grupo. Nenhum valor unitário poderá superar o valor estimado do
+respectivo item (subitem 9.1.1 do Termo de Referência).
+                                                         Fabricante /                          Valor
+                                                                                                         Valor total
+ Grupo   Item           Descrição           CATMAT      marca / modelo /     Unid.     Qtd.   unitário
+                                                                                                            (R$)
+                                                         part number                           (R$)
+                Solução de armazenamento
+                em rede (NAS) completa,
+                com discos, instalação,
+                configuração, testes,
+   1      1     documentação e               469726                         unidade     1
+                transferência de
+                conhecimento, conforme
+                subitens 3.3.1 e 3.4 do
+                Termo de Referência
+                                                                            VALOR TOTAL DO GRUPO 1
+                Notebook corporativo,
+          2     conforme subitem 3.3.2 do    613702                         unidade     2
+                Termo de Referência
+                Desktop corporativo
+   2            completo com monitor de
+                27 polegadas, sem teclado
+          3                                  639788                         unidade     2
+                e mouse, conforme subitem
+                3.3.3 do Termo de
+                Referência
+                                                                            VALOR TOTAL DO GRUPO 2
+
+                                                                           VALOR TOTAL DA PROPOSTA
+
+
+
+
+Valor total por extenso:
+______________________________________________________________.
+Acompanham esta proposta, para cada item cotado, o catálogo, a ficha técnica ou outro
+documento do fabricante que comprove o atendimento das especificações, com a indicação do
+part number de cada bem e componente, e, nos itens 2 e 3, a ficha técnica oficial do fabricante
+do processador, nos termos do subitem 4.5 do Termo de Referência e do subitem 6.21.4 do
+Edital.
+       4. CONDIÇÕES DA PROPOSTA
+4.1. Prazo de validade da proposta: ______ dias, não inferior a 60 (sessenta) dias, contados da
+data de sua apresentação (subitem 5.9 do Edital).
+4.2. Prazo de entrega: até 30 (trinta) dias corridos, contados do recebimento da ordem de
+fornecimento, em remessa única por item, e, no item 1, conclusão da instalação, da
+configuração e dos testes em até 10 (dez) dias úteis contados da entrega (subitens 5.1 e 5.2 do
+Termo de Referência).
+4.3. Local de entrega: sede do CRO-RO, na Rua Duque de Caxias, nº 508, bairro Caiari, Porto
+Velho/RO, CEP 76.801-170, em dia útil, das 8h às 14h (horário local), mediante agendamento
+prévio com o Setor de Tecnologia da Informação (subitem 5.4 do Termo de Referência).
+
+
+
+
+                           Rua Duque de Caxias, 508 - Caiari - 76.801-170 - Porto Velho-RO
+                             E-mail: compraslicitacao@cro-ro.org.br - tel. 69 99229-4578
+4.4. Garantia técnica dos bens: ______ meses, não inferior a 36 (trinta e seis) meses, contados
+do primeiro dia útil subsequente ao recebimento definitivo, nas condições e prazos de
+atendimento previstos nos subitens 5.5 a 5.16 do Termo de Referência.
+4.5. Canais para abertura de chamados de garantia (telefone, e-mail ou portal), conforme o
+subitem 5.11 do Termo de Referência: ______________________________.
+4.6. Faturamento: documento(s) fiscal(is) apresentado(s) no ato da entrega, nos itens 2 e 3, e na
+conclusão da instalação, da configuração e dos testes, no item 1, conforme a natureza tributária
+de cada parcela (bens ou serviços) (subitens 8.1 e 8.23 do Termo de Referência).
+4.7. Subcontratada para os serviços de instalação e configuração do item 1, se houver (subitens
+4.7 e 9.20.4 do Termo de Referência e 8.1.2 do Edital): razão social e CNPJ:
+______________________________.
+      5. DECLARAÇÕES
+O licitante declara, sob as penas da lei, que:
+      a) nos preços propostos estão incluídos todos os custos operacionais, encargos
+      previdenciários, trabalhistas, tributários, comerciais e quaisquer outros que incidam direta
+      ou indiretamente no fornecimento dos bens, inclusive frete, seguro, instalação,
+      configuração e garantia;
+      b) a proposta econômica compreende a integralidade dos custos para atendimento dos
+      direitos trabalhistas assegurados na Constituição Federal, nas leis trabalhistas, nas
+      normas infralegais, nas convenções coletivas de trabalho e nos termos de ajustamento de
+      conduta vigentes na data de entrega das propostas (art. 63, § 1º, da Lei nº 14.133, de
+      2021);
+      c) conhece e aceita todas as condições do Edital, do Termo de Referência e da minuta de
+      Termo de Contrato;
+      d) os bens ofertados são novos, de primeiro uso, em linha de fabricação, e atendem
+      integralmente às especificações do Termo de Referência;
+      e) cumpre os requisitos do art. 3º da Lei Complementar nº 123, de 2006, para fins da
+      participação exclusiva de microempresas e empresas de pequeno porte de que trata o
+      subitem 4.9 do Termo de Referência; e
+      f) não incorre nas vedações do art. 14 da Lei nº 14.133, de 2021, reproduzidas no subitem
+      2.6 do Edital.
+
+                 ________________________/____, ____ de ________________ de 20____.
+
+
+
+                     __________________________________________
+                           Nome e cargo do representante legal
+                                Razão social do licitante
+
+
+
+
+                       Rua Duque de Caxias, 508 - Caiari - 76.801-170 - Porto Velho-RO
+                         E-mail: compraslicitacao@cro-ro.org.br - tel. 69 99229-4578
+
