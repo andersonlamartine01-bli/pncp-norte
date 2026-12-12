@@ -309,7 +309,7 @@
   "cnpj": "04628020000162",
   "ano": 2026,
   "seq": 71,
-  "encerramento": "9999"
+  "encerramento": "2026-12-11T09:59:00"
  },
  {
   "controle": "04628020000162-1-000070/2026",
@@ -334,5 +334,61 @@
   "ano": 2026,
   "seq": 534,
   "encerramento": "2026-12-22T09:30:00"
+ },
+ {
+  "controle": "04332995000149-1-000062/2026",
+  "nome": "MUNICIPIO DE CAREIRO 014/2026",
+  "cnpj": "04332995000149",
+  "ano": 2026,
+  "seq": 62,
+  "encerramento": "9999"
+ },
+ {
+  "controle": "01612681000101-1-000041/2026",
+  "nome": "MUNICIPIO DE UIRAMUTA 26/2026",
+  "cnpj": "01612681000101",
+  "ano": 2026,
+  "seq": 41,
+  "encerramento": "2026-12-28T09:00:00"
+ },
+ {
+  "controle": "22855159000120-1-000171/2026",
+  "nome": "MUNICIPIO DE CABIXI 052/2026",
+  "cnpj": "22855159000120",
+  "ano": 2026,
+  "seq": 171,
+  "encerramento": "2026-12-23T09:30:00"
+ },
+ {
+  "controle": "84744994000140-1-000203/2026",
+  "nome": "MUNICIPIO DE ALTO ALEGRE DOS PARECIS 108/2026",
+  "cnpj": "84744994000140",
+  "ano": 2026,
+  "seq": 203,
+  "encerramento": "9999"
+ },
+ {
+  "controle": "13272780000170-1-000045/2026",
+  "nome": "AGENCIA AMAZONENSE DE DESENVOLVIMENTO ECONOMICO, SOCIAL E AMBIENTAL - AADESAM 011/2026",
+  "cnpj": "13272780000170",
+  "ano": 2026,
+  "seq": 45,
+  "encerramento": "2026-12-15T10:00:00"
+ },
+ {
+  "controle": "63762041000135-1-000061/2026",
+  "nome": "MUNICIPIO DE CORUMBIARA 059/2026",
+  "cnpj": "63762041000135",
+  "ano": 2026,
+  "seq": 61,
+  "encerramento": "2027-01-05T09:00:00"
+ },
+ {
+  "controle": "00697295001179-1-000062/2026",
+  "nome": "SECRETARIA DE ESTADO DA SAUDE - SUSAM RDL61                         /2026",
+  "cnpj": "00697295001179",
+  "ano": 2026,
+  "seq": 62,
+  "encerramento": "9999"
  }
 ]
