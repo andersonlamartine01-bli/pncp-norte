@@ -1,0 +1,235 @@
+                                DA PROVA DE CONCEITO
+NECESSIDADE DE PROVA DE CONCEITO DAS FUNCIONALIDADES DOS MÓDULOS PADRÃO
+TECNOLÓGICO E CARACTERÍSTICAS ESPECÍFICAS DE CADA SOFTWARE/MÓDULO.
+
+
+    a) Após a etapa de Habilitação e Lances e após a definição de um vencedor
+    provisório, o mesmo deverá submeter a solução ofertada a uma avaliação de
+    conformidade do objeto ofertado, através de uma PROVA DE CONCEITO,
+    visando dar segurança mínima à contratação, conforme preconizado pelo Art.
+    41, II da Lei 14.133 de 2021.
+
+    b) A Prova de Conceito será marcada pelo Pregoeiro, imediatamente após a
+    definição da licitante previamente classificada em primeiro lugar, agendando
+    dia e horário para a apresentação dos sistemas desde que, respeitado o prazo
+    máximo de até 5 (cinco) dias úteis para realização da PoC;
+
+    c) Para o acompanhamento e avaliação da execução da Prova de Conceito
+    (PoC) deverá ser designada uma Comissão Especial composta por servidores
+    com conhecimento técnico pertinente à áreas a serem avaliadas.
+
+    d) Caberá ao Pregoeiro (a) e a Equipe de Apoio designar os servidores para
+    compor a Comissão Especial bem como delimitar a quantidade de servidores
+    necessários e a lotação e/ou a área de conhecimento de cada membro da
+    Comissão Especial sendo obrigatório a participação de pelo menos 1 (um)
+    servidor de cada área a ser demonstrada na Prova de Conceito.
+
+    e) A execução da Prova de Conceito poderá ser acompanhada pelas eventuais
+    licitantes concorrentes e seus respectivos técnicos/colaboradores.
+
+    f)   A prova de conceito ocorrerá consoante o seguinte rito:
+
+         • Será inicialmente comprovada a existência dos itens de plataforma,
+         tecnologia e requisitos tecnológicos do sistema, indicados no Anexo I –
+         Termo de Referência no item “3.1.6. PADRÃO TECNOLÓGICO”
+         • A demonstração consistirá na leitura, de forma sequencial, pelo
+         Licitante, em voz alta, da funcionalidade a ser demonstrada;
+         • Em seguida, deve ocorrer a execução simulada da funcionalidade
+         (requisito) em questão;
+         • A Comissão Especial deverá elaborar questionamentos, que deverão
+         ser sanados na ocasião da demonstração;
+         • Imediatamente após a execução simulada, será elaborado laudo
+         técnico conclusivo indicando o atendimento ou não atendimento de cada
+         requisito, individualmente. O não atendimento deverá ser justificado
+         indicando, inclusive, quais itens não foram atendidos.
+         • O desatendimento de qualquer dos itens obrigatórios indicados no
+         item “3.1.6. – PADRÃO TECNOLÓGICO” implicará na imediata
+         desclassificação da proposta.
+    • A segunda etapa da demonstração consistirá na demonstração do
+    item “3.1.7 – CARACTERÍSTICAS ESPECÍFICAS DE CADA
+    SISTEMA/MÓDULO” devendo a proponente atender a, no mínimo, 95%
+    (noventa e cinco por cento) da quantidade de requisitos de cada módulo
+    INDIVIDUALMENTE considerando, mediante execução simulada da
+    funcionalidade (requisito) em questão.
+    • A demonstração consistirá na leitura, de forma sequencial, pelo
+    Licitante, em voz alta, da funcionalidade a ser demonstrada;
+    • Em seguida, deve ocorrer a execução simulada da funcionalidade
+    (requisito) em questão;
+    • A Comissão Especial deverá elaborar questionamentos, que deverão
+    ser sanados na ocasião da demonstração;
+    • Imediatamente após a execução simulada, será elaborado laudo
+    técnico conclusivo indicando o atendimento ou não atendimento de cada
+    requisito, individualmente. O não atendimento deverá ser justificado
+    indicando, inclusive, quais itens não foram atendidos.
+    • A Comissão Especial poderá suspender os trabalhos da Prova de
+    Conceito por prazo não superior a 24h (vinte e quatro horas) para
+    eventuais considerações sobre a elaboração e/ou finalização do laudo
+    técnico.
+    • O desatendimento de, no mínimo, 95% (noventa e cinco por cento) dos
+    requisitos a serem demonstrados implicará imediata desclassificação da
+    proposta.
+    • Antes da decisão sobre a classificação/desclassificação da proposta, o
+    laudo técnico será compartilhado com as proponentes presentes.
+g)    Ocorrendo reprovação na etapa de amostra/demonstração, será convocada
+a proponente mais bem classificada, se houver, para submeter-se ao mesmo
+procedimento.
+h) Aprovada a amostra da etapa final, será declarada a proponente
+definitivamente vencedora e abrir-se-à prazo para intenção de recurso.
+i)    A Comissão utilizar-se-á de critérios objetivos para o julgamento das
+funcionalidades demonstradas, podendo, a qualquer momento da sessão de
+avaliação, efetuar questionamentos acerca do objeto demonstrado.
+j) A empresa licitante deverá disponibilizar todos os equipamentos que julgar
+necessários para a demonstração, sendo recomendada a utilização de projetor
+multimídia, a fim de que se proporcione uma melhor visualização a todos os
+presentes na sessão.
+k)   Ao final da Prova de Conceito, a Comissão Especial avaliadora,
+especialmente nomeada e designada, registrará em Ata o resultado e
+encaminhará ao Pregoeiro e à sua Equipe de Apoio.
+l)   A proponente que convocada para avaliação não comparecendo em dia e
+hora previamente agendados para a realização da Sessão Pública da Prova de
+Conceito será automaticamente desclassificada.
+m) O não atendimento a qualquer funcionalidade de padrão tecnológico
+    constante do termo de referência do edital poderá inabilitar imediatamente a
+    licitante, situação que será manifestada no Relatório de conclusão da avaliação
+    técnica.
+    n) Caso a primeira colocada não compareça, ou não atenda aos requisitos do
+    Termo de Referência conforme regras aqui estabelecidas, será convocada a
+    segunda colocada e assim sucessivamente, até a obtenção de uma proposta
+    adequada, ou ser considerada fracassada a licitação.
+    o) Caberá à Comissão de Avaliação garantir a plena execução de todas as
+    atividades relativas à prova de conceito, e ainda: Avaliar cada funcionalidade
+    demonstrada, preenchendo questionário específico de atendimento/não
+    atendimento, pontuando as observações necessárias; Emitir o “Relatório de
+    conclusão da avaliação técnica”; Emitir o Termo de aceite definitivo ou de recusa
+    da solução, a fim de que se possibilite a continuidade do processo licitatório.
+    Como requisito indispensável para homologação do objeto, os sistemas
+    oferecidos pela empresa licitante vencedora deverão atender no ato da
+    apresentação da amostra um percentual mínimo de 95% (noventa e cinco por
+    cento) das funcionalidades de cada módulo, constantes, e 100% de todas os
+    requisitos relacionados às características gerais da aplicação, padrão
+    tecnológico. Os 5% restantes referente ao não atendimento imediato de
+    cada módulo pela empresa vencedora, deverão ser entregues dentro do prazo
+    máximo de 30 (trinta) dias contados a partir da data da assinatura do contrato.
+
+
+                               DA QUALIFICAÇÃO TÉCNICA
+
+a) Atestado de Capacidade Técnica, fornecido por Pessoa Jurídica de Direito Público
+   ou     Privado, que comprovem o FORNECIMENTO, MANUTENÇÃO E
+   FUNCIONAMENTO, PELO PERÍODO MÍNIMO E SUCESSIVO DE 24 (VINTE E
+   QUATRO) MESES (Art. 67, §5° da Lei 14.133/2021), de solução informatizada de
+   softwares (em nuvem) para gestão pública municipal, compreendendo as
+   parcelas de maior relevância técnica do objeto desta licitação (Art. 67, §1° da Lei
+   14.133/2021), na execução dos seguintes sistemas, a saber: CONTABILIDADE
+   PÚBLICA, CONVÊNIOS E PRESTAÇÃO DE CONTAS; CONTROLE INTERNO; FOLHA DE
+   PAGAMENTO (E-SOCIAL); RECURSOS HUMANOS; GESTÃO INTEGRADA DE PONTO;
+   PONTO ELETRÔNICO; PROCURADORIA; COMPRAS E GESTÃO DE CONTRATOS;
+   MONITORAMENTO DE DOCUMENTOS FISCAIS ELETRÔNICOS; ALMOXARIFADO;
+   TRANSPARÊNCIA e DOCUMENTOS E ASSINATURA DIGITAL.
+
+b) A exigência da prestação dos serviços, de forma ininterrupta, pelo período
+   mínimo de 24 (vinte e quatro) meses, visa comprovar a experiência e capacidade
+   técnica, por exemplo, na abertura de exercícios, no envio da prestação de contas
+   da Contabilidade e Folha de Pagamento; na manutenção legal, corretiva e
+   evolutiva, bem como no alinhamento técnico dos softwares aos prazos legais e
+   normativos. Além disso, o prazo mínimo estipulado de 24 (vinte e quatro) meses
+   é suficiente para comprovar que o proponente é tecnicamente capaz de realizar
+   o encerramento das movimentações contábeis (finalização das contas e apuração
+   do resultado) que configura-se como um dos propósitos finais de toda a Solução
+   que é a Prestação de Contas Anual afastando-se, desta feita, o risco de utilizar-se
+   por meses um Software que ao final do exercício não consiga emitir ou não emita
+      de maneira correta os anexos do balanço exigidos por lei ou ainda, não seja capaz
+      de gerar os dados e as declarações anuais obrigatórias para o envio aos Órgãos de
+      Controle Externo.
+
+c) Atestado de Capacidade Técnica, fornecido por Pessoa Jurídica de Direito Público
+   ou Privado, que comprovem a execução dos serviços de MIGRAÇÃO e
+   IMPLANTAÇÃO de solução informatizada de softwares (em nuvem) para gestão
+   pública municipal, com PRAZO NÃO SUPERIOR AOS PRAZOS SOLICITADOS NO
+   ANEXO I – TERMO DE REFERÊNCIA. Nos atestados técnicos devem constar,
+   OBRIGATORIAMENTE, os prazos de migração e implantação.
+
+d) A exigência dos atestados referente aos serviços de Migração e Implantação faz-
+   se necessária uma vez que, pretende afastar a hipótese de atrasos na implantação
+   dos softwares, o que acarretaria prejuízos como o atraso no pagamento dos
+   servidores devido a impossibilidade da geração das folhas de pagamento; o atraso
+   no pagamento dos fornecedores que pode resultar em multar contratuais e juros
+   de mora; atraso no recolhimento dos encargos podendo ocasionar na inscrição
+   do município no cadastro de inadimplentes e ficando, inclusive, impedido de
+   receber transferência voluntárias; envio intempestivo de balancetes (remessas)
+   ao TCE e demais órgãos de fiscalização; descontroles administrativos; paralisação
+   de serviços essenciais; dentre outras consequências.
+
+e) Cópia de Contrato de Prestação de Serviço e/ou Nota Fiscal referente aos
+   atestado de capacidade técnica, acompanhados de extrato publicado no Diário
+   Oficial do Estado, em se tratando de contrato firmado com pessoa jurídica de
+   Direito Público, ou autenticado em cartório se tratando de contrato firmado com
+   pessoa jurídica de Direito Privado;
+
+f)    O(s) documento(s) deverão conter o nome, o endereço e o telefone de contato
+      do(s) atestador(es), ou qualquer outro meio que permita a Prefeitura Municipal
+      de Jordão manter contato com a(s) empresa(s) atestante(s).
+
+g) Indicação formal do pessoal técnico que participará do serviço objeto da licitação
+   na prestação de serviços de assessoramento, suporte técnico, implantação dos
+   sistemas e treinamento.
+
+h) Declaração formal de Indicação de Profissional na área de Sistemas da Informação
+   (S.I.) com devida comprovação (formação/graduação/bacharel/tecnológico) que
+   prestará serviços de assessoramento, suporte e implantação dos sistemas.
+
+i)    Declaração formal assinada por profissional em concordância com a indicação
+      para prestação de serviços de assessoramento, suporte técnico, implantação dos
+      sistemas e treinamento.
+
+                                  OUTRAS COMPROVAÇÕES
+
+ a)    Declaração de cumprimento ao disposto no art. 7º, inciso XXXIII, da Constituição
+       Federal/1988, e art. 68, inciso VI, da Lei n. 14.133/2021;
+
+ b)    Declaração de que cumpre as exigências de reserva de cargos para pessoa com
+       deficiência e para reabilitado da Previdência Social, previstas em lei e em outras
+      normas específicas. (Art. 63, Inc IV – Lei 14133/2021);
+
+
+c)    Declaração de que suas propostas econômicas compreendem a integralidade
+      dos custos para atendimento dos direitos trabalhistas assegurados na
+      Constituição Federal, nas leis trabalhistas, nas normas infralegais, nas
+      convenções coletivas de trabalho e nos termos de ajustamento de conduta
+      vigentes na data de entrega das propostas. (Art. 63, § 1º – Lei 14133/2021);
+
+d)    Declaração assinada por profissional habilitado da área contábil, que ateste o
+      atendimento pelo licitante dos índices econômicos previstos no edital. (Art. 69,
+      § 1º – Lei 14133/2021);
+
+e)    Alvará de Funcionamento da Licitante;
+
+1.1. Será exigida ainda a garantia da proposta nos termos da Lei nº 14.133, de 2021,
+     no percentual correspondente a 1% (um por cento) do valor total da planilha,
+     podendo optar por uma das seguintes modalidades:
+
+a)    Caução em dinheiro em nome da Prefeitura Municipal de Jordão, devendo ser
+      apresentado comprovante de transferência entre contas e declaração assinada
+      pela Secretária de Finanças acusando crédito em conta; ou;
+
+a.1) quando optados pela modalidade caução em dinheiro, a garantia de proposta
+será devolvida aos licitantes no prazo de 10 (dez) dias úteis, após finalização do
+certame.
+
+b)    Títulos da dívida pública emitidos sob a forma escritural, mediante registro em
+      sistema centralizado de liquidação e de custódia autorizado pelo Banco Central
+      do Brasil, e avaliados por seus valores econômicos, conforme definido pelo
+      Ministério da Economia; ou;
+
+c)    Seguro-garantia; ou;
+
+d)    Fiança bancária emitida por banco ou instituição financeira devidamente
+      autorizada a operar no País pelo Banco Central do Brasil. ou;
+
+
+e)    Título de capitalização custeado por pagamento único, com resgate pelo valor
+      total.
+
+     1.1.1. O comprovante de garantia da Proposta deverá ser anexado
+            obrigatoriamente junto aos documentos de habilitação.
+

@@ -1,0 +1,829 @@
+                                                                                                                                            UASG 200384
+
+
+                                        SUPERINT.REGIONAL DE P.FEDERAL NO EST.DE RR
+
+
+                                       Estudo Técnico Preliminar 33/2026
+
+1. Informações Básicas
+Número do processo: 08485.006505/2026-31
+
+
+
+
+2. Descrição da necessidade
+2.1. A Superintendência Regional da Polícia Federal em Roraima possui, no município de Bonfim/RR, Posto Avançado responsável pela execução de
+atividades relacionadas ao controle migratório, fiscalização de fronteiras e atendimento ao público, utilizando sistemas corporativos indispensáveis ao
+desempenho dessas atribuições.
+
+2.2. Em complemento à estrutura existente, foi disponibilizada edificação anexa destinada à ampliação da capacidade de atendimento migratório,
+especialmente para suporte às atividades relacionadas ao fluxo de migrantes na região de fronteira. Entretanto, o referido imóvel não dispõe de acesso à
+infraestrutura de rede da Polícia Federal necessária à utilização dos sistemas corporativos empregados nas rotinas de trabalho.
+
+2.3. A ausência de conectividade entre as duas edificações impede que os usuários lotados ou em atuação no anexo acessem, de forma adequada e
+segura, os sistemas institucionais necessários à execução dos procedimentos de imigração, fiscalização migratória, registro e consulta de informações
+corporativas, comprometendo a eficiência operacional dos serviços prestados à sociedade.
+
+2.4. Considerando que o Posto Avançado já dispõe de infraestrutura de rede em operação e acesso aos recursos computacionais corporativos, mostra-se
+necessária a implantação de solução de conectividade capaz de estender essa infraestrutura ao imóvel anexo, permitindo a integração física e lógica das
+duas edificações em um mesmo ambiente de rede institucional.
+
+2.5. A solução pretendida deverá proporcionar comunicação segura, estável e com capacidade adequada de transmissão de dados, assegurando a
+utilização contínua dos sistemas corporativos da Polícia Federal necessários às atividades de imigração e controle de fronteiras, bem como possibilitando
+futura ampliação da capacidade operacional do ambiente quando necessário.
+
+2.6. Sob o aspecto tecnológico, a necessidade consiste na implantação de infraestrutura de comunicação de dados baseada em fibra óptica para
+interligação entre o Posto Avançado da Polícia Federal em Bonfim/RR e a edificação anexa destinada ao atendimento migratório, compreendendo todos
+os materiais, equipamentos, acessórios e serviços necessários à sua plena operação.
+
+2.7. A contratação pretendida visa garantir a continuidade dos serviços públicos executados pela Polícia Federal na localidade, ampliar a capacidade de
+atendimento aos usuários, promover maior eficiência administrativa e assegurar condições adequadas para utilização dos recursos tecnológicos
+indispensáveis ao cumprimento da missão institucional do órgão na faixa de fronteira.
+
+2.8. Dessa forma, a implantação da infraestrutura de fibra óptica revela-se necessária e adequada para viabilizar a integração do novo espaço de
+atendimento à rede corporativa existente, permitindo que as atividades operacionais sejam desempenhadas com segurança, disponibilidade e aderência
+aos requisitos institucionais de tecnologia da informação e comunicação.
+
+
+
+
+3. Área requisitante
+                             Área Requisitante                                                               Responsável
+Setor de Administração e Logística - SELOG/SR/PF/RR                           Marcelo Bitencourt Leite
+
+
+
+
+4. Necessidades de Negócio
+4.1. Disponibilizar, no imóvel anexo utilizado para atendimento migratório em Bonfim/RR, acesso aos recursos computacionais e sistemas corporativos
+da Polícia Federal necessários à execução das atividades institucionais de controle migratório, fiscalização de fronteiras e atendimento ao público.
+
+
+
+
+                                                                                                                                                     1 de 13
+4.2. Assegurar a continuidade e a eficiência dos serviços prestados pela Polícia Federal no município de Bonfim/RR, permitindo que as atividades
+operacionais realizadas no anexo possuam o mesmo nível de acesso aos recursos tecnológicos disponíveis no Posto Avançado da Polícia Federal.
+
+4.3. Viabilizar a ampliação da capacidade de atendimento aos usuários dos serviços migratórios, mediante integração do novo espaço físico à
+infraestrutura tecnológica institucional já existente, sem prejuízo da qualidade e da disponibilidade dos serviços.
+
+4.4. Garantir que os servidores, colaboradores e demais usuários autorizados possam acessar, de forma estável e segura, os sistemas corporativos
+indispensáveis à execução dos procedimentos migratórios e administrativos desempenhados na unidade.
+
+4.5. Promover a integração operacional entre o Posto Avançado da Polícia Federal e a edificação anexa, possibilitando o compartilhamento dos recursos
+de rede e comunicação necessários ao desempenho das atividades institucionais.
+
+4.6. Assegurar a observância dos requisitos de segurança da informação aplicáveis ao tratamento e à transmissão de dados institucionais utilizados nas
+atividades da Polícia Federal.
+
+4.7. Evitar a necessidade de implantação e gerenciamento de estruturas de conectividade independentes para a edificação anexa, privilegiando o
+aproveitamento da infraestrutura tecnológica já disponível no Posto Avançado da Polícia Federal.
+
+4.8. Disponibilizar solução capaz de suportar as demandas atuais e futuras decorrentes da evolução dos serviços de atendimento migratório, preservando
+a capacidade de expansão da infraestrutura de tecnologia da informação e comunicação da unidade.
+
+4.9. Contribuir para o fortalecimento da atuação da Polícia Federal na faixa de fronteira, por meio da disponibilização de recursos tecnológicos
+adequados ao atendimento das demandas relacionadas à gestão migratória e ao controle de ingresso e saída de pessoas do território nacional.
+
+
+
+
+5. Necessidades Tecnológicas
+5.1. A solução de TIC deverá prover meio de comunicação de dados capaz de interligar o Posto Avançado da Polícia Federal em Bonfim/RR à
+edificação anexa destinada ao atendimento migratório, permitindo a integração de ambas as estruturas em um mesmo ambiente de rede institucional.
+
+5.2. A solução deverá suportar a transmissão de dados necessária à utilização simultânea dos sistemas corporativos da Polícia Federal empregados nas
+atividades de imigração, fiscalização migratória, consultas institucionais e demais serviços executados na unidade.
+
+5.3. A infraestrutura implantada deverá ser compatível com a arquitetura de rede atualmente utilizada pela Polícia Federal, possibilitando sua integração
+aos equipamentos e recursos tecnológicos já existentes na localidade.
+
+5.4. A solução deverá proporcionar elevados níveis de disponibilidade, estabilidade e desempenho, compatíveis com a criticidade dos serviços prestados
+pela Polícia Federal na região de fronteira.
+
+5.5. A comunicação entre as edificações deverá observar os requisitos de segurança da informação aplicáveis aos dados e sistemas corporativos da
+Polícia Federal, garantindo a integridade, a confidencialidade e a disponibilidade das informações trafegadas.
+
+5.6. A solução deverá permitir a segregação lógica dos diferentes ambientes de rede eventualmente disponibilizados pela unidade, possibilitando a
+adequada separação entre os recursos institucionais e outros serviços de conectividade eventualmente ofertados aos usuários autorizados.
+
+5.7. A infraestrutura a ser implantada deverá possuir capacidade de expansão compatível com futuras demandas de comunicação de dados, evitando a
+necessidade de substituição integral da solução em curto ou médio prazo.
+
+5.8. A solução deverá contemplar todos os componentes de hardware, materiais, acessórios e serviços necessários à sua completa implantação,
+integração, testes, certificação e entrada em operação.
+
+5.9. A infraestrutura deverá permitir gerenciamento, manutenção e suporte compatíveis com os padrões adotados pela área de Tecnologia da Informação
+da Superintendência Regional da Polícia Federal em Roraima.
+
+5.10. A solução deverá possibilitar a adequada documentação da infraestrutura implantada, incluindo identificação dos elementos de rede, informações
+técnicas da instalação e registros necessários à futura operação e manutenção do ambiente.
+
+5.11. A tecnologia adotada deverá apresentar vida útil compatível com investimentos de infraestrutura de redes corporativas, privilegiando soluções
+amplamente empregadas no mercado, consolidadas tecnicamente e adequadas ao ambiente operacional da Polícia Federal.
+
+5.12. A solução deverá ser entregue plenamente operacional, acompanhada dos testes de funcionamento e da comprovação de atendimento aos requisitos
+técnicos estabelecidos pela Administração e pela área técnica responsável.
+
+
+
+
+                                                                                                                                                      2 de 13
+6. Demais requisitos necessários e suficientes à escolha da solução de TIC
+6.1. A solução de TIC deverá contemplar o fornecimento de todos os materiais, equipamentos, componentes, acessórios, insumos e serviços necessários
+à implantação completa da infraestrutura de comunicação de dados entre o Posto Avançado da Polícia Federal em Bonfim/RR e a edificação anexa
+destinada ao atendimento migratório.
+
+6.2. A contratada deverá executar os serviços de instalação, configuração, integração, identificação, testes, certificação e ativação da infraestrutura
+implantada, garantindo sua plena operacionalidade ao final da execução contratual.
+
+6.3. Todos os materiais e equipamentos fornecidos deverão ser novos, de primeiro uso, estar em linha normal de fabricação e possuir características
+compatíveis com as condições de operação e desempenho exigidas pela Administração.
+
+6.4. A solução deverá observar os normativos, padrões técnicos e boas práticas aplicáveis às redes de comunicação de dados e à infraestrutura de
+cabeamento estruturado e óptico, quando pertinentes ao objeto contratado.
+
+6.5. A infraestrutura implantada deverá ser compatível com os equipamentos de rede e demais recursos tecnológicos existentes na unidade, permitindo
+sua integração ao ambiente corporativo sem causar prejuízos à operação da rede institucional.
+
+6.6. A solução deverá atender às diretrizes, normas e procedimentos de segurança da informação e comunicações adotados pela Polícia Federal,
+preservando a confidencialidade, a integridade e a disponibilidade das informações trafegadas.
+
+6.7. A contratada deverá adotar procedimentos que minimizem impactos às atividades operacionais da unidade durante a execução dos serviços,
+realizando intervenções de forma coordenada com a fiscalização do contrato e com a área técnica responsável.
+
+6.8. Após a conclusão dos serviços, a contratada deverá apresentar documentação técnica da solução implantada, contendo, no mínimo, a identificação
+dos componentes instalados, o registro da infraestrutura executada e os resultados dos testes e certificações realizados.
+
+6.9. A solução deverá ser entregue acompanhada de garantia dos materiais fornecidos e dos serviços executados, pelo prazo definido pela Administração
+no instrumento convocatório ou na contratação, assegurando a correção de eventuais falhas decorrentes da execução do objeto.
+
+6.10. A contratada deverá observar a legislação trabalhista, previdenciária, tributária, ambiental e de saúde e segurança no trabalho aplicável à execução
+contratual, permanecendo responsável pelo cumprimento das obrigações decorrentes da prestação dos serviços.
+
+6.11. A solução deverá possibilitar futuras manutenções, ampliações ou adequações da infraestrutura sem necessidade de substituição integral dos
+componentes instalados, observados os limites técnicos da tecnologia adotada.
+
+6.12. Em observância aos princípios da sustentabilidade, deverão ser priorizados materiais, equipamentos e processos que promovam maior durabilidade,
+eficiência na utilização de recursos e adequada destinação dos resíduos eventualmente gerados durante a execução dos serviços.
+
+6.13. A solução será considerada aceita somente após a realização dos testes de funcionamento e a verificação, pela área técnica da Polícia Federal, do
+atendimento integral dos requisitos estabelecidos pela Administração para o objeto contratado.
+
+
+
+
+7. Estimativa da demanda - quantidade de bens e serviços
+7.1. A presente contratação destina-se à implantação de solução de infraestrutura de fibra óptica para interligação do Posto Avançado da Polícia Federal
+em Bonfim/RR à edificação anexa destinada ao atendimento migratório, contemplando o fornecimento de materiais, equipamentos, componentes,
+acessórios e a execução de todos os serviços necessários à sua plena operacionalização.
+
+7.2. Considerando que a necessidade da Administração consiste na obtenção de uma solução completa e integrada de conectividade, a demanda foi
+estimada em uma única solução de TIC, abrangendo todas as etapas de fornecimento, instalação, configuração, testes, certificação, ativação e
+documentação da infraestrutura implantada.
+
+7.3. A estimativa da demanda encontra-se consolidada na tabela abaixo:
+
+ Item                                                                 Descrição                                                                 Quantidade
+        Solução integrada de infraestrutura de fibra óptica para interligação do Posto Avançado da Polícia Federal em Bonfim/RR à
+ 1      edificação anexa destinada ao atendimento migratório, incluindo fornecimento de materiais, equipamentos, componentes,                   1 solução
+        acessórios, mão de obra especializada, instalação, testes, certificação, ativação e documentação técnica
+
+7.4. Os quantitativos específicos dos materiais, componentes e serviços que integrarão a solução serão definidos durante a fase de especificação técnica e
+consolidados no Termo de Referência, observados os resultados do levantamento técnico necessário à definição do trajeto, distâncias, características da
+infraestrutura existente e requisitos operacionais da solução.
+
+
+
+
+                                                                                                                                                          3 de 13
+7.5. A contratação pretendida possui natureza indivisível sob o ponto de vista funcional, uma vez que todos os bens e serviços necessários deverão atuar
+de forma integrada para viabilizar a interligação da rede corporativa da Polícia Federal entre as duas edificações e assegurar o atendimento da
+necessidade de negócio identificada.
+
+
+
+
+8. Levantamento de soluções
+8.1. Em atendimento ao disposto no art. 11 da IN SGD/ME nº 94/2022, foi realizado levantamento das alternativas tecnológicas aptas a atender à
+necessidade de integração de rede entre o Posto Avançado da Polícia Federal em Bonfim/RR e a edificação anexa destinada ao atendimento migratório.
+
+8.2. Foram identificadas as seguintes soluções potencialmente capazes de atender à necessidade da Administração:
+
+  Solução                                                                      Descrição
+ Solução 1    Contratação de link de internet independente para o anexo, com acesso aos recursos corporativos por meio de VPN.
+ Solução 2    Implantação de enlace sem fio por rádio digital ponto a ponto entre as edificações.
+ Solução 3    Implantação de infraestrutura de cabeamento metálico para interligação das edificações.
+ Solução 4    Implantação de infraestrutura de fibra óptica para interligação das edificações.
+
+8.3. Solução 1 - Link de internet independente com utilização de VPN
+
+Trata-se da contratação de novo serviço de acesso à internet para a edificação anexa, possibilitando a conexão aos recursos corporativos mediante
+utilização de rede privada virtual (VPN).
+
+Vantagens:
+
+a) implantação relativamente simples;
+
+b) independência física em relação à infraestrutura existente;
+
+c) possibilidade de utilização mesmo em locais não interligados fisicamente.
+
+Desvantagens:
+
+a) necessidade de contratação de serviço recorrente de telecomunicações;
+
+b) aumento dos custos operacionais da Administração;
+
+c) dependência da disponibilidade de provedores locais de acesso à internet;
+
+d) desempenho sujeito às condições da conexão contratada;
+
+e) maior complexidade de gerenciamento da conectividade.
+
+8.4. Solução 2 - Enlace sem fio por rádio digital ponto a ponto
+
+Consiste na utilização de equipamentos de rádio frequência para estabelecer comunicação de dados entre as duas edificações.
+
+Vantagens:
+
+a) dispensa lançamento de cabeamento entre os prédios;
+
+b) implantação relativamente rápida;
+
+c) possibilidade de expansão futura.
+
+Desvantagens:
+
+a) dependência de visada adequada entre os pontos de instalação;
+
+b) maior suscetibilidade a interferências ambientais e climáticas;
+
+c) necessidade de instalação de estruturas de fixação e proteção dos equipamentos externos;
+
+
+
+                                                                                                                                                    4 de 13
+d) demanda manutenção mais frequente quando comparada a soluções cabeadas;
+
+e) menor robustez para utilização como infraestrutura permanente de rede corporativa.
+
+8.5. Solução 3 - Cabeamento metálico entre edificações
+
+Consiste na interligação das edificações mediante utilização de cabeamento metálico estruturado.
+
+Vantagens:
+
+a) tecnologia amplamente difundida;
+
+b) baixo custo dos componentes.
+
+Desvantagens:
+
+a) limitação física de distância para transmissão de dados;
+
+b) maior suscetibilidade a interferências eletromagnéticas;
+
+c) maior exposição a surtos elétricos e descargas atmosféricas;
+
+d) menor capacidade de expansão futura;
+
+e) inadequação para enlaces externos de maior criticidade e disponibilidade.
+
+8.6. Solução 4 - Infraestrutura de fibra óptica entre edificações
+
+Consiste na implantação de infraestrutura óptica para extensão da rede corporativa existente no Posto Avançado ao imóvel anexo, mediante utilização de
+enlace de fibra óptica e seus componentes associados.
+
+Vantagens:
+
+a) elevada capacidade de transmissão de dados;
+
+b) baixa latência e elevada estabilidade operacional;
+
+c) imunidade a interferências eletromagnéticas;
+
+d) maior segurança para transmissão de dados institucionais;
+
+e) elevada vida útil da infraestrutura implantada;
+
+f) reduzida necessidade de manutenção corretiva;
+
+g) possibilidade de expansão futura da capacidade de comunicação;
+
+h) inexistência de custos mensais recorrentes de telecomunicações após a implantação.
+
+Desvantagens:
+
+a) necessidade de investimento inicial superior ao de algumas soluções alternativas;
+
+b) necessidade de execução de serviços especializados para instalação e certificação do enlace.
+
+8.7. Considerando o contexto operacional da unidade, a criticidade dos serviços de imigração executados na região de fronteira, a necessidade de
+integração à rede corporativa da Polícia Federal, os requisitos de disponibilidade, segurança da informação, desempenho e sustentabilidade econômica de
+longo prazo, verifica-se que a implantação de infraestrutura de fibra óptica apresenta-se, em tese, como a alternativa mais aderente ao atendimento da
+necessidade identificada.
+
+8.8. As soluções levantadas serão submetidas à análise comparativa nos itens subsequentes deste Estudo Técnico Preliminar, com vistas à seleção da
+alternativa que apresente a melhor relação entre benefício, desempenho, segurança e custo para a Administração.
+
+
+
+
+                                                                                                                                                  5 de 13
+9. Análise comparativa de soluções
+9.1. Com base nas soluções identificadas no levantamento realizado, procedeu-se à análise comparativa considerando os critérios de atendimento à
+necessidade de negócio, segurança, desempenho, disponibilidade, escalabilidade, dependência de terceiros, custos operacionais e adequação ao ambiente
+tecnológico da Polícia Federal.
+
+                  Critério                 Link de Internet + VPN       Rádio Enlace Ponto a Ponto       Cabeamento Metálico             Fibra Óptica
+ Atendimento da necessidade               Atende parcialmente          Atende                           Atende parcialmente       Atende integralmente
+ Integração à rede corporativa            Média                        Alta                             Alta                      Alta
+ Segurança da informação                  Média                        Alta                             Alta                      Alta
+ Disponibilidade                          Média                        Média/Alta                       Média                     Alta
+ Capacidade de transmissão                Média                        Alta                             Média                     Alta
+ Escalabilidade                           Média                        Alta                             Baixa                     Alta
+ Suscetibilidade a interferências         Baixa                        Média/Alta                       Alta                      Muito baixa
+ Dependência de terceiros                 Alta                         Baixa                            Baixa                     Baixa
+ Custos recorrentes                       Altos                        Baixos                           Baixos                    Baixos
+ Vida útil da infraestrutura              Média                        Média                            Média                     Alta
+ Adequação ao cenário da contratação      Média                        Boa                              Limitada                  Excelente
+
+9.2. A alternativa baseada na contratação de link de internet independente associado à utilização de VPN possibilitaria o acesso aos sistemas
+corporativos, porém exigiria contratação permanente de serviço de telecomunicações, gerando custos recorrentes durante toda a vida útil da solução,
+além de maior dependência de prestadores externos para manutenção da conectividade.
+
+9.3. A utilização de enlace sem fio por rádio digital apresenta desempenho satisfatório para determinadas aplicações e elimina a necessidade de
+lançamento de cabeamento entre as edificações. Entretanto, trata-se de solução mais sensível a fatores ambientais, às condições de instalação e à
+necessidade de manutenção de equipamentos externos, circunstâncias que reduzem sua atratividade quando comparada a uma infraestrutura física
+permanente.
+
+9.4. A solução baseada em cabeamento metálico, embora tradicional e amplamente difundida, apresenta limitações relacionadas à distância, maior
+suscetibilidade a interferências eletromagnéticas e menor capacidade de expansão tecnológica, características que a tornam menos adequada para a
+interligação permanente das edificações objeto deste estudo.
+
+9.5. A implantação de infraestrutura de fibra óptica apresenta vantagens significativas em relação às demais alternativas analisadas, destacando-se pela
+elevada capacidade de transmissão, estabilidade operacional, imunidade a interferências eletromagnéticas, maior nível de segurança das comunicações,
+reduzida necessidade de manutenção corretiva e elevada vida útil da infraestrutura.
+
+9.6. Sob a perspectiva operacional, a solução em fibra óptica possibilita que a edificação anexa funcione como extensão da rede corporativa existente no
+Posto Avançado da Polícia Federal, permitindo acesso aos sistemas institucionais necessários às atividades migratórias e de controle de fronteiras com
+desempenho equivalente ao observado na infraestrutura atualmente em operação.
+
+9.7. Também foi observado que, embora a solução em fibra óptica exija investimento inicial superior ao de algumas alternativas, não demanda
+contratação contínua de serviços de telecomunicações, circunstância que reduz significativamente os custos de operação ao longo do ciclo de vida da
+solução.
+
+9.8. Considerando os requisitos de negócio identificados, as necessidades tecnológicas levantadas, os aspectos de segurança da informação, a
+necessidade de elevada disponibilidade dos serviços e a busca pela melhor relação entre desempenho e custo ao longo do tempo, conclui-se que a
+solução de infraestrutura de fibra óptica apresenta o melhor nível de aderência aos objetivos da contratação.
+
+9.9. Dessa forma, para fins deste Estudo Técnico Preliminar, a solução de infraestrutura de fibra óptica foi classificada como a alternativa mais
+adequada para atendimento da necessidade da Administração, devendo prosseguir para as análises subsequentes de viabilidade técnica e econômica.
+
+
+
+
+10. Registro de soluções consideradas inviáveis
+10.1. Em atendimento ao disposto na Instrução Normativa SGD/ME nº 94/2022, foram avaliadas as soluções tecnológicas potencialmente aptas a atender
+à necessidade identificada, registrando-se neste item aquelas que, após análise técnica e operacional, não se mostraram adequadas para adoção pela
+Administração.
+
+10.2. Link de internet independente com acesso por VPN
+
+
+
+
+                                                                                                                                                      6 de 13
+A alternativa consistia na contratação de serviço de acesso à internet para a edificação anexa, com utilização de rede privada virtual (VPN) para acesso
+aos sistemas corporativos da Polícia Federal.
+
+10.2.1. Embora tecnicamente viável, essa alternativa foi considerada inadequada para o atendimento da necessidade da Administração em razão da
+dependência permanente de serviços de telecomunicações prestados por terceiros, da geração de custos recorrentes durante toda a vida útil da solução e
+da criação de uma infraestrutura paralela de conectividade para uma edificação localizada em área contígua ao Posto Avançado da Polícia Federal.
+
+10.2.2. Verificou-se ainda que essa solução não aproveita integralmente a infraestrutura de rede já existente na unidade, apresentando menor eficiência
+econômica quando analisada sob a perspectiva do ciclo de vida da contratação.
+
+10.3. Rádio enlace ponto a ponto
+
+Essa alternativa previa a implantação de comunicação sem fio entre as edificações por meio de equipamentos de rádio digital.
+
+10.3.1. Embora apresente desempenho satisfatório em diversos cenários, a solução mostrou-se menos adequada para utilização como infraestrutura
+permanente de rede corporativa, especialmente em razão da maior suscetibilidade a fatores ambientais, da dependência das condições físicas de
+instalação e da necessidade de manutenção de equipamentos externos expostos às condições climáticas locais.
+
+10.3.2. Também foi observado que a alternativa apresenta menor robustez operacional quando comparada a enlaces físicos por fibra óptica,
+especialmente para suporte continuado às atividades críticas de atendimento migratório e controle de fronteiras.
+
+10.4. Cabeamento metálico entre edificações
+
+A alternativa consistia na utilização de cabeamento metálico para interligação da rede de dados das duas edificações.
+
+10.4.1. Após análise técnica, verificou-se que a solução apresenta limitações inerentes à tecnologia, notadamente quanto à distância operacional, à
+suscetibilidade a interferências eletromagnéticas, à exposição a surtos elétricos e à menor capacidade de expansão futura.
+
+10.4.2. Considerando a necessidade de implantação de infraestrutura confiável, segura e com elevada vida útil, concluiu-se que o cabeamento metálico
+não representa a alternativa mais adequada para o cenário analisado.
+
+10.5. Diante das avaliações realizadas, concluiu-se que as soluções baseadas em link de internet com VPN, rádio enlace e cabeamento metálico não
+apresentam a mesma combinação de desempenho, disponibilidade, segurança, escalabilidade e economicidade oferecida pela infraestrutura de fibra
+óptica.
+
+10.6. Dessa forma, as alternativas descritas neste item foram registradas como inadequadas para a presente contratação, permanecendo como solução
+mais aderente à necessidade da Administração a implantação de infraestrutura de fibra óptica para interligação do Posto Avançado da Polícia Federal em
+Bonfim/RR à edificação anexa destinada ao atendimento migratório.
+
+
+
+
+11. Análise comparativa de custos (TCO)
+11.1. Com a finalidade de identificar a alternativa mais vantajosa para a Administração, foi realizada análise comparativa dos custos envolvidos nas
+soluções avaliadas, considerando não apenas o investimento inicial de implantação, mas também os custos de operação, manutenção e sustentação ao
+longo da vida útil da solução.
+
+11.2. A avaliação foi conduzida sob a perspectiva do Custo Total de Propriedade (Total Cost of Ownership - TCO), contemplando os custos diretos e
+indiretos associados à utilização de cada alternativa tecnológica.
+
+            Solução               Investimento Inicial     Custos Recorrentes       Custos de Manutenção        Vida Útil Esperada       TCO Estimado
+ Link de internet + VPN          Baixo                    Alto                     Baixo                       Média                    Alto
+ Rádio enlace ponto a ponto      Médio                    Baixo                    Médio                       Média                    Médio
+ Cabeamento metálico             Baixo a médio            Baixo                    Médio                       Média                    Médio
+ Fibra óptica                    Médio                    Baixo                    Baixo                       Alta                     Baixo
+
+11.3. A alternativa baseada na contratação de link de internet independente com utilização de VPN apresenta investimento inicial reduzido. Entretanto,
+exige pagamento contínuo de serviços de telecomunicações durante toda a sua utilização, resultando em custos acumulados significativamente superiores
+ao longo do tempo.
+
+11.4. A solução de rádio enlace demanda aquisição de equipamentos específicos e eventual instalação de estruturas de suporte, apresentando custos
+intermediários de implantação. Embora não possua despesas recorrentes equivalentes às de um serviço de telecomunicações contratado, demanda maior
+atenção à manutenção dos equipamentos externos e à reposição de componentes sujeitos à exposição ambiental.
+
+
+
+
+                                                                                                                                                      7 de 13
+11.5. A utilização de cabeamento metálico apresenta custos iniciais relativamente reduzidos. Contudo, suas limitações técnicas, menor capacidade de
+evolução tecnológica, maior suscetibilidade a interferências e menor vida útil para aplicações de interligação entre edificações reduzem sua relação custo-
+benefício no médio e longo prazo.
+
+11.6. A implantação de infraestrutura de fibra óptica demanda investimento inicial compatível com a aquisição dos materiais e execução dos serviços
+especializados necessários à sua instalação. Entretanto, após a implantação, a solução opera sem custos recorrentes relevantes, apresenta baixa
+necessidade de manutenção corretiva e oferece elevada vida útil operacional.
+
+11.7. Sob a perspectiva do ciclo de vida da contratação, verificou-se que a solução de fibra óptica proporciona melhor equilíbrio entre investimento
+inicial, custos operacionais, desempenho, segurança e capacidade de expansão, resultando no menor custo total de propriedade entre as alternativas
+analisadas.
+
+11.8. Além do aspecto econômico, a infraestrutura de fibra óptica apresenta vantagens operacionais relevantes, como maior disponibilidade, estabilidade,
+capacidade de transmissão e aderência aos requisitos de tecnologia da informação necessários às atividades desenvolvidas pela Polícia Federal na
+localidade.
+
+11.9. Dessa forma, conclui-se que a solução de infraestrutura de fibra óptica representa a alternativa economicamente mais vantajosa para a
+Administração, quando considerada a totalidade dos custos associados à implantação, operação, manutenção e sustentação da solução ao longo de sua
+vida útil, sem prejuízo do atendimento integral dos requisitos técnicos e de negócio identificados neste Estudo Técnico Preliminar.
+
+
+
+
+12. Descrição da solução de TIC a ser contratada
+12.1. A solução de TIC proposta consiste na contratação de empresa especializada para implantação de infraestrutura de comunicação de dados baseada
+em fibra óptica, destinada à interligação do Posto Avançado da Polícia Federal em Bonfim/RR à edificação anexa utilizada para atendimento migratório.
+
+12.2. A solução deverá ser fornecida em regime de empreitada por preço global, compreendendo o fornecimento de todos os materiais, equipamentos,
+componentes, acessórios, insumos e mão de obra necessários à sua completa implementação e funcionamento.
+
+12.3. O escopo da contratação deverá contemplar, no mínimo:
+
+a) realização de levantamento técnico complementar necessário à execução da solução;
+
+b) fornecimento dos materiais e componentes que integrarão a infraestrutura de comunicação óptica;
+
+c) fornecimento dos equipamentos e acessórios necessários à ativação do enlace de dados;
+
+d) instalação da infraestrutura física necessária à passagem, acomodação, proteção e identificação dos componentes da solução;
+
+e) lançamento, conectorização, fusão e ativação dos cabos ópticos necessários à interligação das edificações;
+
+f) integração da solução à infraestrutura de rede existente no Posto Avançado da Polícia Federal;
+
+g) realização dos testes de funcionamento e certificação da infraestrutura implantada;
+
+h) fornecimento da documentação técnica e dos relatórios de testes e certificação;
+
+i) entrega da solução em pleno funcionamento operacional.
+
+12.4. A solução deverá permitir que a edificação anexa opere integrada à infraestrutura de rede corporativa existente no Posto Avançado da Polícia
+Federal, possibilitando a utilização dos sistemas institucionais necessários às atividades de imigração, fiscalização migratória e demais serviços
+executados pela unidade.
+
+12.5. A comunicação estabelecida pela solução deverá atender aos requisitos de desempenho, disponibilidade, confiabilidade e segurança compatíveis
+com a criticidade das atividades desenvolvidas pela Polícia Federal na localidade.
+
+12.6. A solução deverá observar os normativos técnicos aplicáveis às redes de comunicação de dados, bem como as diretrizes de segurança da
+informação e comunicação adotadas pela Polícia Federal.
+
+12.7. Todos os componentes fornecidos deverão ser compatíveis entre si e com a infraestrutura tecnológica existente, permitindo a operação integrada da
+solução sem necessidade de adaptações que comprometam sua funcionalidade ou desempenho.
+
+12.8. A solução deverá possuir características que possibilitem futura expansão da capacidade de comunicação, observadas as limitações técnicas dos
+equipamentos e da infraestrutura implantada.
+
+
+
+
+                                                                                                                                                       8 de 13
+12.9. Ao término da execução contratual, a Administração deverá receber uma solução integrada, testada, certificada e plenamente operacional, apta a
+suportar as demandas atuais e futuras de conectividade entre o Posto Avançado da Polícia Federal em Bonfim/RR e a edificação anexa destinada ao
+atendimento migratório.
+
+12.10. A solução descrita neste item foi selecionada por apresentar o melhor nível de aderência às necessidades de negócio e tecnológicas identificadas
+neste Estudo Técnico Preliminar, reunindo características de segurança, disponibilidade, desempenho, escalabilidade e economicidade compatíveis com
+os objetivos institucionais da Polícia Federal.
+
+
+
+
+13. Estimativa de custo total da contratação
+Valor (R$): 2.150,00
+
+13.1. Com a finalidade de estimar o custo total da contratação, foram realizadas consultas ao mercado junto a fornecedores com atuação no segmento de
+infraestrutura de redes e comunicação de dados, obtendo-se propostas comerciais para execução da solução necessária à interligação do Posto Avançado
+da Polícia Federal em Bonfim/RR à edificação anexa destinada ao atendimento migratório.
+
+13.2. As propostas obtidas contemplam o fornecimento de materiais, equipamentos, componentes, acessórios e mão de obra necessários à implantação da
+solução de conectividade, apresentando os seguintes valores globais:
+
+                       Fornecedor                                                    Descrição resumida                                   Valor Global
+                                                          Instalação de infraestrutura através de fibra óptica, incluindo tubulação
+ SILVANA DO SOCORRO GOMES DE ARAUJO-
+                                                          interna, passagem aérea, cabo de fibra óptica, conversores de mídia e         R$ 2.150,00
+ ME
+                                                          patch cords
+                                                          Lançamento de fibra óptica, conversores de mídia, patch cords, materiais,
+ HS SERVIÇOS E MANUTENÇÃO LTDA                                                                                                          R$ 2.700,00
+                                                          mão de obra, deslocamento técnico e testes
+                                                          Solução de fibra aérea para interligação entre os prédios da Polícia
+ UPLINK_PF_INTERLIGAÇÃO                                                                                                                 R$ 6.000,00
+                                                          Federal e do ACNUR
+
+13.3. A análise das propostas evidencia significativa dispersão de preços, sendo observado que as três empresas apresentaram soluções capazes de
+atender à necessidade da Administração mediante implantação de enlace de fibra óptica entre as edificações.
+
+13.4. Considerando as características específicas da demanda, a relativa simplicidade do enlace a ser implantado, a proximidade física entre os imóveis e
+a similaridade dos objetos ofertados, verificou-se que a proposta apresentada pela empresa SILVANA DO SOCORRO GOMES DE ARAUJO-ME,
+no valor de R$ 2.150,00 (dois mil cento e cinquenta reais), representa a alternativa de menor custo para a Administração.
+
+13.5. Ademais, a contratação reveste-se de caráter urgente, uma vez que a infraestrutura de conectividade deverá estar disponível para suporte às
+atividades que serão desenvolvidas no novo espaço de atendimento migratório vinculado ao ACNUR, cuja inauguração está prevista para o dia 10 de
+dezembro de 2026, circunstância que demanda a adoção célere das providências necessárias para viabilizar o início das operações no local.
+
+13.6. Nesse contexto, mostra-se recomendável a adoção da proposta de menor valor obtida na pesquisa realizada, desde que mantidas as condições
+técnicas necessárias ao atendimento integral da necessidade da Administração, em observância aos princípios da economicidade, eficiência, celeridade e
+seleção da proposta apta a gerar o resultado mais vantajoso para a Administração Pública, previstos na Lei nº 14.133, de 2021.
+
+13.7. Considerando que o valor da contratação encontra-se significativamente abaixo do limite previsto para a dispensa de licitação de que trata o art. 75,
+inciso II, da Lei nº 14.133/2021, e que foi realizada pesquisa de preços junto a fornecedores do ramo pertinente, conclui-se que o valor estimado para a
+presente contratação corresponde a R$ 2.150,00 (dois mil cento e cinquenta reais), montante que será adotado como referência para as etapas
+subsequentes do processo de contratação.
+
+13.8. Dessa forma, para fins deste Estudo Técnico Preliminar, o custo total estimado da solução de TIC a ser contratada é de R$ 2.150,00 (dois mil cento
+e cinquenta reais), correspondente à proposta de menor valor identificada no levantamento de mercado e considerada apta, em análise preliminar, a
+atender à necessidade da Polícia Federal.
+
+
+
+
+14. Justificativa técnica da escolha da solução
+14.1. Após o levantamento das alternativas tecnológicas disponíveis no mercado e a realização das análises comparativas de viabilidade técnica,
+operacional e econômica, concluiu-se que a implantação de infraestrutura de fibra óptica para interligação do Posto Avançado da Polícia Federal em
+Bonfim/RR à edificação anexa destinada ao atendimento migratório apresenta o maior grau de aderência às necessidades de negócio e às necessidades
+tecnológicas identificadas neste Estudo Técnico Preliminar.
+
+
+
+
+                                                                                                                                                      9 de 13
+14.2. A necessidade da Administração consiste em disponibilizar acesso à rede corporativa da Polícia Federal e aos sistemas institucionais utilizados nas
+atividades de imigração e controle migratório, permitindo que a edificação anexa funcione como extensão operacional do Posto Avançado já existente.
+
+14.3. Entre as alternativas avaliadas, a solução baseada em fibra óptica demonstrou ser a mais adequada para proporcionar comunicação de dados com
+elevados níveis de disponibilidade, estabilidade, confiabilidade e segurança, características indispensáveis ao suporte das atividades institucionais
+desenvolvidas pela Polícia Federal na região de fronteira.
+
+14.4. A tecnologia de fibra óptica apresenta elevada capacidade de transmissão de dados, baixa latência, imunidade a interferências eletromagnéticas e
+reduzida suscetibilidade a falhas decorrentes de fatores ambientais ou elétricos, oferecendo desempenho superior ao observado nas alternativas de
+cabeamento metálico e enlace por rádio.
+
+14.5. A solução também permite a integração direta da edificação anexa à infraestrutura de rede corporativa já existente no Posto Avançado, eliminando
+a necessidade de implantação de ambientes independentes de conectividade ou de contratação permanente de serviços de telecomunicações para
+viabilizar o acesso aos sistemas corporativos.
+
+14.6. Sob o aspecto da segurança da informação, a interligação física por meio de fibra óptica proporciona ambiente mais adequado para o tráfego de
+dados institucionais, contribuindo para a preservação da confidencialidade, integridade e disponibilidade das informações processadas nos sistemas
+corporativos da Polícia Federal.
+
+14.7. Verificou-se, ainda, que a solução apresenta elevada capacidade de expansão futura, permitindo o crescimento das demandas de comunicação da
+unidade sem necessidade de substituição integral da infraestrutura implantada, o que favorece a longevidade do investimento realizado pela
+Administração.
+
+14.8. Além das vantagens técnicas e operacionais, a solução escolhida apresenta elevada compatibilidade com os equipamentos de rede atualmente
+utilizados pela Polícia Federal e pode ser implantada por meio de tecnologia amplamente consolidada e disponível no mercado nacional.
+
+14.9. Registre-se, ainda, que a necessidade administrativa possui caráter urgente, tendo em vista a proximidade da entrada em operação da estrutura de
+atendimento migratório instalada na edificação anexa, cuja inauguração está prevista para o dia 10 de dezembro de 2026. Nesse contexto, a solução
+baseada em fibra óptica apresenta a melhor relação entre simplicidade de implantação, segurança operacional e rapidez de disponibilização do serviço.
+
+14.10. A pesquisa de mercado realizada identificou fornecedores aptos à execução do objeto em prazo compatível com a necessidade institucional,
+inclusive mediante fornecimento de solução completa contemplando materiais, equipamentos e serviços especializados necessários à ativação do enlace
+óptico.
+
+14.11. Dessa forma, considerando os requisitos de negócio estabelecidos neste Estudo Técnico Preliminar, as necessidades tecnológicas identificadas, a
+análise das alternativas disponíveis, a compatibilidade com a infraestrutura existente, os requisitos de segurança da informação e a urgência operacional
+da demanda, conclui-se que a implantação de infraestrutura de fibra óptica constitui a solução tecnicamente mais adequada para atendimento da
+necessidade da Administração.
+
+
+
+
+15. Justificativa econômica da escolha da solução
+15.1. A avaliação econômica das alternativas consideradas neste Estudo Técnico Preliminar foi realizada com base nos princípios da economicidade,
+eficiência e obtenção da proposta mais vantajosa para a Administração, previstos na Lei nº 14.133/2021, considerando tanto os custos de implantação
+quanto os custos associados à operação e manutenção da solução ao longo de seu ciclo de vida.
+
+15.2. A pesquisa de mercado realizada junto a fornecedores aptos à execução do objeto identificou propostas comerciais nos valores de R$ 2.150,00, R$
+2.700,00 e R$ 6.000,00 para implantação da solução de interligação entre as edificações da Polícia Federal e do ACNUR.
+
+15.3. Dentre as propostas obtidas, a apresentada pela empresa SILVANA DO SOCORRO GOMES DE ARAUJO-ME corresponde ao menor valor
+global, totalizando R$ 2.150,00 (dois mil cento e cinquenta reais), contemplando o fornecimento dos materiais necessários, conversores de mídia,
+patch cords, infraestrutura de passagem e os serviços de instalação da solução de fibra óptica.
+
+15.4. A análise comparativa demonstrou que a solução baseada em fibra óptica apresenta melhor relação custo-benefício quando comparada às demais
+alternativas avaliadas, especialmente em razão da ausência de despesas recorrentes de telecomunicações, da baixa necessidade de manutenção corretiva,
+da elevada vida útil da infraestrutura e da capacidade de atender integralmente às necessidades operacionais da Administração.
+
+15.5. Em comparação com a alternativa de contratação de link de internet dedicado com utilização de VPN, a solução escolhida elimina custos mensais
+permanentes de conectividade, evitando despesas continuadas que, ao longo do tempo, ultrapassariam significativamente o investimento necessário para
+implantação do enlace físico.
+
+15.6. De igual modo, embora tecnologias baseadas em rádio enlace possam demandar investimentos iniciais compatíveis em determinados cenários, tais
+soluções apresentam maior exposição a fatores ambientais e tendem a exigir intervenções de manutenção mais frequentes, circunstância que pode elevar
+os custos operacionais ao longo da vida útil da contratação.
+
+
+
+
+                                                                                                                                                    10 de 13
+15.7. Sob a perspectiva do custo total de propriedade (Total Cost of Ownership – TCO), a solução de fibra óptica apresenta vantagem econômica
+consistente, pois concentra os custos na fase inicial de implantação e reduz substancialmente as despesas futuras relacionadas à sustentação da
+infraestrutura.
+
+15.8. Deve-se registrar, ainda, que a necessidade administrativa possui caráter urgente, em razão da inauguração da estrutura de atendimento migratório
+instalada no anexo do ACNUR, prevista para o dia 10 de dezembro de 2026, circunstância que exige a rápida disponibilização da conectividade
+necessária ao funcionamento dos sistemas corporativos da Polícia Federal.
+
+15.9. Nesse contexto, a contratação da solução apresentada pela empresa SILVANA DO SOCORRO GOMES DE ARAUJO-ME, além de representar o
+menor preço dentre as propostas obtidas, revela-se economicamente vantajosa por possibilitar o atendimento imediato da necessidade institucional sem
+comprometer os requisitos técnicos identificados pela Administração.
+
+15.10. Considerando o valor estimado da contratação, a compatibilidade dos preços obtidos com os praticados no mercado, a suficiência da solução para
+atendimento da demanda, a inexistência de custos recorrentes relevantes e a urgência associada à entrada em operação do novo espaço de atendimento
+migratório, conclui-se que a implantação da infraestrutura de fibra óptica, com base na proposta de menor valor identificada na pesquisa de mercado,
+constitui a alternativa economicamente mais vantajosa para a Administração.
+
+
+
+
+16. Benefícios a serem alcançados com a contratação
+16.1. A implantação da solução de interligação por fibra óptica permitirá a integração da edificação anexa destinada ao atendimento migratório à
+infraestrutura de rede corporativa já existente no Posto Avançado da Polícia Federal em Bonfim/RR, viabilizando a utilização dos sistemas institucionais
+necessários ao desempenho das atividades finalísticas da unidade.
+
+16.2. A contratação proporcionará o acesso adequado aos sistemas corporativos utilizados nas atividades de imigração, fiscalização migratória e controle
+de fronteiras, contribuindo para a continuidade e a eficiência dos serviços prestados pela Polícia Federal à sociedade.
+
+16.3. A solução permitirá a ampliação da capacidade de atendimento ao público no município de Bonfim/RR, mediante utilização do espaço
+disponibilizado para atendimento migratório, sem necessidade de duplicação da infraestrutura tecnológica atualmente existente.
+
+16.4. Espera-se obter melhoria das condições operacionais de trabalho dos servidores e colaboradores que atuarão no novo ambiente, permitindo acesso
+estável e seguro aos recursos tecnológicos indispensáveis à execução das atividades institucionais.
+
+16.5. A utilização de infraestrutura de fibra óptica contribuirá para o aumento da disponibilidade, confiabilidade e desempenho da comunicação de dados
+entre as edificações, reduzindo riscos de interrupções que possam comprometer a prestação dos serviços públicos.
+
+16.6. A solução proporcionará maior segurança na transmissão de informações institucionais, favorecendo a observância das diretrizes de segurança da
+informação e comunicações aplicáveis aos ambientes tecnológicos da Polícia Federal.
+
+16.7. A contratação também possibilitará o aproveitamento da infraestrutura de rede já instalada no Posto Avançado, evitando investimentos adicionais
+em soluções independentes de conectividade e reduzindo custos de sustentação ao longo da vida útil da solução.
+
+16.8. Sob a perspectiva administrativa, a solução contribuirá para a racionalização dos recursos públicos, uma vez que dispensa a contratação permanente
+de serviços de telecomunicações para atendimento exclusivo da edificação anexa, ao mesmo tempo em que assegura o pleno atendimento das
+necessidades operacionais da unidade.
+
+16.9. Considerando a inauguração do novo espaço de atendimento migratório prevista para o dia 10 de dezembro de 2026, a disponibilização tempestiva
+da infraestrutura de conectividade permitirá que as atividades sejam iniciadas com os recursos tecnológicos necessários ao funcionamento regular dos
+serviços prestados pela Polícia Federal.
+
+16.10. Como resultado esperado da contratação, a Administração passará a dispor de solução de conectividade segura, estável, escalável e
+economicamente vantajosa, apta a suportar as demandas atuais e futuras relacionadas às atividades de atendimento migratório e controle de fronteiras
+desenvolvidas no município de Bonfim/RR.
+
+
+
+
+17. Providências a serem Adotadas
+17.1. Para viabilizar a implantação da solução de TIC objeto deste Estudo Técnico Preliminar, deverão ser adotadas medidas preparatórias de natureza
+administrativa e técnica, visando assegurar a adequada execução contratual e a tempestiva disponibilização da infraestrutura necessária às atividades
+institucionais da Polícia Federal.
+
+17.2. A área técnica deverá confirmar as condições da infraestrutura existente no Posto Avançado da Polícia Federal em Bonfim/RR e na edificação
+anexa destinada ao atendimento migratório, verificando os pontos de conexão, os equipamentos de rede envolvidos e demais requisitos necessários à
+integração da solução ao ambiente corporativo.
+
+
+
+                                                                                                                                                  11 de 13
+17.3. Durante a fase de execução, deverá ser assegurado o acompanhamento da instalação pela fiscalização designada pela Administração, com o apoio
+do Núcleo de Tecnologia da Informação da Superintendência Regional da Polícia Federal em Roraima, a fim de verificar a conformidade dos serviços
+executados com as especificações definidas para a contratação.
+
+17.4. A contratada deverá realizar os testes de funcionamento e a certificação da infraestrutura implantada, apresentando à Administração os respectivos
+relatórios técnicos para fins de recebimento da solução.
+
+17.5. Após a conclusão dos serviços, deverá ser disponibilizada a documentação da infraestrutura implantada, contendo informações suficientes para
+permitir sua adequada operação, manutenção e eventual expansão futura.
+
+17.6. Não se identifica necessidade de aquisição prévia de equipamentos adicionais, contratação de serviços correlatos, realização de capacitação
+específica de usuários ou adoção de medidas estruturais complexas por parte da Administração para viabilizar a utilização da solução pretendida.
+
+17.7. Considerando que a finalidade da contratação é permitir o funcionamento do espaço de atendimento migratório instalado na edificação anexa ao
+Posto Avançado da Polícia Federal em Bonfim/RR, e tendo em vista a previsão de inauguração das instalações em 10 de dezembro de 2026, mostra-se
+necessária a adoção célere das providências administrativas destinadas à formalização da contratação e ao início da execução dos serviços.
+
+17.8. Dessa forma, conclui-se que as providências necessárias à implantação da solução são reduzidas e de baixa complexidade, inexistindo
+impedimentos técnicos ou administrativos relevantes que comprometam a execução da contratação ou a entrada em operação da solução pretendida.
+
+
+
+
+18. Declaração de Viabilidade
+Esta equipe de planejamento declara viável esta contratação.
+
+18.1. Justificativa da Viabilidade
+
+18.1. Com base nas análises técnicas, operacionais e econômicas realizadas neste Estudo Técnico Preliminar, conclui-se que a contratação de solução de
+infraestrutura de fibra óptica para interligação do Posto Avançado da Polícia Federal em Bonfim/RR à edificação anexa destinada ao atendimento
+migratório é viável e adequada ao atendimento da necessidade identificada pela Administração.
+
+18.2. A solução selecionada demonstrou ser a alternativa mais aderente aos requisitos de negócio e tecnológicos levantados, proporcionando integração à
+rede corporativa da Polícia Federal, elevado nível de disponibilidade, segurança da informação, capacidade de expansão e compatibilidade com a
+infraestrutura existente, além de apresentar a melhor relação custo-benefício dentre as opções avaliadas.
+
+18.3. Considerando a urgência decorrente da inauguração da estrutura de atendimento migratório prevista para 10 de dezembro de 2026, a existência de
+solução disponível no mercado, a compatibilidade dos preços obtidos na pesquisa realizada e a possibilidade de contratação nos termos da Lei nº 14.133
+/2021, esta Equipe de Planejamento manifesta-se favoravelmente ao prosseguimento da contratação, por entender que a solução proposta atende ao
+interesse público e representa a alternativa mais vantajosa para a Administração.
+
+
+
+
+19. Responsáveis
+Todas as assinaturas eletrônicas seguem o horário oficial de Brasília e fundamentam-se no §3º do Art. 4º do Decreto nº 10.543, de 13 de novembro de
+2020.
+
+
+
+
+                                                     MARCELO BITENCOURT LEITE
+                                                                 Integrante Requisitante
+
+                                                    Assinou eletronicamente em 07/12/2026 às 18:05:47.
+
+
+
+
+                                                  ANDERSON GUIMARAES DA ROCHA
+
+
+
+                                                                                                                                                    12 de 13
+             Integrante Técnico
+
+Assinou eletronicamente em 07/12/2026 às 18:27:13.
+
+
+
+
+   RAFAEL GOMES SAN TANA
+          Integrante Administrativo
+
+Assinou eletronicamente em 07/12/2026 às 18:04:08.
+
+
+
+
+                                                     13 de 13
+

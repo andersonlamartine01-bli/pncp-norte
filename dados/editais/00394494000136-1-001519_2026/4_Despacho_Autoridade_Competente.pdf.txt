@@ -1,0 +1,246 @@
+                             SERVIÇO PÚBLICO FEDERAL
+                               MJSP - POLÍCIA FEDERAL
+         SUPERINTENDÊNCIA REGIONAL DE POLÍCIA FEDERAL EM RORAIMA - SR/PF/RR
+
+ Assunto: Infraestrutura de fibra óptica para interligação do Posto Avançado em Bonfim/RR ao
+ anexo da ACNUR.
+ Destino: SELOG/SR/PF/RR
+ Processo: 08485.006505/2026-31
+ Interessado: SELOG/SR/PF/RR
+ 1.              Trata-se de procedimento destinado à contratação de empresa especializada para
+ implantação de infraestrutura de fibra óptica, visando à interligação do Posto Avançado da Polícia Federal
+ em Bonfim/RR à edificação anexa da ACNUR, destinada ao atendimento migratório, mediante dispensa
+ de licitação, com fundamento no art. 75, inciso II, da Lei nº 14.133/2021.
+ 2.            Ciente da manifestação da UCI/SR/PF/RR 149673231, que se posicionou favoravelmente
+ ao prosseguimento do procedimento de contratação direta, mediante dispensa de licitação sem
+ disputa, com fundamento no art. 75, inciso II, da Lei nº 14.133/2021, acolho suas considerações e
+ autorizo o prosseguimento do procedimento, observadas as recomendações e providências apontadas.
+ 3.            Encaminhe-se ao SELOG/SR/PF/RR, para adoção das providências necessárias à
+ continuidade do procedimento.
+
+
+                                               NILSON VIEIRA DOS SANTOS
+                                                  Delegado de Polícia Federal
+                                                  Superintendente Regional
+
+                 Documento assinado eletronicamente por NILSON VIEIRA DOS SANTOS, Superintendente
+                 Regional, em 11/12/2026, às 18:00, conforme horário oficial de Brasília, com fundamento no art. 6º, §
+                 1º, do Decreto nº 8.539, de 8 de outubro de 2015 .
+
+
+                A autenticidade deste documento pode ser conferida no site
+                https://sei5.pf.gov.br/sei/controlador_externo.php?
+                acao=documento_conferir&id_orgao_acesso_externo=0&cv=149705116&crc=EDF45B4F.
+                Código verificador: 149705116 e Código CRC: EDF45B4F.
+
+
+Referência: Processo nº 08485.006505/2026-31                                                             SEI nº 149705116
+
+
+
+
+                               Despacho 149705116          SEI 08485.006505/2026-31 / pg. 1
+                               SERVIÇO PÚBLICO FEDERAL
+                                MJSP - POLÍCIA FEDERAL
+                       UNIDADE DE CONTROLE INTERNO - UCI/SR/PF/RR
+
+Assunto: Infraestrutura de fibra óptica para interligação do Posto Avançado em Bonfim/RR ao
+anexo da ACNUR.
+Destino: SR/PF/RR
+Processo: 08485.006505/2026-31
+Interessado: SELOG/SR/PF/RR
+
+
+1.              Trata-se de procedimento destinado à contratação de empresa especializada na implantação
+de solução integrada de infraestrutura de fibra óptica destinada à interligação do Posto Avançado da
+Polícia Federal em Bonfim/RR à edificação anexa da Agência da ONU para Refugiados – ACNUR,
+utilizada para atendimento migratório, mediante dispensa de licitação, com fundamento no art. 75, inciso
+II, da Lei nº 14.133/2021.
+2.             O s autos foram encaminhados a esta Unidade de Controle Interno por intermédio da Nota
+Técnica do SELOG (149665553), para análise dos aspectos relacionados à conformidade administrativa e
+à regularidade da instrução processual.
+3.            Da análise dos autos, verifica-se que o procedimento encontra-se instruído, dentre outros,
+com os seguintes documentos:
+           3.1.          Documento de Formalização da Demanda (149519244);
+           3.2.          Portaria SR/PF/RR nº 505/2026, que instituiu a Equipe de Planejamento da
+           Contratação (149543442);
+           3.3.          Estudo Técnico Preliminar nº 33/2026 (149599001);
+           3.4.          Mapa de Gerenciamento de Riscos nº 25/2026 (149598823);
+           3.5.          Pesquisa de Preços – Fornecedores Locais (149598959);
+           3.6.          Nota Técnica de Análise Crítica da Pesquisa de Preços (149599146);
+           3.7.          Termo de Referência nº 32/2026 (149599466);
+           3.8.          Declaração de Utilização de Modelos da AGU (149599746);
+           3.9.          Documentos de Habilitação e Regularidade Fiscal (149599813);
+           3.10.         Extrato CADIN (149599817);
+           3.11.         Lista de Verificação (149661867);
+           3.12.         Despacho da UPLAN (149662236); e
+           3.13.         Nota Técnica do SELOG (149665553).
+4.            Quanto à necessidade da contratação, verifica-se que o Documento de Formalização da
+Demanda (149519244) e o Estudo Técnico Preliminar (149599001) apresentam justificativas relacionadas
+diretamente ao desempenho das atividades finalísticas da Polícia Federal, especialmente aquelas relativas
+ao controle migratório, à fiscalização de fronteiras e ao atendimento ao público.
+5.             A implantação da infraestrutura pretendida permitirá a extensão da rede corporativa da
+Polícia Federal ao novo espaço destinado ao atendimento migratório, viabilizando a utilização dos
+sistemas institucionais indispensáveis à execução das atividades desenvolvidas naquela localidade,
+contribuindo para a continuidade, a segurança e a eficiência dos serviços públicos prestados.
+                        Despacho 149673231       SEI 08485.006505/2026-31 / pg. 2
+6.              O Estudo Técnico Preliminar (149599001) apresenta análise comparativa das alternativas
+tecnológicas disponíveis, concluindo pela adoção da solução de fibra óptica em razão de suas
+características de estabilidade, disponibilidade, segurança, capacidade de transmissão, possibilidade de
+expansão e aproveitamento da infraestrutura tecnológica existente, sem a necessidade de contratação
+adicional de serviços recorrentes de telecomunicações, evidenciando a adequação da solução às
+necessidades institucionais.
+7.              Conforme classificação adotada pela Equipe de Planejamento da Contratação no Termo de
+Referência (149599466) e ratificada pelo SELOG na Nota Técnica (149665553), o objeto foi enquadrado
+como serviço comum, de natureza não continuada, destinado à implantação de solução integrada de
+infraestrutura de tecnologia da informação e comunicação, com execução por empreitada por preço global.
+À luz da caracterização técnica apresentada nos autos, acolhe-se o enquadramento proposto no art. 75,
+inciso II, da Lei nº 14.133/2021, considerada a natureza do objeto informada pela área competente.
+8.              No tocante ao fundamento legal da contratação direta, o Decreto nº 12.807, de 29 de
+dezembro de 2025, atualizou para R$ 65.492,11 (sessenta e cinco mil, quatrocentos e noventa e dois reais
+e onze centavos) o limite previsto no art. 75, inciso II, da Lei nº 14.133/2021, aplicável ao exercício
+financeiro de 2026. Nesse sentido, verifica-se que o valor estimado da presente contratação,
+correspondente a R$ 2.150,00 (dois mil cento e cinquenta reais), encontra-se significativamente abaixo do
+referido limite legal.
+9.            No que se refere à observância dos limites estabelecidos para a contratação direta, registra-
+se que a Equipe de Planejamento da Contratação consignou, no item 10.1.1 do Termo de Referência
+(149599466), a observância da ausência de fracionamento de despesas no exercício financeiro, nos termos
+do art. 75, § 1º, da Lei nº 14.133/2021, tratando-se de solução integrada destinada ao atendimento de
+necessidade institucional específica.
+10.             Quanto à pesquisa de preços, verifica-se que foram consultados três fornecedores com
+atuação no mercado local, conforme documentação acostada aos autos (149598959), tendo sido obtidas
+propostas nos valores de R$ 2.150,00 (dois mil cento e cinquenta reais), apresentada pela empresa Silvana
+do Socorro Gomes de Araújo – ME (3A Comunicação); R$ 2.700,00 (dois mil e setecentos reais),
+apresentada pela empresa HS Serviços e Manutenção Ltda.; e R$ 6.000,00 (seis mil reais), apresentada
+pela empresa Uplink Provedor de Internet Ltda. A pesquisa resultou em média aritmética de R$ 3.616,67
+(três mil, seiscentos e dezesseis reais e sessenta e sete centavos) e mediana de R$ 2.700,00 (dois mil e
+setecentos reais).
+11.             A Nota Técnica de Análise Crítica da Pesquisa de Preços (149599146) apresenta
+justificativas quanto à metodologia empregada, à seleção dos fornecedores consultados, à utilização de
+pesquisa direta junto ao mercado local e à adoção do menor preço como valor de referência, considerando
+as peculiaridades do objeto e as condições específicas de execução dos serviços no município de
+Bonfim/RR, em consonância com o art. 23, § 1º, inciso IV, da Lei nº 14.133/2021 e com os arts. 5º e 6º da
+Instrução Normativa SEGES/ME nº 65/2021.
+12.           Registra-se, ainda, que a referida Nota Técnica consigna a realização de diligências junto ao
+fornecedor e a confirmação, pela área técnica, da compatibilidade e da exequibilidade da proposta de
+menor valor, especialmente quanto ao atendimento das especificações estabelecidas no Termo de
+Referência.
+13.           Dessa forma, a proposta apresentada pela empresa Silvana do Socorro Gomes de Araújo
+– ME (3A Comunicação), inscrita no CNPJ sob o nº 15.005.383/0001-68, no valor global de R$
+2.150,00 (dois mil cento e cinquenta reais), representa o menor dispêndio dentre as propostas obtidas,
+situando-se aproximadamente 20,37% abaixo da mediana e 40,55% abaixo da média dos valores
+pesquisados, evidenciando, conforme a avaliação técnica constante dos autos, a vantajosidade econômica
+da contratação pretendida.
+14.             Quanto à opção pela contratação direta sem disputa, verifica-se que a medida encontra-se
+motivada no item 10.1.3 do Termo de Referência (149599466) e na Nota Técnica do SELOG
+(149665553), considerando o reduzido valor econômico do objeto, a especificidade das condições locais
+de execução, a realização de pesquisa de mercado e a necessidade de disponibilização célere da
+infraestrutura tecnológica indispensável ao funcionamento do espaço de atendimento migratório.
+
+
+                        Despacho 149673231        SEI 08485.006505/2026-31 / pg. 3
+15.             Nos termos do art. 75, § 3º, da Lei nº 14.133/2021, as contratações fundamentadas nos
+incisos I e II do referido artigo serão preferencialmente precedidas de divulgação de aviso em sítio
+eletrônico oficial pelo prazo mínimo de três dias úteis. A opção excepcional pela contratação sem disputa
+deverá estar amparada em motivação suficiente, observada a regulamentação federal pertinente e o devido
+registro no sistema Compras.gov.br.
+16.            Acrescenta-se que a inauguração do novo espaço destinado ao atendimento migratório,
+prevista para 10 de dezembro de 2026, evidencia a necessidade de adoção tempestiva das providências
+administrativas destinadas à implantação da solução. Ressalta-se que a necessidade operacional não se
+limita à referida inauguração, permanecendo enquanto não disponibilizada a infraestrutura de
+conectividade indispensável à utilização dos sistemas corporativos da Polícia Federal e ao regular
+desempenho das atividades de controle migratório e fiscalização de fronteiras.
+17.            Nesse contexto, considerando os princípios da eficiência, economicidade, celeridade,
+proporcionalidade e interesse público, previstos no art. 5º da Lei nº 14.133/2021, entende-se que as
+circunstâncias apresentadas conferem suporte à opção administrativa pela contratação direta sem disputa,
+mediante acolhimento da justificativa pela autoridade competente e observância dos procedimentos legais
+aplicáveis, permanecendo como fundamento da contratação a dispensa de licitação em razão do valor.
+18.           No tocante à habilitação da empresa selecionada, verifica-se que foram acostados aos autos
+os documentos de habilitação e regularidade fiscal (149599813), bem como consulta ao CADIN
+(149599817), considerados suficientes para os requisitos mínimos aplicáveis à presente contratação,
+observada a simplificação documental prevista no art. 70, inciso III, da Lei nº 14.133/2021 e no art. 20 da
+Instrução Normativa SEGES/ME nº 67/2021, sem prejuízo da manutenção das condições legalmente
+exigíveis no momento da formalização da contratação.
+19.            Quanto ao Termo de Referência nº 32/2026 ( 149599466), verifica-se que foi elaborado com
+base em modelo padronizado disponibilizado pela Advocacia-Geral da União, em consonância com o art.
+19, inciso IV, da Lei nº 14.133/2021.
+20.           Considerando a natureza abrangente do modelo utilizado, as disposições de caráter genérico
+deverão ser observadas naquilo que forem compatíveis com as características específicas do objeto,
+especialmente por se tratar de serviço comum, não continuado, de execução única e contratado por preço
+global.
+21.            Nesse sentido, eventuais disposições inaplicáveis ao caso concreto não constituem, por si
+sós, óbice ao prosseguimento do feito, devendo o setor competente assegurar, por ocasião da formalização
+da contratação, a clareza e a compatibilidade das obrigações efetivamente assumidas pelas partes,
+inclusive quanto aos requisitos de habilitação, aos prazos de execução, às condições de pagamento e às
+penalidades aplicáveis, preservadas as obrigações relativas à garantia dos materiais fornecidos e dos
+serviços executados.
+22.           No que concerne à disponibilidade orçamentária, verifica-se que o item 12 do Termo de
+Referência (149599466) apresenta a indicação da dotação destinada ao atendimento da despesa, cuja
+disponibilidade foi expressamente confirmada pelo SELOG na Nota Técnica (149665553).
+23.           Quanto ao Plano de Contratações Anual – PCA 2026, verifica-se que o objeto não constava
+originalmente do referido instrumento de planejamento, estando prevista sua inclusão extemporânea,
+conforme consignado no item 2.2 do Termo de Referência (149599466), providência que deverá ser
+efetivada em conformidade com os arts. 16 e 17 do Decreto nº 10.947/2022, mediante justificativa e
+aprovação da autoridade competente.
+24.            No que se refere à manifestação do órgão de assessoramento jurídico, a Orientação
+Normativa AGU nº 69, de 13 de setembro de 2021, estabelece a não obrigatoriedade de manifestação
+jurídica nas contratações diretas de pequeno valor fundamentadas no art. 75, incisos I ou II, da Lei nº
+14.133/2021, ressalvadas as hipóteses de celebração de contrato administrativo não padronizado pelo
+órgão de assessoramento jurídico ou de existência de dúvida suscitada pelo administrador quanto à
+legalidade da dispensa.
+25.            Considerando o fundamento legal adotado, o valor estimado da contratação e a
+possibilidade de substituição do instrumento contratual por outro instrumento hábil, nos termos do art. 95,
+inciso I, da Lei nº 14.133/2021, mostra-se admissível o prosseguimento do feito sem submissão prévia ao
+
+                        Despacho 149673231        SEI 08485.006505/2026-31 / pg. 4
+ órgão de assessoramento jurídico, desde que observadas as condições estabelecidas na referida Orientação
+ Normativa.
+ 26.            Por fim, deverão ser observadas as formalidades subsequentes relativas à autorização da
+ contratação pela autoridade competente, à emissão do instrumento hábil de contratação, à designação dos
+ responsáveis pelo acompanhamento e fiscalização da execução contratual e à publicidade dos atos
+ pertinentes, nos termos dos arts. 72, 94, 95 e 117 da Lei nº 14.133/2021.
+ 27.            Ante o exposto, considerando os elementos da instrução processual, a relevância
+ institucional da demanda, a necessidade de disponibilização de infraestrutura tecnológica adequada ao
+ desempenho das atividades de controle migratório e fiscalização de fronteiras, a vantajosidade econômica
+ demonstrada nos autos, o reduzido valor da despesa e os princípios da eficiência, economicidade,
+ celeridade e proporcionalidade, esta Unidade de Controle Interno manifesta-se favoravelmente ao
+ prosseguimento do procedimento de contratação direta, mediante dispensa de licitação sem disputa,
+ com fundamento no art. 75, inciso II, da Lei nº 14.133/2021, observadas as considerações consignadas
+ neste despacho, especialmente quanto à inclusão extemporânea da demanda no Plano de Contratações
+ Anual – PCA 2026 e à compatibilidade das disposições do Termo de Referência com as características
+ específicas do objeto.
+ 28.            Ressalta-se que a presente manifestação se restringe aos aspectos de conformidade
+ administrativa e regularidade da instrução processual, não substituindo as atribuições das áreas técnicas,
+ do órgão de assessoramento jurídico, quando cabível, ou da autoridade competente quanto à decisão
+ administrativa e à autorização da despesa.
+ 29.           Encaminhem-se os autos ao Ordenador de Despesas da SR/PF/RR, para apreciação da
+ presente manifestação e deliberação quanto à autorização da contratação pretendida, observadas as
+ considerações e recomendações consignadas neste despacho.
+
+
+
+
+                                     TIAGO PEREIRA CAVALCANTE SILVA
+                                            Agente de Polícia Federal
+                                                UCI/SR/PF/RR
+
+
+
+                 Documento assinado eletronicamente por TIAGO PEREIRA CAVALCANTE SILVA , Agente de
+                 Polícia Federal, em 10/12/2026, às 14:54, conforme horário oficial de Brasília, com fundamento no art.
+                 6º, § 1º, do Decreto nº 8.539, de 8 de outubro de 2015 .
+
+
+                A autenticidade deste documento pode ser conferida no site
+                https://sei5.pf.gov.br/sei/controlador_externo.php?
+                acao=documento_conferir&id_orgao_acesso_externo=0&cv=149673231&crc=A84F0843.
+                Código verificador: 149673231 e Código CRC: A84F0843.
+
+
+Referência: Processo nº 08485.006505/2026-31                                                            SEI nº 149673231
+
+
+
+
+                               Despacho 149673231        SEI 08485.006505/2026-31 / pg. 5
+

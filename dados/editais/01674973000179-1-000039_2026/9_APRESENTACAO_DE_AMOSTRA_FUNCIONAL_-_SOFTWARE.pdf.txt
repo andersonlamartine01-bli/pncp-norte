@@ -1,0 +1,194 @@
+                            APRESENTAÇÃO DE AMOSTRA FUNCIONAL
+                                    PROVA DE CONCEITO
+
+O licitante provisoriamente vencedor deste Pregão Presencial deverá apresentar, antes da
+habilitação (fase de julgamento, conforme art. 17, §3º da Lei nº 14.133/2021), amostra funcional do
+software objeto da licitação. A amostra consistirá na disponibilização de acesso temporário e
+remoto a um ambiente de homologação em plataforma web fornecido pelo próprio licitante, sem
+ônus à Administração. Esse ambiente deverá contemplar integralmente os módulos ofertados – por
+exemplo, módulos contábil, financeiro, recursos humanos, saúde, entre outros – e reproduzir as
+principais funcionalidades previstas no Termo de Referência. O licitante deverá fornecer todas as
+condições operacionais necessárias (infraestrutura, licenças, suporte técnico, usuários de teste etc.)
+para que a equipe da Administração realize a avaliação técnica.
+
+A avaliação da amostra funcional será realizada por equipe técnica designada pela Administração
+(ou por instituição de apoio por ela contratada), de acordo com checklist técnico previamente
+definido no edital. Serão verificados, entre outros aspectos, a conformidade funcional, o
+desempenho e a aderência da solução às especificações técnicas exigidas. Concluída a análise, a
+equipe emitirá relatório conclusivo sobre a aceitabilidade da amostra apresentada.
+
+Caso o licitante provisoriamente vencedor não disponibilize o ambiente de teste no prazo estipulado
+ou a amostra funcional seja reprovada, sua proposta será automaticamente desclassificada. Em
+seguida, a Administração convocará o licitante subsequente para que apresente sua amostra nas
+mesmas condições, procedendo-se sucessivamente até que seja obtida solução aprovada.
+
+Tais exigências aplicam-se apenas ao licitante provisoriamente vencedor (art. 17, §3º, Lei
+14.133/2021) e encontram respaldo nas disposições legais que permitem à Administração
+demandar amostras ou prova de conceito. Em especial, o art. 41, II, da Lei nº 14.133/2021 autoriza
+exigir amostra ou prova de conceito de bens (incluindo software), e o art. 42, §2º permite oferecer
+protótipo e exigir amostras do licitante vencedor na fase de julgamento. Ademais, observam-se os
+princípios da padronização (art. 43) e da análise de alternativas (art. 44) da mesma Lei, de forma
+que a amostra funcional exigida foi estabelecida com base em estudo prévio das soluções
+disponíveis e enquadra-se em processo de padronização motivado e justificado pela Administração.
+
+Fundamentação Legal (resumida)
+   • Lei nº 14.133/2021, art. 17, §3º – prevê a possibilidade de avaliação da proposta do licitante
+      vencedor por meio de homologação de amostras ou prova de conceito.
+   • Lei nº 14.133/2021, art. 41, II – autoriza, excepcionalmente, a exigência de amostra ou prova
+      de conceito de bens (incluindo software) na fase de julgamento das propostas.
+   • Lei nº 14.133/2021, art. 42, §2º – permite à Administração oferecer protótipo e exigir
+      amostras do licitante provisoriamente vencedor na fase de julgamento.
+   •   Lei nº 14.133/2021, art. 43 – estabelece regras de padronização de bens e serviços (parecer
+       técnico, despacho motivado e divulgação de justificativa)tce.sp.gov.br, princípio atendido ao
+       uniformizar os padrões do software licitado.
+   •   Lei nº 14.133/2021, art. 44 – exige no Estudo Técnico Preliminar análise de custos, benefícios
+       e indicação da alternativa mais vantajosatce.sp.gov.br, cabendo destacar que a contratação
+       de software com fornecimento de ambiente de teste foi definida após comparar opções e
+       justificar a melhor solução para a Administração.
+
+As disposições acima fundamentam a previsão editalícia de apresentação de amostra funcional do
+software, garantindo a aquisição de solução adequada às necessidades da gestão pública e em
+conformidade com a legislação de licitações.
+
+Participação de Órgão de Controle Externo
+Visando garantir a conformidade e integridade da contratação, a Administração poderá convidar o
+Tribunal de Contas do Estado do Acre – TCE/AC, na condição de órgão de controle externo e
+instituição com competência técnica reconhecida, para acompanhar ou auxiliar a avaliação da
+amostra funcional (ambiente de homologação) e da Prova de Conceito prevista neste edital, nos
+termos do art. 43, §3º da Lei nº 14.133/2021.
+
+Para tanto, serão previamente encaminhados ao TCE/AC o edital completo, o checklist técnico de
+avaliação e a programação da demonstração, com vistas a eventual designação de analista ou
+técnico especializado.
+
+Esta medida tem por finalidade assegurar a legitimidade, a economicidade e a eficiência da
+contratação pública, em consonância com os princípios do controle externo e da publicidade.
+             ROTEIRO ORIENTATIVO PARA AVALIAÇÃO FUNCIONAL (ANEXOS TÉCNICOS)
+             (Checklists técnicos + Cronograma de Avaliação da Amostra Funcional/POC)
+
+I. OBJETIVO
+Permitir a avaliação da aderência funcional, técnica, operacional e legal da solução ofertada
+(software de gestão pública) por meio de amostra funcional apresentada em ambiente de
+homologação (espelho), garantindo que esta atenda a todas as exigências previstas no Termo de
+Referência.
+
+II. CHECKLIST TÉCNICO DE AVALIAÇÃO (ANEXO I)
+A comissão técnica da Administração (ou designada com apoio institucional do TCE/AC) deverá
+verificar os seguintes módulos e critérios funcionais:
+Nº      Critério de Avaliação              Descrição Técnica/Funcional                  Situação      Observações
+     Implantação e              Demonstração do ambiente inicial parametrizado       ☐ Atende ☐ Não
+1
+     Parametrização             com dados fictícios.                                 atende
+                                Importação simulada de dados estruturados, com       ☐ Atende ☐ Não
+2 Migração de Dados
+                                preservação de integridade.                          atende
+     Módulo de Compras e        Fluxo completo (cadastro, TR, DFD, publicação,       ☐ Atende ☐ Não
+3
+     Licitações                 lances, atas).                                       atende
+                                Gestão de vigência, reajuste, apostilamento, e       ☐ Atende ☐ Não
+4 Módulo de Contratos
+                                fiscal.                                              atende
+     Módulo de Patrimônio e     Controle automatizado com inventário e               ☐ Atende ☐ Não
+5
+     Almoxarifado               movimentações.                                       atende
+     Módulo de Contabilidade                                                         ☐ Atende ☐ Não
+6                               Adequação ao PCASP, LRF e registros contábeis.
+     Pública                                                                         atende
+     Módulo de RH e Folha de    Simulação de folha, geração de contracheque, e-      ☐ Atende ☐ Não
+7
+     Pagamento                  Social.                                              atende
+                                                                                     ☐ Atende ☐ Não
+8 Interface Usuário (UX/UI)     Usabilidade, responsividade e navegação intuitiva.
+                                                                                     atende
+                                Tempo de resposta, estabilidade e tolerância a       ☐ Atende ☐ Não
+9 Desempenho da Solução
+                                erros.                                               atende
+                                Controle de acessos, logs e tratamento de dados      ☐ Atende ☐ Não
+10 Aderência à LGPD
+                                pessoais.                                            atende
+     Atualizações e Suporte     Demonstração da central de suporte,                  ☐ Atende ☐ Não
+11
+     Técnico                    versionamento e SLA.                                 atende
+III. CRONOGRAMA DA AVALIAÇÃO FUNCIONAL (ANEXO II)
+                                                                                                            Duração
+Etapa                      Atividade                         Responsável            Data Prevista
+                                                                                                            Estimada
+        Notificação formal ao licitante
+1                                                      Comissão de Licitação    [DIA/MÊS/ANO]           -
+        provisoriamente vencedor
+        Apresentação da solução em ambiente                                     até 5 dias úteis após
+2                                                      Empresa proponente                               1 dia
+        espelho (acesso temporário)                                             notificação
+        Demonstração técnica presencial ou remota
+3                                                      Empresa + Comissão       [DIA/MÊS/ANO]           1 a 2 dias
+        (videoconferência com acesso)
+4       Preenchimento do checklist pelos avaliadores Comissão Avaliadora        [DIA/MÊS/ANO]           1 dia
+                                                       Comissão + Controle
+5       Consolidação do relatório técnico conclusivo                            [DIA/MÊS/ANO]           1 dia
+                                                       Interno
+        Envio do relatório ao TCE/AC para              Setor
+6                                                                               [DIA/MÊS/ANO]           -
+        ciência/acompanhamento (facultativo)           Jurídico/Administração
+
+
+IV. DISPOSIÇÕES COMPLEMENTARES
+    • A empresa deverá disponibilizar acesso remoto com login e senha válidos por, no mínimo,
+        5 dias úteis, para testes em ambiente controlado (ambiente espelho/homologação).
+    • Os dados de acesso, manual técnico e orientações de navegação deverão ser entregues em
+        até 48h após a notificação.
+    • A não apresentação da amostra dentro do prazo será considerada recusa à diligência,
+        sujeitando a empresa à desclassificação.
+                            SISTEMA DE GESTÃO PÚBLICA EM NUVEM
+
+1. DA EXIGÊNCIA DE AMOSTRA FUNCIONAL EM AMBIENTE HOMOLOGADO
+
+Com base no art. 17, § 3º da Lei nº 14.133/2021, a admissibilidade da proposta ficará condicionada
+à comprovação de aderência da solução ofertada, mediante apresentação de amostra funcional
+(prova de conceito), em ambiente homologado, com acesso remoto e temporário concedido à
+Administração, no prazo máximo de 05 (cinco) dias úteis, contados da notificação.
+
+A equipe técnica designada pela Prefeitura de Tarauacá procederá à avaliação da conformidade da
+amostra com as especificações previstas neste Termo de Referência, elaborando laudo conclusivo
+como condição para habilitação da proposta vencedora provisória.
+
+2. DA OBRIGAÇÃO DE INSTALAÇÃO DE ESCRITÓRIO DE APOIO LOCAL
+
+Tendo em vista as peculiaridades locais, especialmente a diferença de fuso horário, as limitações de
+conectividade em zonas periurbanas e a necessidade de suporte ágil e eficiente, a empresa
+vencedora deverá instalar e manter, durante toda a vigência contratual, estrutura de apoio físico no
+município de Tarauacá/AC, apta a prestar atendimento presencial para as atividades de suporte
+técnico, treinamento e eventuais visitas in loco.
+
+Tal exigência fundamenta-se no princípio da continuidade do serviço público, nos arts. 5º e 11 da
+Lei 14.133/2021 e em jurisprudência do TCU que admite a exigência, desde que tecnicamente
+justificada (ex.: Acórdãos TCU nº 1.437/2021 e 325/2022 - Plenário).
+
+3. DA SEGURANÇA DA INFORMAÇÃO, SIGILO E CONFORMIDADE
+
+A solução deverá prever hospedagem em nuvem com armazenamento ilimitado, com criptografia
+ponta a ponta, backups automatizados, proteção contra ataques cibernéticos, rastreabilidade de
+acessos e conformidade com as diretrizes da Lei Geral de Proteção de Dados (Lei nº 13.709/2018),
+da Lei de Acesso à Informação (Lei nº 12.527/2011) e da Lei 14.129/2021 (Governo Digital).
+
+A contratada deverá apresentar, no ato da assinatura do contrato:
+
+   •   Certificação de conformidade com padrões de segurança da informação (ISO/IEC 27001 ou
+       superior);
+   •   Declaração de responsabilidade pelo sigilo, integridade e disponibilidade dos dados públicos
+       municipais;
+   •   Comprovação de estrutura de data center com infraestrutura Tier III ou equivalente,
+       localizado preferencialmente em território nacional.
+4. DA AVALIAÇÃO TÉCNICA E INDICADORES DE QUALIDADE
+
+Na fase de julgamento das propostas e posterior diligência, poderão ser consideradas, a critério da
+Administração, informações complementares sobre a reputação da empresa licitante, obtidas em
+fontes oficiais ou públicas, tais como:
+
+   •   Órgãos de controle, como o TCE, TCU e Ministérios Públicos;
+   •   Órgãos de defesa do consumidor (Procon);
+   •   Portais de reclamação de acesso público, a exemplo do "ReclameAqui" ou similares.
+
+Essas informações não serão eliminatórias, mas poderão embasar medidas de diligência para
+verificação da exequibilidade da proposta e da idoneidade da futura contratada, conforme art. 63,
+§ 2º, da Lei 14.133/2021
+

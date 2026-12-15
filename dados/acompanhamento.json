@@ -390,5 +390,77 @@
   "ano": 2026,
   "seq": 62,
   "encerramento": "9999"
+ },
+ {
+  "controle": "00394452000103-1-026194/2026",
+  "nome": "COMANDO DO EXERCITO 74/2026",
+  "cnpj": "00394452000103",
+  "ano": 2026,
+  "seq": 26194,
+  "encerramento": "2026-12-17T08:00:00"
+ },
+ {
+  "controle": "84664796000177-1-000045/2026",
+  "nome": "FUNDACAO TELEVISAO E RADIO CULTURA DO AMAZONAS RDL 029/2026",
+  "cnpj": "84664796000177",
+  "ano": 2026,
+  "seq": 45,
+  "encerramento": "9999"
+ },
+ {
+  "controle": "00394502000144-1-018419/2026",
+  "nome": "COMANDO DA MARINHA 119/2026",
+  "cnpj": "00394502000144",
+  "ano": 2026,
+  "seq": 18419,
+  "encerramento": "2026-12-18T08:00:00"
+ },
+ {
+  "controle": "04104816000116-1-000341/2026",
+  "nome": "MUNICIPIO DE ARIQUEMES 402/2026",
+  "cnpj": "04104816000116",
+  "ano": 2026,
+  "seq": 341,
+  "encerramento": "2026-12-21T08:00:00"
+ },
+ {
+  "controle": "04407029000143-1-000058/2026",
+  "nome": "SUPERINTENDENCIA DA ZONA FRANCA DE MANAUS 147/2026",
+  "cnpj": "04407029000143",
+  "ano": 2026,
+  "seq": 58,
+  "encerramento": "2026-12-29T10:00:00"
+ },
+ {
+  "controle": "01674973000179-1-000039/2026",
+  "nome": "PREFEITURA MUNICIPAL DE TARAUACA - ACRE 45/2026",
+  "cnpj": "01674973000179",
+  "ano": 2026,
+  "seq": 39,
+  "encerramento": "2026-12-22T10:30:00"
+ },
+ {
+  "controle": "16958425000148-1-000511/2026",
+  "nome": "SECRETARIA DE ESTADO DE INDUSTRIA, CIENCIA E TECNOLOGIA 203/2026",
+  "cnpj": "16958425000148",
+  "ano": 2026,
+  "seq": 511,
+  "encerramento": "2026-12-15T09:15:00"
+ },
+ {
+  "controle": "04647079000106-1-000045/2026",
+  "nome": "MUNICIPIO DE UARINI 015/2026/CC/2026",
+  "cnpj": "04647079000106",
+  "ano": 2026,
+  "seq": 45,
+  "encerramento": "9999"
+ },
+ {
+  "controle": "00394494000136-1-001519/2026",
+  "nome": "MINISTERIO DA JUSTICA E SEGURANCA PUBLICA 84/2026",
+  "cnpj": "00394494000136",
+  "ano": 2026,
+  "seq": 1519,
+  "encerramento": "9999"
  }
 ]

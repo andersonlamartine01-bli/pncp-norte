@@ -1,0 +1,212 @@
+                                                                                                                        Ministério do Desenvolvimento, Indústria, Comércio e Serviços
+                                                                                                                                 Superintendência da Zona Franca de Manaus
+                                                                                                                                Coordenação-Geral de Assuntos Institucionais
+
+
+                                                                                                                                     MAPA COMPARATIVO DE PREÇOS
+
+
+
+
+1. IDENTIFICAÇÃO, ESCOPO E FUNDAMENTAÇÃO DA PESQUISA DE PREÇOS (IN SEGES/ME Nº 65/2021)
+FONTE DA PESQUISA:              Pesquisa realizada em contratações similares da Administração Pública e consulta junto aos fornecedores privados, conforme os parâmetros previstos no art. 5º da IN SEGES/ME nº 65/2021 .
+ESCOPO DOS SERVIÇOS:            GRUPO 01: EXCLUSIVAMENTE SERVIÇOS DE DESIGN GRÁFICO E DIAGRAMAÇÃO
+SERVIDORES RESPONSÁVEIS:        Franciele da Silva Nascimento e Jaíze de Alencar Batista Valle
+MÉTODO UTILIZADO:               Conforme o disposto no art. 6º da IN SEGES/ME nº 65/2021, o critério de adoção da mediana foi estabelecido com base na identificação de grandes variações nos dados. Dessa forma, os cálculos foram realizados considerando um conjunto de três ou mais preços, obtidos a
+                                partir dos parâmetros previstos no art. 5º (contratações similares da Administração Pública e consultas diretas a fornecedores), excluindo-se os valores inexequíveis, inconsistentes ou excessivamente elevados.
+
+
+                                    Trata-se da consolidação da pesquisa mercadológica para a contratação de serviços de suporte de design gráfico e diagramação (Grupo 01), realizada com fundamento no art. 23 da Lei nº 14.133/2021 e na Instrução Normativa SEGES/ME nº 65/2021.
+                                    A cesta de preços combinou dados extraídos do Painel de Preços/Compras.gov.br e cotações diretas junto ao mercado fornecedor especializado.Por fim, integrou-se à base de cálculo o contrato vigente da SUFRAMA (Contrato nº 3/2025 – Fator Gestão), cuja exequibilidade é
+                                    atestada por sua plena e regular execução decorrente de livre disputa licitatória, priorizando-se os pregões eletrônicos homologados.
+JUTIFICATIVA TÉCNICA E              Diante da natureza dos serviços criativos sob demanda cuja precificação de mercado apresenta elevada heterogeneidade e Coeficiente de Variação (CV) superior a 25%, adotou-se o critério estatístico da mediana após Saneamento Amostral Crítico, expurgando-se os valores
+SANEAMENTO AMOSTRAL                 inexequíveis e aqueles excessivamente elevados descolados do padrão público (em observância ao art. 3º, VI, e art. 6º, § 1º, da IN 65/2021).
+CRÍTICO:                            O valor reflete o preço teto referencial condizente com a complexidade técnica e a execução sem faturamento mínimo mensal (sob demanda), assegurando a atratividade mercadológica, a competitividade do certame e prevenindo riscos de licitação deserta ou inexecução
+                                    contratual, cabendo à etapa competitiva de lances a obtenção do melhor desconto à Administração.
+
+
+
+
+ OBJETO (EXCLUSIVAMENTE SERVIÇOS DE                                                                                                                                                                                                TRATAMENTO ESTATÍSTICO DA AMOSTRA                  RESULTADO FINAL
+                                                    CONTRATAÇÕES SIMILARES DA ADM. PÚBLICA (Art. 5º, II)                         PESQUISA COM FORNECEDORES PRIVADOS (Art. 5º, IV)
+              CRIAÇÃO)                                                                                                                                                                                                                    (Art. 6º, IN 65/2021)                          ESTIMADO
+
+                                                SUFRAMA           MIN.DA GEST.E                         PREFEITURA
+                                                                                        INSTITUTO
+                                               CONTRATO            DA INOVACAO                            DE BOA
+           Serviço                                                                    NACIONAL DA                                                                                           2KS
+                                                 3/2025            EM SERVICOS                             NOVA          Tikinet         Feeling         Vale           Ideias                          SPAÇO                          Justificativa do                          Preço Unit.
+           (Escopo                                                                    PROPRIEDADE                                                                                         Agência                   SPOTGRAF                                                                     Preço Total
+Item                       Unid.     Qtd.       REAJUSTE         PUBLICO PREGÃO                           PREGÃO       Edição Ltda     Propaganda       Criativa       Chaves                           Digital                    Saneamento Amostral       Critério Adotado     Estimado
+         Exclusivo de                                                                  INDUSTRIAL                                                                                         Digital                  20/08/2026                                                                   Estimado (R$)
+                                               TERMO DE           ELETRÔNICO Nº                         ELETRÔNICO     03/07/2026      06/07/2026     09/07/2026     21/07/2026                       19/08/2026                     Crítico & Expurgos                              (R$)
+           Criação)                                                                      Edital nº                                                                                      30/07/2026
+                                             APOSTILAMENTO       90010/2025-(ARP                            Nº
+                                                                                         14/2025
+                                                Nº1/2026             13/2025)                            071/2026
+
+                                                                                                                                                                                                                                  Expurgados R$ 8.946,00
+          Marca para                                                                                                                                                                                                                e R$ 3.500,00. Preço
+ 1                         Unid.      20        R$ 263,30                -                425,26             -               -         R$ 2.790,00    R$ 3.000,00    R$ 8.946,00        R$ 3.500,00    R$135,00     R$200,00                                     Mediana          R$ 344,28      R$ 6.885,60
+         evento único                                                                                                                                                                                                                 excessivamente
+                                                                                                                                                                                                                                          elevado.
+                                                                                                                                                                                                                                  Expurgado R$ 8.946,00.
+           Marca                                                                                                                                                                                                                   Preço excessivamente
+ 2      comemorativa       Unid.      2              -                   -                   -               -               -         R$ 2.190,00    R$ 2.500,00    R$ 8.946,00        R$ 3.000,00   R$1.350,00    R$200,00        elevado e R$200,00           Mediana         R$ 2.595,00     R$ 5.190,00
+           / Selo                                                                                                                                                                                                                  preço excessivamente
+                                                                                                                                                                                                                                           baixo.
+                                                                                                                                                                                                                                  Expurgado R$ 1.606,00.
+          Cartão de
+ 3                         Unid.      5          R$ 57,93                -                   -               -               -          R$ 479,00      R$ 200,00     R$ 1.606,00        R$ 300,00      R$540,00      R$50,00       Preço excessivamente          Mediana          R$ 250,00      R$ 1.250,00
+       agradecimento
+                                                                                                                                                                                                                                          elevado
+                                                                                                                                                                                                                                  Expurgados R$ 1.990,00
+          Cartão de
+ 4                         Unid.      50         R$ 57,93                -               R$ 28,39            -               -          R$ 479,00      R$ 200,00     R$ 1.990,00        R$ 250,00      R$54,00       R$50,00       Preço excessivamente          Mediana          R$ 57,93       R$ 2.896,50
+           visitas
+                                                                                                                                                                                                                                          elevado
+                                                                                                                                                                                                                                  Expurgado R$ 1.706,00
+                                                                                                                                                                                                                                    e R$2.700,00. Preço
+ 5         Crachá          Unid.      6          R$ 57,93                -                   -               -               -          R$ 479,00      R$ 200,00     R$ 1.706,00        R$ 250,00     R$2.700,00     R$50,00                                     Mediana          R$ 225,00      R$ 1.350,00
+                                                                                                                                                                                                                                      excessivamente
+                                                                                                                                                                                                                                          elevado
+                                                                                                                                                                                                                                  Expurgado R$ 2.808,00
+                                                                                                                                                                                                                                    e R$2.700,00. Preço
+ 6      Envelope Saco      Unid.      1          R$ 57,93                -                   -               -               -          R$ 479,00      R$ 200,00     R$ 2.808,00        R$ 350,00     R$2.700,00     R$50,00                                     Mediana          R$ 200,00       R$ 200,00
+                                                                                                                                                                                                                                      excessivamente
+                                                                                                                                                                                                                                          elevado
+                                                                                                                                                                                                                                  Expurgado R$ 1.697,00
+            Papel                                                                                                                                                                                                                   e R$2.700,00. Preço
+ 7                         Unid.      1          R$ 57,93                -                   -               -               -          R$ 479,00      R$ 200,00     R$ 1.697,00        R$ 250,00     R$2.700,00     R$50,00                                     Mediana          R$ 200,00       R$ 200,00
+          Timbrado                                                                                                                                                                                                                    excessivamente
+                                                                                                                                                                                                                                          elevado
+                                                                                                                                                                                                                                  Expurgado R$ 3.991,00
+                                                                                                                                                                                                                                    e R$2.700,00. Preço
+ 8      Pasta Simples      Unid.      1          R$ 57,93                -               R$ 63,23            -               -          R$ 479,00      R$ 200,00     R$ 3.991,00        R$ 600,00     R$2.700,00     R$50,00                                     Mediana          R$ 131,61       R$ 131,61
+                                                                                                                                                                                                                                      excessivamente
+                                                                                                                                                                                                                                          elevado
+                                                                                                                                                                                                                                   expurgado R$ 4.500,00
+        Pasta com faca                                                                                                                                                                                                              e R$2.700,00. Preço
+ 9                         Unid.      1          R$ 58,98                -                   -               -               -          R$ 479,00      R$ 200,00     R$ 4.500,00        R$ 900,00     R$2.700,00     R$50,00                                     Mediana          R$ 200,00       R$ 200,00
+           de corte                                                                                                                                                                                                                   excessivamente
+                                                                                                                                                                                                                                          elevado
+                                                                                                                                                                                                                                  Expurgados R$ 4.578,00
+ 10        Adesivo         Unid.      10         R$ 71,62            R$ 110,00           R$ 27,36            -               -          R$ 479,00      R$ 200,00     R$ 4.578,00        R$ 250,00      R$270,00     R$ 150,00      Preço excessivamente          Mediana          R$ 150,00      R$ 1.500,00
+                                                                                                                                                                                                                                          elevado.
+                                                                                                                                                                                                  Expurgado R$
+                                                                                                                                                                                                 4.153,00. Preço
+11       Balcão          Unid.     40     R$ 113,75         -           -           -            -         R$ 479,00     R$ 300,00     R$ 4.153,00    R$ 700,00      R$67,50     R$50,00                              Mediana    R$ 206,88     R$ 8.275,00
+                                                                                                                                                                                                 excessivamente
+                                                                                                                                                                                                    elevado.
+                                                                                                                                                                                            Expurgado R$ 4.153,00.
+                                                                                                                                                                                             Preço excessivamente
+12     Calendário        Unid.     2      R$ 2.317,04       -           -           -            -         R$ 479,00     R$ 1.500,00   R$ 4.153,00    R$ 1.200,00   R$1.350,00   R$200,00     elevado e R$200,00      Mediana   R$ 1.350,00    R$ 2.700,00
+                                                                                                                                                                                             preço excessivamente
+                                                                                                                                                                                                      baixo.
+                                                                                                                                                                                            Expurgado R$ 5.809,00.
+13       Cartaz          Unid.     30     R$ 126,38     R$ 150,00   R$ 47,26        -            -         R$ 479,00     R$ 500,00     R$ 5.809,00    R$ 700,00      R$90,00     R$50,00     Preço excessivamente     Mediana   R$ 138,19      R$ 4.145,70
+                                                                                                                                                                                                    elevado.
+                                                                                                                                                                                            Expurgado R$ 5.809,00.
+14     Certificado       Unid.     30     R$ 579,26         -           -           -            -         R$ 479,00     R$ 200,00     R$ 5.809,00    R$ 300,00      R$90,00     R$ 50,00    Preço excessivamente     Mediana   R$ 250,00      R$ 7.500,00
+                                                                                                                                                                                                    elevado.
+                                                                                                                                                                                            Expurgados R$ 4.577,00
+15      Convite          Unid.     30      R$ 83,20     R$ 100,00   R$ 40,84        -            -         R$ 479,00     R$ 200,00     R$ 4.577,00    R$ 450,00      R$90,00     R$50,00     Preço excessivamente     Mediana    R$ 95,00      R$ 2.850,00
+                                                                                                                                                                                                    elevado.
+                                                                                                                                                                                            Expurgados R$ 2.500,00
+16       Folder          Unid.     20     R$ 115,85     R$ 180,00   R$ 65,17        -            -         R$ 1.190,00   R$ 1.500,00   R$ 2.500,00    R$ 1.000,00   R$135,00     R$50,00     Preço excessivamente     Mediana   R$ 157,50      R$ 3.150,00
+                                                                                                                                                                                                    elevado.
+                                                                                                                                                                                            Expurgado R$ 3.633,00.
+17       Mapa            Unid.     10     R$ 516,07         -           -           -            -         R$ 1.190,00   R$ 1.500,00   R$ 3.633,00    R$ 1.800,00   R$270,00     R$100,00    Preço excessivamente     Mediana   R$ 853,035     R$ 8.530,35
+                                                                                                                                                                                                    elevado.
+                                                                                                                                                                                            Expurgado R$ 1.524,00.
+18        Placa          Unid.     4      R$ 263,30         -           -           -            -         R$ 479,00     R$ 300,00     R$ 1.524,00    R$ 500,00     R$675,00     R$200,00    Preço excessivamente     Mediana   R$ 389,50      R$ 1.558,00
+                                                                                                                                                                                                    elevado.
+                                                                                                                                                                                            Expurgado R$ 6.044,00
+                                                                                                                                                                                              e R$ 1.000,00. Preço
+19     Backdrop          Unid.     20     R$ 157,98         -       R$149,05        -            -         R$ 479,00     R$ 500,00     R$ 6.044,00    R$ 1.000,00   R$135,00     R$200,00                             Mediana   R$ 339,50      R$ 6.790,00
+                                                                                                                                                                                                 excessivamente
+                                                                                                                                                                                                    elevado.
+                                                                                                                                                                                            Expurgados R$ 4.578,00
+         Banner
+20                       Unid.     20      R$ 84,26     R$ 150,00       -           -            -         R$ 479,00     R$ 300,00     R$ 4.578,00    R$ 700,00     R$135,00     R$50,00     Preço excessivamente     Mediana   R$ 150,00      R$ 3.000,00
+        impresso
+                                                                                                                                                                                                    elevado.
+                                                                                                                                                                                            Expurgado R$ 6.044,00.
+        Fundo de
+21                       Unid.     20     R$ 368,62         -           -           -            -         R$ 479,00     R$ 500,00     R$ 6.044,00    R$ 1.200,00   R$135,00     R$100,00    Preço excessivamente     Mediana   R$ 423,81      R$ 8.476,20
+         palco
+                                                                                                                                                                                                    elevado.
+                                                                                                                                                                                            Expurgado R$ 9.246,00.
+22      Outdoor          Unid.     20     R$ 263,30         -           -           -            -         R$ 1.190,00   R$ 1.500,00   R$ 9.246,00    R$ 1.200,00   R$135,00     R$200,00    Preço excessivamente     Mediana   R$ 726,65      R$ 14.533,00
+                                                                                                                                                                                                    elevado..
+                                                                                                                                                                                            Expurgado R$ 4.500,00
+                                                                                                                                                                                              e R$ 1.190,00 Preço
+     Organograma /
+23                       Unid.     4      R$ 126,38         -           -           -        R$ 650,00     R$ 1.190,00   R$ 500,00     R$ 4.500,00    R$ 800,00     R$675,00     R$100,00        excessivamente       Mediana    R$650,00      R$ 2.600,00
+      Fluxograma
+                                                                                                                                                                                              elevado. e R$100,00
+                                                                                                                                                                                               preço muito baixo.
+                                                                                                                                                                                                  Expurgado R$
+        Gráficos                                                                                                                                                                                 2.000,00. Preço
+24                       Unid.     12      R$ 94,79         -           -           -        R$ 250,00     R$ 479,00     R$ 200,00     R$ 2.000,00    R$ 500,00     R$225,00     R$100,00                             Mediana   R$ 225,00      R$ 2.700,00
+        simples                                                                                                                                                                                  excessivamente
+                                                                                                                                                                                                    elevado.
+                                                                                                                                                                                                  Expurgado R$
+                                                                                                                                                                                                 8.745,00. Preço
+25     Post digital      Unid.     50      R$ 36,86         -       R$ 24,51    R$ 145,50    R$ 180,00     R$ 479,00     R$ 250,00     R$ 8.745,00    R$ 400,00      R$54,00     R$100,00                             Mediana   R$ 162,75      R$ 8.137,50
+                                                                                                                                                                                                 excessivamente
+                                                                                                                                                                                                    elevado.
+                                                                                                                                                                                                  Expurgado R$
+                                                                                                                                                                                             19.465,00 e R$ 479,00
+     Avatar, Banner
+26                       Unid.    200      R$ 94,79         -       R$ 37,02    R$ 145,50    R$ 220,00     R$ 479,00     R$ 200,00     R$ 19.465,00   R$ 350,00      R$13,50     R$200,00    Preço excessivamente     Mediana   R$ 200,00      R$ 40.000,00
+     digital, Convite
+                                                                                                                                                                                               elevado. E R$13,50
+                                                                                                                                                                                               preço muito baixo.
+                                                                                                                                                                                                  Expurgado R$
+                                                                                                                                                                                            26.497,00, R$ 3.000,00
+      Projeto de
+27                       Unid.     10     R$ 252,77         -           -           -       R$ 2.500,00    R$ 1.190,00   R$ 1.500,00   R$ 26.497,00   R$ 3.000,00   R$270,00     R$100,00     e R$ 2.500,00 Preço     Mediana   R$ 270,00      R$ 2.700,00
+     Apresentação
+                                                                                                                                                                                                 excessivamente
+                                                                                                                                                                                                     elevado
+                                                                                                                                                                                            Expurgados R$ 1.190,00
+        Layout de                                                                                                                                                                             e R$ 2.859,00. Preço
+28                       Unid.     40      R$ 68,46         -           -           -        R$ 180,00     R$ 1.190,00   R$ 200,00     R$ 2.859,00    R$ 350,00      R$67,50     R$50,00                              Mediana   R$ 124,23      R$ 4.969,20
+          slides                                                                                                                                                                                 excessivamente
+                                                                                                                                                                                                     elevado
+                                                                                                                                                                                                  Expurgado R$
+                                                                                                                                                                                                55.719,00 Preço
+                                                                                                                                                                                                 excessivamente
+       Criação do                                                                                                                                                                              elevado. E R$77,14
+29                       Unid.     35     R$ 1.369,16       -       R$ 376,39       -       85,00 (pág.)   R$ 6.190,00   R$ 2.500,00   R$ 55.719,00   R$ 8.000,00    R$77,14     R$100,00                             Mediana   R$ 1.900,00    R$ 66.500,00
+     Projeto Gráfico                                                                                                                                                                         e 85,00 (pág.) valores
+                                                                                                                                                                                              desconsiderados por
+                                                                                                                                                                                             serem dimensionados
+                                                                                                                                                                                                   por páginas
+                                                                                                                                                                                                  Expurgados R$
+                                                                                                                                                                                             8.790,00, R$ 4.153,00
+      Diagramação
+30                      Páginas   1.234    R$ 19,79         -       R$ 15,00        -       95,00 (pág.)   R$ 8.790,00   R$ 300,00     R$ 4.153,00    R$ 180,00      R$2.700     R$100,00       e R$2.700 Preço       Mediana    R$ 97,50     R$ 120.315,00
+       de páginas
+                                                                                                                                                                                                 excessivamente
+                                                                                                                                                                                                    elevado.
+                                                                                             ESTIMATIVA GLOBAL FINAL
+                                                                                                                                                                                                                                              R$ 339.233,66
+                 Documento assinado eletronicamente por Jaize de Alencar Batista Valle, Coordenadora-Geral de Assuntos Institucionais, em 31/08/2026, às 18:47, conforme horário oficial de Brasília, com fundamento no § 3º do art. 4° do Decreto nº 10.543, de 13 de novembro de 2020.
+
+
+
+
+                 Documento assinado eletronicamente por Franciele da Silva Nascimento, Analista Técnico-Administrativo, em 01/09/2026, às 08:21, conforme horário oficial de Brasília, com fundamento no § 3º do art. 4° do Decreto nº 10.543, de 13 de novembro de 2020.
+
+
+
+
+                 A autenticidade deste documento pode ser conferida na http://www.sei.suframa.gov.br/sei/controlador_externo.php?acao=documento_conferir&id_orgao_acesso_externo=0, informando o código verificador 2681836 e o código CRC 96D04348.
+
+
+
+
+Referência: Processo nº 52710.061282/2026-56                                                                                                                                                                                                                                               SEI nº 2681836
+

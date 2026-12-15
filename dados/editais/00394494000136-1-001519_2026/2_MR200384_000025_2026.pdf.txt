@@ -1,0 +1,151 @@
+                                                                                                                                                   UASG 200384
+
+
+                                            SUPERINT.REGIONAL DE P.FEDERAL NO EST.DE RR
+
+
+                                    Mapa de Gerenciamento de Riscos 25/2026
+
+1. Informações Básicas
+
+Número do Mapa de Gerenciamento de Riscos                                     Responsável pela Edição                                Data de Criação
+25/2026                                                                       RAFAEL GOMES SAN TANA                                  07/12/2026 12:24
+Status do Mapa de Gerenciamento de Riscos
+Assinado (Planejamento)
+Objeto do Mapa de Riscos
+Instalação de infraestrutura de fibra óptica para interligação do Posto da PF em Bonfim/RR ao anexa da Agência da ONU para Refugiados (ACNUR).
+
+
+
+2. Histórico de Revisões
+
+
+Nenhuma Revisão encontrada.
+
+
+3. Riscos Identificados
+Número    Risco                    Causa do Risco                                 Fase               Alocado para          Nível do Risco (I x P) Nº Item
+          Valor do item que será
+                                   Proposta de preços com valor abaixo do
+R-01      adquirido acima do                                                      Planejamento       Administração                Médio
+                                   estimado.
+          valor estimado
+               Impactos
+  1            Impossibilidade de realizar a contratação
+              Ações Preventivas
+  P-01        Realizar pesquisa de preços prévia no mercado nacional verificando se o preço estimado está Responsáveis: ANDERSON GUIMARAES DA
+              de acordo com o praticado no mercado.                                                                     ROCHA, RAFAEL GOMES SAN
+                                                                                                                        TANA
+              Ações de Contingência
+  C-01        Realizar nova pesquisa de preços.                                                           Responsável: ANDERSON GUIMARAES DA
+                                                                                                                        ROCHA
+
+Número    Risco                   Causa do Risco                                     Fase                       Alocado para         Nível do Risco (I x P) Nº Item
+          Aquisição de um item
+                                  Especificação do item sem o detalhamento
+          do      Termo        de
+R-02                              necessário para aquisição do que é desejado pela Seleção do Fornecedor        Administração               Médio
+          Referência diferente do
+                                  Área.
+          especificado.
+               Impactos
+  1            Aquisição de ferramentas e insumos para informática que não possa ser utilizado para atender a necessidade.
+  2            Aquisição de ferramentas e insumos para informática com características inferior ao necessário para atender a necessidade.
+              Ações Preventivas
+  P-01        Colocar no Termo de Referências as especificações técnicas dos itens com o detalhamento Responsável: ANDERSON GUIMARAES DA
+              necessário para garantir a aquisição do item necessário ao atendimento da demanda.                             ROCHA
+              Ações de Contingência
+  C-01        Cancelar a aquisição do item em caso de impossibilidade de aquisição do mesmo com as Responsável: RAFAEL GOMES SAN TANA
+              especificações necessárias.
+  C-02        Caso exista tempo hábil, alterar a especificação do item para possibilitar a aquisição do Responsável: ANDERSON GUIMARAES DA
+              mesmo e republicar o edital.                                                                                   ROCHA
+
+Número    Risco                    Causa do Risco                                    Fase               Alocado para     Nível do Risco (I x P) Nº Item
+          Não fornecimento de
+R-03      um item objeto da Fornecedor não cumprir com o contrato.                   Gestão de Contrato Administração           Médio
+          contratação.
+               Impactos
+  1            Impossibilidade de atender a demanda planejada de aquisição de itens.
+              Ações Preventivas
+  P-01        Prever sanções para o descumprimento das obrigações do contrato.                          Responsável: RAFAEL GOMES SAN TANA
+  P-02        Equipe de Licitações/Pregoeiro registrar o preço da 2a colocada (cadastro reserva) como Responsável: RAFAEL GOMES SAN TANA
+              alternativa ao não fornecimento pela 1a colocada.
+              Ações de Contingência
+
+
+
+
+                                                                                                                                                              1 de 3
+ C-01         Aplicar sanções em função do não cumprimento das obrigações contratuais.                    Responsável: EDGARD MAURICIO CARNEIRO
+                                                                                                                       COUTINHO
+
+Número    Risco                    Causa do Risco                                 Fase                      Alocado para      Nível do Risco (I x P) Nº Item
+          Não cumprimento dos
+R-04      prazos de entrega de Fornecedor atrasar a entrega.                      Gestão de Contrato        Administração            Médio
+          um item
+               Impactos
+ 1             Possibilidade de paralisação de uma ou mais atividades que dependam da utilização do item não entregue.
+              Ações Preventivas
+ P-01         Estabelecer o prazo de Entrega e Recebimento                                                  Responsável: ANDERSON GUIMARAES DA
+                                                                                                                          ROCHA
+              Ações de Contingência
+ C-01         Aplicar sanções em função do não cumprimento das obrigações contratuais.                      Responsável: EDGARD MAURICIO CARNEIRO
+                                                                                                                          COUTINHO
+
+Número    Risco                     Causa do Risco                                     Fase               Alocado para          Nível do Risco (I x P) Nº Item
+          Especificações
+                                    Falha na definição de requisitos mínimos ou
+R-05      técnicas inadequadas                                                         Planejamento       Administração                Médio
+                                    incompatibilidade com as condições de operação
+          ao uso pretendido
+               Impactos
+ 1             Possibilidade de licitação frustrada ou licitante que não atende corretamente à necessidade da administração.
+              Ações Preventivas
+ P-01         Prever de forma detalhada os requisitos mínimos para haver compatibilidade com as Responsáveis: RAFAEL GOMES SAN TANA,
+              condições de mercado                                                                                           ANDERSON GUIMARAES DA
+                                                                                                                             ROCHA
+              Ações de Contingência
+ C-01         Refazer o edital de licitação para conter os requisitos mínimos de mercado.                      Responsáveis: RAFAEL GOMES SAN TANA,
+                                                                                                                             MARCELO BITENCOURT LEITE
+
+
+4. Acompanhamento das Ações de Tratamento de Riscos
+
+
+Nenhum acompanhamento incluído.
+
+
+5. Responsáveis / Assinantes
+
+Equipe de Planejamento
+
+
+
+
+                                                        MARCELO BITENCOURT LEITE
+                                                                   Integrante Requisitante
+
+                                                       Assinou eletronicamente em 07/12/2026 às 18:06:12.
+
+
+
+
+                                                     ANDERSON GUIMARAES DA ROCHA
+                                                                     Integrante Técnico
+
+                                                       Assinou eletronicamente em 09/12/2026 às 11:06:53.
+
+
+
+
+                                                           RAFAEL GOMES SAN TANA
+                                                                  Integrante Administrativo
+
+                                                       Assinou eletronicamente em 07/12/2026 às 18:04:26.
+
+
+
+
+                                                                                                                                                         2 de 3
+3 de 3
+
