@@ -453,7 +453,7 @@
   "cnpj": "04647079000106",
   "ano": 2026,
   "seq": 45,
-  "encerramento": "9999"
+  "encerramento": "2026-12-28T10:10:00"
  },
  {
   "controle": "00394494000136-1-001519/2026",
@@ -462,5 +462,85 @@
   "ano": 2026,
   "seq": 1519,
   "encerramento": "9999"
+ },
+ {
+  "controle": "04278818000121-1-000038/2026",
+  "nome": "MUNICIPIO DE NOVO ARIPUANA 024/2026",
+  "cnpj": "04278818000121",
+  "ano": 2026,
+  "seq": 38,
+  "encerramento": "2026-12-29T09:00:00"
+ },
+ {
+  "controle": "19421427000191-1-000137/2026",
+  "nome": "DEFENSORIA PUBLICA DO ESTADO DO AMAZONAS 130/2026",
+  "cnpj": "19421427000191",
+  "ano": 2026,
+  "seq": 137,
+  "encerramento": "9999"
+ },
+ {
+  "controle": "04092714000128-1-000170/2026",
+  "nome": "MUNICIPIO DE CACOAL 081/2026",
+  "cnpj": "04092714000128",
+  "ano": 2026,
+  "seq": 170,
+  "encerramento": "2027-01-07T10:00:00"
+ },
+ {
+  "controle": "63761985000198-1-000101/2026",
+  "nome": "MUNICIPIO DE MONTE NEGRO 32/2026",
+  "cnpj": "63761985000198",
+  "ano": 2026,
+  "seq": 101,
+  "encerramento": "2027-01-07T09:00:00"
+ },
+ {
+  "controle": "04381083000167-1-000244/2026",
+  "nome": "MINISTERIO PUBLICO DO ESTADO DE RONDONIA 399/2026",
+  "cnpj": "04381083000167",
+  "ano": 2026,
+  "seq": 244,
+  "encerramento": "2026-12-18T07:30:00"
+ },
+ {
+  "controle": "63762058000192-1-000099/2026",
+  "nome": "MUNICIPIO DE CACAULANDIA 10/2026",
+  "cnpj": "63762058000192",
+  "ano": 2026,
+  "seq": 99,
+  "encerramento": "9999"
+ },
+ {
+  "controle": "84008440000185-1-000064/2026",
+  "nome": "TRIBUNAL DE CONTAS DO ESTADO DE RORAIMA 60/2026",
+  "cnpj": "84008440000185",
+  "ano": 2026,
+  "seq": 64,
+  "encerramento": "2026-12-17T10:00:00"
+ },
+ {
+  "controle": "04530820000146-1-000041/2026",
+  "nome": "ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS 15/2026/2026",
+  "cnpj": "04530820000146",
+  "ano": 2026,
+  "seq": 41,
+  "encerramento": "2026-12-21T10:30:00"
+ },
+ {
+  "controle": "04092672000125-1-000817/2026",
+  "nome": "MUNICIPIO DE JI-PARANA 235/2026",
+  "cnpj": "04092672000125",
+  "ano": 2026,
+  "seq": 817,
+  "encerramento": "2027-01-11T09:30:00"
+ },
+ {
+  "controle": "63761902000160-1-000168/2026",
+  "nome": "MUNICIPIO DE CANDEIAS DO JAMARI 032/2026",
+  "cnpj": "63761902000160",
+  "ano": 2026,
+  "seq": 168,
+  "encerramento": "2027-01-11T10:00:00"
  }
 ]

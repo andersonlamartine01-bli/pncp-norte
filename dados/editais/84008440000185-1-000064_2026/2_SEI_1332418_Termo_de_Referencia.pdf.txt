@@ -1,0 +1,1620 @@
+                                 TRIBUNAL DE CONTAS DE RORAIMA
+              Rua Agnelo Bittencourt nº 126, - Bairro Centro, Boa Vista/RR, CEP 69301-430
+                                   Telefone: - http://www.tcerr.tc.br
+
+
+
+                                  TERMO DE REFERÊNCIA
+
+Processo nº 004001/2026
+1.          OBJETO
+AQUISIÇÃO DE EQUIPAMENTOS E INSUMOS DE TECNOLOGIA DA INFORMAÇÃO,
+ÁUDIO E VIDEOCONFERÊNCIA, COM PRESTAÇÃO DE SERVIÇOS DE INSTALAÇÃO E
+INTEGRAÇÃO TECNOLÓGICA, DESTINADOS À IMPLANTAÇÃO E OPERACIONALIZAÇÃO
+D O LABORATÓRIO TECNOLÓGICO DE VIDEOCONFERÊNCIA / SALA DE
+TREINAMENTO DO TRIBUNAL DE CONTAS DO ESTADO DE RORAIMA.
+
+
+2.          FUNDAMENTAÇÃO DA CONTRATAÇÃO
+2.1. A presente contratação fundamenta-se no Estudo Técnico Preliminar
+(ep. 1319817).
+2.2. O objeto da contratação não está previsto no Plano de Contratações Anual 2026
+da Diretoria de Tecnologia da Informação (DITIN) e não foi contemplado na Proposta
+Orçamentária do exercício de 2026 do TCERR, conforme informado no Despacho
+DIPOC (ep. 1313691), em razão de priorização administrativa superveniente, tendo
+seu atendimento sido autorizado pela DIGAF (ep. 1314311), mediante permuta
+orçamentária com definição da demanda substituída.
+
+
+3.          NATUREZA E ENQUADRAMENTO DO OBJETO
+3.1. Natureza do objeto:
+Compras (art. 6º, inciso X, da Lei 14.133/2021) e Serviços não contínuos ou por
+escopo (art. 6º, inciso XVII, da Lei nº 14.133/2021).
+3.2. Enquadramento/Categoria do objeto:
+Bens e serviços comuns (art. 6º, inciso XIII, da Lei 14.133/2021).
+
+
+4.          DESCRIÇÃO DO OBJETO E VALOR(ES) ESTIMADO(S)
+4.1. O objeto é composto pelos itens e grupos discriminados na tabela a seguir,
+cujas especiﬁcações detalhadas constam no Anexo Único deste Termo de
+Referência:
+
+                                                                                   Preços Médios R$
+ITEM    DESCRIÇÃO DA DEMANDA                UNIDADE       QUANTIDADE            Preço         Preço
+                                                                               Unit. R$      Total R$
+                                            GRUPO 01
+ 01    CAIXAS DE SOM DE EMBUTIR                Unid.              7                 946,67    6.626,69
+
+
+
+                      Termo de Referência 1332418        SEI 004001/2026 / pg. 1
+       AMPLIFICADOR RECEIVER COM
+ 02                                        Unid             1                3.129,67     3.129,67
+       DUAS SAÍDAS
+       PEÇA DE CABO PARALELO
+ 03    2x2,5 mm CRISTAL                   Unid.             1                 603,00        603,00
+       POLARIZADO BICOLOR
+       SISTEMA SEM FIO HEADSET
+ 04                                         Kit.            2                6.839,67    13.679,34
+       COM MICROFONE
+       MESA DE ÁUDIO COM 8
+ 05    CANAIS PARA MIXAGEM DE             Unid.             1                2.099,33     2.099,33
+       ÁUDIO
+       SISTEMA DE VÍDEO
+ 06                                         Kit.            1            36.596,67       36.596,67
+       CONFERÊNCIA
+       TELA INTERATIVA TOUCH-
+ 07                                       Unid.             1            52.929,67       52.929,67
+       SCREEN
+       CABO HDMI 2.0v de 20mts,
+ 08                                       Unid.             2                 293,00        586,00
+       PONTA REVESTIDA DOURADO.
+       CABO HDMI 2.Ov de 2mts.
+ 09                                       Unid.             2                  73.33        146,66
+       PONTA REVESTIDA DOURADO.
+       SPLITTER HDMI 1 INPUT x 2
+ 10                                       Unid.             2                 205,00        410,00
+       OUTPUTS
+       SUPORTE DE TV VESA PARA
+ 11                                       Unid.             1                 125,50        125,50
+       ATÉ 100KG
+       SUPORTE DE PAREDE PARA
+ 12                                       Unid.             1                 366,67        366,67
+       CÂMERAS PTZ
+ 13    CABO ETHERNET UTP CAT6             Metros           30                    7,83       234,90
+                               Preços Globais do GRUPO 01 R$                            117.534,10
+                                     ITENS - ME/EPP
+       SERVIÇO DE INSTALAÇÃO DOS
+ 14                                        Serv.            1                7.875,00     7.875,00
+       EQUIPAMENTOS
+                                   Preços Globais do ITEM 14 R$              7.875,00     7.875,00
+       COMPUTADOR PARA
+ 15                                        Unid             1                8.700,00     8.700,00
+       PROCESSAMENTO DE VÍDEO
+                                   Preços Globais do ITEM 15 R$                           8.700,00
+ 16    NOBREAK 3000VA (1860W).            Unid.             1                6.350,00      6.350,00
+                                   Preços Globais do ITEM 16 R$                           6.350,00
+
+                     Preços Globais dos ITENS 14, 15 e 16 R$                             22.925,00
+                            Preços Globais da Contratação R$                            140.459,10
+
+                    Tabela 1. Estimativa Valor da Contratação
+
+
+5.         INDICAÇÃO DE MARCA/MODELO
+5.1. Com fundamento no art. 41, inciso I, da Lei nº 14.133/2021, no Estudo Técnico
+Preliminar (ep. 1319817) e nas especiﬁcações técnicas do Anexo Único, são
+indicadas como marca/modelo de referência para o objeto desta contratação
+aquelas discriminadas nos subitens abaixo, acompanhadas sempre da expressão "ou
+superior ou de melhor qualidade". A indicação dessas referências visa assegurar a
+plena interoperabilidade, o sincronismo de sinais de áudio e vídeo em ultra-alta
+
+                    Termo de Referência 1332418    SEI 004001/2026 / pg. 2
+deﬁnição (4K), a compatibilidade de protocolos de comunicação e de impedância
+elétrica/acústica entre os subsistemas integrados do Laboratório Tecnológico, bem
+como estabelecer parâmetro objetivo de qualidade, desempenho e durabilidade
+para o julgamento das propostas, garantindo compatibilidade com o parque
+tecnológico institucional do Tribunal de Contas do Estado de Roraima:
+     5.1.1. Caixa de som de embutir, marca/modelo de referência: JBL CI PLUS 8R ou
+     superior ou de melhor qualidade;
+     5.1.2. Ampliﬁcador receiver, marca/modelo de referência: FRAHM GR 5500 BT
+     G5 ou superior ou de melhor qualidade;
+     5.1.3. Sistema sem ﬁo headset com microfone, marca/modelo de referência:
+     BLX14/PGA31 SHURE ou superior ou de melhor qualidade;
+     5.1.4. Mesa de áudio analógica, marca/modelo de referência: SOUNDCRAFT Mi-8
+     ou superior ou de melhor qualidade;
+     5.1.5. Sistema de videoconferência, marca/modelo de referência: RALLY ULTRA
+     HD CONFERENCE CAM 960-001233 ou superior ou de melhor qualidade;
+     5.1.6. Tela interativa touch-screen de 85,6" (86 polegadas), marca/modelo de
+     referência: TELA INTERATIVA 86" AOC TOUCH-SCREEN E SUPORTE PRETO ou
+     superior ou de melhor qualidade (dimensão readequada tecnicamente em
+     relação ao croqui preliminar de 100" em razão da disponibilidade comercial,
+     ergonomia de instalação e melhor relação custo-benefício, mantendo-se
+     integralmente os requisitos de resolução 4K UHD e interatividade);
+     5.1.7. Computador para processamento de vídeo, marca/modelo de referência:
+     THINKSTATION P3 INTEL CORE I7-14700 VPRO 32GB 1TB SSD WINDOWS 11 PRO
+     ou superior ou de melhor qualidade;
+     5.1.8. Nobreak 3000VA, marca/modelo de referência: SMS 3000VA POWER
+     VISION BIVOLT 27747-NG ou superior ou de melhor qualidade.
+5.2. Os produtos ofertados nas marcas/modelos indicados como referência ﬁcam
+dispensados da comprovação das especiﬁcações técnicas exigidas neste termo, por
+presunção de compatibilidade com os requisitos estabelecidos.
+5.3. Os produtos ofertados como similares ou tecnicamente superiores aos indicados
+como referência deverão comprovar essa condição mediante a apresentação de um
+ou mais dos seguintes documentos:
+     5.3.1. Catálogos técnicos oﬁciais emitidos pelo fabricante, com especiﬁcações
+     detalhadas do produto ofertado; ou
+     5.3.2. Laudos técnicos emitidos por entidade ou laboratório acreditado pelo
+     Instituto Nacional de Metrologia, Qualidade e Tecnologia – INMETRO ou pela
+     Rede Brasileira de Calibração – RBC, que atestem a compatibilidade ou
+     superioridade técnica do produto em relação ao de referência.
+5.4. A aceitação do produto similar ou superior ﬁca condicionada à análise e
+aprovação pelo ﬁscal técnico do contrato, que veriﬁcará a adequação às
+especificações exigidas neste termo.
+
+
+6.          REGIME DE EXECUÇÃO
+O serviço integrante do objeto (Item 14) será executado de forma indireta, sob o
+regime de empreitada por preço global.
+
+
+7.          FORMA DE FORNECIMENTO E PRESTAÇÃO DOS SERVIÇOS
+                    Termo de Referência 1332418   SEI 004001/2026 / pg. 3
+7.1. Os bens deverão ser entregues acondicionados de forma adequada, em suas
+embalagens originais lacradas, acompanhados de manuais de instrução em língua
+portuguesa e termos de garantia emitidos pelos respectivos fabricantes.
+7 . 2 . Os serviços de instalação e integração tecnológica (Item 14) deverão ser
+iniciados imediatamente após a entrega e conferência prévia dos equipamentos que
+compõem o Grupo 01 e os Itens 15 e 16 e concluídos no prazo máximo de até 15
+(quinze) dias úteis, contados da emissão da Ordem de Serviço ou da comunicação
+formal de disponibilização dos equipamentos pela ﬁscalização (observado o disposto
+no subitem 10.2 quando adjudicados ao mesmo fornecedor), devendo ser
+executados em dias úteis, no horário de funcionamento do Tribunal ou em horários
+previamente autorizados pela ﬁscalização, observando os projetos técnicos de
+posicionamento, passagem de cabos e ﬁxação do layout do laboratório (DFD nº
+278/2026 e Anexo Único). O descumprimento injustiﬁcado do prazo ﬁnal de
+execução sujeitará a Contratada às sanções administrativas e moratórias previstas
+no item 19 deste Termo de Referência, aplicando-se ao pedido de prorrogação de
+prazo, no que couber, as regras dos subitens 10.4 e 10.5.
+7.3. A Contratada será responsável por disponibilizar todo o ferramental,
+instrumentos de calibração acústica/vídeo, conectores, materiais de consumo e
+equipamentos de proteção individual (EPI) indispensáveis à perfeita execução dos
+serviços.
+
+
+8.          PARCELAMENTO DO OBJETO
+8.1. O objeto será parcelado em 1 grupo (Grupo 01, composto pelos Itens 01 a
+13) e 3 itens autônomos (Itens 14, 15 e 16, que poderão ser adjudicados e
+adquiridos isoladamente), conforme especiﬁcado no item 4 deste termo,
+reunindo no grupo itens de natureza correlata cuja aquisição conjunta seja
+tecnicamente recomendável e ampliando a competitividade nos itens autônomos,
+nos termos do art. 40, § 2º, incisos I, II e III, da Lei Federal nº 14.133/2021 e do art.
+11 da Resolução nº 16/2023-TCERR-Pleno (ep. 0843885).
+8 . 2 . O agrupamento do Grupo 01 justiﬁca-se pela interdependência técnica e
+compatibilidade física e lógica entre os sistemas de áudio, microfonia, cabeamento
+estruturado, suportes de ﬁxação, videoconferência e display interativo, evitando
+incompatibilidades entre componentes e assegurando a padronização e o
+sincronismo audiovisual do ambiente.
+8.3. Em observância à Lei Complementar nº 123/2006 e ao art. 4º da Lei nº
+14.133/2021, os Itens 14, 15 e 16 são destinados exclusivamente à participação
+d e Microempresas (ME) e Empresas de Pequeno Porte (EPP), por possuírem
+valores estimados individuais inferiores a R$ 80.000,00 (art. 48, inciso I, da LC nº
+123/2006). Quanto ao Grupo 01 (valor global estimado de R$ 117.534,10), aplica-se
+a ampla concorrência, deixando-se de estabelecer cota reservada de até 25% em
+razão da inviabilidade técnica de fracionamento dos equipamentos unitários que o
+compõem e do risco de prejuízo à padronização e ao conjunto do sistema
+audiovisual integrado, nos termos do art. 49, inciso III, da Lei Complementar nº
+123/2006.
+
+
+9.          CRITÉRIOS DE SUSTENTABILIDADE
+9.1. O objeto deverá respeitar as normas e princípios ambientais,
+atendendo os critérios de sustentabilidade assim como os descritos
+abaixo:
+
+
+                     Termo de Referência 1332418   SEI 004001/2026 / pg. 4
+      9.1.1. O conceito de TI verde é deﬁnido como um conjunto de práticas que torna
+      mais sustentável e menos prejudicial o uso da tecnologia e está ligado aos
+      processos de fabricação dos componentes, a administração e a utilização dos
+      ativos de TI, bem como o descarte do “lixo eletrônico”.
+      9.1.2. Os critérios de sustentabilidade deverão ser fundamentados no
+      desenvolvimento econômico, social e na conservação do meio ambiente, além
+      de serem baseados nas diretrizes de sustentabilidade como menor impacto
+      sobre recursos naturais, preferência para materiais, tecnologias e matérias-
+      primas de origem local e maior eﬁciência na utilização de recursos naturais
+      como água e energia.
+      9.1.3. Priorizar tecnologias e soluções computacionais que visem o melhor
+      aproveitamento da infraestrutura existente, a redução no consumo de energia
+      elétrica, diminuição na geração de lixo eletrônico e menor emissão de carbono.
+      9.1.4. Adoção de um plano de descarte ou reuso dos ativos de TI a serem
+      contratados, haja vista que na sua fabricação são usadas substâncias que lhes
+      conferem durabilidade, desempenho e proteção, contudo, quando chegam ao
+      ﬁnal do seu ciclo de vida esses elementos, tais como mercúrio, chumbo, fósforo
+      e cádmio, podem representar riscos à saúde da natureza e do homem se não
+      forem descartados adequadamente.
+      9.1.5. Só será admitida a oferta de produtos que cumpram os critérios de
+      segurança, compatibilidade eletromagnética e eﬁciência energética, previstos
+      na Portaria nº 170, de 2012 do INMETRO.
+      9.1.6. Só será admitida a oferta de bens de informática e/ou automação que não
+      contenham substâncias perigosas em concentração acima da recomendada na
+      diretiva RoHS (Restriction of Certain Hazardous Substances), tais como mercúrio
+      (Hg), chumbo (Pb), cromo hexavalente (Cr (VI)), cádmio (Cd), bifenil
+      polibromados (PBBs), éteres difenil-polibromados (PBDEs).
+
+
+10.          PRAZO E LOCAL DE ENTREGA
+10.1. Ao disputar o certame, a proponente deverá avaliar previamente a logística
+regional de transporte e entrega, considerando os prazos médios de frete ﬂuvial e
+rodoviário para Boa Vista/RR, bem como os reﬂexos de fatores climáticos sazonais
+(estiagem ou cheias), garantindo o cumprimento improrrogável do cronograma
+contratado.
+10.2. O prazo de entrega, incluso o prazo de instalação, será de até 45 (quarenta e
+cinco) dias, contados da assinatura do contrato e na forma do art. 183 da Lei nº
+14.133/2021, observando-se, quanto ao Item 14, a regra especíﬁca do subitem 7.2
+na hipótese de contratação com fornecedor distinto dos bens.
+10.3. O objeto será entregue na Sede Administrativa do Tribunal de Contas do
+Estado de Roraima, situada na Rua Prof. Agnelo Bitencourt, 126 - Centro /
+Boa Vista-RR,       na Diretoria de Tecnologia de Informação - DITIN ,
+preferencialmente no horário 8:00h às 13:00h.
+10.4. O prazo de entrega do objeto poderá ser prorrogado, quando apresentada pelo
+Contratado justificativa aceita pelo Contratante.
+10.5. Eventual pedido de prorrogação deverá ser interposto junto ao responsável
+pela ﬁscalização do contrato dentro do prazo de entrega do objeto, sob pena de
+indeferimento sumário.
+
+
+
+                     Termo de Referência 1332418   SEI 004001/2026 / pg. 5
+11.          GARANTIA E ASSISTÊNCIA TÉCNICA
+11.1. Garantia:
+      11.1.1. Os bens que compõem o objeto terão garantia mínima de 12 (doze)
+      meses, contados do recebimento deﬁnitivo, prestada no local de instalação do
+      equipamento (on-site), pelo fabricante ou por rede de assistência técnica por ele
+      autorizada, exceto o Computador para Processamento de Vídeo (Item 15), cuja
+      garantia será de 36 (trinta e seis) meses Premier, prestada on-site pelo
+      fabricante ou assistência técnica autorizada.
+      11.1.2. Caso o prazo de garantia oferecido pelo fabricante seja inferior ao
+      estabelecido neste item, a Contratada deverá complementar a garantia pelo
+      período restante, às suas expensas.
+      11.1.3. O termo de garantia ou documento equivalente deverá ser entregue
+      juntamente com o objeto, nos termos do art. 50 da Lei nº 8.078/1990.
+      11.1.4. A garantia será prestada sem ônus adicional para o Contratante, de
+      modo a manter os equipamentos fornecidos em plenas condições de uso
+      durante todo o período de cobertura.
+      11.1.5. A garantia abrange a realização de manutenção                   corretiva,
+      compreendendo a substituição de peças, ajustes, reparos e               correções
+      necessárias à eliminação dos defeitos apresentados pelo produto.
+      11.1.6. Ocorrendo a reincidência de vícios ou defeitos em um mesmo
+      equipamento durante o período de garantia, a Contratada deverá substituí-lo
+      deﬁnitivamente por outro equipamento novo, de primeiro uso, com
+      especiﬁcações técnicas iguais ou superiores, no prazo máximo estabelecido no
+      subitem 11.2.1.
+11.2. Assistência Técnica:
+      11.2.1. Identiﬁcada a necessidade de reparo em equipamento no período de
+      garantia, o Contratante notiﬁcará a Contratada por e-mail, que deverá realizar a
+      manutenção no local de instalação ou substituir o equipamento com vício ou
+      defeito no prazo máximo de 07 (sete) dias úteis, contados do recebimento do
+      chamado.
+      11.2.2. Caso seja necessária a retirada do equipamento das dependências do
+      Contratante para realização do reparo, a Contratada deverá disponibilizar, em
+      caráter provisório, equipamento equivalente com especiﬁcações iguais ou
+      superiores às do bem retirado, assegurando a continuidade das atividades
+      administrativas do Contratante durante o período de reparo.
+      11.2.3. As despesas de transporte dos equipamentos cobertos pela garantia,
+      para qualquer ﬁnalidade relacionada ao reparo, são de responsabilidade
+      exclusiva da Contratada.
+      11.2.4. Decorrido o prazo previsto no subitem 11.2.1 sem o atendimento da
+      solicitação ou apresentação de justiﬁcativa pela Contratada, o Contratante
+      poderá contratar terceiro para executar os reparos, ajustes ou a substituição do
+      bem ou de seus componentes, exigindo o reembolso dos custos
+      correspondentes. A adoção dessa medida não implicará perda da garantia nem
+      eximirá a Contratada das demais obrigações contratuais.
+      11.2.5. A garantia legal ou contratual do objeto possui prazo de vigência próprio
+      e independente da vigência do contrato, sendo cabível a aplicação de
+      penalidades por descumprimento de suas condições mesmo após a extinção
+      contratual.
+
+
+                      Termo de Referência 1332418   SEI 004001/2026 / pg. 6
+12.          VIGÊNCIA DO CONTRATO
+O contrato terá vigência a partir da assinatura do termo contratual até a plena
+execução e entrega definitiva do objeto.
+
+
+13.          MODELO DE GESTÃO DO CONTRATO
+13.1. O contrato deverá ser executado ﬁelmente pelas partes, de acordo com as
+cláusulas avençadas e as normas da Lei nº 14.133/2021, respondendo cada parte
+pelas consequências decorrentes de sua inexecução total ou parcial.
+13.2. As comunicações entre o Contratante e o Contratado que exigirem
+formalidade de atos deverão ser realizadas preferencialmente por meio eletrônico,
+sem prejuízo da utilização de outros meios oficiais admitidos pela Administração.
+13.3. A execução do contrato será acompanhada e ﬁscalizada por ﬁscal ou equipe
+de ﬁscalização devidamente designada para esse ﬁm, observando-se, quanto às
+atribuições e competências do ﬁscal e do gestor do contrato, o disposto na
+Resolução nº 20/2023-TCERR-Pleno, ou outra norma que venha a substituí-la.
+13.4. Identiﬁcada qualquer inexatidão ou irregularidade no cumprimento das
+cláusulas contratuais, o ﬁscal emitirá notiﬁcações para a correção, determinando
+prazo para tal ato.
+13.5. Caso ocorra descumprimento das obrigações contratuais, o ﬁscal do contrato
+atuará tempestivamente na solução do problema, reportando os fatos ao gestor do
+contrato para que tome as providências cabíveis quando ultrapassar a sua
+competência, inclusive quanto à instauração de processo administrativo
+sancionatório nos termos da Resolução nº 02/2024-TCERR-Pleno.
+13.6. A Contratada deverá comunicar imediatamente ao ﬁscal do contrato qualquer
+fato superveniente que possa comprometer ou atrasar a entrega do objeto ou o
+cumprimento de suas obrigações contratuais, apresentando, quando cabível, as
+respectivas justiﬁcativas e documentação comprobatória, bem como manter o
+Contratante informado acerca do andamento da execução, inclusive com dados de
+rastreamento da entrega, quando aplicáveis.
+
+
+14.          FORMA E CONDIÇÕES DE RECEBIMENTO
+14.1. O objeto será recebido pelo ﬁscal o u equipe de ﬁscalização conforme
+etapas a seguir:
+      14.1.1. Provisoriamente: de forma sumária, no ato da entrega, juntamente
+      com a nota ﬁscal ou instrumento de cobrança equivalente, por meio de Termo
+      de Recebimento Provisório, para posterior veriﬁcação de sua conformidade
+      com as especificações constantes neste termo e na proposta.
+      14.1.2. Recebimento Deﬁnitivo: ocorrerá no prazo de até 10 dias úteis, a
+      contar do recebimento provisório, após a veriﬁcação da qualidade e quantidade
+      do material e consequente aceitação mediante Termo de Recebimento
+      Definitivo.
+14.2. O prazo para recebimento deﬁnitivo poderá ser excepcionalmente prorrogado,
+desde que justiﬁcado, quando houver a necessidade de diligências para a aferição
+do atendimento das exigências contratuais.
+14.3. Os bens entregues poderão ser rejeitados no todo ou em parte, inclusive antes
+do recebimento provisório, quando estiverem em desacordo com as especiﬁcações
+
+                     Termo de Referência 1332418   SEI 004001/2026 / pg. 7
+constantes no Termo de Referência e proposta adjudicada, devendo ser substituídos
+às custas do Contratado no prazo de até 15 dias úteis, a contar da notificação, sem
+prejuízo da aplicação das penalidades cabíveis.
+14.4. O prazo para o saneamento de inconsistências na execução do objeto não será
+computado para os fins de recebimento definitivo.
+14.5. O recebimento provisório ou deﬁnitivo não excluirá a responsabilidade civil
+pela solidez e pela segurança do objeto nem a responsabilidade pela perfeita
+execução do contrato.
+
+
+15.          FORMA E CONDIÇÕES DE PAGAMENTO
+15.1. Para ﬁns de pagamento, a nota ﬁscal eletrônica ou documento equivalente
+deverá ser encaminhada pelo Contratado, via e-mail, exclusivamente ao ﬁscal do
+contrato, cujo endereço eletrônico será repassado oportunamente.
+15.2. A emissão dos documentos ﬁscais deverá observar a legislação tributária
+vigente, especialmente:
+      15.2.1. A Instrução Normativa RFB nº 1.234/2012 e suas alterações posteriores,
+      quanto às retenções tributárias aplicáveis aos pagamentos realizados pela
+      Administração Pública;
+      15.2.2. O correto preenchimento dos documentos ﬁscais, com as informações
+      tributárias exigidas pela legislação, inclusive quanto às hipóteses de isenção,
+      imunidade, não incidência ou tratamento tributário diferenciado, quando
+      aplicáveis;
+      15.2.3. A Contratada será responsável pelo cumprimento das obrigações
+      tributárias principais e acessórias que lhe forem legalmente atribuídas, sem
+      prejuízo das retenções devidas pela Administração Contratante;
+      15.2.4. Deverão ser observadas a Emenda Constitucional nº 132/2023, a Lei
+      Complementar nº 214/2025 e suas alterações posteriores, bem como as normas
+      regulamentares aplicáveis à CBS e ao IBS;
+      15.2.5. Os documentos ﬁscais deverão atender às exigências do Ato Conjunto
+      RFB/CGIBS nº 1/2025 e das demais normas aplicáveis, inclusive quanto às
+      informações relativas à CBS e ao IBS, observados os prazos de implementação e
+      as hipóteses de dispensa previstas na legislação.
+15.3. Caso a Contratada não cumpra integralmente o disposto no item anterior, o
+pagamento não será processado até que ocorra a devida correção.
+15.4. O Contratado regularmente optante pelo Simples Nacional, nos termos da Lei
+Complementar 123/2006, não sofrerá a retenção tributária quanto aos impostos e
+contribuições abrangidos por aquele regime, desde que apresente comprovação, por
+meio de documento oﬁcial, de que faz jus ao tratamento tributário favorecido
+previsto na referida Lei Complementar.
+15.5. O pagamento ocorrerá em até 10 dias úteis, após o atesto da nota ﬁscal, por
+meio de ordem bancária para crédito no banco, agência e conta corrente indicados
+pelo Contratado.
+15.6. Para ﬁns de pagamento, quando exigido, o Contratado deverá comprovar sua
+regularidade ﬁscal perante a Fazenda Federal e, conforme a natureza do objeto e a
+atividade da Contratada, perante as Fazendas Estadual e Municipal, bem como sua
+regularidade perante a Justiça do Trabalho e o Fundo de Garantia do Tempo de
+Serviço (FGTS), mediante apresentação das certidões pertinentes.
+
+
+                     Termo de Referência 1332418   SEI 004001/2026 / pg. 8
+15.7. A nota ﬁscal que for apresentada com erro deverá ser imediatamente
+substituída, ﬁcando o pagamento sustado e o prazo para pagamento suspenso até
+que o Contratado providencie a substituição.
+15.8. No preço contratado deverão estar inclusos todos os tributos, taxas, encargos,
+seguros, fretes e quaisquer outras despesas que incidam sobre o objeto.
+15.9. No caso de atraso do pagamento, salvo se por culpa do Contratado, serão
+devidos pelo Contratante encargos moratórios à taxa nominal de 6% a.a. (seis por
+cento ao ano), capitalizados diariamente em regime de juros simples, conforme a
+seguinte fórmula: EM = I x N x VP, onde: EM = Encargos moratórios devidos. N =
+Número de dias entre a data prevista para o pagamento e a do efetivo pagamento. I
+= Índice de compensação ﬁnanceira = 0,00016438. e VP = Valor do pagamento em
+atraso.
+
+
+16.            FORMA E CONDIÇÕES DE REAJUSTAMENTO
+16.1. Os preços contratados poderão ser reajustados após o transcurso do prazo de
+1 (um) ano, contado da data do orçamento estimado, correspondente a
+26/11/2026, data de assinatura do Mapa Comparativo de Preços (ep. 1326261),
+mediante a aplicação do Índice Nacional de Preços ao Consumidor Amplo (IPCA),
+apurado pelo Instituto Brasileiro de Geografia e Estatística (IBGE).
+16.2. Para o cálculo do índice de reajustamento será adotada a seguinte fórmula:
+      IR = (if - ii) / ii
+      Onde:
+      IR = Índice de Reajustamento.
+      ii - índice inicial: IPCA do mês do orçamento estimado constante do Mapa
+      Comparativo de Preços;
+      if - índice final: IPCA do mês correspondente à data do reajuste.
+16.3. O reajuste deverá ser solicitado formalmente pela Contratada antes da
+assinatura de eventual termo aditivo de prorrogação, decaindo tal direito caso o
+aditivo seja firmado sem a devida manifestação quanto ao reajuste.
+
+
+17.            OBRIGAÇÕES DO CONTRATADO
+17.1. Providenciar, imediatamente após a assinatura do termo de contrato, as
+tratativas necessárias ao cumprimento célere da obrigação.
+17.2. Entregar e/ou executar o objeto no prazo e no local pactuado, sob pena de
+aplicação das penalidades previstas neste termo.
+17.3. Substituir os produtos em desacordo com as especiﬁcações exigidas neste
+termo ou que apresentem defeitos ou imperfeições.
+17.4. Responder, integralmente, por perdas e danos que vier a causar ao
+Contratante ou a terceiros em razão de ação ou omissão, dolosa ou culposa, de seus
+empregados, independente de outras cominações contratuais ou legais a que estiver
+sujeita.
+17.5. Manter durante toda a execução do contrato as condições de habilitação e
+qualiﬁcação exigidas no procedimento de contratação, devendo comunicar
+imediatamente ao Contratante a superveniência de fato impeditivo da manutenção
+dessas condições, em atendimento ao disposto no art. 92, inciso XVI, da Lei
+14.133/2021.
+
+                            Termo de Referência 1332418   SEI 004001/2026 / pg. 9
+17.6. Manter atualizado os dados inicialmente fornecidos na proposta adjudicada.
+17.7. Não subcontratar o objeto da presente contratação, admitindo-se,
+exclusivamente quanto aos serviços acessórios de instalação física e passagem de
+cabos vinculados ao Item 14, a subcontratação parcial mediante prévia e expressa
+autorização da ﬁscalização do Contratante, permanecendo a Contratada
+integralmente responsável pela execução contratual.
+      17.7.1. A subcontratada deverá apresentar, no mínimo, a habilitação técnica
+      disposta no item 22.4 deste Termo.
+      17.7.2. A documentação da subcontratada deverá ser apresentada em até 10
+      dias úteis, da assinatura do contrato.
+      17.7.3. A habilitação técnica da subcontratada será veriﬁcada pelo ﬁscal do
+      contrato, antes da instalação dos equipamentos.
+      17.7.4. A Subcontratada, além da comprovação da habilitação técnica exigida no
+      item anterior, deverá comprovar o cumprimento do disposto no inciso XXXIII, do
+      art. 7º da Constituição Federal, e estar adimplente com as Fazendas Federal e
+      Municipal, FGTS e Justiça do Trabalho quando da execução dos serviços.
+
+
+
+
+18.            OBRIGAÇÕES DO CONTRATANTE
+18.1. Efetuar o pagamento no prazo informado neste termo.
+18.2. Veriﬁcar o cumprimento das especiﬁcações exigidas, podendo rejeitá-las
+quando não atenderem ao solicitado.
+18.3. Prestar toda e qualquer informação necessária à perfeita execução do
+contrato.
+18.4. Documentar as ocorrências imprevistas.
+
+
+19.            SANÇÕES ADMINISTRATIVAS
+19.1 Comete infração administrativa no âmbito da execução do contrato,
+nos termos da Lei 14.133/2021, o Contratado que:
+      19.1.1. dar causa à inexecução parcial do contrato;
+      19.1.2. dar causa à inexecução parcial do contrato, que cause grave dano ao
+      Contratante;
+      19.1.3. dar causa à inexecução total do contrato;
+      19.1.4. ensejar o retardamento da execução ou da entrega do objeto sem
+      motivo justificado;
+      19.1.5. prestar declaração falsa durante a execução do contrato;
+      19.1.6. praticar ato fraudulento na execução do contrato;
+      19.1.7. comportar-se de modo inidôneo ou cometer fraude de qualquer
+      natureza;
+      19.1.8. praticar ato lesivo previsto no art. 5º da Lei 12.846/2013.
+19.2. O Contratado que cometer quaisquer das infrações discriminadas no
+item 19.1 ﬁcará sujeita, sem prejuízo das responsabilidades civil e
+criminal, às seguintes sanções:
+      19.2.1   ADVERTÊNCIA: no caso de cometimento da infração administrativa
+                      Termo de Referência 1332418   SEI 004001/2026 / pg. 10
+   prevista no subitem 19.1.1, quando não se justiﬁcar a imposição de
+   penalidade mais grave.
+   19.2.2. MULTA:
+        a) de 10% sobre o valor do contrato no caso de cometimento das infrações
+        administrativas previstas nos subitens 19.1.1 e 19.1.4.
+        b) de 15% sobre o valor do contrato no caso de cometimento das infrações
+        administrativas previstas nos subitens 19.1.2 e 19.1.3.
+        c) de 20% sobre o valor do contrato no caso de cometimento das infrações
+        administrativas previstas nos subitens 19.1.5 a 19.1.8.
+   19.2.3. MULTA MORATÓRIA: de 0,5% sobre o valor do contrato ou item, por
+   dia de atraso injustiﬁcado, limitado a 30%, podendo ser convertida em
+   multa compensatória no caso de extinção unilateral do contrato, sem prejuízo
+   da aplicação cumulativa com outras sanções previstas em lei.
+        19.2.3.1. Não    havendo garantia contratual, ocorrerá a retenção
+        preventiva     do valor presumido      da multa moratória antes da
+        instauração do regular procedimento administrativo.
+        19.2.3.2. Se a multa aplicada e as indenizações cabíveis forem superiores
+        ao valor do pagamento eventualmente devido pelo Contratante ao
+        Contratado, além da perda desse valor, a diferença será descontada da
+        garantia prestada, se houver, ou será cobrada judicialmente.
+   19.2.4. IMPEDIMENTO DE LICITAR E CONTRATAR: pelo prazo de 2 anos, no
+   caso de cometimento das infrações administrativas previstas nos subitens
+   19.1.2 e 19.1.3, e de 6 meses, no caso de cometimento da infrações
+   administrativas previstas no subitem 19.1.4, quando não se justiﬁcar a
+   imposição de penalidade mais grave.
+   19.2.5. DECLARAÇÃO DE INIDONEIDADE: pelo prazo de 3 anos, no caso de
+   cometimento das infrações administrativas previstas nos subitens 19.1.5 e
+   19.1.6, e de 6 anos, no caso de cometimento da infrações administrativas
+   previstas no subitens 19.1.7 e 19.1.8, bem como pelo prazo de 3 anos, no
+   caso de cometimento das infrações 19.1.2 a 19.1.4, quando se justiﬁcar a
+   imposição de penalidade mais grave.
+   19.2.6. As sanções previstas nos subitens 19.2.1, 19.2.4 e 19.2.5 poderão
+   ser aplicadas cumulativamente com a prevista no subitem 19.2.2.
+19.3. A aplicação das sanções previstas neste item não exclui, em hipótese alguma,
+a obrigação de reparação integral do dano causado ao Contratante.
+19.4. O exercício do direito ao contraditório e a ampla defesa acerca da
+imputação das infrações previstas neste item ocorrerá no âmbito do processo
+administrativo sancionatório.
+19.5. O processo administrativo sancionatório observará o disposto na Resolução nº
+02/2024-TCERR-PLENO.
+19.6. No caso de abertura de processo administrativo sancionatório destinado a
+apuração de infrações contratuais e eventual aplicação de sanção administrativa, as
+comunicações ao Contratado serão realizadas preferencialmente por meio do
+endereço de correio eletrônico (e-mail) informado na proposta adjudicada ou o
+constante no Sistema de Cadastro Unificado de Fornecedores (SICAF).
+   19.6.1. O Contratado deverá manter atualizado o endereço de correio eletrônico
+   (e-mail) informado na proposta e no Sistema de Cadastro Uniﬁcado de
+   Fornecedores (SICAF)., e conﬁrmar o recebimento das mensagens provenientes
+
+                   Termo de Referência 1332418   SEI 004001/2026 / pg. 11
+      do Tribunal de Contas do Estado de Roraima, não podendo alegar o
+      desconhecimento do recebimento das comunicações por este meio como
+      justiﬁcativa para se eximir das responsabilidades assumidas ou de eventuais
+      sanções aplicadas.
+
+
+20.     CONDIÇÕES             DE      PARTICIPAÇÃO          NO      PROCEDIMENTO   DE
+CONTRATAÇÃO
+20.1. Em razão das vedações legais, não poderá participar do procedimento
+de contratação:
+      20.1.1. A empresa ou empresário impedido licitar e contratar com órgãos e
+      entidades estaduais e municipais no Estado de Roraima, durante o prazo da
+      sanção aplicada.
+      20.1.2. O empresário declarado inidôneo perante a Administração Pública,
+      enquanto perdurarem os motivos determinantes da punição ou até que seja
+      promovida sua reabilitação.
+      20.1.3. Aquele que mantenha vínculo de natureza técnica, comercial,
+      econômica, ﬁnanceira, trabalhista ou civil com dirigente do Contratante ou com
+      servidor que desempenhe função no procedimento licitatório ou na contratação
+      direta, bem como atue na ﬁscalização ou na gestão do contrato, ou que deles
+      seja cônjuge, companheiro ou parente em linha reta, colateral ou por aﬁnidade,
+      até o terceiro grau.
+      20.1.4. O empresário cujo instrumento constitutivo não seja compatível com o
+      objeto deste termo.
+      20.1.5. Sociedade estrangeira não autorizada a funcionar no Brasil;
+      20.1.6. As sociedades integrantes de um mesmo grupo econômico, assim
+      entendidas aquelas que tenham diretores, sócios ou representantes legais
+      comuns, ou que utilizem recursos materiais, tecnológicos ou humanos em
+      comum, exceto se demonstrado que não agem representando interesse
+      econômico em comum.
+      20.1.7. A pessoa jurídica que se enquadre em qualquer das demais hipóteses de
+      impedimento previstas no art. 14 da Lei nº 14.133/2021 ou na legislação
+      aplicável.
+20.2. O atendimento das condições indicadas nos subitens 20.1.1 e 20.1.2 serão
+supridas por meio de Consulta Consolidada no portal do Tribunal de Contas da
+União (TCU) ou SICAF ou por qualquer outro meio idôneo de consulta.
+20.3. A participação nos Itens 14, 15 e 16 é exclusiva a Microempresas (ME),
+Empresas de Pequeno Porte (EPP) e equiparadas, nos termos do art. 48, inciso I, da
+Lei Complementar nº 123/2006, aplicando-se a todo o certame as disposições e
+limites estabelecidos no art. 4º da Lei nº 14.133/2021.
+
+
+21.          FORMA E CRITÉRIO DE SELEÇÃO
+21.1. O futuro contratado será selecionado por meio de procedimento licitatório na
+modalidade Pregão, sob a forma Eletrônica, com adoção do critério de
+julgamento pelo menor preço, nos termos da Resolução nº 21/2023-TCERR-Pleno.
+21.2. A aceitabilidade da proposta provisoriamente classiﬁcada em primeiro lugar
+ﬁcará condicionada à compatibilidade dos preços unitários ofertados com os
+respectivos valores unitários estimados pelo Contratante na Tabela 1 deste Termo
+
+                     Termo de Referência 1332418   SEI 004001/2026 / pg. 12
+de Referência, não sendo admitidos preços unitários ou globais superiores aos
+valores de referência estabelecidos.
+21.3. O licitante que deixar de manter sua proposta, recusar-se injustiﬁcadamente a
+celebrar o contrato ou deixar de atender à convocação do Contratante durante o
+prazo de validade da proposta ﬁcará sujeito às sanções administrativas cabíveis, na
+forma da Resolução nº 02/2024-TCERR-PLENO, assegurados o contraditório e a
+ampla defesa.
+21.4. Compete ao licitante avaliar previamente sua capacidade técnica, operacional
+e econômico-ﬁnanceira para participar do procedimento de contratação. Caso sagre-
+se vencedor, deverá cumprir integralmente as obrigações assumidas nas condições
+e nos prazos estabelecidos neste termo, sob pena de aplicação das sanções
+administrativas previstas na Resolução nº 02/2024-TCERR-PLENO.
+
+
+22.          EXIGÊNCIAS DE HABILITAÇÃO
+22.1. Habilitação Jurídica:
+      22.1.1. Empresário Individual: inscrição no Registro Público de Empresas
+      Mercantis, a cargo da Junta Comercial da respectiva sede;
+      22.1.2. Microempreendedor Individual - MEI: Certiﬁcado da Condição de
+      Microempreendedor Individual - CCMEI, cuja aceitação ﬁcará condicionada à
+      verificação da sua autenticidade;
+      22.1.3. Sociedade Empresária (inclusive Sociedade Limitada – LTDA,
+      Sociedade Limitada Unipessoal – SLU e Sociedade Anônima – S.A.): inscrição do
+      ato constitutivo, estatuto ou contrato social no Registro Público de Empresas
+      Mercantis, a cargo da Junta Comercial da respectiva sede, acompanhada de
+      documento comprobatório de seus administradores.
+      22. 1 . 4 . Sociedade Empresária Estrangeira: portaria de autorização de
+      funcionamento no Brasil, publicada no Diário Oﬁcial da União e arquivada na
+      Junta Comercial da unidade federativa onde se localizar a ﬁlial, agência, sucursal
+      ou estabelecimento, a qual será considerada como sua sede;
+      22.1.5. Sociedade Simples: inscrição do ato constitutivo no Registro Civil de
+      Pessoas Jurídicas do local de sua sede, acompanhada de documento
+      comprobatório de seus administradores;
+      22.1.6. Filial, Sucursal ou Agência de Sociedade Simples ou Empresária:
+      inscrição do ato constitutivo da ﬁlial, sucursal ou agência da sociedade simples
+      ou empresária, respectivamente, no Registro Civil das Pessoas Jurídicas ou no
+      Registro Público de Empresas Mercantis onde opera, com averbação no Registro
+      onde tem sede a matriz;
+      22. 1 . 7 . Cooperativas: Será permitida a participação de sociedades
+      cooperativas, desde que apresentem modelo de atuação compatível com o
+      objeto da contratação e observem as disposições legais aplicáveis ao regime
+      cooperativista;
+      22.1.8. Consórcio: Não será admitida a participação de empresas reunidas em
+      consórcio, considerando a baixa complexidade do objeto e a desnecessidade de
+      conjugação de capacidades técnicas, operacionais ou econômico-ﬁnanceiras
+      para a execução contratual.
+22.2. Habilitação Fiscal, Social e Trabalhista:
+      22.2.1. Prova de inscrição no Cadastro Nacional de Pessoas Jurídicas;
+
+
+                      Termo de Referência 1332418   SEI 004001/2026 / pg. 13
+   22.2.2. Prova de regularidade fiscal perante a Fazenda Nacional, mediante
+   apresentação de certidão conjunta federal expedida pela Secretaria da
+   Receita Federal do Brasil (RFB) e pela Procuradoria-Geral da Fazenda Nacional
+   (PGFN), referente a todos os créditos tributários federais e à Dívida Ativa da
+   União (DAU) por elas administrados, inclusive aqueles relativos à Seguridade
+   Social, nos termos da Portaria Conjunta nº 1.751, de 02 de outubro de 2014, do
+   Secretário da Receita Federal do Brasil e da Procuradora-Geral da Fazenda
+   Nacional;
+   22.2.3. Prova de regularidade junto ao Fundo de Garantia do Tempo de
+   Serviço (FGTS);
+   22.2.4. Prova de inexistência de débitos inadimplidos perante a Justiça do
+   Trabalho, mediante a apresentação de certidão negativa ou positiva com efeito
+   de negativa, nos termos do Título VII-A da Consolidação das Leis do Trabalho,
+   aprovada pelo Decreto-Lei nº 5.452, de 1º de maio de 1943;
+   22.2.5. Prova de regularidade com a Fazenda Estadual e/ou Municipal do
+   domicílio ou sede do fornecedor, relativa à atividade em cujo exercício contrata
+   ou concorre;
+   22.2.6. Declaração de Inexistência de Trabalho Infantil, em cumprimento
+   do inciso XXXIII, da Constituição Federal.
+   22.2.7. Em se tratando de filial, os documentos de habilitação jurídica e
+   regularidade fiscal deverão estar em nome da filial, exceto aqueles que, pela
+   própria natureza, são emitidos somente em nome da matriz
+   22.2.8. Caso a licitante seja considerada isenta dos tributos estaduais ou
+   municipais relacionados ao objeto da contratação, deverá comprovar tal
+   condição mediante a apresentação de declaração da Fazenda Estadual ou
+   Municipal do seu domicílio ou sede, ou outra equivalente, na forma da lei.
+   22.2.9. O fornecedor ou prestador enquadrado como microempreendedor
+   individual que pretenda auferir os benefícios do tratamento diferenciado
+   previstos na Lei Complementar 123, de 2006, estará dispensado da prova de
+   inscrição nos cadastros de contribuintes estadual e municipal, uma vez que o
+   Certiﬁcado de Condição de Microempreendedor Individual – CCMEI supre
+   as exigências de inscrição nos cadastros ﬁscais, na medida em que essas
+   informações constam no próprio Certificado.
+22.3. Qualificação Econômico-Financeira:
+   22.3.1. Certidão negativa de falência, expedida pelo distribuidor da sede da
+   pessoa jurídica. Caso a proponente se encontre em recuperação judicial, deverá
+   apresentar certidão, decisão judicial ou certidão de objeto e pé, expedida pelo
+   juízo competente, que comprove sua situação processual como recuperanda
+   judicial e sua aptidão para participar de licitações públicas.
+   22.3.2. Índices de Liquidez Geral (LG), Solvência Geral (SG) e Liquidez Corrente
+   (LC), superiores a 1 (um), comprovados mediante a apresentação pelo licitante
+   de balanço patrimonial, demonstração de resultado de exercício e demais
+   demonstrações contábeis do último exercício social, obtidos pela aplicação
+   das seguintes fórmulas:
+       a) Liquidez Geral (LG) = (Ativo Circulante + Realizável a Longo Prazo )/(
+       Passivo Circulante + Passivo Não Circulante);
+       b) Solvência Geral (SG)= (Ativo Total)/(Passivo Circulante +Passivo não
+       Circulante); e
+       c) Liquidez Corrente (LC) = (Ativo Circulante)/(Passivo Circulante).
+                  Termo de Referência 1332418   SEI 004001/2026 / pg. 14
+      22.3.3. Empresas criadas no exercício ﬁnanceiro da licitação deverão atender a
+      todas as exigências de habilitação e poderão substituir os demonstrativos
+      contábeis pelo balanço de abertura.
+      22.3.4. O balanço patrimonial, demonstração de resultado de exercício e demais
+      demonstrações contábeis limitar-se-ão ao último exercício no caso de a pessoa
+      jurídica ter sido constituída há menos de 2 anos.
+      22.3.5. O atendimento dos índices econômicos previstos neste item deverá ser
+      atestado mediante declaração assinada por proﬁssional habilitado da área
+      contábil, apresentada pelo licitante.
+22.4. Qualificação Técnica (aplicável exclusivamente ao Item 14 – Serviço de
+Instalação):
+      22.4.1. A licitante deverá apresentar Atestado de Capacidade Técnica ou
+      documento equivalente, emitido por pessoa jurídica de direito público ou
+      privado, comprovando a execução satisfatória de serviços compatíveis com o
+      objeto deste termo, compreendendo a instalação, conﬁguração e integração de
+      sistemas audiovisuais, sonorização ambiente e/ou videoconferência corporativa.
+      22.4.1.1. Para ﬁns deste item, considera-se documento equivalente ao atestado
+      de capacidade técnica todo documento formal que contenha informações
+      suﬁcientes para comprovar que a licitante executou satisfatoriamente objeto
+      compatível com o que se pretende contratar.
+      22.4.1.2. Os atestados de capacidade técnica poderão ser apresentados em
+      nome da matriz ou da filial da empresa licitante.
+      22.5. A habilitação da licitante poderá ser comprovada por meio do Sistema
+      de Cadastro Uniﬁcado de Fornecedores (SICAF), nos documentos por ele
+      abrangidos, nos termos do art. 62 da Lei nº 14.133/2021.
+23.            ADEQUAÇÃO ORÇAMENTÁRIA
+A despesa decorrente da presente contratação correrá por conta da
+seguinte dotação:
+
+      Unidade Gestora: Tribunal de Contas do Estado de Roraima.
+      Projeto de Trabalho: 01.032.002.2012.9900.
+      Fonte (s): 1500.
+      Natureza da Despesa:
+           3.3.90.30 – Material de Consumo (R$ 2.472,73);
+           4.4.90.52 – Material Permanente (R$ 130.111,37); e
+           3.3.90.39 – Outros Serviços de Terceiros – Pessoa Jurídica /
+           3.3.90.40 – Serviços de Tecnologia da Informação e Comunicação – PJ (R$
+           7.875,00).
+
+
+24.            EQUIPE DE PLANEJAMENTO DA CONTRATAÇÃO
+Portaria Nº 1726/2026/TCERR (ep. 1318668).
+
+
+
+
+      Integrante Requisitante            Integrante Técnico            Integrante Administrativo
+
+
+
+                       Termo de Referência 1332418   SEI 004001/2026 / pg. 15
+      ILZIMAR BEZERRA DE            ILZIMAR BEZERRA DE                  VLADIMIR MARTINI
+           MEDEIROS                      MEDEIROS                           MACHADO
+         Chefe de Divisão              Chefe de Divisão                   Chefe de Divisão
+
+
+
+
+                                          Aprovação
+
+                                   CARLOS FERNANDO DE
+                                       ARAÚJO FREIRE
+                                   Diretor de Tecnologia da
+                                          Informação
+
+
+
+25.          ANEXO ÚNICO
+
+
+                  ANEXO ÚNICO - ESPECIFICAÇÕES DO OBJETO
+
+
+                    ITEM                   DESCRIÇÃO
+                                         GRUPO 01
+                            CAIXAS DE SOM DE EMBUTIR
+
+                                Caixa de som de embutir retangular
+                                com:
+                                alto-falante de Kevlar de 8”;
+                                Tweeter de, pelo menos 25mm;
+                                Impedância de, pelo menos, 8 ohms;
+                     1          Potência máxima de 200 Watts RMS ou
+                                superior;
+                                 Sensibilidade de pelo menos 92dB;
+                                Resposta de frequência entre 43Hz a
+                                20khz.
+
+                            Modelo de referência: CAIXA DE SOM DE
+                            EMBUTIR JBL CI PLUS 8R ou superior ou de
+                            melhor qualidade.
+
+
+
+
+                    Termo de Referência 1332418    SEI 004001/2026 / pg. 16
+      AMPLIFICADOR
+
+           Amplificador receiver com duas saídas
+           e, pelo menos, 600w de potência
+           (2x300W(4 Ohms));
+           Possuir, pelos menos, 2 canais
+           independentes e permitir alterar o
+           áudio de cada canal através de chave
+           seletora;
+           Canal 1: BT / USB / SD / FM Auxiliar.
+           Stereo;
+           Input 1/2 entrada para microfone (P10 e
+ 2
+           XLR) com gongo e volume inteligente
+           (com opção habilitado / desabilitado);
+           Canal 2: Microfone (com função volume
+           inteligente e gongo);
+           Possuir antena dipolo externa;
+           Saída: Line Out 1 e Line Out 2;
+           Alimentação Bivolt automático (com
+           fonte chaveada 90-240V);
+
+      Modelo de referência: AMPLIFICADOR
+      FRAHM GR 5500 BT G5 ou superior ou de
+      melhor qualidade.
+      Peça de cabo paralelo 2x2,5 mm cristal
+ 3
+      polarizado bicolor
+
+
+
+
+Termo de Referência 1332418   SEI 004001/2026 / pg. 17
+      SISTEMA SEM FIO HEADSET COM
+      MICROFONE
+
+           O sistema inclui receptor de mesa com
+           um canal, microfone headset com
+           transmissor body-pack e presilha para
+           roupa;
+
+      RECEPTOR DE MESA
+
+           Possuir botão do tipo QuickScan para
+           seleção rápida e automática de
+           frequência livre de interferências;
+           Operar até 12 canais por faixa de
+           frequência;
+           Seleção de canal: Auto;
+           Bivolt;
+           Possuir visor do painel frontal.
+
+      MICROFONE
+ 4
+           Tipo: Condensador de eletreto;
+           Padrão Polar: Cardioide;
+           Conector: 1 x TA4F;
+           Resposta de frequência: 60Hz-20kHz;
+           Comprimento do cabo: pelo menos 130
+           Cm.
+
+      TRANSMISSOR BODY-PACK
+
+           Faixa de frequência: J10 584-608 MHz;
+           Fator de forma: Bodypack;
+           Tipo de bateria: 2 x AA;
+           Vida útil da bateria: Até 14 horas;
+           Conector: 1 x TA4M.
+
+      Modelo de referência: SISTEMA SEM FIO
+      HEADSET COM MICROFONE BLX14/PGA31
+      SHURE ou superior ou de melhor qualidade.
+
+
+
+
+Termo de Referência 1332418    SEI 004001/2026 / pg. 18
+      MESA DE ÁUDIO
+
+           Mesa analógica com 8 canais para
+           mixagem de áudio;
+           Efeitos incluídos: Reverb, Delay e
+           Chorus;
+           Carcaça metálica;
+           Equalizador disponível para ajuste
+           preciso do som;
+           Conectividade Bluetooth;
+ 5
+           Entradas: XLR, TRS, USB, Bluetooth;
+           Saídas: RCA, TRS;
+           Efeitos. 24 bits integrados;
+           Controles: 4 faders giratórios mono, 2
+           faders giratórios estéreo, 2 faders
+           master estéreo, 2 auxiliares.
+
+      Modelo de referência: MESA DE ÁUDIO
+      SOUNDCRAFT Mi-8 ou superior ou de melhor
+      qualidade.
+      SISTEMA DE VÍDEO CONFERÊNCIA
+      Especificações técnicas TECNOLOGIAS
+
+           Compensação em baixa luminosidade;
+            Redução de ruídos em vídeo;
+            Otimização de saturação em baixa
+           luminosidade;
+            Renderiza os tons naturais da pele para
+           cada participante na câmera;
+            Reduz a contra luz e o brilho sem
+           escurecer toda a imagem; • Detecção
+           de figura humana;
+            Enquadramento automático de
+           participantes no início da reunião; •
+           Enquadramento automático de
+           participantes sob demanda;
+            Enquadramento automático dos
+           participantes durante as reuniões;
+            IA de aprendizado de máquina treinada
+           para distinguir a fala humana de outros
+           sons;
+            Cancelamento acústico de eco (AEC);
+            VAD (Detector de atividade de voz);
+            Supressão de ruídos do plano de
+           fundo;
+            Nivelamento automático de vozes altas
+           e baixas;
+            RightSound Mic Matrix
+                 O algoritmo de formação de feixe
+                 amplo de distorção muito baixa
+
+Termo de Referência 1332418    SEI 004001/2026 / pg. 19
+                 conduz os microfones
+                 emparelhados de fábrica
+                 diretamente para o orador, para
+                 melhor captação de voz e redução
+                 de ruído;
+                  Suporta até 56 feixes acústicos
+                 (oito por Rally Mic Pod) para
+                 bloquear o orador ativo;
+                  Taxa de atualização de foco do
+                 feixe: 8 ms (125 vezes/segundo);
+
+      Suspensão antivibração
+
+           Um sistema de suspensão com patente
+           pendente separa o módulo da caixa de
+           som dentro do gabinete externo,
+           praticamente eliminando as vibrações
+           que podem ser transmitidas através de
+           paredes, estantes e mesas. Isso
+           melhora o desempenho do
+           cancelamento de eco da Rally Mic Pods
+           e, ao mesmo tempo, garante que as
+           imagens de vídeo permaneçam nítidas
+           e estáveis, mesmo em altos níveis de
+           volume e com zoom;
+            O algoritmo limitante de pico elimina
+           cortes momentâneos na caixa de som
+           para evitar distorção;
+
+      Câmera Rally
+
+           Zoom: Zoom HD de 15x (5x óptico + 3x
+           digital);
+            Panorâmica: 180° (±90°);
+            Inclinação: 140° (+50°/-90°);
+            Campo de visão:
+                 Diagonal: 90°;
+                 Horizontal: 82°;
+                 Vertical: 52°;
+           Cobertura total da sala: 262° de largura
+           x 192° de altura (campo de visão +
+           panorâmica e inclinação);
+            Resoluções a 30 fps: 4K Ultra HD,
+           1440p, 1080p, 900p, 720p e SD;
+            Resoluções a 60 fps: 1080p, 720p;
+           Tecnologia RightLight: Amplo alcance
+           dinâmico (WDR), compensação de baixa
+           luminosidade, redução de ruído em
+           vídeos;
+           Otimização de saturação de baixa
+           luminosidade;
+            Privacidade: As lentes param em -90º
+           no modo ocioso para uma privacidade
+
+Termo de Referência 1332418       SEI 004001/2026 / pg. 20
+           assegurada.
+
+      Rally Mic Pod
+
+           Faixa de alcance: 7 m de diâmetro;
+            Quatro microfones omnidirecionais
+           formando oito feixes acústicos;
+            AEC: Cancelamento acústico de eco
+           (AEC);
+            VAD: VAD (Detector de atividade de
+           voz);
+            Supressão de ruídos do plano de
+           fundo;
+            Botão Emudecer com LED de indicador
+           de status;
+            Cabo cativo de 12 pinos com 2,95 m;
+            Encadeamento para até 7 Rally Mic
+           Pods;
+            Frequência de resposta: 90Hz – 16kHz;
+            Sensibilidade: >-27 dB +/-1dB @ 1Pa;
+            Taxa de dados do microfone: 48 kHz;
+            Nº recomendado de participantes
+                 Rally (um módulo de microfone):
+                 16;
+                  Rally (dois módulos de
+                 microfone): 16 Participantes
+                 adicionais por módulo de
+6
+                 microfone: 6
+                  Volume da caixa de som em 95
+                 dB SPL @1W, 100 dB SPL @7.5W,
+                 ambos +/-2 dB em ½ metro
+                  Participantes recomendados para
+                 a Rally com sete módulos de
+                 microfone: 46
+
+      Rally Speaker
+
+           Driver de 76 mm de alto desempenho
+           com imãs de terra-rara
+            O sistema de suspensão com patente
+           pendente elimina a tremor da câmera
+           induzido por vibração e interferência de
+           áudio
+           O cabo Mini XLR se conecta ao Rally
+           Display;
+           Hub para o sinal e energia;
+           Volume da caixa de som em 95 dB SPL
+           @1W, 100 dB SPL @7.5W, ambos +/-2
+           dB em ½ metro;
+           Sensibilidade: 95+/-2 dB SPL em ½
+           metro;
+
+Termo de Referência 1332418   SEI 004001/2026 / pg. 21
+            Distorção: 200Hz–300Hz < 2.5%,
+           300Hz;
+            10kHz < 1%@7.5W • Taxa de
+           amostragem: 48 kHz;
+
+      Rally Table Hub
+
+           Cabo CAT6A para conexão única ao
+           Rally
+            Display Hub de 5 m incluído (suporta
+           cabos
+            fornecidos pelo cliente de até 50 m)
+            Cabo de hub de 5 m incluído, suporta
+           cabos de até 50 m fornecidos pelo
+           cliente
+            Detecção de orador ativa: analisa o
+           áudio de até sete módulos de microfone
+           e 56 feixes a cada 8 ms
+            Conector de 12 pinos para a Rally Mic
+           Pod
+           Passagem de HDMI tipo A para o
+           Display Hub (x2)
+            USB tipo C
+            USB tipo A (reservado para capacidade
+           futura)
+            USB tipo B (conecta-se ao computador
+           na sala de reunião)
+            RJ45 (reservado para capacidade
+           futura)
+            Entrada de energia
+
+      Rally Display Hub
+
+           HDMI tipo A (x2): (x2) (conecta-se às
+           telas)
+            USB C (conecta-se à Rally Camera)
+            USB tipo B (conecta-se ao computador
+           na sala
+            de reunião)
+            RJ45: RJ45 (conecta-se ao Table Hub)
+           Mini XLR: x2 • Alimenta uma ou duas
+           Rally Speaker
+            Entrada de energia
+
+      Controle remoto
+
+           Controle infravermelho (linha de visão
+           não necessária)
+            Baterias CR2032 (incluídas)
+
+      Cabos/alimentação
+
+
+Termo de Referência 1332418   SEI 004001/2026 / pg. 22
+           Câmera para o Display Hub
+                 USB 3.1 tipo C para USB tipo C 3.1
+                 de 2 m
+           Computador na sala de conferência
+           para o Display Hub ou Table Hub
+                 USB 3.1 tipo A para USB tipo B de
+                 2m
+           Display Hub para o Table Hub
+                 Cabo de ethernet CAT6A de 5 m
+                 (suporta cabos de até 50 m
+                 fornecidos pelo cliente)
+           Display Hub para caixa de som (x2)
+                 Mini XLR de 2,95 m (suporta
+                 extensões de cabo fornecidas pelo
+                 cliente de até 3 m)
+           Computador na sala de conferência
+           para telas (x2)
+                 HDMI A de 2 m
+           Mic Pod
+                 2,95 m: fiação com conector de 12
+                 pinos
+           Tomadas para fontes de alimentação
+           (x2):1 m
+                 1m
+           Fontes de alimentação para Table
+           Hub/Display Hub (x2)
+                 1,5 m
+
+      Modelo de referência: SISTEMA DE VÍDEO
+      CONFERÊNCIA, RALLY ULTRA HD
+      CONFERENCE CAM 960-001233 ou superior
+      ou de melhor qualidade.
+
+
+
+
+Termo de Referência 1332418   SEI 004001/2026 / pg. 23
+      TELA INTERATIVA TOUCH-SCREEN
+
+           Especificações Técnicas Detalhadas
+           Tela e Imagem:
+                 Tamanho do Painel: 85,6
+                 polegadas;
+                 Tipo de Painel: ADS;
+                 Resolução: 3840 x 2160 (4K
+                 UHD);
+                  Brilho: 300 cd/m²;
+                 Contraste: 1200:1;
+                  Tempo de Resposta: 8 ms;
+                  Ângulo de Visão: 178º / 178º
+           Sistema e Desempenho:
+                 Sistema Operacional: Android 12;
+                  Memória RAM: 4GB DDR4;
+                  Armazenamento: 32GB (eMMC);
+           Sensores:
+           Sensor de luz ambiente e sensor de
+           temperatura integrados
+ 7         Software Integrado: Suporte a AOC
+           Cloud CMS
+           Conexões e Entradas:
+                 Frontais: 1x HDMI 2.0, 2x USB 3.0,
+                 2x USB 2.0, 1x USB Type-C, 1x
+                 USB 2.0-B (Para Touch)
+                 Traseiras/Laterais: 1x HDMI 2.0, 1x
+                 RS232 (via RJ45), 2x USB 3.0, 1x
+                 USB 2.0, 1x LAN RJ45
+                 (10/100Mbps), 1x Áudio-In
+                 (3.5mm) • Rede Sem Fio: Wi-Fi 6
+                 (2.4G/5G) + Wi-Fi 5 (para
+                 Hotspot)
+                  Bluetooth: Versão 5.2 Módulo
+                  PC: Suporte a slot OPS
+           Energia:
+                 Consumo de Energia: 280W
+                 (Típico)
+                  Alimentação: AC 100-240V
+
+      Modelo de referência: Tela Interativa 86"
+      AOC Touch-screen e Suporte Preto ou
+      superior ou de melhor qualidade.
+
+      Cabo HDMI 2.0v de 20mts, ponta revestida
+ 8
+      dourado.
+      Cabo HDMI 2.0v de 2mts. ponta revestida
+ 9
+      dourado.
+
+
+Termo de Referência 1332418   SEI 004001/2026 / pg. 24
+      SPLITTER HDMI 1 INPUT x 2 OUTPUTS
+
+           Distribuidor/divisor de sinal HDMI (1
+           entrada x 2 saídas simultâneas);
+           Resolução suportada de até 4K @
+           60Hz, compatível com HDMI 2.0,
+10         HDCP 2.2, HDR10 e Dolby Vision;
+           Suporte a áudio digital multicanal,
+           incluindo LPCM, Dolby Digital e DTS;
+           Alimentação bivolt (100–240V) com
+           fonte inclusa.
+
+
+
+      SUPORTE DE TV VESA PARA ATÉ 100KG,
+
+           Suporte fixo de parede universal
+           reforçado, compatível com padrão
+           VESA de 100x100 mm até 800x400
+           mm;
+           Compatibilidade com telas de 60" a
+           100" e capacidade de carga mínima
+           de 100 kg;
+           Fabricado em aço carbono de alta
+11         resistência com pintura eletrostática
+           anticorrosiva;
+           Deve acompanhar kit completo de
+           fixação na parede (buchas e
+           parafusos compatíveis com
+           alvenaria/concreto) e jogo completo
+           de parafusos métricos (M6 e M8 em
+           diferentes comprimentos) e
+           espaçadores para fixação na tela
+           interativa.
+
+
+
+
+Termo de Referência 1332418   SEI 004001/2026 / pg. 25
+      SUPORTE DE PAREDE PARA CÂMERAS
+      PTZ
+
+           Suporte de parede para câmeras PTZ de
+           videoconferência
+            Fabricada em chapa de aço de 3mm;
+            Pintura eletrostática preta;
+           Suporta câmeras de até 5kg.
+            Acompanha:
+12
+                 4 Parafusos para bucha de parede
+                  4 Arruelas
+                  4 Buchas de Nylon Fischer UX
+                 6mm
+                  4 Protetores Batente Gota De
+                 Silicone Adesivo 13x8,0mm
+                 1 Manipulo Botão Termoplástico
+                 Rosca 1/4 × 15mm
+
+      CABO DE REDE UTP CAT 6
+
+           Cabo Cat6 Normas ANSI/TIA-568;
+            Cor: Azul;
+            Pares: com cabos de 4 pares
+13         trançados;
+            Composição: compostos de condutores
+           sólidos de cobre nu, 24 AWG, isolados
+           em polietileno especial e capa em PVC
+           retardante a chamas.
+
+                         ITENS
+      Serviço de instalação, montagem, passagem
+      de cabeamento, configuração e integração
+      tecnológica de todos os equipamentos e
+      insumos descritos nos Grupos e Itens deste
+      Termo de Referência (Itens 01 a 13, 15 e
+14
+      16), conforme layout técnico do Laboratório
+      Tecnológico de Videoconferência / Sala de
+      Treinamento do TCE-RR (ep. 1310285),
+      incluindo testes funcionais e calibração de
+      áudio e vídeo.
+      COMPUTADOR
+         1.Processador:
+              1. Compatível com arquitetura
+              x86 e possuir suporte a execução
+              de instruções de 32 ou 64 bits;
+              2. Possuir suporte ao conjunto de
+              instruções AES (Advanced
+              Encryption Standard);
+              3. Possuir no mínimo 20 (vinte)
+              núcleos reais;
+              4. Performance de, pelo menos,
+              40.000 (quarenta mil) pontos de
+
+
+Termo de Referência 1332418      SEI 004001/2026 / pg. 26
+                 benchmark, conforme resultados
+                 de desempenho disponíveis em:
+                 http://www.cpubenchmark.net/cpu_list.php.
+                 5. Não será permitido nenhum
+                 tipo de configuração especial para
+                 operação da CPU em velocidade
+                 superior à especificação de
+                 fábrica, seja qual for o motivo
+                 (overclocking);
+                 6. Não serão aceitos
+                 processadores descontinuados.
+           2. Memória RAM:
+               1. Mínimo de 32 GB de
+               memória RAM;
+               2. Só serão aceitos modelos
+               com dois pentes de 16GB;
+               3. Não serão aceitos modelos
+               com a memória soldada na
+               placa;
+               4. Desenvolvida com
+               tecnologia DDR5, ou superior,
+               e velocidade mínima de clock
+               de 4.400MHz;
+               5. Suporte a tecnologia Dual-
+               Channel.
+
+           3.Controladora de vídeo:
+                1. Placa de vídeo do tipo
+                dedicada;
+                2. Possuir, pelo menos, 8GB de
+                memória;
+                3. Possuir, no mínimo, duas
+                interfaces de vídeo para
+                utilização de, pelo menos, 2
+                (dois) monitores simultâneos.
+                4. Ser Compatível com DirectX
+                11, ou superior;
+           4.Placa-mãe/BIOS:
+                1. Possuir solução de
+                segurança contendo chip TPM
+                (Trusted Platform Module),
+                Versão mínima 1.2, integrado à
+                placa principal; 2. Permitir a
+                atualização da BIOS, inclusive
+                remotamente;
+                3. Possuir tecnologia de
+                monitoramento de
+                temperatura dos principais
+                componentes do computador;
+                4. Possuir controle de
+                permissões de acesso através
+                de senha;
+                5. Chipset deverá suportar
+                velocidade do barramento de
+                comunicação com o
+
+Termo de Referência 1332418   SEI 004001/2026 / pg. 27
+                processador na velocidade
+                nominal máxima suportada
+                pelo processador ofertado, não
+                utilizando a funcionalidade de
+                overclock;
+                6. Chipset deverá suportar
+                memória RAM do tipo
+                DDR5UDIMM com frequência
+                mínima de 4.400 MHz ou
+                superior, capaz de operar com
+                dois canais simultâneos (Dual-
+                Channel);
+           5. Unidade de armazenamento:
+                1.SSD (disco de estado sólido)
+                com capacidade de
+                armazenamento mínima de 1
+                TB M.2 PCIe NVME.
+           6. Interfaces:
+                1. O equipamento deverá
+                possuir, de fábrica, no mínimo
+                8 (oito) interfaces USB, das
+                quais:
+                      1. Pelo menos 2 (duas)
+                      dessas portas devem ser
+                      compatíveis com o padrão
+                      USB 3.2 ou superior;
+                      2. Pelo menos duas portas
+                      USB na face frontal do
+                      equipamento;
+                      3. Não serão aceitos
+                      adaptadores ou HUB de
+                      expansão.
+                2. Interface de rede
+                compatível com os padrões
+                Fast e Gigabit Ethernet, com
+                no mínimo 1 (um) conector RJ-
+                45, suportando o modo de
+                operação Full Duplex, auto-
+                sense, integrada à placa-mãe
+                ou em uma placa instalada em
+                conector (slot) PCI-E, possuindo
+                WOL (Wake On Lan) ativa,
+                totalmente compatível com os
+                padrões Ethernet IEEE 802.2 e
+                802.3;
+                3. Entrada para microfone e
+                saída de áudio para
+                headphones ou caixas
+                acústicas na parte frontal do
+                gabinete, sendo aceita
+                interface tipo combo.
+           7.Dispositivo de áudio:
+                1. Controladora de som
+                integrada à placa-mãe;
+
+Termo de Referência 1332418   SEI 004001/2026 / pg. 28
+                2. Compatível com o padrão
+                “High Definition Audio”.
+15
+           8. Fonte de alimentação:
+                1. Fonte de
+                alimentação/adaptador externo
+                para corrente alternada com
+                tensões de entrada de 110/220
+                VAC, com ajuste automático,
+                suficiente para suportar todos
+                os dispositivos internos na
+                configuração máxima admitida
+                pelo equipamento (placa
+                principal, interfaces, discos
+                rígidos, memória RAM e
+                demais periféricos);
+                2. Não serão aceitos
+                conversores ou
+                transformadores externos
+                visando atender às exigências
+                descritas para a fonte; 3.
+                Todos os cabos de alimentação
+                necessários para o pleno
+                funcionamento do
+                equipamento devem ser
+                fornecidos.
+           9. Teclado:
+                1. Do tipo USB, com cabo de
+                no mínimo 1,5 m (um metro e
+                cinquenta centímetros);
+                2. O equipamento deverá
+                funcionar corretamente
+                quando o Sistema Operacional
+                estiver configurado para o
+                Teclado Brasileiro ABNT II;
+                3. Com teclas Windows logo,
+                para acesso ao menu iniciar, e
+                de aplicações, para acesso ao
+                menu de atalhos (equivalente
+                ao botão direito do mouse);
+                4. A impressão sobre as teclas
+                deverá ser do tipo
+                permanente, não podendo
+                apresentar desgaste por
+                abrasão ou uso prolongado;
+                5. Permitir regulagem de
+                inclinação;
+                6. Possuir bloco numérico
+                separado das demais teclas.
+           10.Dispositivo Apontador
+           (mouse):
+                1. Utilizar tecnologia óptica;
+                2. Do tipo USB, em formato
+                ergonômico e de conformação
+                ambidestra, com botões
+
+Termo de Referência 1332418   SEI 004001/2026 / pg. 29
+                esquerdo, direito e central;
+                3. O botão central possibilitará
+                o uso da funcionalidade de
+                rolagem da tela;
+                4. Operar com resolução
+                mínima de 2000 dpi;
+                5. Deverá ser fornecido um
+                mousepad compatível com o
+                uso de dispositivo apontador
+                óptico
+           11.Gabinete:
+                1. Gabinete tipo torre;
+                2.Possuir sistema de
+                refrigeração em dimensões
+                que garantam adequada
+                refrigeração do processador e
+                demais componentes internos
+                ao gabinete, considerando a
+                operação na capacidade
+                máxima do processador em
+                ambiente não refrigerado;
+                3. Possuir botão liga/desliga na
+                parte frontal do gabinete;
+                4. Possuir alto-falante(s)
+                interno(s) e integrado(s);
+                5. Possuir luzes de indicação
+                na parte frontal do
+                equipamento, um para indicar
+                que o equipamento está ligado
+                e o outro para indicar a
+                atividade do disco rígido;
+                6. Cor predominante preta, ou
+                cinza
+           12. Sistema Operacional e
+           aplicativos:
+                1. Os equipamentos deverão
+                ser fornecidos com licenças do
+                Sistema Operacional Microsoft
+                Windows 11 Professional 64
+                bits ou versão superior, na
+                modalidade OEM, com todos os
+                recursos para garantir
+                atualizações de segurança
+                gratuitas durante todo o prazo
+                da garantia estabelecida pelo
+                fornecedor do equipamento;
+                2. O sistema operacional
+                deverá ser fornecido no idioma
+                Português BR, instalado e em
+                pleno funcionamento; 3.
+                Permitir a
+                reinstalação/recuperação do
+                Sistema através de partição na
+                unidade de armazenamento
+
+Termo de Referência 1332418   SEI 004001/2026 / pg. 30
+               SSD, ou acompanhado de
+               mídias de instalação e
+               recuperação do sistema e de
+               todos os seus drivers, além da
+               documentação técnica
+               necessária à instalação e
+               operação do equipamento.
+               4. Os drivers devem ser
+               disponibilizados em pendrive
+               e/ou mídia de CD/DVD e/ou a
+               partir de sítio na internet.
+           13.Garantia: 36 meses Premier.
+
+     Modelo de referência: ThinkStation P3
+     Intel Core i7-14700 vPro 32GB 1TB SSD
+     Windows 11 Pro ou superior ou de
+     melhor qualidade.
+
+
+
+
+Termo de Referência 1332418   SEI 004001/2026 / pg. 31
+      NOBREAK 3000VA (1860W)
+         1.Especificações:
+              1. Nobreak Interativo com
+              regulação on-line
+              2. Microprocessador: RISC/FLASH
+              de alta velocidade
+              3. Comunicação Inteligente:
+              padrões RS-232 e USB
+              (acompanha cabo USB tipo A-B)
+              4. PowerView Mobile:
+              Gerenciamento do Nobreak via
+              Smartphone.
+              5. Tensão: Bivolt automático
+              6. Tensão de saída: 115V
+              7. Tomadas: 10 tomadas padrão
+              NBR 14136 (6 tomadas 10 A + 4
+              tomadas 20 A)
+              8. Autoteste: Ao ser ligado,
+              realiza teste dos circuitos internos
+              e baterias
+              9. Leds: indicam o modo de
+              operação e nível de carga das
+              baterias (modo bateria) ou o nível
+              de potência de saída (modo
+16            rede).
+              10. Conector: Tipo engate rápido
+              para expansão de autonomia.
+              11. Fusível: Rearmável.
+              12. Fator de potência: 0,6
+              13.Potência Watts: 1860W
+         2.Proteções:
+              1. Curto-circuito no inversor
+              2. Surtos de tensão entre fase e
+              neutro
+              3. Sub/sobretensão da rede
+              elétrica. Na ocorrência destas, o
+              nobreak passa a operar em modo
+              bateria
+              4. Sobreaquecimento no inversor
+              e no transformador
+              5. Potência excedida com alarme
+              e posterior desligamento
+              6. Descarga total das baterias.
+
+      Modelo de referência: Nobreak SMS
+      3000VA Power Vision Bivolt 27747-NG ou
+      superior ou de melhor qualidade.
+
+
+
+
+Termo de Referência 1332418   SEI 004001/2026 / pg. 32
+             Documento assinado eletronicamente por VLADIMIR MARTINI MACHADO,
+             Integrante Administrativo, em 01/12/2026, às 11:53, conforme horário oficial
+             de Roraima, com fundamento na Resolução TCE/RR nº 06/2018, Portaria da
+             Presidência-TCE/RR nº 744/2017.
+
+
+             Documento assinado eletronicamente por CARLOS FERNANDO DE ARAUJO
+             FREIRE, Diretor(a), em 01/12/2026, às 11:55, conforme horário oficial de
+             Roraima, com fundamento na Resolução TCE/RR nº 06/2018, Portaria da
+             Presidência-TCE/RR nº 744/2017.
+
+
+             A autenticidade deste documento pode ser conferida no site
+             https://sei.tcerr.tc.br/autenticar, informando o código verificador 1332418 e o
+             código CRC A1BD05CA.
+
+
+
+Referência: Processo nº 004001/2026                                                 SEI nº 1332418
+
+
+
+
+                        Termo de Referência 1332418   SEI 004001/2026 / pg. 33
+

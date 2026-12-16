@@ -1,0 +1,276 @@
+                                                  DIRETORIA DE COMPRAS E CONTRATOS - DCC
+                                                          Avenida André Araújo, 679 |Manaus/AM| |
+                                                        |CEP 69060-000| Telefone (92) 98415-2526
+                                                                 E-mail: dcc@defensoria.am.def.br
+
+                         TERMO DE REFERÊNCIA N.º 267/2026
+                               PROCESSO N.º 26.0.000013406-5
+
+
+1. DOS DADOS DA INSTITUIÇÃO
+
+ÓRGÃO: DEFENSORIA PÚBLICA DO ESTADO DO AMAZONAS
+CNPJ (DEFENSORIA): 19.421.427/0001-91
+CNPJ (FUNDO ESPECIAL): 19.439.861/0001-07
+ENDEREÇO: Avenida André Araújo, n.º 679 – Aleixo
+CIDADE: Manaus         U.F.: AM      CEP: 69060-000
+DDD/FONE: (92) 98415-2526            E-mail: dcc@defensoria.am.def.br
+
+
+2. DO OBJETO
+2.1. Aquisição de unidades de armazenamento do tipo SSD, a fim de atender às demandas da
+Defensoria Pública do Estado do Amazonas, conforme especificações constantes no item 4 deste
+Termo de Referência.
+3. DA JUSTIFICATIVA
+3.1. A presente aquisição se faz necessária, a fim de atender às demandas de manutenção e
+recuperação dos equipamentos de informática da Defensoria Pública do Estado do Amazonas.
+
+3.2. A aquisição visa, principalmente, melhorar o desempenho dos equipamentos que ainda
+utilizam HDs mecânicos e apresentam lentidão na inicialização dos sistemas operacionais e na
+execução dos programas institucionais, especialmente após a instalação de atualizações,
+evitando, quando possível, a necessidade de substituição desses equipamentos por novos. Essa
+medida contribuirá para prolongar a vida útil dos equipamentos e proporcionar maior
+economicidade à Administração Pública, mediante o melhor aproveitamento dos recursos já
+disponíveis.
+
+3.3. A substituição dos HDs mecânicos por unidades SSD proporcionará melhoria significativa no
+desempenho dos equipamentos, especialmente na inicialização dos sistemas operacionais, na
+abertura de programas e na execução das aplicações institucionais.
+
+3.4. Por se tratar de contratação direta de baixa complexidade, dispensou-se a elaboração do
+Estudo Técnico Preliminar, nos moldes do art. 72, I, da Lei n.º 14.133/2021, bem como art. 51, IV,
+da Resolução n.º 22/2024/CSDPEAM, de modo que não haverá prejuízos ao processo de
+dispensa e, ainda, proporcionará maior celeridade à tramitação.
+4. DAS ESPECIFICAÇÕES
+
+                                                                   Valor Unit.     Valor Total
+     Item              Descrição               Unid.     Qtde.
+                                                                      (R$)            (R$)
+               TERMO DE REFERÊNCIA DCC 267 (0737563)       SEI 26.0.000013406-5 / pg. 1
+             Unidade de armazenamento
+             SSD, capacidade mínima de
+             120 GB, interface SATA III (6
+             Gb/s), formato 2,5 polegadas,
+       01    tecnologia de memória flash,        Unid.     56         225,00         12.600,00
+             sem       partes     móveis    e
+             compatível         com        os
+             equipamentos de informática da
+             Instituição.
+                           Valor Total da Contratação (R$)                           12.600,00
+
+5. DA FUNDAMENTAÇÃO LEGAL
+5.1. O processo se dará por contratação direta, especificamente, dispensa de licitação por valor,
+prevista no artigo 75, II, da Lei n.º 14.133/2021.
+6. DA JUSTIFICATIVA DO PREÇO
+6.1. Para definição do valor global estimado da contratação, adotou-se como parâmetro a
+pesquisa direta com, no mínimo, 03 (três) fornecedores, mediante solicitação formal de coleta de
+preços, conforme consta em anexo.
+
+6.2. Dessa forma, a fim de cumprir o que determina o art. 23, §1.º, IV, da Lei n.º 14.133/21 e o art.
+74, IV, da Resolução n.º 22/2024/CSDPEAM, foi feita pesquisa em sítios eletrônicos de domínio
+amplo, com intuito de levantar, no mercado, empresas que atuam em estrita conformidade com o
+objeto demandado (ou equivalente), de modo a garantir que as propostas apresentadas estejam
+em consonância com as condições e prazos previsto neste Termo de Referência.
+
+6.3. Frisa-se, também, que foi encaminhada coleta de preços para empresas que já prestaram
+serviços para esta Defensoria Pública do Estado do Amazonas, as quais possuem histórico de
+idoneidade, perante esta Instituição, bem como se encontram habilitadas para exercer as
+atividades requeridas neste documento.
+
+6.4. É válido informar que, quando da pesquisa de preços, esta Diretoria de Compras e Contratos
+solicitou orçamentos de 08 (oito) possíveis fornecedores para obtenção de 03 (três) propostas de
+preços válidas. Tal solicitação ocorreu por intermédio de encaminhamento de e-mails e contato
+telefônico, conforme anexo.
+
+6.5. Ademais, após análise das propostas de preços encaminhadas, verificou-se que os valores
+previamente estimados da contratação estão compatíveis com os valores praticados pelo
+mercado, consideradas as quantidades a serem contratadas, a potencial economia de escala e as
+peculiaridades do local de entrega do objeto.
+7. DA HABILITAÇÃO
+7.1. Com fulcro no art. 70, III, da Lei n.º 14.133/2021, foi dispensada a documentação relativa à
+habilitação técnica (art. 67, da Lei n.º 14.133/2021), haja vista as características do objeto, bem
+como do valor da contratação.
+8. DO FORNECIMENTO DO OBJETO
+8.1. O fornecimento do objeto deverá ocorrer em perfeitas condições, no prazo máximo de 10
+
+               TERMO DE REFERÊNCIA DCC 267 (0737563)        SEI 26.0.000013406-5 / pg. 2
+(dez) dias úteis, contados a partir do recebimento da Nota de Empenho, que deverá ser enviada
+à CONTRATADA por e-mail, com confirmação de leitura.
+
+8.2. A CONTRATADA será responsável pelo transporte do objeto desde o local de sua fabricação,
+conforme o caso, até o local de entrega, na Gerência de Patrimônio e Almoxarifado , situada na
+Rua Albano de Melo, n.º 179, Parque 10 de Novembro, Manaus/AM, CEP: 69.055-692, de 2ª a 6ª
+feira, com horário previamente agendado das 08h às 13h, através do telefone (92) 98409-0340.
+9. DO RECEBIMENTO DO OBJETO
+9.1. O recebimento do objeto será feito em duas etapas:
+
+   I - Provisoriamente, para efeito de posterior verificação da conformidade do objeto entregue
+   com a especificação. Nessa etapa, o servidor designado procederá com o recebimento do
+   objeto, limitando-se a verificar o discriminado na Nota Fiscal, fazendo constar no canhoto e no
+   verso da Nota Fiscal a data da entrega e, se for o caso, as irregularidades observadas;
+
+   II - Definitivamente, no prazo de até 10 (dez) dias úteis, contados do recebimento provisório.
+   Nessa etapa, o servidor designado verificará as especificações do objeto entregue em face ao
+   exigido neste Termo de Referência.
+10. DAS OBRIGAÇÕES DA CONTRATADA
+10.1. Responder pelos vícios e defeitos do objeto e assumir os gastos e despesas que se fizerem
+necessários para o adimplemento das obrigações decorrentes da contratação.
+
+10.2. Não transferir a outrem, no todo ou em parte, o objeto da presente contratação sem prévia e
+expressa autorização da Defensoria Pública do Estado do Amazonas, sob pena de rescisão.
+
+10.3. Nos casos em que houver a impossibilidade da entrega do objeto solicitado, dentro do prazo
+estipulado, em decorrência de caso fortuito ou de força maior, o fornecedor deverá comunicar tais
+fatos à DPE/AM, apresentando os documentos, se houver, e as devidas justificativas.
+
+10.3.1. A Administração analisará os documentos/justificativas apresentados pela CONTRATADA
+e, conforme o caso, poderá prorrogar, por igual período, o prazo inicialmente fixado ou outro
+acordado entre as partes.
+
+10.4. Indicar preposto para representá-la durante toda a execução do objeto deste Termo de
+Referência.
+
+10.5. Entregar à CONTRATANTE a respectiva Nota Fiscal do objeto em questão, a qual deverá
+ser posteriormente atestada pelo fiscal da contratação.
+
+10.6. Manter, durante a execução do objeto, o cumprimento das obrigações assumidas, bem como
+as condições de habilitação e qualificação exigidas na contratação.
+11. DAS OBRIGAÇÕES DA CONTRATANTE
+11.1. Permitir o acesso, acompanhar e fiscalizar o cumprimento das obrigações da
+CONTRATADA, de forma a assegurar as condições exigidas neste Termo de Referência.
+
+11.2. Anotar em registro próprio e notificar a CONTRATADA, por escrito, a ocorrência de
+eventuais imperfeições, defeitos de fabricação e avarias no objeto, fixando prazo para a sua
+
+              TERMO DE REFERÊNCIA DCC 267 (0737563)        SEI 26.0.000013406-5 / pg. 3
+reposição.
+
+11.3. Efetuar o pagamento no prazo previsto.
+12. DAS SANÇÕES ADMINISTRATIVAS
+12.1. A CONTRATADA será responsabilizada administrativamente, ainda que se trate de
+contratação direta, nos termos do art. 155, da Lei n.º 14.133/2021, pelas infrações abaixo:
+
+    I - dar causa à inexecução parcial do contrato;
+
+    II - dar causa à inexecução parcial do contrato que cause grave dano à Administração, ao
+    funcionamento dos serviços públicos ou ao interesse coletivo;
+
+    III - dar causa à inexecução total do contrato;
+
+    IV - deixar de entregar a documentação exigida;
+
+    V - não manter a proposta, salvo em decorrência de fato superveniente devidamente
+    justificado;
+
+    VI - não celebrar o contrato ou não entregar a documentação exigida para a contratação,
+    quando convocado dentro do prazo de validade de sua proposta;
+
+    VII - ensejar o retardamento da execução ou da entrega do objeto da contratação sem motivo
+    justificado;
+
+    VIII - apresentar declaração ou documentação falsa ou prestar declaração falsa durante a
+    execução do contrato;
+
+    IX - fraudar a contratação ou praticar ato fraudulento na execução do contrato;
+
+    X - comportar-se de modo inidôneo ou cometer fraude de qualquer natureza;
+
+    XI - praticar atos ilícitos com vistas a frustrar os objetivos da contratação;
+
+    XII - praticar ato lesivo previsto no art. 5º da Lei nº 12.846, de 1º de agosto de 2013.
+
+12.2. Serão aplicadas ao responsável pelas infrações administrativas as seguintes sanções:
+
+    I - advertência;
+
+    II - multa;
+
+    III - impedimento de licitar e contratar;
+
+    IV - declaração de inidoneidade para licitar ou contratar.
+
+12.2.1. A sanção de advertência será aplicada exclusivamente pela infração administrativa de dar
+causa à inexecução parcial do contrato, quando não se justificar a imposição de penalidade mais
+grave;
+
+12.2.2. A sanção de multa não poderá ser inferior a 0,5% (cinco décimos por cento) nem superior
+a 30% (trinta por cento) do valor do contrato celebrado com contratação direta;
+
+12.2.3. A sanção de impedimento de licitar e contratar será aplicada ao responsável pelas
+infrações administrativas previstas nos incisos II, III, IV, V, VI e VII do subitem 12.1, quando não
+se justificar a imposição de penalidade mais grave, e impedirá o responsável de licitar ou contratar
+
+                   TERMO DE REFERÊNCIA DCC 267 (0737563)       SEI 26.0.000013406-5 / pg. 4
+no âmbito da Administração Pública direta e indireta do ente federativo que tiver aplicado a
+sanção, pelo prazo máximo de 3 (três) anos;
+
+12.2.4. A sanção de declaração de inidoneidade para licitar ou contratar será aplicada ao
+responsável pelas infrações administrativas previstas nos incisos VIII, IX, X, XI e XII do subitem
+12.1, bem como pelas infrações administrativas previstas nos incisos II, III, IV, V, VI e VII do
+subitem 12.1 que justifiquem a imposição de penalidade mais grave que a sanção referida no
+subitem 12.2.3, e impedirá o responsável de licitar ou contratar no âmbito da Administração
+Pública direta e indireta de todos os entes federativos, pelo prazo mínimo de 3 (três) anos e
+máximo de 6 (seis) anos.
+
+12.3. As sanções previstas nos incisos I, III e IV do subitem 12.2 poderão ser aplicadas
+cumulativamente com a prevista no inciso II do subitem 12.2.
+
+12.4. A aplicação das sanções previstas no subitem 12.2 não exclui, em hipótese alguma, a
+obrigação de reparação integral do dano causado à Administração Pública.
+13. DO CRONOGRAMA DE DESEMBOLSO
+
+              Forma de pagamento                               Valor Total (R$)
+                  Única e global                                  12.600,00
+
+14. DA FORMA DE PAGAMENTO
+14.1. A forma de pagamento dar-se-á mediante apresentação de Nota Fiscal acompanhada das
+certidões negativas de débito junto às Fazendas Municipal, Estadual, Federal, de Débitos
+Trabalhistas e regularidade junto ao Fundo de Garantia por Tempo de Serviço-FGTS, conforme
+art. 68, incisos III a V, da Lei n.º 14.133/2021 c/c art. 205, da Resolução n.º 22/2024/CSDPEAM.
+
+14.2. Ademais, o pagamento ocorrerá no prazo de até 30 (trinta) dias após a entrega do objeto,
+momento em que será obrigatória a apresentação da documentação fiscal, a fim de que
+posteriormente seja devidamente atestada pelo fiscal da contratação.
+15. DA DECLARAÇÃO DO SOLICITANTE
+15.1. Declaramos que este Termo de Referência está de acordo com a Lei n.º 14.133/2021 e a
+Resolução n.º 22/2024/CSDPEAM.
+16. DAS ASSINATURAS
+
+                                   ELABORADO/REVISADO POR:
+
+
+                           Adriane Braga Fernandes da Silva Tayah
+                               Assistente Técnica de Defensoria
+
+                                    Rosana de Souza Queiroz
+                                      Gerente de Compras
+
+
+                           DIRETORIA DE COMPRAS E CONTRATOS
+
+
+              TERMO DE REFERÊNCIA DCC 267 (0737563)        SEI 26.0.000013406-5 / pg. 5
+                       Carol Regina Xavier Rocha
+                     Diretora de Compras e Contratos
+
+
+
+
+Documento assinado eletronicamente por CAROL REGINA XAVIER ROCHA, Defensor
+Público, em 26/11/2026, às 15:09, conforme art. 1º, III, "b", da Lei 11.419/2006.
+
+
+Documento assinado eletronicamente por ROSANA DE SOUZA QUEIROZ, Analista em
+Gestão Especial de Defensoria, em 26/11/2026, às 15:16, conforme art. 1º, III, "b", da Lei
+11.419/2006.
+
+
+A autenticidade do documento pode ser conferida no site Conferência de Autenticidade de
+Documentos - SEI DPE AM informando o código verificador 0737563 e o código CRC
+FE418C8B.
+
+
+
+
+  TERMO DE REFERÊNCIA DCC 267 (0737563)           SEI 26.0.000013406-5 / pg. 6
+

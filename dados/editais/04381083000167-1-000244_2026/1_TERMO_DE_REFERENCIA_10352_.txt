@@ -1,0 +1,961 @@
+                                                      SEÇÃO DE INFRAESTRUTURA - MANUTENÇÃO
+
+                                                                                                               Porto Velho, 30 de novembro de 2026.
+
+                                                                    TERMO DE REFERÊNCIA
+
+
+1. IDENTIFICAÇÃO
+
+
+Unidade interessada: Seção Gráfica (SEGRAF).
+Unidade competente: Seção de Infraestrutura – Manutenção (SEINF-MANUT).
+Responsável pela demanda:
+César Afonso da Fonseca Salomão - Cad. 53176 – Manutenção/SEINF
+
+
+2. DA INTRODUÇÃO E BASE LEGAL
+O presente Termo de Referência tem por finalidade caracterizar a contratação a ser realizada por meio de contratação direta, na hipótese de
+dispensa pelo valor, com fundamento na Lei Federal nº 14.133/2021, no Decreto Estadual nº 28.874/2024, na Lei nº 8.078/1990 (Código de
+Defesa do Consumidor), Resolução nº 05/2026-PGJ, Resolução nº 25/2026-PGJ e demais normas aplicáveis ao objeto.
+Como fundamentos da contratação, deverão ser observados o princípio constitucional da isonomia, a seleção da proposta mais vantajosa
+para a Administração Pública e o processamento e julgamento em estrita conformidade com os princípios da legalidade, impessoalidade,
+moralidade, igualdade, publicidade, probidade administrativa, vinculação ao instrumento convocatório e julgamento objetivo, entre outros
+que lhes sejam correlatos.
+
+
+3. IDENTIFICAÇÃO DA DEMANDA
+3.1 DO OBJETO
+(Art. 6º, XXIII, alínea “a”, da Lei nº 14.133/2021)
+
+Aquisição de Nobreak (UPS) do tipo Online, Dupla Conversão, Onda Senoidal Pura, com capacidade mínima de 10 kVA, entrada e saída em
+220V, destinado à proteção elétrica e ao condicionamento de energia da impressora plana UV LED Firejet Galaxy, para atender as
+necessidades do Ministério Público do Estado de Rondônia, a pedido da Unidade SEGRAF, conforme especificações detalhadas neste
+Termo de Referência.
+A descrição do objeto foi elaborada a partir de pesquisas referenciais de mercado que atendam às necessidades do MPRO, sem
+direcionamento de marcas/modelos, observados os requisitos de qualidade, rendimento, compatibilidade, durabilidade e segurança, bem
+como os Requisitos Técnicos de instalação da impressora informados pelo fabricante (SEI nº 2623312).
+
+
+3.2 Das Especificações Técnicas e quantitativos
+
+
+                                 ITEM                        ESPECIFICAÇÃO                       UNID. DE MEDIDA    QUANT.
+                                              Aquisição de Nobreak (UPS) com as
+                                              seguintes características:
+
+                                                      Tecnologia Online de Dupla Conversão
+                                                      (True Online);
+                                                      Forma de onda senoidal pura;
+                                                      Potência ativa de saída mínima de 10 kW
+                                                      (ex.: 10 kVA com fator de potência 1,0),
+                                                      admitindo-se equipamento de maior
+                                                      potência aparente (kVA) com fator de
+                                                      potência inferior, desde que atendida a
+                                                      potência ativa mínima;
+                                                      Entrada e saída monofásicas em 220 V;
+                                                      Fator de potência compatível com cargas
+                                                      críticas;
+                                                      Proteção contra subtensão, sobretensão,
+
+            Termo de Referência - Nota de Empenho 2651216                                   SEI 19.25.110001000.0019450/2026-56 / pg. 1
+                                       1                   surtos, variações de frequência e                 UND             01
+                                                           interrupções no fornecimento de energia;
+                                                           Sistema de gerenciamento e
+                                                           monitoramento básico, original de
+                                                           fábrica, com indicação do estado de
+                                                           funcionamento e alarmes;
+                                                           Banco de baterias com autonomia
+                                                           mínima de 15 (quinze) minutos,
+                                                           considerando o nobreak operando com
+                                                           100% de sua potência ativa nominal,
+                                                           devendo a quantidade, a capacidade e a
+                                                           configuração das baterias ser
+                                                           dimensionadas pelo fabricante para
+                                                           atender à autonomia exigida;
+                                                           Equipamento novo, sem uso anterior,
+                                                           acompanhado de manuais, acessórios e
+                                                           garantias do fabricante.
+
+
+
+
+3.3 Classificação do objeto
+O objeto desta contratação caracteriza-se como aquisição de bem comum, de natureza não complexa, cujas características, especificações,
+padrões de qualidade e condições de fornecimento podem ser definidos objetivamente por meio deste Termo de Referência, com base em
+parâmetros usualmente adotados no mercado. A classificação do objeto decorre de suas características e da forma de execução requerida,
+independentemente do procedimento de contratação adotado, devendo sua execução observar integralmente as condições e especificações
+estabelecidas neste instrumento.
+A classificação como comum não se confunde com a complexidade do objeto. O que deve ser verificado é a possibilidade de seus padrões
+de desempenho e qualidade serem definidos objetivamente em especificações usualmente adotadas no mercado, o que fica evidente no
+presente Termo de Referência.
+
+
+3.4. Parcelamento do Objeto
+(Art. 18, §1º, VIII; Art. 40, V, alínea “b”, da Lei nº 14.133/2021)
+
+A contratação será estruturada em item único, considerando que o objeto consiste em 01 (um) equipamento destinado à proteção de uma
+única impressora, cujo nobreak e respectivo banco de baterias compõem solução técnica integrada, dimensionada em conjunto para a
+potência exigida pelo fabricante da impressora. A unidade avaliou a possibilidade de fracionamento e concluiu que sua adoção acarretaria
+incompatibilidade técnica entre os componentes e prejuízo ao funcionamento da solução, razão pela qual se mostra mais adequada a
+contratação conjunta do objeto.
+
+
+3.5. Tipo de Serviço
+(Art. 6º, XV e XVI, da Lei nº 14.133/2021)
+
+Em virtude da natureza do objeto, a presente contratação refere-se à aquisição de bem, não se enquadrando no conceito de prestação de
+serviço, tampouco de serviço contínuo, uma vez que a necessidade administrativa será atendida com a entrega do objeto, nos termos das
+especificações estabelecidas neste Termo de Referência.
+
+
+3.6. Catálogo Eletrônico de Padronização
+(Art. 19 § 2º e art. 40, § 1º, I, da Lei nº 14.133/2021)
+
+Justifica-se a não utilização de catálogo eletrônico de padronização, em atendimento ao Art. 19 § 2º e art. 40 da Lei 14133/21, visto que, em
+consulta ao referido "Catálogo Eletrônico de Padronização" do "Portal Nacional de Contratações Públicas (PNCP)" não consta o item da
+presente contratação.
+
+
+4. JUSTIFICATIVAS
+(Art. 6º, XXIII, alínea “b”, da Lei nº 14.133/2021)
+
+
+
+4.1 Da necessidade da contratação
+Durante a aquisição da Impressora Firejet Galaxy UV LED, objeto do processo SEI Nº 19.25.110001000.0017311/2026-19, foi identificada,
+conforme os Requisitos Técnicos (2623312), a obrigatoriedade da utilização de sistema de proteção elétrica do tipo nobreak online, dupla
+conversão e onda senoidal pura, como condição para o adequado funcionamento, a proteção dos componentes eletrônicos e a manutenção da
+garantia da impressora. A inexistência dessa solução inviabiliza o atendimento integral às condições exigidas pelo fabricante e expõe a
+impressora aos riscos decorrentes de oscilações, surtos e interrupções no fornecimento de energia elétrica.
+Dessa forma, justifica-se a aquisição do nobreak, a fim de viabilizar a instalação da impressora destinada à Seção Gráfica (SEGRAF),
+unidade responsável pela produção de materiais gráficos institucionais do MPRO. De forma indireta, a contratação beneficiará todas as
+unidades da instituição que utilizam os serviços gráficos, de comunicação visual e de impressão especializada produzidos pelo parque
+gráfico institucional.
+
+             Termo de Referência - Nota de Empenho 2651216                                        SEI 19.25.110001000.0019450/2026-56 / pg. 2
+O nobreak proporcionará maior segurança operacional à impressora, reduzindo os riscos de danos causados por oscilações e interrupções no
+fornecimento de energia elétrica. Contribuirá, ainda, para a preservação do investimento realizado na aquisição da impressora, para a
+continuidade das atividades da SEGRAF, para a redução de custos com eventuais manutenções corretivas e para o atendimento das
+exigências técnicas do fabricante.
+
+
+4.2 Justificativa do quantitativo
+( Art. 40 inciso III, da Lei 14.133/21)
+
+A presente contratação teve como base para estipular o quantitativo solicitado de 01 (um) nobreak a necessidade de proteção elétrica de um
+único equipamento, a impressora plana UV LED Firejet Galaxy, adquirida por meio do processo SEI nº 19.25.110001000.0017311/2026-
+19 e não integrante desta contratação, conforme os Requisitos Técnicos de instalação informados pelo fabricante (2623312) e a manifestação
+técnica da SEINF (SEI 2638382).
+
+5. ENQUADRAMENTO COM O PLANO ANUAL (PCA)
+O objeto desta contratação não foi previsto no “Plano de Contratações Anual”, entretanto, trata-se de demanda indispensável para as
+atividades do MPRO, cuja inclusão no PCA foi devidamente autorizada pelo Secretário-Geral, conforme tramitações dos autos através da
+Autorização (2627377).
+
+
+6. DA GARANTIA DO OBJETO E ASSISTÊNCIA TÉCNICA
+
+
+6.1. Prazo e Vigência da Garantia:
+O prazo de garantia do objeto será de, no mínimo, 12 (doze) meses, contado a partir do primeiro dia útil subsequente à data do seu
+recebimento definitivo.
+6.1.1. A garantia do objeto possui prazo de vigência próprio e desvinculado do prazo da contratação, permitindo a aplicação de penalidades
+em caso de descumprimento de suas condições, mesmo após expirada a vigência contratual.
+
+
+6.2. Condições de Cumprimento da Garantia:
+a) A garantia abrange as providências necessárias ao saneamento de vícios ou defeitos do objeto, incluindo reparos, ajustes e substituição de
+componentes viciados ou defeituosos, prestados diretamente pela contratada ou por meio de rede credenciada/autorizada.
+b) As peças que apresentarem vício ou defeito deverão ser substituídas por outras novas, de primeiro uso e originais, que apresentem padrões
+de qualidade e desempenho iguais ou superiores aos das peças utilizadas na fabricação do equipamento.
+c) Uma vez notificada, a contratada realizará a reparação ou substituição dos bens no prazo de até 10 (dez) dias úteis, contados a partir da
+data de recolhimento ou retirada do bem das dependências do MPRO pela contratada ou por sua rede credenciada.
+d) O prazo indicado na alínea "c" poderá ser prorrogado uma única vez, por igual período, mediante solicitação escrita e justificativa
+fundamentada da contratada, sujeita à aceitação do MPRO.
+e) Na hipótese de prorrogação do prazo, a contratada deverá disponibilizar bem equivalente, de especificação igual ou superior ao fornecido,
+para utilização em caráter provisório pelo MPRO, garantindo a continuidade dos trabalhos administrativos durante a execução dos reparos.
+f) Decorrido o prazo para reparo sem o atendimento da solicitação ou sem a apresentação de justificativa aceita pelo MPRO, fica a
+Administração autorizada a contratar empresa diversa para executar os reparos ou a substituição do bem/componentes, exigindo da
+contratada o ressarcimento integral dos custos decorrentes, sem que isso acarrete a perda da garantia.
+g) Todos os custos de transporte, frete, embalagem e deslocamento dos bens cobertos pela garantia serão de responsabilidade exclusiva da
+contratada.
+
+
+6.3 Assistência Técnica
+6.3.1 Tendo em vista a natureza do objeto contratado, não haverá contratação de serviços autônomos de assistência técnica.
+6.3.2 Eventuais defeitos, incorreções ou vícios apresentados pelo bem serão saneados exclusivamente sob o regime da Garantia do Objeto,
+mediante reparo ou substituição do produto pela contratada.
+
+
+7. DA DESCRIÇÃO DA SOLUÇÃO COMO UM TODO
+A solução proposta consiste na aquisição de bem, novo e em perfeitas condições de uso, conforme especificações técnicas estabelecidas
+neste Termo de Referência, destinado a atender à necessidade identificada pela Administração. O fornecimento deverá ocorrer de forma
+integral e adequada às condições de funcionamento do ambiente administrativo, observados os requisitos de qualidade, desempenho,
+segurança e durabilidade. A solução contempla a entrega e a garantia do objeto, assegurando o pleno atendimento da demanda e a adequada
+utilização do bem adquirido, não integrando o objeto desta contratação os serviços de instalação.
+
+
+7.1 Logística reversa/Destinação de Resíduos
+Não se aplica logística reversa/destinação de resíduos na presente contratação.
+
+
+7.2 Treinamento
+
+             Termo de Referência - Nota de Empenho 2651216                   SEI 19.25.110001000.0019450/2026-56 / pg. 3
+Não se aplicam condições de treinamento à presente contratação.
+
+
+8. REQUISITOS DA CONTRATAÇÃO
+(Art. 6º, XXIII, alínea “d”, da Lei nº 14.133/2021)
+
+8.1. Sustentabilidade
+Quando compatível com a natureza do objeto, a contratada deverá observar, na execução do objeto, critérios de sustentabilidade e de
+economicidade, em conformidade com os princípios e objetivos previstos nos arts. 5º e 11, inciso IV, da Lei nº 14.133/2021, especialmente
+aqueles relacionados ao uso racional dos recursos naturais, à redução de desperdícios, à eficiência no consumo de insumos e à minimização
+de impactos ambientais.
+
+
+8.2. Indicação de Marca/Modelo
+Não há necessidade de indicação de marca ou modelo referencial na presente contratação, uma vez que o objeto pode ser adequadamente
+descrito por meio de especificações técnicas objetivas, suficientes para assegurar a qualidade, o desempenho e o atendimento à necessidade
+da Administração, sem prejuízo à competitividade do certame.
+
+
+8.3. Vedação de Marca/Produto
+Não há, na presente contratação, qualquer vedação expressa à marca ou modelo, uma vez que não foi identificado processo administrativo
+prévio que justifique a exclusão de produtos ou fabricantes específicos.
+
+
+8.4. Exigência de Amostra
+Não será exigida a apresentação de amostra, prova de conceito, protótipo ou procedimento equivalente na presente contratação, uma vez que
+as especificações técnicas estabelecidas neste Termo de Referência são suficientes para assegurar a adequada avaliação da conformidade e
+da qualidade do objeto a ser fornecido.
+
+
+8.5 Referências Técnicas
+a) Na presente contratação, deverão ser observados os seguintes normativos técnicos:
+I. ABNT NBR 15204 – Conversor a semicondutor – Sistema de alimentação de potência ininterrupta, com saída em corrente alternada
+(nobreak) – Segurança e desempenho.
+
+
+8.6 Benefícios para ME/EPP
+Visto que o valor do item desta contratação é igual ou inferior a R$ 80.000,00 (oitenta mil reais), a presente contratação destina-se
+EXCLUSIVAMENTE à participação de Microempresas (ME) e Empresas de Pequeno Porte (EPP), nos termos dos arts. 47 e 48, I, da Lei
+Complementar nº 123/2006.
+
+
+9. PARTICIPAÇÃO DE CONSÓRCIO
+(Art. 15 da Lei nº 14.133/2021)
+
+a) Fica vedada a participação de empresas reunidas sob a forma de consórcio, considerando que, após análise das características e condições
+de execução do objeto, não se identificou, no caso concreto, a necessidade de conjugação de esforços entre empresas para o adequado
+cumprimento das obrigações decorrentes da contratação, não se mostrando necessária, portanto, a admissão de participação em consórcio.
+b) Tendo em vista que é prerrogativa do Poder Público, na condição de contratante, permitir a participação,
+ou não, de empresas constituídas sob a forma de consórcio, com as devidas justificativas, conforme se
+depreende da literalidade do texto do artigo 15, da Lei Federal nº 14.133/2021, e, ainda, do entendimento
+contido no Acórdão TCU nº 1316/2010, que atribui à Administração a prerrogativa de autorizar a admissão de
+consórcios em licitações por ela promovidas, pelos motivos já expostos, conclui-se que a vedação da
+participação de empresas constituídas em consórcio, neste certame, é o que melhor atende ao interesse
+público, por prestigiar os princípios da competitividade, economicidade e moralidade.
+
+
+10. DA VISTORIA
+(Art. 63, §§2º, 3º e 4º, da Lei nº 14.133/2021)
+
+Em razão da natureza do objeto, não se aplica a exigência de vistoria nesta contratação.
+
+
+11. DO MODELO DE EXECUÇÃO DO OBJETO
+ (Art. 6º, XXIII, alínea “e”, da Lei nº 14.133/2021)
+
+
+
+11.1 Prazo de Entrega/Execução
+O prazo de entrega do objeto será de 30 (trinta) dias contados a partir do envio da nota de empenho à contratada. A entrega deverá ser
+integral.
+
+
+            Termo de Referência - Nota de Empenho 2651216                    SEI 19.25.110001000.0019450/2026-56 / pg. 4
+11.1.1 Pedidos de Prorrogação do Prazo de Entrega
+a) Impossibilitada de cumprir o prazo de entrega, a contratada deverá formalizar pedido de prorrogação de
+prazo ao gestor, com antecedência mínima de 05 (cinco) dias antes do encerramento do prazo, o qual deverá
+estar instruído com, no mínimo:
+       I. Identificação do objeto;
+       II. Número da Nota de Empenho e identificação do processo da contratação;
+       III. Razões que impossibilitaram o cumprimento do prazo e justificativa para a prorrogação pretendida;
+       IV. Documentação comprobatória dos fatos alegados;
+       V. Indicação do novo prazo a ser cumprido.
+b) A prorrogação do prazo de execução do objeto se consubstancia em medida excepcional, logo, eventual
+pedido de prorrogação será apreciado com base na justificativa apresentada, na documentação comprobatória
+acostada e no interesse público envolvido, ficando a critério do MPRO o seu deferimento.
+c) A inexecução ou o descumprimento da obrigação poderá ser objeto de apuração, mediante processo
+administrativo conduzido sob o crivo da ampla defesa e do contraditório, sem prejuízo da aplicação das
+sanções administrativas cabíveis, se for o caso.
+d) Serão considerados intempestivos os pedidos de prorrogação efetuados após a expiração do prazo de
+entrega.
+e) O descumprimento do disposto nos itens anteriores facultará ao MPRO a adoção de medidas
+objetivando a extinção contratual, incorrendo a Contratada nas sanções administrativas cabíveis.
+
+
+11.2 Local de Entrega/Execução
+O local de entrega será no edifício garagem do MPRO (Torre III – Estacionamento MPRO / Térreo), em frente ao prédio sede do MPRO,
+situado à Rua Jamari, nº 1556, bairro Olaria, na cidade de Porto Velho – CEP: 76.801-917, no horário compreendido entre 7h e 14h, aos
+cuidados do Servidor Marcos Henrique Mendes de Oliveira – Unidade SEGRAF – Ramal (69) 3216-3814.
+
+
+11.3 Quantitativos Mínimos
+a) A quantidade mínima a ser cotada pelos fornecedores deverá ser igual à quantidade total prevista para cada item desta contratação.
+b) Não serão aceitas propostas parciais ou para quantidades inferiores às estabelecidas neste Termo.
+c) A exigência de que a quantidade mínima a ser cotada pelos fornecedores seja igual à quantidade total prevista visa garantir a eficiência e a
+economicidade do processo de contratação, pelos seguintes motivos:
+       I. Economia de escala: ao exigir que os fornecedores apresentem propostas para a totalidade de cada item da contratação, é possível
+       obter preços mais competitivos devido à economia de escala, pois os contratados podem planejar e otimizar a produção e a logística,
+       reduzindo custos e repassando essas economias ao MPRO;
+       II. Simplificação do processo: a exigência de cotação para a quantidade total de cada item simplifica o processo de avaliação das
+       propostas, uma vez que todas as ofertas serão comparáveis em termos de quantidade e escopo, facilitando a análise e a escolha da
+       proposta mais vantajosa;
+       III. Garantia de fornecimento e qualidade: ao assegurar que a contratada será responsável por toda a quantidade necessária, evita-se a
+       fragmentação do fornecimento, o que pode gerar inconsistências na qualidade dos produtos ou serviços e dificuldades na gestão das
+       contratações, já que diferentes fornecedores podem ter padrões de qualidade variados, o que pode impactar negativamente o resultado
+       da contratação;
+       IV. Redução de riscos: a contratação de um único fornecedor para a totalidade de cada item reduz os riscos associados à dependência de
+       múltiplos fornecedores, como atrasos, falhas na entrega e problemas de coordenação;
+       V. Transparência e competitividade: a exigência de cotação para a quantidade total de cada item promove a transparência e a
+       competitividade da contratação, uma vez que todos os licitantes estarão sujeitos às mesmas condições e critérios de avaliação.
+
+
+12. PROCEDIMENTOS AUXILIARES
+(Art. 78 da Lei nº 14.133/2021)
+
+Nos termos do art. 78 da Lei nº 14.133/2021, a presente contratação não será precedida da utilização de procedimentos auxiliares, uma vez
+que, em razão da natureza do objeto, da forma de contratação adotada e das características da demanda, não se mostra necessária a adoção de
+instrumentos auxiliares.
+Assim, a contratação será processada diretamente por meio do procedimento escolhido, observadas as disposições legais e regulamentares
+aplicáveis.
+
+
+13. DO MODELO DE GESTÃO DA CONTRATAÇÃO
+
+
+13.1 Subcontratação
+(Art. 122, §2º, da Lei nº 14.133/2021)
+
+
+            Termo de Referência - Nota de Empenho 2651216                    SEI 19.25.110001000.0019450/2026-56 / pg. 5
+Não será admitida a subcontratação, total ou parcial, do objeto deste Termo de Referência, tendo em vista a natureza da contratação e a
+necessidade de que a execução seja realizada diretamente pela contratada, em conformidade com o art. 122, § 2º, da Lei nº 14.133/2021.
+
+
+13.2 Condições Gerais da Contratação
+a) O MPRO encaminhará a Nota de Empenho (NE) ao fornecedor para formalização da contratação, devendo o fornecedor confirmar seu
+recebimento no prazo máximo de 5 (cinco) dias úteis, prorrogável uma única vez, a critério do MPRO, sob pena de decair do direito à
+contratação, sem prejuízo das sanções previstas no art. 156 da Lei nº 14.133/2021.
+b) Após o recebimento, o MPRO poderá convocar o representante da empresa contratada para
+reunião inicial para apresentação do plano de gestão e fiscalização, que conterá informações acerca
+das obrigações contratuais, dos mecanismos de fiscalização, das estratégias para execução do
+objeto, do plano complementar de execução da contratada, quando houver, do método de aferição
+dos resultados e das sanções aplicáveis, dentre outros.
+c) As comunicações entre o MPRO e a contratada devem ser realizadas por escrito sempre que o ato
+exigir tal formalidade, admitindo-se o uso de mensagem eletrônica para esse fim.
+
+
+13.3 Modalidades de Garantia da Contratação
+(Art. 96 da Lei nº 14.133/2021)
+
+Não será exigida garantia da contratação na presente demanda, tendo em vista a natureza do objeto, o valor envolvido e a forma de
+execução, nos termos do art. 96 da Lei nº 14.133/2021.
+
+
+13.4 Instrumento Contratual
+Nos termos do art. 95 da Lei nº 14.133/2021, o instrumento contratual será substituído pela Nota de Empenho (NE), a qual formalizará a
+contratação e produzirá todos os efeitos legais pertinentes, observadas as demais disposições aplicáveis.
+
+
+13.5 Vigência da Contratação
+Posto tratar-se de fornecimento de característica não continuada, com entrega imediata e integral, sem geração de obrigações futuras de
+natureza continuada, o prazo de vigência da contratação, estimado, é de 70 (setenta) dias, considerando o prazo estabelecido no item 11.1
+Prazo de Execução, 14.1 Recebimento, 14.2 Da liquidação, e 14.3 Do pagamento, deste Termo de Referência, nos termos do artigo 95 da
+Lei nº 14.133/2021.
+A entrega e o recebimento definitivo do objeto dentro do prazo estabelecido não afastam a permanência da vigência contratual até a
+conclusão de todos os atos administrativos necessários ao integral cumprimento das obrigações decorrentes da contratação, especialmente
+aqueles relacionados à fiscalização, recebimento, liquidação e pagamento.
+
+
+13.6 Gestão e Fiscalização
+a) Na presente contratação, o instrumento de contrato será substituído pela Nota de Empenho, conforme
+hipótese legal aplicável dentre aquelas previstas no art. 95 da Lei nº 14.133/2021, aplicando-se, no que
+couber, o art. 92 da mesma Lei e as obrigações estabelecidas neste Termo de Referência, sendo que gestão,
+fiscalização e acompanhamento da contratação serão realizados pelos servidores:
+       I. Gestor: Marcos Henrique Mendes de Oliveira – SEGRAF – Cad. 52276
+       II. Gestor Substituto: Eudinéia Coelho Galvão – SEINF-MANUT - Cad. 5360-8
+       III. Fiscal: Irlando Leal Freire – SEINF - Cad. 5315-5
+       IV. Fiscal Substituto: César Afonso da Fonseca Salomão - SEINF-MANUT – Cad. 5317-6
+b) Ao instrumento substitutivo do contrato, aplica-se, no que couber, o disposto no art. 92 da Lei n.º
+14.133/2021.
+
+
+13.7 Dos Acréscimos e Supressões
+a) A Contratada fica obrigada a aceitar os acréscimos e supressões que o MPRO, a seu critério e de acordo
+com sua disponibilidade orçamentária e financeira, determinar, sobre o valor inicial atualizado da
+contratação, respeitado o limite de até 25% (vinte e cinco por cento), conforme previsto no art. 125 da Lei nº
+14.133/2021.
+b) Fica facultada a supressão além do limite aqui previsto, mediante acordo entre as partes, formalizado na forma admitida pela legislação
+aplicável.
+c) Se, porventura, houver a necessidade da formalização de alterações na contratação, os objetos contratados
+acrescidos e já existentes na composição de preços da contratação manterão o valor unitário avençado,
+enquanto o preço dos novos objetos da contratação será obtido, sempre que possível, por meio das tabelas
+referenciais de custos ou índices oficiais aplicáveis, considerando a data-base da elaboração do orçamento de
+referência da Administração e sendo aplicado o devido deságio – se algum determinado insumo ou serviço não
+estiver contido em alguma tabela referencial, este poderá ser cotado no mercado local/nacional, a depender
+de sua natureza.
+
+            Termo de Referência - Nota de Empenho 2651216                  SEI 19.25.110001000.0019450/2026-56 / pg. 6
+d) Para a formalização das alterações na contratação, a contratada deverá encaminhar os seguintes
+documentos:
+      I. Requerimento devidamente assinado pelo seu responsável, contendo as devidas justificativas;
+      II. Planilha de composição de custos demonstrando os objetos da contratação a serem acrescidos e
+      suprimidos (recordando-se da aplicação do deságio), ficando sob supervisão da equipe de fiscalização a
+      aferição dos seus quantitativos;
+      III. Composições de custos unitários dos objetos da contratação;
+      IV. No mínimo três cotações e/ou notas fiscais – número inferior será condicionado à justificativa da
+      contratada – devendo-se considerar o mês inicial e o mês final da contratação, dos insumos/serviços
+      embutidos na planilha de composição de custos da alteração;
+      V. Mapa de pesquisa de mercado, alocando todos os preços obtidos através das cotações e notas fiscais
+      apresentadas;
+      VI. Memória de cálculo dos quantitativos.
+e) Concernente ao item V da letra “d” deste subitem, deverá o mapa de pesquisa de mercado conter, no
+mínimo, as seguintes colunas com suas respectivas informações:
+      I. Item;
+      II. Descrição do objeto da contratação
+      III. Unidade de medida do objeto da contratação
+      IV. Informações da cotação/nota fiscal (código, data, horário, nome da empresa, CNPJ da empresa,
+      vendedor, telefone, endereço);
+      V. Preço unitário do objeto da contratação (conforme cotação/nota fiscal);
+      VI. Média do preço unitário das cotações obtidas, se o objeto da contratação não existir na tabela
+      referencial.
+f) Não será devido o pagamento dos objetos da contratação executados sem prévio orçamento, empenho e
+autorização do MPRO, uma vez que a Contratada assumiu o risco inerente a sua execução sem prévia
+autorização/formalização.
+g) Se constatados erros ou omissões no orçamento cujas variações quantitativas sejam inexpressivas, já após a
+formalização da contratação, não será devida a formalização de alteração da contratação, uma vez que no ato
+de apresentação da proposta, a contratada apresenta declaração de que sua proposta inclui todas e quaisquer
+despesas necessárias para fornecimento do objeto ofertado.
+h) Caso existam variações consideradas relevantes, poderão ser formalizadas, excepcionalmente e a critério
+do MPRO, alterações na contratação para restabelecer a equação econômico-financeira da contratação,
+observando-se os limites preconizados na Lei nº 14.133/2021.
+i) O MPRO poderá analisar, a seu critério, se a inclusão do material e/ou serviço omitido já está compensada
+por distorções de outros itens da contratação, de modo que o valor global permaneça compatível com o
+praticado no mercado.
+
+
+13.8 Reequilíbrio Econômico-Financeiro
+13.8.1 Da Revisão
+a) A revisão de preços é o mecanismo oportuno para promover o reequilíbrio econômico-financeiro diante da ocorrência de fatos
+imprevisíveis, ou previsíveis com consequências incalculáveis, retardadores ou impeditivos da execução da contratação, ou, ainda, em caso
+de força maior, caso fortuito ou fato do príncipe, configurando álea econômica extraordinária e extracontratual.
+b) A revisão de preços seguirá as premissas da Resolução nº 5/2026-PGJ e, subsidiariamente, as da Lei nº 14.133/2021 e do Decreto
+Estadual nº 28.874/2024, salientando-se que o ônus da prova dos fatos que caracterizam o desequilíbrio é da contratada, sendo necessário
+que esta comprove de forma suficiente a questão pleiteada, a fim de subsidiar a análise por parte do MPRO.
+c) Para solicitar o reequilíbrio econômico-financeiro, a contratada deverá apresentar, no mínimo, as seguintes documentações:
+    I. Requerimento devidamente assinado pelo seu responsável, contendo as devidas justificativas;
+    II. Documentos hábeis demonstrando a ocorrência de fatos imprevisíveis, fatos previsíveis, porém de consequências incalculáveis,
+    retardadores ou impeditivos da execução do ajustado, ou, ainda, caso de força maior, caso fortuito ou fato do príncipe, que configurem
+    álea econômica extraordinária e extracontratual;
+    III. Simulação em planilha de composição de custos desde a sua data-base até o mês em que for solicitado o pedido de reequilíbrio
+    econômico-financeiro da contratação;
+    IV. No mínimo três cotações e/ou notas fiscais – número inferior será condicionado à justificativa da contratada – dos objetos da
+    contratação compreendendo o período pleiteado para o reequilíbrio econômico-financeiro, desde o mês utilizado como data-base da
+    composição de preços da contratação até o mês de solicitação da revisão de preços;
+    V. Mapa de pesquisa de mercado alocando todos os preços obtidos através das cotações e notas fiscais apresentadas;
+    VI. Composições de custos unitários com os preços originalmente propostos;
+    VII. Composições de custos unitários com os preços modificados conforme mapa de pesquisa de mercado;
+
+
+        Termo de Referência - Nota de Empenho 2651216                       SEI 19.25.110001000.0019450/2026-56 / pg. 7
+     VIII. Planilha sintética contendo o comparativo entre os valores originais e revisados dos objetos da contratação cuja diferença,
+     somada, será o valor do reequilíbrio econômico-financeiro.
+d)Relativo ao inciso III da letra “c” deste subitem, para os bens e insumos próprios poderão ser utilizadas notas fiscais e/ou cotações
+oriundas de pesquisa no mercado local (ou nacional, a depender do insumo) e se, após tal simulação, o valor global se mantiver estável, com
+evidente compensação entre os objetos da contratação que registraram aumento e diminuição de preços, ou a variação positiva for igual ou
+inferior ao desconto ofertado pela contratada, não fará jus ao realinhamento – assumindo que para efeito de avaliação do desequilíbrio
+econômico-financeiro da contratação, é de responsabilidade da Contratada, quando da formulação do preço de venda, levar em consideração
+as variações de preços pertencentes à álea ordinária, estando os riscos incorporados ao mesmo.
+e) Concernente ao inciso V da letra “c” deste subitem, deverá o mapa de pesquisa de mercado conter, no mínimo, as seguintes colunas com
+suas respectivas informações:
+     I. Item;
+     II. Descrição do objeto da contratação;
+     III. Unidade de medida do objeto da contratação;
+     IV. Informações da cotação/nota fiscal (código, data, horário, nome da empresa, CNPJ da empresa, vendedor, telefone, endereço);
+     V. Preço unitário do objeto da contratação (conforme cotação/nota fiscal);
+     VI. Média do preço unitário das cotações obtidas;
+     VII. Preço unitário da composição de preços da contratação à época;
+     VIII. Preço unitário da composição de preços da contratação atualizado, conforme índice previsto no subitem 13.8.2, alínea “j” deste
+     Termo;
+     IX. Média do preço unitário oriundo das cotações e tabela oficial (se houver).
+f) Não será devido reequilíbrio econômico-financeiro para fatos cujo nexo causal tenha sido originado pela própria contratada.
+g) O pedido de restabelecimento do equilíbrio econômico-financeiro deverá ser formulado durante a vigência da contratação.
+h) O prazo para resposta do pedido será de um mês, a contar da data do fornecimento da documentação completa.
+i) Qualquer documentação adicional que porventura o MPRO solicite deverá ser fornecida pela contratada.
+
+
+13.8.2 Do Reajuste
+a) Os valores contratados serão fixos e irreajustáveis pelo período de 12 (doze) meses, contados da data de apresentação da proposta, e
+seguirão as premissas da Resolução nº 5/2026-PGJ e, subsidiariamente, as da Lei nº 14.133/2021 e do Decreto Estadual nº 28.874/2024.
+b) O pedido de reajuste deverá ser apresentado pela contratada no prazo máximo de 30 (trinta) dias, contados do fato gerador de seu direito.
+c) Caso o pedido de reajuste seja feito fora do prazo previsto na alínea b, os efeitos financeiros serão contados a partir da data de
+recebimento do pedido pela contratante, sendo vedado ao ordenador de despesa conceder efeito retroativo aos efeitos financeiros.
+d) Conforme a Resolução nº 5/2026-PGJ, o direito ao reajuste será objeto de preclusão nos casos de:
+     I - prorrogação da contratação, quando o instrumento for formalizado sem que haja prévio pedido protocolado;
+     II - contratações em geral, quando os pedidos forem apresentados após a extinção da contratação.
+     e) O reajuste deverá seguir as premissas da Lei nº 14.133/2021, e subsidiariamente, as diretrizes do Decreto Estadual nº 28.874/2024,
+     bem como da Resolução nº 5/2026-PGJ, que regulamenta as contratações no âmbito do Ministério Público do Estado de Rondônia.
+f) A ausência de solicitação de reajuste antes de eventual prorrogação da contratação implicará na preclusão do direito, não podendo ser
+pleiteado posteriormente em relação a períodos já encerrados.
+g) Para fins de reajuste de preços, a Contratada deverá apresentar os seguintes documentos:
+     I. Requerimento devidamente assinado pelo seu responsável, contendo as devidas justificativas;
+     II. Planilha de custos demonstrando a equação atual da contratação, levando em consideração o índice de reajustamento pré-fixado
+     neste Termo de Referência e no instrumento que formaliza a contratação.
+h) Quanto ao inciso II da alínea "g" deste subitem, a Contratada deverá levar em consideração as eventuais revisões de preços ocorridas em
+simultâneo ou já avençadas, excluindo-se tais itens da parcela do reajustamento.
+i) Os preços dos objetos da contratação, desde que observado o interregno mínimo de 12 (doze) meses, contado da data de apresentação da
+proposta ou, nos reajustes subsequentes ao primeiro, do fato gerador que deu ensejo ao último reajuste, poderão ser reajustados utilizando-se
+a variação do IPCA, acumulado em 12 (doze) meses.
+j) Os itens acrescidos à contratação e cujos preços tenham sido definidos com base em cotações de mercado realizadas à época da
+formalização da alteração não serão reajustados com base em período anterior à definição desses preços, observadas as regras aplicáveis ao
+reajuste e o respectivo marco temporal.
+k) Eventuais atrasos ocasionados pela Contratada serão retirados do saldo remanescente que servirá como base de cálculo para aplicação do
+percentual de reajustamento.
+
+
+13.9 Obrigações Gerais do MPRO
+a) Acompanhar e fiscalizar a entrega do objeto deste termo, anotando em registro próprio as falhas detectadas e comunicando as ocorrências
+de fatos que, a seu critério, exijam a adoção de medidas por parte da contratada.
+
+
+        Termo de Referência - Nota de Empenho 2651216                        SEI 19.25.110001000.0019450/2026-56 / pg. 8
+b) Exigir o cumprimento de todos os compromissos assumidos pela contratada.
+c) Proporcionar todas as facilidades para que a contratada possa cumprir suas obrigações dentro das normas e condições contratuais.
+d) Prestar à contratada todas as informações e esclarecimentos que eventualmente venham a ser solicitados sobre o objeto.
+e) Efetuar o aceite de notas fiscais/faturas, emitir termo de recebimento e pagar à contratada o valor resultante da prestação do objeto, na
+forma estabelecida neste termo.
+f) Notificar a contratada, por escrito, sobre imperfeições, falhas ou irregularidades constatadas na prestação do objeto entregue, para que seja
+substituído ou corrigido.
+g) Permitir aos funcionários da contratada, acesso às suas dependências por ocasião da entrega e/ou substituição/reparo do objeto, desde que
+os responsáveis pela entrega estejam devidamente identificados, observadas demais normas de segurança.
+h) Comunicar às autoridades irregularidades ocorridas e atos ilícitos cometidos pela contratada.
+i) Reter créditos e aplicar as penalidades cabíveis previstas na legislação, em casos de irregularidades constatadas na execução do objeto
+deste instrumento.
+j) Assegurar-se de que os preços contratados estão compatíveis com aqueles praticados no mercado pelos demais fornecedores, objeto deste
+instrumento, de forma a garantir que continuem sendo os mais vantajosos.
+k) Responder eventuais pedidos de restabelecimento do equilíbrio econômico-financeiro feitos pela contratada no prazo máximo de 30
+(trinta) dias.
+l) Realizar rigorosa conferência das características do objeto entregue, pelos agentes designados, somente atestando os documentos da
+despesa quando comprovada a entrega total, fiel e correta do objeto contratado, ou de parte da entrega a que se referirem.
+m) Prestar as informações e os esclarecimentos que venham a ser solicitados pela contratada.
+n) Publicar no Diário Eletrônico do MPRO o extrato da contratação.
+
+
+13.9.1 Obrigações Específicas do MPRO
+Não há obrigações específicas a serem atribuídas ao Ministério Público do Estado de Rondônia (MPRO) na presente contratação, além
+daquelas decorrentes das disposições legais e das citadas no item 13.9.
+
+
+13.10 Obrigações Gerais da Contratada
+a) Entregar o objeto de acordo com as especificações técnicas e as condições estabelecidas neste termo e seus anexos, bem como em
+conformidade com as condições, preços e prazos estipulados na proposta, mantendo-o sempre em perfeita ordem, e arcando com os ônus
+necessários à completa entrega do objeto, inclusive, substituindo-o, no todo ou em parte, quando não aprovado pelo MPRO, sem qualquer
+ônus adicional.
+b) Assumir inteira responsabilidade pela entrega do objeto contratado.
+c) Cumprir todos os prazos estipulados para entrega do objeto, substituindo-os ou corrigindo-os, às suas custas, no total ou em parte, nos
+prazos fixados, quando se verificarem imperfeições, vícios, defeitos ou incorreções.
+d) Emitir a nota fiscal ou documento equivalente pertinente ao objeto fornecido, observando o disposto neste termo.
+e) Prover todos os meios necessários à garantia da execução do objeto, inclusive considerados os casos de greves ou paralisação de qualquer
+natureza.
+f) Quando for o caso e de acordo com a natureza do objeto, entregar somente produtos novos, de primeira qualidade e que atendam aos
+parâmetros e rotinas estabelecidas, em observância às recomendações exigidas pela boa técnica, e às normas legais e regulamentares
+aplicáveis, inclusive o Código de Defesa do Consumidor.
+g) Quando for o caso e de acordo com a natureza do objeto, entregar produtos acompanhados da respectiva ficha técnica para conferência
+das características adequadas.
+h) Comunicar imediatamente ao MPRO qualquer alteração ocorrida no endereço, conta bancária e outras informações essenciais para
+recebimento de correspondência.
+i) Arcar com as despesas com embalagem, seguro, transporte, impostos e taxas do objeto até sua efetiva entrega.
+j) Comunicar imediatamente ao MPRO, por escrito, qualquer fato extraordinário ou anormal que ocorra durante a entrega do objeto, para
+adoção de medidas cabíveis.
+k) Não transferir a terceiros, por qualquer forma, nem mesmo parcialmente, as obrigações assumidas, nem subcontratar qualquer das
+prestações a que está obrigada, exceto nas condições autorizadas neste instrumento.
+l) Manter, durante toda a vigência da contratação, as mesmas condições de regularidade fiscal e trabalhista exigidas e apresentadas na
+contratação.
+m) Assumir inteira responsabilidade por quaisquer eventuais danos ou prejuízos causados ao MPRO ou a terceiros no cumprimento do
+objeto.
+n) Sujeitar-se à mais ampla e irrestrita fiscalização, por parte do MPRO, prestando todos os esclarecimentos solicitados acerca da execução
+do objeto.
+o) Responsabilizar-se, em relação aos seus empregados, por todas as despesas decorrentes da entrega do objeto, tais como salários, seguro
+contra acidentes, taxas, impostos e contribuições, indenizações, vales-transportes, vales-refeições e outras que porventura venham a ser
+criadas e exigidas pela legislação.
+
+
+        Termo de Referência - Nota de Empenho 2651216                         SEI 19.25.110001000.0019450/2026-56 / pg. 9
+p) Responsabilizar-se por todos os encargos previdenciários e obrigações sociais previstos na legislação social e trabalhista em vigor,
+obrigando-se a saldá-los na época própria, vez que os seus empregados não manterão nenhum vínculo empregatício com o MPRO.
+q) Cumprir as exigências de reserva de cargos previstas em lei, para pessoas com deficiência, reabilitados da Previdência Social e
+aprendizes, bem como outras previstas em normas específicas, quando estas lhe forem aplicáveis.
+
+
+13.10.1 Obrigações Específicas da Contratada
+Não há obrigações específicas a serem atribuídas à contratada na presente contratação, além daquelas decorrentes das disposições legais e
+das citadas no item 13.10.
+
+
+14. DOS CRITÉRIOS DE RECEBIMENTO, LIQUIDAÇÃO E PAGAMENTO
+(Art. 6º, XXIII, alínea “g”, da Lei nº 14.133/2021)
+14.1 Recebimento
+14.1.1 O recebimento do objeto se dará:
+a) Provisoriamente: pelo responsável por seu acompanhamento e fiscalização, no ato da entrega do objeto, com verificação posterior da
+conformidade do material com as exigências contratuais no prazo de 5 (cinco) dias.
+b) Definitivamente: por servidor da área técnica ou por comissão designada pela autoridade competente, composta de, no mínimo 03 (três)
+servidores, no prazo de até 10 (dez) dias úteis, contado do recebimento provisório, observadas as condições acima referidas, mediante termo
+detalhado que comprove o atendimento das exigências contratuais.
+14.1.2 A Contratada fica obrigada a reparar, corrigir, remover, reconstruir ou substituir, às suas expensas, no todo ou em parte, o objeto em
+que se verificarem vícios, defeitos ou incorreções resultantes da execução ou materiais empregados, cabendo à fiscalização não atestar a
+última e/ou única medição de serviços até que sejam sanadas todas as eventuais pendências que possam vir a ser apontadas no Recebimento
+Provisório.
+14.1.3 A fiscalização não efetuará o ateste da última e/ou única medição de serviços até que sejam sanadas todas as eventuais pendências
+que possam vir a ser apontadas no Recebimento Provisório. Art. 119 c/c art. 140 da Lei nº 14.133 de 2021.
+14.1.4 Os serviços poderão ser rejeitados, no todo ou em parte, quando em desacordo com as especificações constantes neste Termo de
+Referência e na proposta, sem prejuízo da aplicação das penalidades. Quando a fiscalização for exercida por um único servidor, o Termo
+detalhado deverá conter o registro, a análise e a conclusão acerca das ocorrências na execução da contratação, em relação à fiscalização
+técnica e administrativa e demais documentos que julgar necessários, devendo encaminhá-los ao gestor da contratação para recebimento
+definitivo.
+14.1.5 É facultada a presença da contratada durante todo o procedimento de recebimento definitivo dos materiais.
+14.1.6 A contratada será responsável pelo transporte e despesas com carga e descarga do objeto deste termo até a entrega nas dependências
+do MPRO, no caso de objeto dessa natureza.
+14.1.7 Se, no recebimento do objeto for constatada sua execução de forma incompleta ou em desacordo com as condições avençadas, será
+interrompido o prazo de recebimento definitivo, até que seja sanada a situação.
+14.1.8 Na hipótese de qualquer divergência aos termos pactuados, não ocorrerá o recebimento definitivo, sendo a contratada notificada para,
+no prazo de até 10 (dez) dias corridos, contados a partir do primeiro dia útil após o recebimento da notificação, proceder à regularização,
+sem ônus para o MPRO, observada a disposição do Art. 119 da Lei nº 14.133/2021.
+14.1.9 Em situações em que surgir discordância acerca da execução/entrega do objeto, abarcando aspectos como dimensão, qualidade e
+quantidade, é necessário atentar para as diretrizes estabelecidas no artigo 143 da Lei nº 14.133, de 2021. Nesse cenário, a empresa será
+notificada para emitir uma Nota Fiscal correspondente à porção da execução do objeto que não está em disputa, facilitando assim os
+processos de liquidação e pagamento
+14.2 Da liquidação
+a) Efetuado recebimento definitivo do objeto a partir da nota fiscal ou documento de cobrança equivalente, correrá o prazo de 10 (dez) dias
+úteis para a liquidação da despesa, na forma da Resolução nº 37/2024-PGJ (Institui Sistema de Ordem Cronológica de Pagamentos no
+MPRO).
+b) Para as contratações decorrentes de despesas cujos valores não ultrapassem o limite de que trata o Inciso II do Art. 75 da Lei nº
+14.133/2021 (Dispensa de Licitação por Valor), os prazos para liquidação da despesa e pagamento serão reduzidos pela metade.
+c) Para a liquidação, o gestor da contratação deverá verificar se a nota fiscal ou instrumento de cobrança equivalente apresentado expressa os
+elementos necessários e essenciais do referido documento.
+d) Se durante a liquidação for identificado erro ou falha documental sanável, salvo em caso de má-fé, o credor terá o prazo de até 5 (cinco)
+dias úteis para sanear o processo e, após esse prazo, em caso de não regularização, a obrigação de pagamento terá sua exigibilidade suspensa
+e será excluída da respectiva ordem cronológica, devendo, após a devida correção, ser reinserida.
+e) A nota fiscal ou instrumento de cobrança equivalente deverá ser obrigatoriamente acompanhada da comprovação da regularidade fiscal,
+constatada por meio de consulta on-line ao SICAF ou, na impossibilidade de acesso ao referido Sistema, mediante consulta aos sítios
+eletrônicos oficiais ou à documentação mencionada no Art. 68 da Lei n.º 14.133/2021:
+     I. Certidão Negativa de Débitos Relativos aos Tributos Federais e à Dívida Ativa da União;
+     II. Certidão de Regularidade de FGTS;
+     III. Certidão de quitação de Tributos Estaduais e Municipais, do domicílio ou sede da contratada;
+     IV. Certidão Negativa de Débitos Trabalhistas.
+
+       Termo de Referência - Nota de Empenho 2651216                        SEI 19.25.110001000.0019450/2026-56 / pg. 10
+f) A perda da regularidade fiscal no decorrer do cumprimento contratual, em contratos de execução continuada ou parcelada, justifica a
+aplicação de sanções a contratada, incluindo a possibilidade de revogação da contratação e a imposição de retenção cautelar nos casos de
+multa.
+g) A perda da regularidade fiscal no decorrer do cumprimento contratual não autoriza, contudo, a retenção de créditos devidos, inclusive em
+relação aos pagamentos únicos, que permanecem imunes aos bloqueios.
+h) Constatando-se quaisquer situações de irregularidade fiscal por parte da contratada, será providenciada sua notificação formal, para que,
+no prazo de 5 (cinco) dias úteis, regularize sua situação ou, no mesmo prazo, apresente suas razões de defesa.
+i) Persistindo a irregularidade, a contratante adotará as medidas necessárias à extinção do instrumento que formaliza a contratação nos autos
+do processo administrativo correspondente, assegurada à contratada a ampla defesa e contraditório, bem ainda, observadas as medidas
+mínimas necessárias para que não haja descontinuidade do serviço público ou agravamento aos prejuízos ao MPRO.
+j) Havendo a efetiva execução do objeto, os pagamentos serão realizados normalmente, até que se decida pela rescisão da contratação, caso a
+contratada não regularize sua situação fiscal.
+
+
+14.3 Do Pagamento
+(Art. 6º, XXIII, alínea “g” da Lei nº 14.133/2021)
+a) Efetuada a liquidação, correrá o prazo de 10 (dez) dias úteis para pagamento, na forma da Resolução nº 37/2024-PGJ (Institui Sistema de
+Ordem Cronológica de Pagamentos no MPRO).
+b) O pagamento será efetuado por meio de depósito bancário em conta corrente da contratada.
+c) Será considerada data do pagamento o dia em que constar como emitida a ordem bancária para pagamento.
+d) Quando do pagamento, será efetuada a retenção na fonte dos tributos e contribuições elencadas nas disposições determinadas pelos órgãos
+fiscais e fazendários, em conformidade com as legislações e resoluções vigentes, observada ainda a exigibilidade da ordem cronológica de
+pagamentos.
+e) Independentemente do percentual de tributo inserido na planilha, quando houver, serão retidos na fonte, quando da realização do
+pagamento, os percentuais estabelecidos na legislação vigente.
+f) A contratada regularmente optante pelo Simples Nacional, nos termos da Lei Complementar nº 123/2006, não sofrerá a retenção tributária
+quanto aos impostos e contribuições abrangidos por aquele regime, ficando o pagamento condicionado à apresentação de comprovação, por
+meio de documento oficial, de que faz jus ao tratamento tributário favorecido previsto na referida Lei Complementar.
+g) Nos casos de eventuais atrasos de pagamento, desde que a contratada não tenha concorrido de alguma forma para tanto, fica
+convencionado que a taxa de compensação financeira devida, entre a data acima referida e a correspondente ao efetivo adimplemento da
+obrigação, será calculada mediante a aplicação da seguinte fórmula:
+
+
+                                                                    EM = I x N x VP
+
+
+                                               Onde:
+
+                                               EM = Encargos moratórios
+
+                                               N = Número de dias entre a data prevista para o pagamento
+                                               e a do efetivo pagamento
+
+                                               VP = Valor da parcela a ser paga
+
+                                               I = Índice de compensação financeira = 0,00032876, assim
+                                               apurado:
+
+                                               I = (TX)/365; I = (12/100)/365; I = 0,00032876
+
+                                               TX = Percentual da taxa anual = 12%
+
+
+15. DA FORMA E CRITÉRIO DE SELEÇÃO DO FORNECEDOR
+(Art. 6º, XXIII, alínea “h”, da Lei nº 14.133/2021)
+
+15.1 Forma de Seleção e escolha do Fornecedor
+15.1.1 Dispensa de Valor
+O fornecedor será selecionado por meio da realização de procedimento de dispensa de licitação, com fundamento na hipótese do Art. 75 da
+Lei nº 14.133/2021.
+15.1.2 Razão da Escolha do Fornecedor
+A escolha do fornecedor a ser contratado dar-se-á mediante a demonstração de preenchimento de todos os requisitos previstos neste Termo
+de Referência (técnicos e de habilitação), necessários para a execução do objeto, e de compatibilidade do preço contratado com o praticado
+no mercado e com o limite para dispensa por valor.
+
+
+15.2 Critério de Julgamento da Proposta
+
+           Termo de Referência - Nota de Empenho 2651216                          SEI 19.25.110001000.0019450/2026-56 / pg. 11
+O critério de julgamento adotado será o de menor preço por ITEM, observadas as exigências contidas neste Termo de Referência e seus
+anexos quanto às especificações do objeto.
+
+
+16. DA DOCUMENTAÇÃO DE HABILITAÇÃO
+(art. 17, inc. V e art. 62 nos Inc. I a IV e Art.63 da Lei Federal 14.133/21)
+
+
+
+16.1 Condições de Habilitação
+a) Os documentos necessários à habilitação deverão estar com prazo vigente, à exceção daqueles que por sua natureza, não contenham
+validade, e poderão ser apresentados em original, por qualquer processo de cópia, ou por publicação em órgãos da imprensa oficial, não
+sendo aceitos “protocolos” ou solicitação de documento em substituição aos documentos requeridos nesta contratação.
+b) Será exigida apresentação dos seguintes documentos de habilitação apenas do participante mais bem classificado, conforme Art. 63,
+Inciso II, da Lei nº 14.133/2021.
+
+
+16.1.1 Habilitação Jurídica
+a) Ato constitutivo, estatuto ou contrato social em vigor, conforme Art. 66 da Lei nº 14.133/2021.
+b) Documento de identificação do representante legal e documentação apta a comprovar seus poderes de representação, quando não
+decorrerem diretamente do ato constitutivo, conforme Art. 89, § 1º da Lei nº 14.133/2021.
+
+
+16.1.2 Habilitação Técnica
+a) O fornecedor deverá apresentar pelo menos 1 (um) Atestado de Capacidade Técnico-Operacional, em nome da participante, expedido por
+pessoa jurídica de direito público ou privado, que comprove o fornecimento anterior de nobreak (UPS) ou de equipamento de natureza
+similar ou compatível com o objeto deste Termo.
+b) O atestado emitido por Pessoas Jurídicas de direito privado deverá conter o nome completo do signatário, estando as informações ali
+contidas sujeitas à verificação de sua veracidade na fase da contratação.
+
+
+16.1.3 Habilitação Fiscal, Social e Trabalhista
+a) Inscrição no Cadastro Nacional da Pessoa Jurídica (CNPJ)
+b) Prova de inscrição no cadastro de contribuintes (Estadual, Municipal ou Distrital) relativo ao domicílio ou sede do fornecedor, pertinente
+ao seu ramo de atividade e compatível com o objeto contratual (Lei 14.133/2021, Art. 68, II), podendo ser comprovado através da Ficha
+Cadastral Imobiliária, SINTEGRA ou Certidão Simplificada da Junta Comercial do respectivo Estado.
+c) Regularidade perante a Fazenda federal/INSS, estadual e municipal do domicílio ou sede da empresa.
+d) Regularidade relativa ao FGTS.
+e) Regularidade perante a Justiça do Trabalho.
+
+
+16.1.4 Habilitação Econômico-Financeira
+Não será exigida habilitação econômico-financeira na presente contratação, considerando a baixa complexidade do objeto, o reduzido risco
+de inadimplemento e o caráter pontual da execução, que não demanda comprovação de capacidade financeira do contratado, sendo
+suficientes as demais exigências estabelecidas neste Termo de Referência, nos termos dos arts. 69 e 70 da Lei nº 14.133/2021, observados os
+princípios da proporcionalidade, razoabilidade e da ampla competitividade.
+
+
+16.1.5 Declaração
+a) A empresa melhor classificada deve apresentar declaração de:
+I. Que inexiste fato superveniente impeditivo da contratação com a Administração Pública;
+II. Que cumpre as exigências de reserva de cargos para pessoa com deficiência e para reabilitado da Previdência Social, previstas em lei e
+em outras normas específicas;
+III. Que não emprega em trabalho noturno, perigoso ou insalubre, menores de dezoito anos, e em qualquer trabalho, menores de dezesseis
+anos, salvo na condição de aprendiz, a partir de quatorze anos, conforme artigo 7º, inciso XXXIII, da Constituição Federal;
+IV. Que sua proposta econômica compreende a integralidade dos custos para atendimento dos direitos trabalhistas assegurados na
+Constituição Federal, nas leis trabalhistas, nas normas infralegais, nas convenções coletivas de trabalho e nos termos de ajustamento de
+conduta vigentes na data de entrega da proposta;
+V. Que não possui como sócios, gerentes, diretores e empregados, cônjuge, companheiro(a) ou parente em linha reta, colateral ou por
+afinidade, até o terceiro grau, inclusive, de servidores ocupantes de cargo em comissão ou função gratificada, ou de membros integrantes do
+MPRO, e que não utilizará, para a execução do objeto da contratação, empregados que tenham grau de parentesco, até o terceiro grau, com
+membros ou servidores do MPRO;
+VI. Que é responsável pelas implicações do conhecimento prévio de todas as condições do local de execução dos serviços, bem como, que
+tem pleno conhecimento das condições e peculiaridades inerentes à natureza dos trabalhos, que assume total responsabilidade por esse fato e
+que não utilizará deste para quaisquer questionamentos futuros que ensejem avenças técnicas ou financeiras com o MPRO.
+
+
+            Termo de Referência - Nota de Empenho 2651216                       SEI 19.25.110001000.0019450/2026-56 / pg. 12
+16.1.6 Suspensões e Impedimentos
+A existência de qualquer impedimento ou suspensão do direito de licitar e contratar com a Administração Pública será verificada nos
+seguintes sistemas/cadastros, sem prejuízo dos demais documentos exigidos:
+a) Regularidade junto ao Cadastro Nacional de Empresas Inidôneas e Suspensas da CGU;
+b) Regularidade junto ao Cadastro Nacional de Condenações Cíveis por Improbidade Administrativa e Inelegibilidade do CNJ.
+c) Regularidade junto ao Cadastro de Fornecedores Impedidos de Licitar e Contratar com a Administração Pública Estadual da CGE/RO
+(CEGEFIMP).
+
+
+17. DA ESTIMATIVA DO VALOR DA CONTRATAÇÃO
+(Art. 6º, XXIII, alínea “i”, da Lei nº 14.133/2021)
+
+A estimativa do valor da contratação, acompanhada dos preços unitários referenciais, das memórias de cálculo e dos documentos que lhe
+dão suporte, com os parâmetros utilizados para a obtenção dos preços e para os respectivos cálculos, constarão de documento separado e
+classificado, que integrará este Termo de Referência.
+
+
+18. DA ADEQUAÇÃO ORÇAMENTÁRIA
+(Art. 6º, XXIII, alínea “j”, da Lei nº 14.133/2021)
+
+As despesas decorrentes da presente contratação correrão à conta de recursos específicos consignados no “Orçamento Geral do MPRO”,
+conforme informação da disponibilidade orçamentária e financeira da Diretoria de Orçamento e Finanças (DOF) juntada aos autos.
+
+
+19. DAS INFRAÇÕES E PENALIDADES
+O descumprimento das obrigações assumidas pela Contratada sujeitará o responsável às sanções administrativas cabíveis, observados os
+princípios do contraditório e da ampla defesa, nos termos da Lei Federal nº 14.133/2021, da Resolução nº 5/2026-PGJ, que regulamenta as
+contratações no âmbito do Ministério Público do Estado de Rondônia, e da Resolução nº 25/2026-PGJ, que dispõe sobre a apuração de
+responsabilidades e a aplicação de sanções administrativas no âmbito do MPRO, bem como demais normas aplicáveis à matéria.
+As infrações administrativas, as respectivas sanções, os critérios para sua aplicação, as circunstâncias agravantes e atenuantes, bem como o
+procedimento para apuração e aplicação das penalidades, observarão as disposições estabelecidas nos referidos normativos, sem prejuízo das
+condições específicas previstas neste Termo de Referência e no instrumento que formaliza a contratação.
+
+
+19.1. Infrações
+a) Serão consideradas infrações todas as ações ou omissões da contratada, seus representantes ou empregados, que caracterizem
+descumprimento do estabelecido na contratação e seus anexos ou em qualquer legislação ou norma que regulamentem o objeto e a relação
+contratual.
+b) Todas as infrações serão informadas à contratada por meio de notificação do gestor ou fiscal com o respectivo enquadramento na
+contratação ou seus anexos.
+
+
+19.2. Penalidades
+a) No processo de aplicação de sanções é assegurado o direito ao contraditório e à ampla defesa, facultada a defesa prévia do interessado no
+prazo de 15 (quinze) dias úteis, contados da respectiva notificação.
+b) Pela prática de infrações administrativas, o MPRO poderá, nos termos do Art. 156 da Lei nº 14.133/2021, garantido o direito ao
+contraditório e à ampla defesa, aplicar à empresa as seguintes sanções:
+         I. Advertência;
+         II. Multa;
+         III. Impedimento de licitar e contratar no âmbito da Administração Pública do Estado de Rondônia;
+         IV. Declaração de inidoneidade para licitar ou contratar com a Administração Pública.
+c) A sanção de advertência será aplicada exclusivamente quando a contratada der causa à inexecução parcial da contratação e não se
+justificar a imposição de penalidade mais grave.
+d) A empresa que der causa à inexecução parcial do objeto também estará sujeita a multa de mora de 0,5% (cinco décimos por cento) por dia
+de atraso, limitado a 30 (trinta) dias, sobre o valor da contratação ou documento equivalente, a qual será recolhida no prazo máximo de
+quinze dias, uma vez comunicada oficialmente.
+e) Transcorrido o prazo máximo de 30 (trinta) dias de atraso, o MPRO poderá cancelar/extinguir a contratação ou documento equivalente.
+f) Será aplicada multa de 10% (dez por cento) sobre o valor total da contratação, no caso de inexecução total da obrigação ou de recusa
+injustificada do fornecedor em aceitar ou receber a Nota de Empenho (NE), conforme o caso, a ser recolhida no prazo de 15 (quinze) dias,
+contado da comunicação oficial do fato, sem prejuízo das demais sanções cabíveis, observada a legislação aplicável.
+g) A contratada que der causa à inexecução total da contratação, à inexecução parcial da contratação que cause grave dano ao MPRO, ao
+funcionamento dos serviços públicos ou ao interesse coletivo, não entregar a documentação exigida na licitação, não mantiver a proposta
+(salvo em decorrência de fato superveniente devidamente justificado), não formalizar a contratação, quando convocada dentro do prazo de
+validade de sua proposta, ensejar o retardamento da execução ou da entrega do objeto sem motivo justificado, ficará impedida de licitar e
+
+           Termo de Referência - Nota de Empenho 2651216                     SEI 19.25.110001000.0019450/2026-56 / pg. 13
+contratar com a Administração Pública Estadual, no âmbito do Estado de Rondônia, pelo prazo de até 03 (três) anos, sem prejuízo das
+demais penalidades previstas neste instrumento e cominações legais aplicáveis.
+h) A declaração de inidoneidade será aplicada quando constatada má-fé, ação maliciosa e premeditada, atuação com interesses escusos,
+reincidência em faltas que acarretem prejuízo ao MPRO ou aplicações anteriores de sucessivas outras sanções, implicando proibição da
+contratada/licitante penalizada de transacionar com a Administração Pública, podendo ainda ser aplicada, dentre outros casos, quando:
+      I. Apresentar declaração ou documentação falsa exigida para o certame ou prestar declaração falsa durante a licitação ou a execução
+      do objeto;
+      II. Fraudar a licitação ou praticar ato fraudulento na execução da contratação;
+      III. Comportar-se de modo inidôneo ou cometer fraude de qualquer natureza;
+      IV. Praticar atos ilícitos, visando frustrar os objetivos da licitação;
+      V. Demonstrar, a qualquer tempo, não possuir idoneidade para licitar ou contratar com o MPRO, em virtude de atos ilícitos
+      praticados;
+      VI. Reproduzir, divulgar ou utilizar, em benefício próprio ou de terceiros, quaisquer informações de que seus empregados tenham tido
+      conhecimento em razão da execução do objeto, sem consentimento prévio do MPRO;
+      VII. Houver ocorrência de ato capitulado como crime pela Lei nº 14.133/2021, praticado durante o procedimento licitatório, que venha
+      ao conhecimento do MPRO após a contratação;
+      VIII. Praticar ato lesivo previsto no Art. 5º da Lei nº 12.846/2013.
+i) A declaração de inidoneidade impedirá o responsável de licitar ou contratar no âmbito da Administração Pública direta e indireta de todos
+os entes federativos, pelo prazo mínimo de 3 (três) anos e máximo de 6 (seis) anos.
+j) As sanções serão obrigatoriamente registradas no SICAF, no Cadastro Nacional de Empresas Inidôneas e Suspensas (CEIS) e no Cadastro
+Nacional de Empresas Punidas (Cnep).
+k) Serão remetidas cópias dos processos administrativos dos fornecedores que sofrerem sanção administrativa passível da inserção no
+Cadastro de Fornecedores Impedidos de Licitar e Contratar com a Administração Pública Estadual à Controladoria Geral do Estado de
+Rondônia, nos termos da Lei nº 2.414/2011.
+
+
+20. DO SIGILO E DA SEGURANÇA DAS INFORMAÇÕES
+a) As partes deverão cumprir a Lei nº 13.709, de 14 de agosto de 2018 (LGPD), quanto a todos os dados pessoais a que tenham acesso
+em razão do procedimento de contratação ou da contratação que eventualmente venha a ser formalizada, a partir da apresentação da proposta
+no procedimento de contratação, independentemente de declaração ou de aceitação expressa.
+b) Os dados obtidos somente poderão ser utilizados para as finalidades que justificaram seu acesso e de acordo com a boa-fé e com os
+princípios do art. 6º da LGPD.
+c) É vedado o compartilhamento com terceiros dos dados obtidos fora das hipóteses permitidas em Lei.
+d) A Administração deverá ser informada no prazo de cinco dias úteis sobre todos os contratos de suboperação firmados ou que venham a
+ser celebrados pela contratada.
+e) Terminado o tratamento dos dados, nos termos do art. 15 da LGPD, é dever da contratada eliminá-los, com exceção das hipóteses do art.
+16 da LGPD, incluindo aquelas em que houver necessidade de guarda de documentação para fins de comprovação do cumprimento de
+obrigações legais ou contratuais e somente enquanto não prescritas essas obrigações.
+f) É dever da contratada orientar e treinar seus empregados sobre os deveres, requisitos e responsabilidades decorrentes da LGPD.
+g) A contratada deverá exigir de suboperadores e subcontratados (quando for o caso), o cumprimento dos deveres previstos neste item,
+permanecendo integralmente responsável por garantir sua observância.
+h) O MPRO poderá realizar diligência para aferir o cumprimento dessa cláusula, devendo a contratada atender prontamente eventuais
+pedidos de comprovação formulados.
+i) A contratada deverá prestar, no prazo fixado pelo MPRO, prorrogável justificadamente, quaisquer informações acerca dos dados pessoais
+para cumprimento da LGPD, inclusive quanto a eventual descarte realizado.
+j) Bancos de dados formados a partir de contratos administrativos, notadamente aqueles que se proponham a armazenar dados pessoais,
+devem ser mantidos em ambiente virtual controlado, com registro individual rastreável de tratamentos realizados (LGPD, art. 37), com cada
+acesso, data, horário e registro da finalidade, para efeito de responsabilização, em caso de eventuais omissões, desvios ou abusos.
+k) Os referidos bancos de dados devem ser desenvolvidos em formato interoperável, a fim de garantir a reutilização desses dados pela
+Administração nas hipóteses previstas na LGPD.
+l) A contratação está sujeita a ser alterada nos procedimentos pertinentes ao tratamento de dados pessoais, quando indicada pela autoridade
+competente, em especial a ANPD por meio de opiniões técnicas ou recomendações, editadas na forma da LGPD.
+m) Os contratos e convênios de que trata o § 1º do art. 26 da LGPD deverão ser comunicados à autoridade nacional.
+
+
+21. DAS DISPOSIÇÕES FINAIS
+a) A participação no procedimento de contratação, mediante a apresentação de proposta ou manifestação de interesse, conforme o caso,
+implica a aceitação integral e irretratável das condições estabelecidas neste Termo de Referência.
+b) Poderão ser admitidos, pelo MPRO, erros de natureza formal, desde que não comprometam o interesse público e da Administração.
+c) A falsidade de qualquer documento apresentado ou a inverdade das informações nele contidas implicará a imediata desclassificação da
+
+       Termo de Referência - Nota de Empenho 2651216                            SEI 19.25.110001000.0019450/2026-56 / pg. 14
+empresa que o tiver apresentado, ou, caso tenha sido a vencedora a extinção da contratação, sem prejuízo das demais sanções cabíveis.
+d) É facultado ao MPRO, em qualquer fase da contratação, promover diligências com vistas a esclarecer ou a complementar a instrução do
+processo.
+e) Fica designado o foro da cidade de Porto Velho, Capital de Rondônia – Brasil, para julgamento de quaisquer questões judiciais resultantes
+desta contratação, renunciando as partes a qualquer outro, por mais privilegiado que seja.
+f) Esta contratação está condicionada aos princípios básicos da legalidade, da impessoalidade, da moralidade, da publicidade, da eficiência,
+do interesse público, da probidade administrativa, da igualdade, da transparência, da eficácia, da vinculação ao instrumento convocatório, do
+julgamento objetivo, da segurança jurídica, da razoabilidade, da competitividade, da proporcionalidade, da celeridade, da economicidade, do
+desenvolvimento sustentável, e aos que lhes são correlatos.
+g) As normas que disciplinam esta contratação serão sempre interpretadas em favor da ampliação da disputa entre as empresas, desde que
+não comprometam o interesse da Administração, o princípio da isonomia, a finalidade e a segurança da contratação.
+
+
+22. APÊNDICES E ANEXOS
+Não há apêndices ou anexos a este Termo de Referência.
+
+
+             Documento assinado eletronicamente por Cesar Afonso da Fonseca Salomão, Chefe de Manutenção, em 01/12/2026, às 11:46,
+             conforme art. 1º, III, "b", da Lei 11.419/2006.
+
+
+
+             A autenticidade do documento pode ser conferida no site http://sei.mpro.mp.br/verifica.php informando o código verificador 2651216 e
+             o código CRC A87CBF0A.
+
+
+
+
+19.25.110001000.0019450/2026-56                                                                                                      2651216v3
+
+
+
+
+       Termo de Referência - Nota de Empenho 2651216                          SEI 19.25.110001000.0019450/2026-56 / pg. 15
+

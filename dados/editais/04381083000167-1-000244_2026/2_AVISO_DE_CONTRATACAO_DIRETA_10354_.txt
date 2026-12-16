@@ -1,0 +1,165 @@
+                               DEPARTAMENTO DE AQUISIÇÕES E CONTRATAÇÕES
+
+                                                                                                  Porto Velho, 14 de dezembro de 2026.
+
+                                            AVISO DE DISPENSA DE LICITAÇÃO
+
+
+1. DO OBJETO
+O Ministério Público do Estado da Rondônia, torna público para conhecimento dos interessados, que se encontra em andamento a realização
+de Dispensa de Licitação, em sua forma não eletrônica, que tem por objeto a contratação do objeto conforme especificação abaixo:
+                                                                                          VALOR UNITÁRIO            VALOR TOTAL
+ITEM                     ESPECIFICAÇÃO                           UND           QTDE
+                                                                                             MÁXIMO                   MÁXIMO
+         Aquisição de Nobreak (UPS) com as seguintes
+         características:
+
+               Tecnologia Online de Dupla Conversão (True
+               Online);
+               Forma de onda senoidal pura;
+               Potência ativa de saída mínima de 10 kW (ex.:
+               10 kVA com fator de potência 1,0), admitindo-
+               se equipamento de maior potência aparente
+               (kVA) com fator de potência inferior, desde
+               que atendida a potência ativa mínima;
+               Entrada e saída monofásicas em 220 V;
+               Fator de potência compatível com cargas
+               críticas;
+               Proteção contra subtensão, sobretensão, surtos,
+   1           variações de frequência e interrupções no          Und.           01           R$ 25.673,61            R$ 25.673,61
+               fornecimento de energia;
+               Sistema de gerenciamento e monitoramento
+               básico, original de fábrica, com indicação do
+               estado de funcionamento e alarmes;
+               Banco de baterias com autonomia mínima de
+               15 (quinze) minutos, considerando o nobreak
+               operando com 100% de sua potência ativa
+               nominal, devendo a quantidade, a capacidade e
+               a configuração das baterias ser dimensionadas
+               pelo fabricante para atender à autonomia
+               exigida;
+               Equipamento novo, sem uso anterior,
+               acompanhado de manuais, acessórios e
+               garantias do fabricante.
+
+ Mais informações detalhadas do objeto e demais condições da contratação, se encontram no "Termo de Referência" anexado no Portal
+Nacional de Contratações Públicas (PNCP).
+
+
+2. DA FUNDAMENTAÇÃO LEGAL
+Trata-se de contratação em conformidade ao Inciso II, do Art. 75 da Lei nº 14.133/2021
+
+
+3. DO BENEFÍCIO PARA ME/EPP/MEI
+A presente contratação será destinada preferencialmente às microempresas, empresas de pequeno porte ou microempreendedores
+individuais, nos termos da legislação federal pertinente e em conformidade ao Art. 89 do Decreto Estadual nº 28.874/2024
+
+
+4. DAS PROPOSTAS COMERCIAS (PRAZO E FORMA DE ENVIO)
+
+
+           Aviso de Dispensa de Licitação 90 (2668822)                   SEI 19.25.110001000.0019450/2026-56 / pg. 1
+As propostas comerciais deverão conter no mínimo: nome da empresa, CNPJ ou CPF, endereço, telefone e e-mail para contato, dados
+bancários da empresa, validade da proposta, valor por item, valor total, marca e modelo do objeto (se cabível), prazo de entrega/execução (se
+cabível), responsável para contato e assinatura.
+Nos valores ofertados deverão estar inclusos todos os custos diretos e indiretos, taxas, impostos e frete para o local de entrega constante no
+Termo de Referência.
+As propostas de preços serão recebidas, exclusivamente, pelo e-mail dac@mpro.mp.br até às 08h30min (Horário de Brasília/DF) do dia
+18 de Dezembro de 2026.
+
+
+5. DO CRITÉRIO DE JULGAMENTO
+A disputa de preços será realizada pelo menor preço por item.
+
+
+6. DA HABILITAÇÃO
+Para fins de habilitação na disputa, a empresa vencedora deverá apresentar posteriormente:
+6.1. Habilitação Jurídica:
+- Ato constitutivo, estatuto ou contrato social em vigor (Lei 14.133/2021, Art. 66);
+- Documentos pessoais do representante da empresa, responsável pela assinatura da proposta e futuro contrato e/ou ata de registro de preços
+(Lei 14.133/2021, Art. 89, § 1º);
+- Inscrição no Cadastro Nacional da Pessoa Jurídica (CNPJ) ou Cadastro de Pessoas Físicas (CPF) (Lei 14.133/2021, Art. 68, I).
+6.2. Habilitação Fiscal, Social e Trabalhista:
+- Prova de inscrição no cadastro de contribuintes (Estadual, Municipal ou Distrital) relativo ao domicílio ou sede do fornecedor, pertinente
+ao seu ramo de atividade e compatível com o objeto contratual (Lei 14.133/2021, Art. 68, II, ). Pode ser comprovado através da Ficha
+Cadastral Imobiliária, SINTEGRA ou Certidão Simplificada da Junta Comercial do Respectivo Estado.
+- Regularidade perante a Fazenda federal, estadual e municipal do domicílio ou sede da empresa (Lei 14.133/2021, Art. 68, III);
+- Regularidade relativa à Seguridade Social (INSS) e ao FGTS (Lei 14.133/2021, Art. 68, IV);
+- Regularidade perante a Justiça do Trabalho (Lei 14.133/2021, Art. 68, V);
+6.3. Habilitação Econômico-Financeira
+- De acordo com Inciso III do Art. 70 da Lei nº 14.133/2021, posto se tratar de contratação com entrega/prestação imediata, não será
+exigida habilitação econômico-financeira nesta contratação, uma vez que a natureza e complexidade do objeto bem como a
+prestação/fornecimento integral e imediato não configura possíveis riscos ao MPRO que exijam uma demonstração da sua capacidade
+econômico-financeira.
+6.4. Habilitação Técnica
+- Pelo menos 01 (um) Atestado de capacidade técnico-operacional relativo ao(s) item(ns) em que estiver concorrendo, em nome da licitante,
+expedido por pessoa jurídica de direito público ou privado que comprove o fornecimento anterior de nobreak (UPS) ou de equipamento de
+natureza similar ou compatível com o objeto deste Termo.
+- O atestado emitido por Pessoas Jurídicas de direito privado deverá conter o nome completo do signatário, estando as informações ali
+contidas sujeitas à verificação de sua veracidade na fase da contratação.
+6.5. Declaração
+A licitante deve apresentar declaração de:
+- Que inexiste fato superveniente impeditivo da contratação com a Administração Pública;
+- Que cumpre as exigências de reserva de cargos para pessoa com deficiência e para reabilitado da Previdência Social, previstas em lei e em
+outras normas específicas;
+- Que não emprega em trabalho noturno, perigoso ou insalubre, menores de dezoito anos, e em qualquer trabalho, menores de dezesseis
+anos, salvo na condição de aprendiz, a partir de quatorze anos, conforme artigo 7º, inciso XXXIII, da Constituição Federal;
+- Que sua proposta econômica compreende a integralidade dos custos para atendimento dos direitos trabalhistas assegurados na Constituição
+Federal, nas leis trabalhistas, nas normas infralegais, nas convenções coletivas de trabalho e nos termos de ajustamento de conduta vigentes
+na data de entrega da proposta;
+- Que não possui como sócios, gerentes, diretores e empregados, cônjuge, companheiro(a) ou parente em linha reta, colateral ou por
+afinidade, até o terceiro grau, inclusive, de servidores ocupantes de cargo em comissão ou função gratificada, ou de membros integrantes do
+MPRO, e que não utilizará, para a execução do objeto do contrato, empregados que tenham grau de parentesco, até o terceiro grau, com
+membros ou servidores do MPRO; e;
+- Que é responsável pelas implicações do conhecimento prévio de todas as condições do local de execução dos serviços, bem como, que tem
+pleno conhecimento das condições e peculiaridades inerentes à natureza dos trabalhos, que assume total responsabilidade por esse fato e que
+não utilizará deste para quaisquer questionamentos futuros que ensejem avenças técnicas ou financeiras com o MPRO.
+
+
+6.6 Suspensões e Impedimentos
+- Regularidade junto ao Cadastro Nacional de Empresas Inidôneas e Suspensas da CGU;
+- Regularidade junto ao Cadastro Nacional de Condenações Cíveis por Improbidade Administrativa e Inelegibilidade do CNJ;
+
+           Aviso de Dispensa de Licitação 90 (2668822)                    SEI 19.25.110001000.0019450/2026-56 / pg. 2
+- Regularidade junto ao Cadastro de Fornecedores Impedidos de Licitar e Contratar com a Administração Pública Estadual da CGE/RO.
+
+
+7. DO PAGAMENTO E RETENÇÕES
+- Efetuado recebimento definitivo do objeto a partir da nota fiscal ou documento de cobrança equivalente, correrá o prazo de 10 (dez) dias
+úteis para fins de liquidação da despesa e mais 10 (dez) dias úteis para pagamento, na forma da Resolução nº 37/2024-PGJ (Institui Sistema
+de Ordem Cronológica de Pagamentos no MPRO).
+- O pagamento do objeto será realizado por meio de depósito bancário em conta corrente do fornecedor.
+- Será considerada data do pagamento o dia em que constar como emitida a ordem bancária para pagamento.
+- Quando do pagamento, será efetuada a retenção na fonte dos tributos e contribuições elencadas nas disposições determinadas pelos órgãos
+fiscais e fazendários, em conformidade com as legislações e resoluções vigentes, observada ainda a exigibilidade da ordem cronológica de
+pagamentos.
+- Independentemente do percentual de tributo inserido na planilha, quando houver, serão retidos na fonte, quando da realização do
+pagamento, os percentuais estabelecidos na legislação vigente.
+- O fornecedor regularmente optante pelo Simples Nacional, nos termos da Lei Complementar nº 123/2006, não sofrerá a retenção tributária
+quanto aos impostos e contribuições abrangidos por aquele regime, ficando o pagamento condicionado à apresentação de comprovação, por
+meio de documento oficial, de que faz jus ao tratamento tributário favorecido previsto na referida Lei Complementar.
+
+
+8. DAS DÚVIDAS E CASOS OMISSOS
+Os casos omissos e as dúvidas suscitadas serão dirimidos pelo Departamento de Aquisições e Contratações (DAC) no endereço eletrônico
+dac@mpro.mp.br ou por telefone (69) 3216-3841.
+
+
+             Documento assinado eletronicamente por Marcos Silva Almeida Junior, Assessor Técnico, em 15/12/2026, às 07:37, conforme art. 1º,
+             III, "b", da Lei 11.419/2006.
+
+
+
+             A autenticidade do documento pode ser conferida no site http://sei.mpro.mp.br/verifica.php informando o código verificador 2668822 e
+             o código CRC 0566CCBE.
+
+
+
+
+19.25.110001000.0019450/2026-56                                                                                                      2668822v2
+
+
+
+
+           Aviso de Dispensa de Licitação 90 (2668822)                     SEI 19.25.110001000.0019450/2026-56 / pg. 3
+
