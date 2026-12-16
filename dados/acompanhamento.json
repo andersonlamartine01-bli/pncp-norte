@@ -509,7 +509,7 @@
   "cnpj": "63762058000192",
   "ano": 2026,
   "seq": 99,
-  "encerramento": "9999"
+  "encerramento": "2026-12-21T08:00:00"
  },
  {
   "controle": "84008440000185-1-000064/2026",
@@ -542,5 +542,29 @@
   "ano": 2026,
   "seq": 168,
   "encerramento": "2027-01-11T10:00:00"
+ },
+ {
+  "controle": "84664796000177-1-000047/2026",
+  "nome": "FUNDACAO TELEVISAO E RADIO CULTURA DO AMAZONAS RDL 027/2026",
+  "cnpj": "84664796000177",
+  "ano": 2026,
+  "seq": 47,
+  "encerramento": "9999"
+ },
+ {
+  "controle": "84727601000190-1-000099/2026",
+  "nome": "MUNICIPIO DE THEOBROMA 045/2026",
+  "cnpj": "84727601000190",
+  "ano": 2026,
+  "seq": 99,
+  "encerramento": "9999"
+ },
+ {
+  "controle": "04477600000104-1-000067/2026",
+  "nome": "MUNICIPIO DE NOVA OLINDA DO NORTE 004/2026",
+  "cnpj": "04477600000104",
+  "ano": 2026,
+  "seq": 67,
+  "encerramento": "2026-12-30T09:30:00"
  }
 ]
