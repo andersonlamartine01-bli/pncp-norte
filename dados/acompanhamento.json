@@ -557,7 +557,7 @@
   "cnpj": "84727601000190",
   "ano": 2026,
   "seq": 99,
-  "encerramento": "9999"
+  "encerramento": "2027-01-05T10:00:00"
  },
  {
   "controle": "04477600000104-1-000067/2026",
@@ -566,5 +566,61 @@
   "ano": 2026,
   "seq": 67,
   "encerramento": "2026-12-30T09:30:00"
+ },
+ {
+  "controle": "05846254000149-1-000076/2026",
+  "nome": "CENTRO DE EDUCACAO TECNOLOGICA DO AMAZONAS - CETAM RDL 069/2026",
+  "cnpj": "05846254000149",
+  "ano": 2026,
+  "seq": 76,
+  "encerramento": "9999"
+ },
+ {
+  "controle": "04332995000149-1-000065/2026",
+  "nome": "MUNICIPIO DE CAREIRO 021/2026",
+  "cnpj": "04332995000149",
+  "ano": 2026,
+  "seq": 65,
+  "encerramento": "9999"
+ },
+ {
+  "controle": "84744994000140-1-000208/2026",
+  "nome": "MUNICIPIO DE ALTO ALEGRE DOS PARECIS 112/2026",
+  "cnpj": "84744994000140",
+  "ano": 2026,
+  "seq": 208,
+  "encerramento": "9999"
+ },
+ {
+  "controle": "04477634000190-1-000069/2026",
+  "nome": "MUNICIPIO DE SILVES 046/2026",
+  "cnpj": "04477634000190",
+  "ano": 2026,
+  "seq": 69,
+  "encerramento": "2026-12-30T11:00:00"
+ },
+ {
+  "controle": "00394502000144-1-018498/2026",
+  "nome": "COMANDO DA MARINHA 60/2026",
+  "cnpj": "00394502000144",
+  "ano": 2026,
+  "seq": 18498,
+  "encerramento": "2027-01-04T10:30:00"
+ },
+ {
+  "controle": "00697295011131-1-000031/2026",
+  "nome": "SECRETARIA DE ESTADO DA SAUDE - SUSAM RDL 026/2026",
+  "cnpj": "00697295011131",
+  "ano": 2026,
+  "seq": 31,
+  "encerramento": "9999"
+ },
+ {
+  "controle": "11686305000115-1-000001/2027",
+  "nome": "CONSELHO REGIONAL DE ADMINISTRACAO DO ACRE 1/2027",
+  "cnpj": "11686305000115",
+  "ano": 2027,
+  "seq": 1,
+  "encerramento": "2027-01-12T11:00:00"
  }
 ]

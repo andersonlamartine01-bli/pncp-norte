@@ -1,0 +1,1054 @@
+MINUTA                            Comissão Especial de Licitação
+            Rua Bom Destino 173 - Bairro Isaura Parente - Rio Branco-AC - CEP 69918-306
+                           Telefone: (68) 3223-3808 - www.craac.org.br
+
+
+                         TERMO DE REFERÊNCIA Nº 11/2026/CRA-AC
+PROCESSO Nº 476921.000518/2026-49
+Este Termo de Referência foi elaborado em cumprimento ao disposto no art. 6º, inciso XXIII, e art. 40, §
+1º, da Lei nº 14.133/2021, observadas as diretrizes da Instrução Normativa SGD/ME nº 94/2022 no que
+couber às contratações de Soluções de Tecnologia da Informação e Comunicação (TIC).
+
+
+1.            DO OBJETO
+1.1.           Contratação de empresa para o fornecimento de equipamentos de tecnologia, visando
+atender às necessidades do Conselho Regional de Administração do Acre – CRA-AC , conforme
+especificações, quantitativos e condições estabelecidas neste Termo de Referência.
+1.2.          Segue abaixo a relação dos itens:
+ITEM QTD          UND                                   ESPECIFICAÇÃO
+
+
+
+
+                 Termo de Referência 11 (4581592)      SEI 476921.000518/2026-49 / pg. 1
+                            Computador/Estação de Trabalho de Alto Desempenho
+
+                   Configurações mínimas desejadas:
+
+                        1. Processamento e Memória
+                             Processador: Arquitetura x86 de 64 bits, de geração recente. Mínimo
+                             de 8 núcleos físicos e 16 threads, frequência Turbo Max de pelo
+                             menos 4.4 GHz e memória cache L3/total não inferior a 16 MB.
+                             Desempenho no benchmark PassMark CPU Mark igual ou superior
+                             a 18.000 pontos.
+                             Memória RAM: Mínimo de 16 GB, tecnologia DDR4 (ou superior),
+                             operando em frequência mínima de 3200 MHz. Capacidade de
+                             expansão para pelo menos 64 GB através de slots livres.
+                        2. Armazenamento e Gráficos
+                             Armazenamento (SSD): Unidade de estado sólido com tecnologia
+                             NVMe PCIe 4.0 (ou superior). Capacidade mínima de 500 GB ou
+                             superior, com velocidade de leitura sequencial mínima de 3000
+                             MB/s.
+                        3. Placa-Mãe e Interfaces
+                             Chipset: Compatível com o processador proposto, padrão Micro-
+                             ATX ou ATX.
+1   10   Unidade
+                             Conectividade: Mínimo de 6 portas USB (sendo pelo menos 2 portas
+                             USB 3.2 Gen 1 no painel frontal).
+                             Interface de rede Gigabit Ethernet (10/100/1000 Mbps).
+                             Interface de áudio de alta definição integrada.
+                             Saídas de vídeo digitais nativas HDMI e DisplayPort, ou HDMI e
+                             VGA.
+                        4. Gabinete e Alimentação
+                             Fonte de Alimentação: Potência real mínima de 500W, com
+                             certificação de eficiência mínima 80 Plus White ou superior. Bivolt
+                             automático.
+                             Gabinete: Formato torre, com ventilação otimizada para
+                             componentes de alto desempenho e filtros de poeira.
+                        5. Software e Garantia
+                             Sistema Operacional: Pré-instalado com Windows 10 Pro (64 bits)
+                             ou superior, versão original com licenciamento definitivo.
+                             Garantia: Mínimo de 12 meses contra defeitos de fabricação, com
+                             suporte técnico diretamente do fornecedor ou fabricante.
+
+
+
+
+         Termo de Referência 11 (4581592)    SEI 476921.000518/2026-49 / pg. 2
+                                                   Monitor 24"
+
+                       1. Tela e Painel
+                             Tamanho da tela: 24 polegadas (diagonal visível).
+                             Tecnologia do Painel: IPS (In-Plane Switching), ângulos de visão de
+                             178°/178°.
+                             Resolução: Full HD (1920 x 1080 pixels), proporção 16:9
+                             (Widescreen), tratamento antirreflexo e bordas ultrafinas (3 lados).
+                       2. Desempenho de Imagem e Conforto Visual
+                             Taxa de atualização: Mínimo de 100 Hz; tempo de resposta máximo
+                             de 5 ms (GTG ou MPRT).
+                             Brilho: Mínimo de 250 cd/m²; contraste estático mínimo de 1000:1;
+2   12   Unidade             suporte a 16,7 milhões de cores e cobertura sRGB mínima de 99%.
+                             Recursos: Sincronização adaptativa (AMD FreeSync ou similar),
+                             HDR, tecnologia Flicker-Free e filtro de luz azul (Low Blue Light).
+                       3. Conectividade, Ergonomia e Alimentação
+                             Entradas: 01 x HDMI (1.4 ou superior), 01 x VGA (D-Sub) e
+                             alimentação bivolt automática (100–240V).
+                             Ergonomia e Fixação: Ajuste de altura, inclinação (tilt) e rotação
+                             (Pivot/Vertical); compatibilidade VESA 75x75 mm ou 100x100
+                             mm.
+                       4. Acessórios e Garantia
+                             Acessórios: Cabo HDMI e cabo/adaptador de energia.
+                             Garantia: Mínimo de 12 meses, contados do recebimento definitivo.
+
+                                            Kit mouse e teclado sem fio
+
+                       1. Teclado Sem Fio
+                             Padrão ABNT2 com tecla "Ç", teclas de função, perfil slim e
+                             acionamento silencioso.
+                             Conexão sem fio via receptor USB (2,4 GHz), alcance mínimo de 8
+                             a 10 metros, teclas multimídia e alimentação a pilha (AAA ou AA)
+                             com economia de energia.
+                       2. Mouse Óptico Sem Fio
+                             Sensor óptico com resolução mínima de 1200 DPI, design
+3   10   Unidade             ergonômico e ambidestro, mínimo de 3 botões (incluindo scroll),
+                             conexão unificada ao mesmo receptor USB do teclado (Plug &
+                             Play) e alimentação a pilha (AAA ou AA).
+                       3. Compatibilidade, Conteúdo e Garantia
+                             Compatibilidade: Windows, macOS e Linux; cor preta.
+                             Conteúdo: 01 teclado sem fio, 01 mouse sem fio, 01 micro receptor
+                             USB (Nano) e manual de instruções.
+                             Garantia: Mínimo de 12 meses contra defeitos de fabricação,
+                             contados do recebimento definitivo.
+
+
+
+
+         Termo de Referência 11 (4581592)     SEI 476921.000518/2026-49 / pg. 3
+                                                   Notebook
+
+                      1. Tela e Exibição
+                            Tela: Mínimo de 14 polegadas com resolução Full HD.
+                      2. Processamento e Memória
+                            Processador: Arquitetura x86 de 64 bits com mínimo de 8 núcleos
+                            físicos e 12 threads.
+                            Memória RAM: Mínimo de 16 GB (tecnologia DDR4 ou DDR5).
+                      3. Armazenamento e Bateria
+4   3   Unidade             Armazenamento (SSD): Mínimo de 512 GB NVMe PCIe.
+                            Bateria: Mínimo de 6 células ou autonomia equivalente de no
+                            mínimo 6 horas.
+                            Alimentação: Bivolt Automática.
+                      4. Software e Garantia
+                            Sistema Operacional: Pré-instalado com Windows 10 Pro (64 bits)
+                            ou superior, versão original com licenciamento definitivo.
+                            Garantia On-Site: Mínimo de 12 meses no local de instalação do
+                            órgão.
+
+                                  Impressora multifuncional – jato de Tinta
+
+                      1. Funções, Impressão e Digitalização
+                            Multifuncional (impressão, cópia, digitalização e fax) com tanque de
+                            tinta original de fábrica e tecnologia jato de tinta sob demanda
+                            (piezoelétrico ou equivalente).
+                            Resolução mínima de 4.800 x 1.200 dpi; velocidade mínima de 15
+                            ppm em preto e 8 ppm em cores (ISO); impressão duplex (manual
+                            ou via software).
+                            Scanner de mesa (sensor CIS colorido) com resolução óptica
+                            mínima de 1.200 x 2.400 dpi e ADF para no mínimo 30 folhas.
+                      2. Manuseio de Papel, Conectividade e Tinta
+                            Bandeja de entrada para no mínimo 100 folhas A4/Ofício; visor
+5   1   Unidade
+                            LCD colorido mínimo de 1,44".
+                            Interfaces USB 2.0, Ethernet (RJ-45) e Wi-Fi Direct;
+                            compatibilidade com AirPrint, Mopria e aplicativo de
+                            gerenciamento.
+                            Sistema de tanque com garrafas codificadas antivazamento e carga
+                            inicial com rendimento mínimo de 4.000 páginas em preto e 6.000
+                            páginas em cores (ISO/IEC 24712).
+                      3. Alimentação e Garantia
+                            Alimentação: bivolt.
+                            Garantia: Mínimo de 12 meses contra defeitos de fabricação,
+                            contados do recebimento definitivo.
+
+
+
+
+        Termo de Referência 11 (4581592)    SEI 476921.000518/2026-49 / pg. 4
+                                                 Câmera Digital
+
+                      1. Sensor, Imagem e Vídeo
+                            Câmera DSLR (kit com objetiva), sensor CMOS APS-C (aprox.
+                            23,5 mm x 15,6 mm), resolução mínima de 20,9 MP efetivos e
+                            processador de imagem equivalente ou superior à 5ª geração.
+                            ISO nativo de 100 a 51.200 (expansível de 50 a 1.640.000),
+                            autofoco com no mínimo 51 pontos (ao menos 15 do tipo cruzado) e
+                            disparo contínuo mínimo de 8 fps.
+                            Vídeo em 4K UHD (3840 x 2160) a 24p/25p/30p e Full HD até 60p.
+                      2. Estrutura, Conectividade e Lente
+                            Tela LCD TFT articulável/inclinável e touchscreen de no mínimo
+                            3,2" (mínimo 922.000 pontos) e visor óptico pentaprisma (aprox.
+6   1   Unidade
+                            100% de cobertura).
+                            Wi-Fi, Bluetooth, HDMI (tipo C ou D), entrada para microfone
+                            externo (3,5 mm), saída para fone de ouvido, slot SD/SDHC/SDXC
+                            (UHS-I) e corpo com vedação contra poeira e umidade.
+                            Lente zoom intercambiável 18-140 mm (equiv. aprox. 27–210 mm
+                            em 35 mm), abertura máxima f/3.5-5.6, estabilização óptica
+                            integrada e foco automático silencioso.
+                      3. Acessórios e Garantia
+                            Acessórios: Bateria recarregável de íons de lítio, carregador bivolt,
+                            alça e tampas de proteção do corpo e da lente.
+                            Garantia: Mínimo de 12 meses contra defeitos de fabricação,
+                            contados do recebimento definitivo.
+
+                                              Cartão de Memória
+
+                      1. Capacidade, Desempenho e Durabilidade
+                            Cartão SDXC com capacidade mínima de 256 GB e interface UHS-
+                            I, compatível com equipamentos que não utilizem barramento UHS-
+                            II.
+                            Classes de velocidade atendidas simultaneamente: Class 10 (mín. 10
+                            MB/s), UHS Speed Class U3 (mín. 30 MB/s) e Video Speed Class
+7   1   Unidade             V30 (mín. 30 MB/s), apto para 4K UHD e fotos em RAW.
+                            Velocidade mínima de leitura sequencial de 100 MB/s e escrita
+                            sequencial de 60 MB/s.
+                            Chave física de proteção contra gravação e resistência a variações de
+                            temperatura (-25 °C a 85 °C), choques, vibrações e raios-X.
+                      2. Garantia
+                            Garantia: Mínimo de 12 meses contra defeitos de fabricação,
+                            contados do recebimento definitivo.
+
+
+
+
+        Termo de Referência 11 (4581592)     SEI 476921.000518/2026-49 / pg. 5
+                                                 Smartphones
+
+                      1. Processamento e Memória
+                            Processador: Octa-Core de desempenho corporativo ou
+                            intermediário-superior com arquitetura de 64 bits.
+                            Memória RAM: Mínimo de 12 GB.
+                            Armazenamento Interno: Mínimo de 512 GB.
+                      2. Tela e Design
+                            Tamanho: Entre 6,4 e 6,9 polegadas.
+                            Tecnologia da Tela: AMOLED, OLED ou IPS/LCD com taxa de
+                            atualização mínima de 90Hz ou 120Hz e resolução mínima Full
+                            HD+.
+                            Proteção: Proteção contra poeira e respingos de água (certificação
+                            IP67 ou IP68) ou vidro temperado resistente a riscos.
+                      3. Sistema de Câmeras
+                            Câmera Traseira Principal: Mínimo de 48 MP ou 50 MP com foco
+8   2   Unidade             automático e estabilização óptica (OIS) ou eletrônica compatível.
+                            Gravação de Vídeo: Capacidade de gravação em Full HD (1080p) a
+                            30/60 fps e/ou 4K a 30/60 fps.
+                            Câmera Frontal: Compatível com chamadas de vídeo na resolução
+                            mínima Full HD (1080p).
+                      4. Conectividade, Bateria e Segurança
+                            Redes e Conexões: Compatibilidade nativa com tecnologia 5G e 4G
+                            LTE (Dual SIM físico e/ou eSIM), Wi-Fi 6 ou superior, Bluetooth
+                            5.0 ou superior e NFC.
+                            Bateria: Capacidade mínima de 5.000 mAh com suporte a
+                            carregamento rápido.
+                      5. Conteúdo da Embalagem e Garantia
+                            Conteúdo: 1 Smartphone, 1 Carregador e Cabo compatível, 1
+                            Extrator de chip e Manual do usuário em português.
+                            Garantia: Mínimo de 12 meses contra defeitos de fabricação com
+                            assistência autorizada no Brasil ou logística reversa sem custos para
+                            o órgão.
+
+
+
+
+        Termo de Referência 11 (4581592)    SEI 476921.000518/2026-49 / pg. 6
+                                             Telefone de mesa com fio
+
+                        1. Recursos, Operação e Conectividade
+                              Telefone analógico com fio e identificador de chamadas, uso em
+                              mesa ou parede, compatível com FSK e DTMF, cor preta ou grafite.
+                              Visor LCD com ajuste de contraste (data, hora, número discado e
+                              tempo de chamada), teclado com teclas de função, memória para no
+                              mínimo 10 números de discagem rápida e registro de ao menos 30
+                              chamadas recebidas e 5 efetuadas.
+9    10
+                              Funções obrigatórias: flash, rediscagem, mudo, pausa, ajuste de
+                              volume e melodia da campainha (mínimo 2 níveis) e cordão
+                              espiralado de longo alcance.
+                        2. Alimentação, Homologação e Garantia
+                              Alimentação pela linha telefônica (com pilhas/baterias para
+                              visor/identificador, se necessário), homologação ANATEL e
+                              garantia mínima de 12 meses contra defeitos de fabricação, contados
+                              do recebimento definitivo.
+
+                                  Transmissor Receptor Hdmi Sem Fio Wireless
+
+                        1. Transmissão, Compatibilidade e Estrutura
+                              Conjunto TX/RX ponto a ponto de áudio e vídeo digital via
+                              radiofrequência (2,4 GHz e/ou 5 GHz), resolução Full HD 1080p a
+                              60 Hz, alcance de até 50 metros em campo aberto e baixa latência.
+                              Compatibilidade com HDMI 1.3 ou superior e HDCP 1.2 ou
+                              superior; operação Plug and Play sem necessidade de drivers ou
+                              rede Wi-Fi prévia.
+10   1    Unidade             Transmissor com entrada HDMI macho, receptor com saída HDMI
+                              (macho ou fêmea), alimentação via USB e corpo em ABS de alta
+                              resistência ou alumínio.
+                        2. Acessórios e Garantia
+                              Acessórios: 01 transmissor (TX), 01 receptor (RX), 02 cabos USB e
+                              manual.
+                              Garantia: Mínimo de 12 meses contra defeitos de fabricação,
+                              contados do recebimento definitivo.
+
+
+
+
+          Termo de Referência 11 (4581592)    SEI 476921.000518/2026-49 / pg. 7
+                     Gravador de reuniões com sistema de gestão de dados via inteligência
+                                                  artificial
+
+                       1. Hardware (Dispositivo de Captura)
+                             Espessura Máxima: 3,5 mm (design ultra-slim para portabilidade).
+                             Armazenamento: Mínimo de 64 GB interno.
+                             Modos de Operação Físicos: Chave seletora física para alternância
+                             entre "Gravação de Ambiente" e "Gravação de Chamadas
+                             Telefônicas" (via sensor de condução óssea/vibratória).
+                             Autonomia: Bateria recarregável com suporte a no mínimo 30 horas
+                             de gravação contínua.
+                       2. Ecossistema de Software (Aplicativo e Web)
+                             O equipamento deve obrigatoriamente acompanhar acesso a uma
+                             plataforma de software (App para iOS/Android e versão
+                             Web/Desktop) com as seguintes capacidades:
+                                    Sincronização Híbrida: Download de arquivos via Bluetooth e
+                                    Wi-Fi (Dual-band) para processamento rápido.
+                                    Transcrição Multilíngue: Conversão de áudio em texto com
+                                    suporte a Português (Brasil), com identificação automática de
+                                    locutores (Diarização).
+                                    Integração com LLM (Modelos de Linguagem): Interface
+                                    direta com modelos de IA de última geração (equivalente ou
+                                    superior a tecnologias como GPT-4o) para criação de resumos
+                                    estruturados automáticos, extração de "Action Items" (tarefas
+11   2   Unidade
+                                    pendentes) de reuniões e geração de mapas mentais baseados
+                                    no conteúdo gravado.
+                                    Modelos de Resumo Customizáveis: Biblioteca com modelos
+                                    pré-definidos para diferentes contextos (reuniões, consultas,
+                                    entrevistas, etc.).
+                                    Ferramenta de Busca: Capacidade de pesquisar palavras-
+                                    chave dentro do texto transcrito em toda a biblioteca de
+                                    gravações.
+                       3. Licenciamento e Serviços de IA
+                             Assinatura Inclusa: Inclusão, sem custo adicional para a
+                             administração, de licença de uso dos serviços de IA (transcrição e
+                             sumarização) por período mínimo de 12 meses, com franquia
+                             mínima de 1.200 minutos mensais.
+                             Exportação de Dados: Suporte à exportação de áudio (MP3 e
+                             WAV), texto (PDF, DOCX, TXT e SRT) e mapas mentais em
+                             formato de imagem (JPG/PNG).
+                       4. Segurança e Privacidade (LGPD)
+                             Conformidade: Software de gestão em estrita conformidade com a
+                             Lei Geral de Proteção de Dados (LGPD - Lei nº 13.709/2018).
+                             Criptografia: Armazenamento em nuvem com criptografia de ponta
+                             a ponta.
+                             Certificações: Serviço com certificações internacionais de segurança
+                             da informação (como SOC 2 ou ISO 27001).
+
+
+
+
+         Termo de Referência 11 (4581592)     SEI 476921.000518/2026-49 / pg. 8
+                                                  Access Point
+
+                       1. Padrões, Desempenho e Hardware
+                             Ponto de acesso Wi-Fi 6 (802.11ax) para ambientes internos e semi-
+                             externos, compatível com 802.11a/b/g, Wi-Fi 4 (n) e Wi-Fi 5 (ac),
+                             operação Dual-Band simultânea (2,4 GHz e 5 GHz) e suporte a mais
+                             de 300 clientes simultâneos.
+                             Taxa agregada mínima de 3,0 Gbps (até 2,4 Gbps em 5 GHz com
+                             4x4 MU-MIMO e OFDMA; até 600 Mbps em 2,4 GHz com 4x4
+                             MIMO) e no mínimo 8 fluxos espaciais.
+                             01 porta RJ-45 Gigabit Ethernet, processador Dual-Core (mín. 1,3
+                             GHz), memória RAM mínima de 512 MB, gerenciamento via
+12   2   Unidade             Ethernet e BLE (app móvel) e antenas internas (mín. 4 dBi em 2,4
+                             GHz e 5,5 dBi em 5 GHz).
+                       2. Alimentação, Segurança e Garantia
+                             Alimentação PoE+ (802.3at, 44–57V DC), kit de montagem para
+                             teto e parede e proteção mínima IP54.
+                             Segurança WPA-PSK e WPA-Enterprise (WPA/WPA2/WPA3),
+                             suporte a VLAN (802.1Q), QoS avançado, isolamento de visitantes,
+                             mínimo de 8 BSSIDs por rádio e compatibilidade com gerenciador
+                             centralizado (nuvem ou local).
+                             Garantia: Mínimo de 12 meses contra defeitos de fabricação,
+                             contados do recebimento definitivo.
+
+                                       Teleprompter Portátil e Dobrável
+
+                       1. Estrutura, Vidro e Compatibilidade
+                             Estrutura dobrável em liga de alumínio de alta resistência,
+                             montagem/desmontagem sem ferramentas e peso aproximado de até
+                             3,0 kg.
+                             Vidro divisor de feixe (beam splitter) de aprox. 14",
+                             transmissão/reflexão mínima de 75%/25% (ou 70/30), dobradiça
+                             ajustável em até 135°, alcance de leitura nítida de até 3 metros e
+                             compatibilidade com lentes a partir de 28–35 mm sem vinhetas.
+13   1   Unidade             Suporte expansível para tablets até 12,9" (ou largura aprox. 22 cm) e
+                             smartphones; roscas 1/4" e 3/8" para tripé, sapatas frias (cold shoes)
+                             e coifa flexível opaca com fechamento magnético ou por cordão.
+                       2. Controle, Acessórios e Garantia
+                             Controle remoto Bluetooth para velocidade, pausa e rolagem,
+                             compatível com apps gratuitos para iOS e Android.
+                             Acessórios: 01 maleta rígida com espuma, 01 controle remoto
+                             Bluetooth e 01 pano de limpeza em microfibra.
+                             Garantia: Mínimo de 12 meses contra defeitos de fabricação,
+                             contados do recebimento definitivo.
+
+
+
+
+         Termo de Referência 11 (4581592)    SEI 476921.000518/2026-49 / pg. 9
+                                                  Servidor Torre
+
+                        1. Chassi, Processamento e Memória
+                              Servidor formato torre (chassi equivalente a 3U, conversível para
+                              rack 19" via trilhos opcionais), com suporte a trava física, sensor de
+                              intrusão e painel frontal com chave.
+                              Processador x86 de 64 bits de geração recente, mínimo de 6 núcleos
+                              físicos e 12 threads, clock base mínimo de 2,8 GHz, Turbo
+                              Boost/Max de pelo menos 4,8 GHz, cache L3/Smart Cache mínimo
+                              de 18 MB e PassMark CPU Mark igual ou superior a 20.000 pontos.
+                              Memória RAM mínima de 16 GB DDR5 ECC (mín. 4800 MT/s),
+                              expansível até 128 GB com ao menos 4 slots DIMM.
+                        2. Armazenamento, Sistema Operacional e Gerenciamento
+                              02 SSDs corporativos/Enterprise/Data Center (mín. 960 GB cada,
+                              SATA III ou SAS, operação 24/7), chassi com ao menos 4 baias e
+                              controladora RAID com suporte nativo a RAID 0, 1 e 10.
+14   1   Unidade              01 licença original do Microsoft Windows Server 2022 64-bit ou
+                              superior (edição Standard ou equivalente) com as respectivas CALs
+                              necessárias.
+                              Gerenciamento remoto independente via web (inventário, saúde,
+                              alertas, energia e console HTML5/KVM), TPM 2.0 integrado e
+                              firmware assinado digitalmente.
+                        3. Conectividade, Energia e Garantia
+                              Mínimo de 2 portas RJ-45 Gigabit Ethernet (agregação de link e
+                              failover), mínimo de 4 portas USB (incluindo USB 3.0/3.2), 1 saída
+                              de vídeo (VGA ou DisplayPort) e ao menos 2 slots PCIe Gen4
+                              (sendo ao menos um x16 mecânico).
+                              Fonte bivolt automática (100–240V, 50/60 Hz), eficiência mínima
+                              80 Plus Bronze e ventilação para operação 24/7.
+                              Garantia: Mínimo de 36 meses On-Site no local de instalação, com
+                              reposição de peças pela rede autorizada, contados do recebimento
+                              definitivo.
+
+
+
+
+         Termo de Referência 11 (4581592)     SEI 476921.000518/2026-49 / pg. 10
+                               Impressora Multifuncional Laser Monocromática
+
+                        1. Funções, Desempenho e Digitalização
+                              Multifuncional laser monocromática (impressão, cópia e
+                              digitalização), ciclo mensal máximo de ao menos 80.000 páginas e
+                              volume mensal recomendado entre 750 e 4.000 páginas.
+                              Processador mínimo de 1.200 MHz, RAM mínima de 512 MB,
+                              velocidade mínima de 40 ppm em A4 (simplex) e 33 ipm (duplex
+                              automático) e resolução mínima de 1200 x 1200 dpi.
+                              Scanner de mesa com ADF para no mínimo 50 folhas; resolução
+15   1   Unidade              óptica mínima de 1200 x 1200 dpi (mesa) e 600 x 600 dpi (ADF).
+                        2. Papel, Conectividade, Segurança e Garantia
+                              Bandeja principal (mín. 250 folhas), bandeja multiuso (mín. 100
+                              folhas), saída (mín. 150 folhas) e suporte a A4, Carta, Ofício,
+                              Executivo e envelopes.
+                              USB 2.0, Ethernet Gigabit, Wi-Fi; Tela (mín. 2,7").
+                              Cartucho de toner inicial OEM (mín. 1.500 páginas) e unidade de
+                              imagem/tambor instalados.
+                              Garantia: Mínimo de 12 meses (On-Site ou rede autorizada),
+                              contados do recebimento definitivo.
+
+                                      Scanner Profissional de Documentos
+
+                        1. Tipo, Velocidade e Mídias
+                              Scanner departamental alimentado por folha (sheetfed), ciclo diário
+                              mínimo de 6.000 páginas e duplex automático em passagem única.
+                              Velocidade mínima de 40 ppm / 80 ipm a 300 dpi (P&B e cores),
+                              ADF para no mínimo 80 folhas (80 g/m²) e resolução óptica nativa
+                              mínima de 600 x 600 dpi (interpolada 1200 x 1200 dpi).
+                              Suporte a papéis de 40 a 200 g/m², cartões rígidos/RG/CNH, A4,
+                              Ofício e documentos longos até 5.000 mm, com detecção de
+16   1   Unidade              alimentação dupla por ultrassom.
+                        2. Conectividade, Processamento e Garantia
+                              USB 3.0 ou superior, USB Host, Ethernet Gigabit e Wi-Fi; envio
+                              direto para pastas SMB, FTP/SFTP, e-mail, nuvem e pen drive.
+                              Remoção de páginas em branco, correção de inclinação, rotação
+                              automática, remoção de furos, realce de texto e remoção de fundo;
+                              exportação em PDF pesquisável, PDF/A, PDF protegido, JPEG,
+                              TIFF e PNG; drivers TWAIN, WIA e ISIS (Windows, macOS e
+                              Linux).
+                              Garantia: Mínimo de 12 meses, contados do recebimento definitivo.
+
+
+
+
+         Termo de Referência 11 (4581592)    SEI 476921.000518/2026-49 / pg. 11
+                                       Scanner de Mesa com Flatbed e ADF
+
+                         1. Tipo, Velocidade e Mídias
+                               Scanner híbrido (mesa plana/flatbed + ADF), ciclo diário mínimo de
+                               1.500 páginas, duplex automático no ADF e velocidade mínima de
+                               25 ppm / 50 ipm a 200/300 dpi (P&B e cores).
+                               ADF para no mínimo 50 folhas (75/80 g/m²); resolução óptica
+                               mínima de 1200 x 1200 dpi (mesa plana) e 600 x 600 dpi (ADF).
+                               Suporte a 50–120 g/m² no ADF, Ofício/Legal e documentos longos
+                               até 3.000 mm, além de livros/documentos encadernados, A4/Carta e
+                               cartões/RG/CNH na mesa plana.
+17   1    Unidade
+                         2. Conectividade, Processamento, Energia e Garantia
+                               USB 3.0 (compatível com USB 2.0), acompanhado de cabo USB
+                               3.0 e fonte bivolt automática (100–240V, 50/60 Hz); peso máximo
+                               de 4,5 kg.
+                               Remoção de páginas em branco, correção de inclinação, detecção
+                               automática de tamanho, ajuste de brilho/contraste e remoção de
+                               fundo; formatos PDF pesquisável, PDF/A, JPEG, TIFF e PNG;
+                               drivers TWAIN e ISIS (compatível com GED/SEI, Windows e
+                               macOS).
+                               Garantia: Mínimo de 12 meses, contados do recebimento definitivo.
+
+                                                 Nobreak 1.500 VA
+
+                         1. Potência, Tensão e Baterias
+                               Nobreak (UPS) interativo com regulação, estabilizador e filtro de
+                               linha; potência nominal mínima de 1.500 VA, fator de potência
+                               mínimo de 0,7 (potência real mínima de 1.050 W) e forma de onda
+                               senoidal por aproximação no modo bateria.
+                               Entrada bivolt automática (115V/127V/220V, 60 Hz ± 4 Hz), saída
+                               bivolt 115V/220V, plugue NBR 14136 e no mínimo 8 tomadas de
+                               saída (2 de 20A e 6 de 10A).
+18   10   Unidade
+                               Baterias internas seladas VRLA/AGM (barramento 24VDC),
+                               recarga em múltiplos estágios e possibilidade de expansão com
+                               módulo externo.
+                         2. Proteções, Gabinete e Garantia
+                               Proteção contra blackout, surtos, ruídos, sobretensão e subtensão,
+                               com DC Start, religamento automático, True RMS, chave
+                               liga/desliga temporizada, alarme configurável e LEDs de status.
+                               Gabinete torre em material antichama ou metálico e garantia mínima
+                               de 12 meses, contados do recebimento definitivo
+
+
+
+
+          Termo de Referência 11 (4581592)     SEI 476921.000518/2026-49 / pg. 12
+                                                      Headset Binaural com Microfone
+
+                                      1. Construção, Áudio e Microfone
+                                            Headset estéreo binaural (supra-aural ou circumaural), isolamento
+                                            acústico passivo, arco ajustável, almofadas estofadas e peso total de
+                                            até 200 g.
+                                            Alto-falantes de no mínimo 30 mm, áudio estéreo 2.0, resposta de
+                                            frequência de 20 Hz a 20.000 Hz e sensibilidade mínima de 90 dB
+                                            SPL.
+     19        10      Unidade              Microfone boom mic ajustável/flexível com recurso Mute dedicado
+                                            ou por movimento da haste.
+                                      2. Conectividade, Compatibilidade e Garantia
+                                            Conector P2/P3 (3,5 mm, padrão TRRS de 4 vias), cabo de no
+                                            mínimo 1,5 m, controle físico de volume, operação Plug & Play e
+                                            compatibilidade com Windows, macOS, Linux, Chrome OS,
+                                            Android e iOS.
+                                            Garantia: Mínimo de 12 meses, contados do recebimento definitivo.
+
+                                                               Webcam Full HD
+
+                                      1. Vídeo, Áudio e Conectividade
+                                            Resolução mínima Full HD 1080p a 30 fps, campo de visão
+                                            diagonal mínimo de 78°, foco automático, correção de
+                                            iluminação/luz fraca e tampa/proteção física de privacidade.
+                                            Mínimo de 2 microfones omnidirecionais estéreo, alcance de
+                                            captação de pelo menos 1 metro e redução de ruído de fundo.
+     20        10      Unidade
+                                            Conexão USB-A (2.0 ou superior), cabo de no mínimo 1,5 m, Plug
+                                            & Play e compatibilidade com Windows, macOS e Chrome OS
+                                            (Teams, Zoom, Google Meet e Cisco Webex).
+                                      2. Fixação e Garantia
+                                            Clipe de montagem universal ajustável com rosca padrão de 1/4"
+                                            para tripé.
+                                            Garantia: Mínimo de 12 meses, contados do recebimento definitivo.
+
+
+
+
+1.3.          O julgamento será realizado pelo critério de menor preço por item, permitindo ampla
+competitividade entre os licitantes e maior economicidade para a Administração.
+1.4.           O código CATMAT utilizado na descrição do ITEM tem caráter meramente
+exemplificativo. Portanto, para estabelecer o valor total estimado da contratação, deve-se considerar a
+descrição do item contida no quadro acima.
+
+2.                  DO PARCELAMENTO DO OBJETO E DA FORMA DE SELEÇÃO
+2.1.          A presente licitação será realizada sob a modalidade Pregão, na forma eletrônica, sendo o
+objeto adjudicado pelo critério de menor preço por item, em estrita observância ao princípio do
+parcelamento estipulado no art. 47, inciso II, da Lei nº 14.133/2021.
+2.2.                Justificativa do Parcelamento:
+
+          I-        Viabilidade Técnica: Os itens descritos possuem especificações de mercado e fornecedores
+
+                       Termo de Referência 11 (4581592)     SEI 476921.000518/2026-49 / pg. 13
+       distintos (hardware de escritório, infraestrutura de rede, equipamentos de audiovisual e telefonia), não
+       existindo dependência tecnológica entre eles que exija o fornecimento por uma única empresa.
+       II -     Viabilidade Econômica e Ampliação da Competitividade: A divisão em itens individuais
+       evita o agrupamento desnecessário, permitindo que empresas especializadas em diferentes nichos de
+       mercado participem da disputa, o que fomenta a concorrência e assegura a obtenção de preços mais
+       econômicos para a Administração.
+       III -    Ausência de Prejuízo no Gerenciamento: A entrega integral dos itens na sede do Conselho
+       em lote único de execução afasta riscos de descontinuidade operacional ou complexidade excessiva na
+       gestão e fiscalização dos recebimentos.
+
+3.               ESPECIFICAÇÕES DO OBJETO
+3.1.           As especificações técnicas mínimas de cada equipamento constam deste Termo de
+Referência e foram definidas com base nas necessidades operacionais do Conselho Regional de
+Administração do Acre, observando critérios de desempenho, qualidade, durabilidade, compatibilidade,
+eficiência e padronização tecnológica.
+3.2.             Todos os equipamentos deverão ser:
+
+
+       novos;
+       de primeiro uso;
+       em linha normal de fabricação;
+       acompanhados de todos os acessórios necessários ao pleno funcionamento;
+       entregues em embalagem original do fabricante;
+       possuir garantia mínima de 12 (doze) meses, salvo quando houver prazo superior previsto na
+       especificação técnica;
+       atender às normas técnicas brasileiras aplicáveis e possuir certificações exigidas pelos órgãos
+       competentes.
+
+
+3.3.             Não serão aceitos equipamentos:
+
+
+       usados;
+       recondicionados (refurbished);
+       remanufaturados;
+       provenientes de mostruário;
+       descontinuados pelo fabricante.
+
+
+4.               DESCRIÇÃO DA SOLUÇÃO COMO UM TODO
+4.1.           A solução consiste na aquisição de equipamentos destinados à modernização da
+infraestrutura tecnológica do Conselho Regional de Administração do Acre, visando proporcionar
+melhores condições para o desenvolvimento das atividades administrativas, fiscalizatórias, institucionais e
+de comunicação.
+4.2.           A contratação contempla equipamentos de informática, conectividade, comunicação,
+produção audiovisual, telefonia e armazenamento de dados, permitindo a renovação do parque tecnológico
+atualmente utilizado pelo CRA-AC.
+4.3.             Com a implementação da solução, pretende-se:
+
+
+                   Termo de Referência 11 (4581592)      SEI 476921.000518/2026-49 / pg. 14
+       modernizar a infraestrutura tecnológica do CRA-AC;
+       substituir equipamentos obsoletos;
+       aumentar a produtividade dos colaboradores;
+       ampliar a segurança da informação;
+       melhorar a qualidade dos serviços prestados aos profissionais registrados e à sociedade;
+       fortalecer as atividades de fiscalização;
+       otimizar a produção de conteúdo institucional;
+       proporcionar maior eficiência nas reuniões plenárias e demais eventos promovidos pelo Conselho.
+
+
+4.4.           A solução foi definida no Estudo Técnico Preliminar como a alternativa mais vantajosa sob
+os aspectos técnico, operacional e econômico, considerando as necessidades institucionais do CRA-AC e
+os recursos disponibilizados por meio do Programa de Desenvolvimento dos Conselhos Regionais de
+Administração – PRODER.
+
+
+5.               REQUISITOS DA CONTRATAÇÃO
+5.1.           A contratação deverá observar integralmente as disposições da Lei nº 14.133/2021, do
+Edital, deste Termo de Referência e demais normas aplicáveis.
+5.2.         Os equipamentos deverão possuir especificações técnicas iguais ou superiores às constantes
+neste Termo de Referência.
+5.3.           Os produtos deverão ser entregues completos, acompanhados de todos os cabos, fontes de
+alimentação, adaptadores, baterias, carregadores, mídias, manuais, licenças e demais acessórios
+necessários ao seu perfeito funcionamento.
+5.4.           Os equipamentos deverão possuir garantia prestada pelo fabricante ou por assistência
+técnica autorizada em território nacional.
+5.5.         Durante o período de garantia, a contratada será responsável pela substituição ou reparo dos
+equipamentos que apresentarem defeitos de fabricação, sem qualquer ônus para a Administração.
+5.6.           Os equipamentos deverão ser entregues devidamente acondicionados em embalagem que
+assegure sua integridade durante o transporte.
+5.7.           Caso algum equipamento deixe de ser fabricado entre a data da proposta e a entrega,
+somente poderá ser substituído por modelo equivalente ou superior, mediante comprovação técnica e
+autorização formal da Administração.
+5.8.           Quando exigido nas especificações técnicas, a licitante deverá apresentar catálogos, folders,
+datasheets ou documentação oficial do fabricante que comprove o atendimento integral às especificações
+estabelecidas neste Termo de Referência.
+5.9.          Todos os equipamentos deverão ser compatíveis entre si e com a infraestrutura tecnológica
+existente no Conselho Regional de Administração do Acre.
+
+
+6.               DA JUSTIFICATIVA
+6.1.            A presente contratação visa promover a modernização da infraestrutura tecnológica do
+Conselho Regional de Administração do Acre, proporcionando melhores condições para execução das
+atividades institucionais, administrativas, fiscalizatórias e de comunicação.
+6.2.           Grande parte dos equipamentos atualmente utilizados encontra-se tecnologicamente
+defasada, ocasionando redução da produtividade, lentidão na execução das atividades, maior incidência de
+falhas, limitações operacionais e aumento dos custos de manutenção.
+6.3.             A aquisição dos equipamentos permitirá:
+
+
+                    Termo de Referência 11 (4581592)     SEI 476921.000518/2026-49 / pg. 15
+                    I-       renovação do parque tecnológico;
+                    II -     melhoria do desempenho das estações de trabalho;
+                    III -    maior segurança da informação;
+                    IV -     redução de custos de manutenção;
+                    V-       fortalecimento das atividades de fiscalização;
+                    VI -     melhoria do atendimento aos profissionais registrados;
+                    VII -    fortalecimento da comunicação institucional;
+                    VIII -   aumento da produtividade dos colaboradores;
+                    IX -    melhoria da infraestrutura destinada às reuniões plenárias, eventos, capacitações
+                    e produção de conteúdo institucional.
+
+
+6.4.          A contratação está prevista no Projeto de Desenvolvimento Integrado aprovado no âmbito
+do Programa de Desenvolvimento dos Conselhos Regionais de Administração – PRODER, encontrando-
+se compatível com o Estudo Técnico Preliminar elaborado para a presente contratação.
+6.4.1.      Convênio nº 84/2026/CFA - “Implantação de Ferramentas Tecnológicas para o CRA-
+AC" 476921.000154/2026-05
+6.4.2.      Convênio nº 125/2026/CFA - “Modernização da Estrutura Tecnológica do CRA-
+AC" 476921.000546/2026-66
+
+
+7.                ESPECIFICAÇÕES TÉCNICAS
+7.1.         As especificações técnicas constantes deste Termo de Referência estabelecem requisitos
+mínimos de desempenho, qualidade, compatibilidade e funcionalidade.
+7.2.          Serão aceitos equipamentos com características superiores às especificadas, desde que
+mantida plena compatibilidade técnica e funcional.
+7.3.          A simples indicação de marca, fabricante ou modelo nas especificações eventualmente
+utilizadas como referência não restringe a competição, servindo apenas como parâmetro mínimo de
+qualidade, sendo admitidos equipamentos equivalentes, similares ou superiores, conforme art. 41 da Lei nº
+14.133/2021.
+7.4.              Os equipamentos deverão possuir assistência técnica autorizada em território nacional.
+7.5.              Todos os equipamentos deverão acompanhar:
+
+
+       cabos;
+       fontes;
+       carregadores;
+       adaptadores;
+       manuais;
+       drivers;
+       softwares necessários;
+       licenças quando aplicáveis;
+       acessórios indispensáveis ao perfeito funcionamento.
+
+
+
+
+                    Termo de Referência 11 (4581592)      SEI 476921.000518/2026-49 / pg. 16
+8.            DAS ESPECIFICAÇÕES TÉCNICAS DOS EQUIPAMENTOS
+8.1.          Os equipamentos objeto da presente contratação deverão atender, no mínimo, às
+especificações técnicas descritas neste Anexo, admitindo-se o fornecimento de equipamentos de qualidade
+equivalente ou superior, desde que mantidas a compatibilidade, funcionalidade e desempenho exigidos
+pela Administração.
+8.2.           Os equipamentos deverão ser novos, de primeiro uso, em linha de fabricação,
+acompanhados de todos os acessórios necessários ao pleno funcionamento, bem como de manuais,
+certificados de garantia e demais documentos fornecidos pelo fabricante.
+8.3.           As especificações técnicas estabelecidas constituem requisitos mínimos obrigatórios, sendo
+desclassificadas as propostas que apresentarem equipamentos incompatíveis ou inferiores aos parâmetros
+estabelecidos.
+8.3.1.        A licitante deverá informar, em sua proposta comercial, a marca, o modelo e o fabricante
+de cada equipamento ofertado.
+8.3.2.         A Administração poderá solicitar, durante a fase de julgamento das propostas ou em
+diligência, a apresentação de catálogos técnicos, datasheets, folders, manuais do fabricante, links
+oficiais, declarações do fabricante ou qualquer outro documento que comprove o atendimento integral às
+especificações técnicas exigidas neste Termo de Referência.
+8.3.3.         Na hipótese de divergência entre a documentação apresentada e as especificações
+constantes neste Termo de Referência, prevalecerão as especificações estabelecidas pela Administração.
+8.3.4.        A não comprovação do atendimento às especificações técnicas implicará a desclassificação
+da proposta para o respectivo item, observadas as disposições da Lei nº 14.133/2021 e do Edital.
+
+
+9.            DO RECEBIMENTO, DAPROVA DE CONFORMIDADE E DOS TESTES DE
+ACEITE
+9.1.          Da Apresentação de Amostra e Documentação Técnica (Fase de Julgamento)
+9.1.1.          Nos termos do art. 41, inciso II, da Lei nº 14.133/2021, a Administração poderá solicitar ao
+licitante classificado provisoriamente em primeiro lugar, no prazo de até 03 (três) dias úteis contados da
+convocação, a apresentação de catálogos técnicos, datasheets oficiais do fabricante em língua portuguesa,
+ou, quando julgado necessário para itens de maior complexidade tecnológica (como Servidor, Access
+Points, Gravador com IA e Computadores), 01 (uma) amostra/unidade de teste do equipamento
+ofertado.
+9.1.2.        A apresentação de amostra terá por finalidade exclusiva a realização de Prova de Conceito
+(PoC) para verificar a conformidade prática do equipamento com as especificações mínimas e requisitos
+de desempenho descritos neste Termo de Referência.
+9.1.3.         Caso a amostra ou documentação técnica seja rejeitada por descumprimento das exigências
+editalícias, a proposta será desclassificada, convocando-se o licitante subsequente, sem prejuízo da
+aplicação das sanções cabíveis.
+9.2.          Dos Prazos e Do Recebimento do Objeto
+9.2.1.         O prazo máximo para a entrega integral dos equipamentos é de 30 (trinta) dias corridos,
+contados a partir do recebimento formal da Nota de Empenho ou da assinatura do contrato, no endereço da
+Sede do Conselho Regional de Administração do Acre – CRA-AC (Rua Bom Destino, nº 173, Bairro
+Isaura Parente, Rio Branco/AC), no horário das 08h às 16h.
+9.2.2.        O recebimento do objeto ocorrerá em 02 (duas) etapas distintas, conforme o art. 140 da Lei
+nº 14.133/2021:
+                 I-      Recebimento Provisório: Realizado no ato da entrega, pelo fiscal ou comissão
+                 designada, mediante termo detalhado, para efeito de posterior verificação da
+                 conformidade dos equipamentos com as especificações constantes da proposta e deste
+                 Termo de Referência.
+                 II -     Recebimento Definitivo: Realizado no prazo máximo de até 10 (dez) dias úteis
+                 Termo de Referência 11 (4581592)      SEI 476921.000518/2026-49 / pg. 17
+                 após o recebimento provisório, mediante termo detalhado assinado pelo fiscal da
+                 contratação, após a conclusão dos testes de aceite técnico e a verificação do perfeito
+                 funcionamento e integridade de todos os equipamentos e acessórios.
+9.3.          Dos Testes de Aceite Técnico e Verificação de Conformidade
+9.3.1.         Durante o período do Recebimento Provisório, a fiscalização técnica do CRA-AC realizará
+os testes de aceite, que compreenderão:
+                 a) Inspeção física da embalagem, lacres originais do fabricante e verificação da ausência
+                 de avarias ou vícios aparentes;
+                 b) Conferência dos números de série, marcas, modelos e quantitativos;
+                 c) Verificação da presença de todos os manuais, cabos, fontes de alimentação, licenças
+                 originais de software e acessórios previstos nas especificações;
+                 d) Testes operacionais de energização, boot, diagnóstico de componentes de hardware e
+                 validação das licenças de sistemas operacionais instalados;
+                 e) Validação das garantias de fábrica e rede de suporte/assistência credenciada.
+9.3.2.        Se após os testes de aceite for constatado que o equipamento entregue apresenta defeito,
+avaria, ausência de componente/acessório ou divergência em relação à especificação contratada, o item
+será expressamente rejeitado.
+9.3.3.         Na hipótese de rejeição, a Contratada será notificada formalmente e terá o prazo de até 30
+(trinta) dias corridos para sanar as irregularidades ou providenciar a substituição integral do equipamento
+recusado por um novo, de primeiro uso e de especificação equivalente ou superior, sem qualquer ônus
+financeiro adicional para o CRA-AC.
+9.3.4.        A contagem do prazo para o Recebimento Definitivo e para a liquidação da despesa será
+suspensa a partir da notificação da rejeição, reiniciando-se após a substituição ou correção integral das
+pendências.
+
+
+10.           OBRIGAÇÕES DA CONTRATANTE
+10.1.         Compete ao CRA-AC:
+
+
+                 I-       acompanhar e fiscalizar a execução contratual;
+                 II -     designar fiscal do contrato;
+                 III -    prestar os esclarecimentos necessários;
+                 IV -     receber provisória e definitivamente os equipamentos;
+                 V-       rejeitar equipamentos em desconformidade;
+                 VI -     efetuar os pagamentos nas condições estabelecidas;
+                 VII -    comunicar formalmente quaisquer irregularidades;
+                 VIII -   aplicar as penalidades previstas na legislação e no contrato quando cabíveis.
+
+
+11.           OBRIGAÇÕES DA CONTRATADA
+11.1.         Além das obrigações previstas na Lei nº 14.133/2021, caberá à contratada:
+                 I-      fornecer equipamentos novos, de primeiro uso, em linha normal de fabricação e
+                 em perfeitas condições de funcionamento;
+                 II -     entregar os equipamentos nas quantidades, especificações técnicas e prazos
+                 estabelecidos neste Termo de Referência;
+                 III -    responsabilizar-se por todas as despesas decorrentes do fornecimento, incluindo
+
+                 Termo de Referência 11 (4581592)        SEI 476921.000518/2026-49 / pg. 18
+                transporte, frete, seguro, embalagem, tributos, encargos trabalhistas, previdenciários,
+                fiscais e comerciais;
+                IV -    substituir, às suas expensas, qualquer equipamento recusado pela fiscalização
+                em razão de defeitos, avarias ou desconformidade com as especificações técnicas;
+                V-       manter, até o recebimento definitivo do objeto, todas as condições de
+                habilitação e qualificação exigidas na licitação;
+                VI -    prestar todas as informações solicitadas pela Administração relativas ao objeto
+                fornecido;
+                VII -   responsabilizar-se pelos danos causados à Administração ou a terceiros
+                decorrentes de culpa ou dolo na execução da contratação;
+                VIII - fornecer todos os acessórios originais necessários ao pleno funcionamento dos
+                equipamentos;
+                IX -     entregar os equipamentos acompanhados das respectivas notas fiscais,
+                certificados de garantia, manuais técnicos e demais documentos pertinentes;
+                X-      disponibilizar canais de atendimento para acionamento da garantia durante todo
+                o período de cobertura;
+                XI -     cumprir integralmente a Lei nº 13.709/2018 (LGPD) quanto aos dados pessoais
+                e registros de áudio/transcrição tratados no âmbito do serviço de IA vinculado ao Item
+                11, observando confidencialidade, segurança e vedação de uso indevido.
+
+
+12.          DA FISCALIZAÇÃO
+12.1.        Nos termos do art. 117 da Lei nº 14.133/2021, a execução da presente contratação será
+acompanhada e fiscalizada por servidor formalmente designado pela autoridade competente do Conselho
+Regional de Administração do Acre – CRA-AC.
+12.2.        Compete ao fiscal da contratação:
+
+
+                I-      acompanhar e fiscalizar o fornecimento dos equipamentos;
+                II -    verificar o cumprimento das especificações técnicas estabelecidas neste Termo
+                de Referência;
+                III -   conferir os quantitativos fornecidos;
+                IV -   verificar a integridade física dos equipamentos, acessórios, embalagens e demais
+                componentes entregues;
+                V-     realizar os testes necessários para comprovação do perfeito funcionamento dos
+                equipamentos;
+                VI -      verificar o atendimento às exigências relativas à garantia, licenciamento,
+                certificações e documentação técnica;
+                VII -   registrar todas as ocorrências verificadas durante a execução da contratação;
+                VIII - solicitar à contratada a correção de falhas, substituição de equipamentos ou
+                complementação do fornecimento quando constatadas irregularidades;
+                IX -    emitir os Termos de Recebimento Provisório e Definitivo;
+                X-      atestar a Nota Fiscal para fins de liquidação e pagamento;
+                XI -    comunicar imediatamente à autoridade competente qualquer ocorrência que
+                possa comprometer a execução da contratação.
+
+
+12.3.        A fiscalização exercida pela Administração não exclui nem reduz a responsabilidade da
+
+                Termo de Referência 11 (4581592)     SEI 476921.000518/2026-49 / pg. 19
+contratada pela perfeita execução do objeto, respondendo esta pelos danos causados à Administração ou a
+terceiros decorrentes de culpa ou dolo no fornecimento dos equipamentos.
+12.4.         A fiscalização setorial da contratação será distribuída conforme as seguintes atribuições:
+                 I-      Fiscal Técnico: Responsável pela avaliação funcional, testes operacionais e
+                 validação das especificações técnicas de hardware e software.
+                 II -       Fiscal Administrativo: Responsável pelo acompanhamento das obrigações
+                 fiscais, trabalhistas, previdenciárias e atesto de notas fiscais.
+                 III -    Gestor do Contrato: Responsável pela coordenação geral, controle de prazos
+                 de entrega/garantia e instauração de procedimentos para aplicação de penalidades.
+
+
+13.           DA GARANTIA DOS EQUIPAMENTOS
+13.1.         Todos os equipamentos deverão possuir garantia mínima de 12 (doze) meses, contados da
+data do recebimento definitivo, salvo quando houver prazo superior previsto nas especificações técnicas
+ou oferecido pelo fabricante.
+13.2.         A garantia deverá abranger peças, componentes, mão de obra, atualizações de firmware
+quando aplicáveis e todos os serviços necessários ao perfeito funcionamento dos equipamentos.
+13.3.        Durante o período de garantia, a contratada deverá promover, sem qualquer custo para a
+Administração, o reparo ou a substituição dos equipamentos que apresentarem defeitos de fabricação ou
+funcionamento.
+13.4.          O atendimento aos chamados técnicos deverá ocorrer no prazo máximo de 05 (cinco) dias
+úteis, contados da comunicação formal da Administração.
+13.5.           Caso o reparo não seja concluído no prazo máximo de 30 (trinta) dias corridos a contar da
+abertura do chamado técnico, sem prejuízo do fornecimento de equipamento de backup previsto no item
+13.8, a Contratada deverá substituir definitivamente o equipamento por outro novo, de primeiro uso e de
+características iguais ou superiores.
+13.6.         As substituições realizadas durante o período de garantia não interrompem nem reduzem o
+prazo originalmente concedido.
+13.7.          O atendimento aos chamados de garantia deverá ser prestado por assistência técnica
+autorizada sediada no município de Rio Branco/AC ou, na inviabilidade desta, por meio de canal com
+logística reversa integralmente custeado pela Contratada, sem qualquer ônus de frete ou deslocamento
+para o CRA-AC.
+13.8.         Caso o reparo do equipamento não seja concluído no prazo de 15 (quinze) dias corridos a
+contar da abertura do chamado técnico, a contratada deverá disponibilizar temporariamente um
+equipamento substituto (equipamento de backup) de características equivalentes ou superiores, até a
+conclusão do conserto e devolução do original.
+
+
+14.           DAS SANÇÕES ADMINISTRATIVAS
+14.1.         O descumprimento das obrigações assumidas sujeitará a contratada às sanções previstas nos
+Arts. 155 a 163 da Lei nº 14.133/2021, assegurados o contraditório e a ampla defesa.
+14.2.         Poderão ser aplicadas, conforme a gravidade da infração:
+                 I-      advertência;
+                 II -    multa;
+                 III -   impedimento de licitar e contratar com a Administração Pública;
+                 IV -     declaração de inidoneidade para licitar ou contratar com a Administração
+                 Pública.
+
+
+
+                 Termo de Referência 11 (4581592)      SEI 476921.000518/2026-49 / pg. 20
+14.3.        A aplicação das sanções não exclui a obrigação de reparar integralmente os prejuízos
+causados à Administração.
+
+
+15.           DO PAGAMENTO
+15.1.         O pagamento será efetuado após o recebimento definitivo dos equipamentos, mediante
+apresentação da Nota Fiscal devidamente atestada pelo fiscal da contratação.
+15.2.       O pagamento será realizado por meio de transferência bancária à contratada ou PIX no
+CNPJ da empresa, no prazo de até 10 (dez) dias uteis, contados da liquidação da despesa.
+15.3.          A Nota Fiscal deverá conter descrição detalhada dos equipamentos fornecidos,
+quantitativos, valores unitários e valor total.
+15.4.          O pagamento ficará condicionado à comprovação da regularidade fiscal, trabalhista e
+previdenciária da contratada.
+15.5.          Constatada qualquer irregularidade na documentação fiscal, o pagamento ficará suspenso
+até sua regularização, sem prejuízo da aplicação das penalidades cabíveis.
+
+
+16.           DOS RECURSOS ORÇAMENTÁRIOS
+16.1.         As despesas decorrentes da presente contratação correrão à conta da dotação orçamentária
+decorrente do PRODER e/ou recursos próprios do Conselho Regional de Administração do Acre – CRA-
+AC, prevista no orçamento vigente.
+16.2.         Dotação Orçamentária: 6.2.2.1.1.02.02.03.002-Máquinas e Equipamentos.
+
+
+17.     DA           FORMALIZAÇÃO            DA     CONTRATAÇÃO           E    DO     INSTRUMENTO
+CONTRATUAL
+17.1.        A contratação decorrente deste Termo de Referência será formalizada mediante a
+celebração de Termo de Contrato ou emissão de Nota de Empenho acompanhada do Termo de
+Adesão às Cláusulas Contratuais Regentes, nos termos do art. 95, caput, e art. 92 da Lei nº
+14.133/2021.
+17.2.        A exigência do instrumento contratual formal fundamenta-se na existência de obrigações
+futuras continuadas e pós fornecimento, que se estendem além da entrega e pagamento do objeto,
+compreendendo expressamente:
+                 a) Cobertura de garantia técnica de 12 (doze) a 36 (trinta e seis) meses, a depender da
+                 especificação do item, contada a partir do aceite definitivo;
+                 b) Prestação de assistência técnica On-Site (no local de instalação) para os equipamentos
+                 indicados (ex.: Servidor e Impressoras Corporativas);
+                 c) Suporte contínuo, manutenção e garantia de atualizações de firmwares, softwares e
+                 plataformas de inteligência artificial/licenciamento pelo período contratado;
+                 d) Responsabilidade civil e administrativa da contratada quanto ao cumprimento dos
+                 prazos de atendimento e substituição de equipamentos defeituosos (SLA de garantia).
+17.3.          Quando a Administração optar pela formalização mediante Nota de Empenho, este
+instrumento será obrigatoriamente integrado ao Anexo de Cláusulas Contratuais Padrão, que conterá as
+regras sobre vinculação à proposta, garantias, direitos, obrigações, fiscalização, hipóteses de rescisão e
+aplicação das sanções administrativas previstas nos arts. 155 a 163 da Lei nº 14.133/2021.
+17.4.          Convocada para assinar o Termo de Contrato ou retirar/receber a Nota de Empenho e seus
+anexos, a vencedora da licitação terá o prazo de 05 (cinco) dias úteis, contados da data da notificação
+formal, para fazê-lo, sob pena de decadência do direito à contratação, sem prejuízo das sanções previstas
+em lei.
+17.5.         O prazo de convocação poderá ser prorrogado 01 (uma) única vez, por igual período,
+
+                 Termo de Referência 11 (4581592)     SEI 476921.000518/2026-49 / pg. 21
+mediante solicitação justificada da parte interessada e aceita pela Administração.
+17.6.         A emissão da Nota de Empenho e/ou assinatura do Contrato vinculam integralmente a
+contratada ao cumprimento de todas as condições descritas neste Termo de Referência, no Edital, na
+proposta adjudicada e na legislação vigente.
+17.7.          A Contratada obriga-se a manter, durante toda a vigência da contratação e do período de
+garantia, todas as condições de habilitação e qualificação exigidas na licitação, nos termos do art. 92, XVI,
+e art. 147 da Lei nº 14.133/2021.
+
+
+18.            DAS DISPOSIÇÕES FINAIS
+18.1.          Este Termo de Referência foi elaborado em cumprimento ao disposto no art. 6º, inciso
+XXIII, e art. 40, § 1º, da Lei nº 14.133/2021, observadas as diretrizes das Instruções Normativas SGD/ME
+pertinentes a Contratações de TIC.
+18.2.        A apresentação da proposta implica a aceitação integral das condições estabelecidas neste
+Termo de Referência e demais documentos que integram o processo licitatório.
+18.3.        A execução contratual será acompanhada e fiscalizada por servidor designado pelo CRA-
+AC, nos termos do art. 117 da Lei nº 14.133/2021.
+18.4.       A contratada estará sujeita às sanções previstas na Lei nº 14.133/2021 em caso de
+descumprimento total ou parcial das obrigações assumidas.
+18.5.         As comunicações entre as partes, sempre que possível, deverão ser realizadas por meio
+eletrônico com confirmação de recebimento, salvo quando se exigir outro meio formal.
+18.6.           O contratado deverá manter durante toda a execução do contrato as condições de
+habilitação e qualificação exigidas na licitação, sob pena de aplicação das penalidades cabíveis, conforme
+previsto no art. 147 da Lei nº 14.133/2021.
+18.7.           Os casos omissos ou situações não previstas neste Termo de Referência serão resolvidos
+com base na legislação vigente aplicável à espécie, especialmente na Lei nº 14.133/2021 e
+subsidiariamente, quando cabível, nos princípios da legalidade, impessoalidade, moralidade, publicidade,
+eficiência, razoabilidade e interesse público.
+
+
+                                                                 Rio Branco Acre, 15 de dezembro de 2026.
+
+
+
+                                       Responsável pela Elaboração:
+                                      Adm. Aldenor de Assis Fiesca
+                                             Presidente da CPL
+                                             CRA-AC nº 0889
+
+
+                                                Aprovação:
+                                 Msc. Admª. Angela Maria Bessa Fleming
+                                         Presidente CRA-AC
+                                             Reg. nº 0007
+
+
+
+
+             Documento assinado eletronicamente por Admª. Angela Maria Bessa Fleming , Presidente, em
+             15/12/2026, às 17:36, conforme horário oficial de Brasília.
+
+
+
+                 Termo de Referência 11 (4581592)       SEI 476921.000518/2026-49 / pg. 22
+                 Documento assinado eletronicamente por Adm. Aldenor de Assis Fiesca, Gerente Administrativo(a) e
+                 Financeiro(a), em 16/12/2026, às 13:32, conforme horário oficial de Brasília.
+
+
+
+
+                A autenticidade deste documento pode ser conferida no site sei.cfa.org.br/conferir, informando o código
+                verificador 4581592 e o código CRC BE0FAE5D.
+
+
+
+
+Referência: Processo nº 476921.000518/2026-49                                                             SEI nº 4581592
+
+
+
+
+                      Termo de Referência 11 (4581592)        SEI 476921.000518/2026-49 / pg. 23
+

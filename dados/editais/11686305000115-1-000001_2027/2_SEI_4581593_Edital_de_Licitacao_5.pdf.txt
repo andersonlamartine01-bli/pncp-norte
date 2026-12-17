@@ -1,0 +1,1065 @@
+                                   Comissão Especial de Licitação
+             Rua Bom Destino 173 - Bairro Isaura Parente - Rio Branco-AC - CEP 69918-306
+                            Telefone: (68) 3223-3808 - www.craac.org.br
+
+
+
+                           EDITAL DE LICITAÇÃO Nº 5/2026/CRA-AC
+
+
+
+PROCESSO Nº 476921.000518/2026-49
+O CONSELHO REGIONAL DE ADMINISTRAÇÃO DO ACRE - CRA-AC , Autarquia dotada de
+personalidade jurídica de direito público, Entidade Fiscalizadora da Profissão da Administração, criada
+pela Lei nº 4.769/65, regulamentada pelo Decreto nº 61.934/67,inscrito no CNPJ sob o nº
+11.686.305/0001-15, estabelecido na Rua Bom Destino nº 173, Isaura Parente, Rio Branco- AC, CEP:
+69.918-306, doravante designada CRA-AC, torna público para conhecimento dos interessados que
+realizará licitação na modalidade de PREGÃO ELETRÔNICO do tipo Menor Preço, através do Portal de
+Compras Governamentais (http://compras.gov.br), de acordo com as condições e especificações constante
+no presente edital, inclusive em seus anexos, especialmente o Anexo I - Termo de Referência.
+A convocação dos interessados e disponibilização do edital e anexos dar-se-á através do Portal de
+Compras Governamentais (http://compras.gov.br) e do Portal Nacional de Contratações Públicas
+(https://www.gov.br/pncp/pt-br).
+O presente edital é regido pela Lei Federal N° 14.133 de 01 de abril de 2021, Lei Complementar nº
+123/2006 e alterações posteriores bem como demais legislação vigente e pertinente à matéria.
+
+
+OBJETO: Contratação de empresa para o fornecimento de equipamentos de tecnologia, visando atender
+às necessidades do Conselho Regional de Administração do Acre - CRA-AC.
+
+
+Tipo de Licitação: Pregão Eletrônico
+Entrega de propostas a partir de : 21/12/2026
+A partir da publicação no seguinte endereço eletrônico: http://compras.gov.br/
+
+
+Etapa de Lances: 12/01/2027
+Abertura da seção pública:
+- Horário: 11h (horário oficial de Brasília)
+- Local: http://compras.gov.br/
+- Código da UASG: 926700
+CRITÉRIO DE JULGAMENTO: Menor Preço
+
+
+1.             DO OBJETO
+1.1.        A presente licitação tem por objeto a Contratação de empresa para o fornecimento de
+equipamentos de tecnologia, visando atender às necessidades do Conselho Regional de
+
+                    Edital de Licitação 5 (4581593)   SEI 476921.000518/2026-49 / pg. 1
+Administração do Acre – CRA-AC, conforme condições, quantidades e exigências estabelecidas neste
+Edital e seus anexos:
+ITEM QTD        UND                                ESPECIFICAÇÃO
+                                    Computador/Estação de Trabalho de Alto Desempenho
+
+                         Configurações mínimas desejadas:
+
+                               1. Processamento e Memória
+                                     Processador: Arquitetura x86 de 64 bits, de geração recente. Mínimo
+                                     de 8 núcleos físicos e 16 threads, frequência Turbo Max de pelo
+                                     menos 4.4 GHz e memória cache L3/total não inferior a 16 MB.
+                                     Desempenho no benchmark PassMark CPU Mark igual ou superior
+                                     a 18.000 pontos.
+                                     Memória RAM: Mínimo de 16 GB, tecnologia DDR4 (ou superior),
+                                     operando em frequência mínima de 3200 MHz. Capacidade de
+                                     expansão para pelo menos 64 GB através de slots livres.
+                               2. Armazenamento e Gráficos
+                                     Armazenamento (SSD): Unidade de estado sólido com tecnologia
+                                     NVMe PCIe 4.0 (ou superior). Capacidade mínima de 500 GB ou
+                                     superior, com velocidade de leitura sequencial mínima de 3000
+                                     MB/s.
+                               3. Placa-Mãe e Interfaces
+                                     Chipset: Compatível com o processador proposto, padrão Micro-
+  1      10    Unidade               ATX ou ATX.
+                                     Conectividade: Mínimo de 6 portas USB (sendo pelo menos 2 portas
+                                     USB 3.2 Gen 1 no painel frontal).
+                                     Interface de rede Gigabit Ethernet (10/100/1000 Mbps).
+                                     Interface de áudio de alta definição integrada.
+                                     Saídas de vídeo digitais nativas HDMI e DisplayPort, ou HDMI e
+                                     VGA.
+                               4. Gabinete e Alimentação
+                                     Fonte de Alimentação: Potência real mínima de 500W, com
+                                     certificação de eficiência mínima 80 Plus White ou superior. Bivolt
+                                     automático.
+                                     Gabinete: Formato torre, com ventilação otimizada para
+                                     componentes de alto desempenho e filtros de poeira.
+                               5. Software e Garantia
+                                     Sistema Operacional: Pré-instalado com Windows 10 Pro (64 bits)
+                                     ou superior, versão original com licenciamento definitivo.
+                                     Garantia: Mínimo de 12 meses contra defeitos de fabricação, com
+                                     suporte técnico diretamente do fornecedor ou fabricante.
+
+
+
+
+                 Edital de Licitação 5 (4581593)    SEI 476921.000518/2026-49 / pg. 2
+                                                    Monitor 24"
+
+                         1. Tela e Painel
+                               Tamanho da tela: 24 polegadas (diagonal visível).
+                               Tecnologia do Painel: IPS (In-Plane Switching), ângulos de visão de
+                               178°/178°.
+                               Resolução: Full HD (1920 x 1080 pixels), proporção 16:9
+                               (Widescreen), tratamento antirreflexo e bordas ultrafinas (3 lados).
+                         2. Desempenho de Imagem e Conforto Visual
+                               Taxa de atualização: Mínimo de 100 Hz; tempo de resposta máximo
+                               de 5 ms (GTG ou MPRT).
+                               Brilho: Mínimo de 250 cd/m²; contraste estático mínimo de 1000:1;
+2   12   Unidade               suporte a 16,7 milhões de cores e cobertura sRGB mínima de 99%.
+                               Recursos: Sincronização adaptativa (AMD FreeSync ou similar),
+                               HDR, tecnologia Flicker-Free e filtro de luz azul (Low Blue Light).
+                         3. Conectividade, Ergonomia e Alimentação
+                               Entradas: 01 x HDMI (1.4 ou superior), 01 x VGA (D-Sub) e
+                               alimentação bivolt automática (100–240V).
+                               Ergonomia e Fixação: Ajuste de altura, inclinação (tilt) e rotação
+                               (Pivot/Vertical); compatibilidade VESA 75x75 mm ou 100x100
+                               mm.
+                         4. Acessórios e Garantia
+                               Acessórios: Cabo HDMI e cabo/adaptador de energia.
+                               Garantia: Mínimo de 12 meses, contados do recebimento definitivo.
+
+                                             Kit mouse e teclado sem fio
+
+                         1. Teclado Sem Fio
+                               Padrão ABNT2 com tecla "Ç", teclas de função, perfil slim e
+                               acionamento silencioso.
+                               Conexão sem fio via receptor USB (2,4 GHz), alcance mínimo de 8
+                               a 10 metros, teclas multimídia e alimentação a pilha (AAA ou AA)
+                               com economia de energia.
+                         2. Mouse Óptico Sem Fio
+                               Sensor óptico com resolução mínima de 1200 DPI, design
+3   10   Unidade
+                               ergonômico e ambidestro, mínimo de 3 botões (incluindo scroll),
+                               conexão unificada ao mesmo receptor USB do teclado (Plug &
+                               Play) e alimentação a pilha (AAA ou AA).
+                         3. Compatibilidade, Conteúdo e Garantia
+                               Compatibilidade: Windows, macOS e Linux; cor preta.
+                               Conteúdo: 01 teclado sem fio, 01 mouse sem fio, 01 micro receptor
+                               USB (Nano) e manual de instruções.
+                               Garantia: Mínimo de 12 meses contra defeitos de fabricação,
+                               contados do recebimento definitivo.
+
+
+
+
+           Edital de Licitação 5 (4581593)    SEI 476921.000518/2026-49 / pg. 3
+                                                     Notebook
+
+                        1. Tela e Exibição
+                              Tela: Mínimo de 14 polegadas com resolução Full HD.
+                        2. Processamento e Memória
+                              Processador: Arquitetura x86 de 64 bits com mínimo de 8 núcleos
+                              físicos e 12 threads.
+                              Memória RAM: Mínimo de 16 GB (tecnologia DDR4 ou DDR5).
+                        3. Armazenamento e Bateria
+4   3   Unidade               Armazenamento (SSD): Mínimo de 512 GB NVMe PCIe.
+                              Bateria: Mínimo de 6 células ou autonomia equivalente de no
+                              mínimo 6 horas.
+                              Alimentação: Bivolt Automática.
+                        4. Software e Garantia
+                              Sistema Operacional: Pré-instalado com Windows 10 Pro (64 bits)
+                              ou superior, versão original com licenciamento definitivo.
+                              Garantia On-Site: Mínimo de 12 meses no local de instalação do
+                              órgão.
+
+                                     Impressora multifuncional – jato de Tinta
+
+                        1. Funções, Impressão e Digitalização
+                              Multifuncional (impressão, cópia, digitalização e fax) com tanque de
+                              tinta original de fábrica e tecnologia jato de tinta sob demanda
+                              (piezoelétrico ou equivalente).
+                              Resolução mínima de 4.800 x 1.200 dpi; velocidade mínima de 15
+                              ppm em preto e 8 ppm em cores (ISO); impressão duplex (manual
+                              ou via software).
+                              Scanner de mesa (sensor CIS colorido) com resolução óptica
+                              mínima de 1.200 x 2.400 dpi e ADF para no mínimo 30 folhas.
+                        2. Manuseio de Papel, Conectividade e Tinta
+                              Bandeja de entrada para no mínimo 100 folhas A4/Ofício; visor
+5   1   Unidade               LCD colorido mínimo de 1,44".
+                              Interfaces USB 2.0, Ethernet (RJ-45) e Wi-Fi Direct;
+                              compatibilidade com AirPrint, Mopria e aplicativo de
+                              gerenciamento.
+                              Sistema de tanque com garrafas codificadas antivazamento e carga
+                              inicial com rendimento mínimo de 4.000 páginas em preto e 6.000
+                              páginas em cores (ISO/IEC 24712).
+                        3. Alimentação e Garantia
+                              Alimentação: bivolt.
+                              Garantia: Mínimo de 12 meses contra defeitos de fabricação,
+                              contados do recebimento definitivo.
+
+
+
+
+          Edital de Licitação 5 (4581593)    SEI 476921.000518/2026-49 / pg. 4
+                                                   Câmera Digital
+
+                        1. Sensor, Imagem e Vídeo
+                              Câmera DSLR (kit com objetiva), sensor CMOS APS-C (aprox.
+                              23,5 mm x 15,6 mm), resolução mínima de 20,9 MP efetivos e
+                              processador de imagem equivalente ou superior à 5ª geração.
+                              ISO nativo de 100 a 51.200 (expansível de 50 a 1.640.000),
+                              autofoco com no mínimo 51 pontos (ao menos 15 do tipo cruzado) e
+                              disparo contínuo mínimo de 8 fps.
+                              Vídeo em 4K UHD (3840 x 2160) a 24p/25p/30p e Full HD até 60p.
+                        2. Estrutura, Conectividade e Lente
+                              Tela LCD TFT articulável/inclinável e touchscreen de no mínimo
+                              3,2" (mínimo 922.000 pontos) e visor óptico pentaprisma (aprox.
+                              100% de cobertura).
+6   1   Unidade
+                              Wi-Fi, Bluetooth, HDMI (tipo C ou D), entrada para microfone
+                              externo (3,5 mm), saída para fone de ouvido, slot SD/SDHC/SDXC
+                              (UHS-I) e corpo com vedação contra poeira e umidade.
+                              Lente zoom intercambiável 18-140 mm (equiv. aprox. 27–210 mm
+                              em 35 mm), abertura máxima f/3.5-5.6, estabilização óptica
+                              integrada e foco automático silencioso.
+                        3. Acessórios e Garantia
+                              Acessórios: Bateria recarregável de íons de lítio, carregador bivolt,
+                              alça e tampas de proteção do corpo e da lente.
+                              Garantia: Mínimo de 12 meses contra defeitos de fabricação,
+                              contados do recebimento definitivo.
+
+
+
+                                                Cartão de Memória
+
+                        1. Capacidade, Desempenho e Durabilidade
+                              Cartão SDXC com capacidade mínima de 256 GB e interface UHS-
+                              I, compatível com equipamentos que não utilizem barramento UHS-
+                              II.
+                              Classes de velocidade atendidas simultaneamente: Class 10 (mín. 10
+                              MB/s), UHS Speed Class U3 (mín. 30 MB/s) e Video Speed Class
+                              V30 (mín. 30 MB/s), apto para 4K UHD e fotos em RAW.
+7   1   Unidade               Velocidade mínima de leitura sequencial de 100 MB/s e escrita
+                              sequencial de 60 MB/s.
+                              Chave física de proteção contra gravação e resistência a variações de
+                              temperatura (-25 °C a 85 °C), choques, vibrações e raios-X.
+                        2. Garantia
+                              Garantia: Mínimo de 12 meses contra defeitos de fabricação,
+                              contados do recebimento definitivo.
+
+
+
+
+          Edital de Licitação 5 (4581593)    SEI 476921.000518/2026-49 / pg. 5
+                                                   Smartphones
+
+                        1. Processamento e Memória
+                              Processador: Octa-Core de desempenho corporativo ou
+                              intermediário-superior com arquitetura de 64 bits.
+                              Memória RAM: Mínimo de 12 GB.
+                              Armazenamento Interno: Mínimo de 512 GB.
+                        2. Tela e Design
+                              Tamanho: Entre 6,4 e 6,9 polegadas.
+                              Tecnologia da Tela: AMOLED, OLED ou IPS/LCD com taxa de
+                              atualização mínima de 90Hz ou 120Hz e resolução mínima Full
+                              HD+.
+                              Proteção: Proteção contra poeira e respingos de água (certificação
+                              IP67 ou IP68) ou vidro temperado resistente a riscos.
+                        3. Sistema de Câmeras
+                              Câmera Traseira Principal: Mínimo de 48 MP ou 50 MP com foco
+                              automático e estabilização óptica (OIS) ou eletrônica compatível.
+8   2   Unidade
+                              Gravação de Vídeo: Capacidade de gravação em Full HD (1080p) a
+                              30/60 fps e/ou 4K a 30/60 fps.
+                              Câmera Frontal: Compatível com chamadas de vídeo na resolução
+                              mínima Full HD (1080p).
+                        4. Conectividade, Bateria e Segurança
+                              Redes e Conexões: Compatibilidade nativa com tecnologia 5G e 4G
+                              LTE (Dual SIM físico e/ou eSIM), Wi-Fi 6 ou superior, Bluetooth
+                              5.0 ou superior e NFC.
+                              Bateria: Capacidade mínima de 5.000 mAh com suporte a
+                              carregamento rápido.
+                        5. Conteúdo da Embalagem e Garantia
+                              Conteúdo: 1 Smartphone, 1 Carregador e Cabo compatível, 1
+                              Extrator de chip e Manual do usuário em português.
+                              Garantia: Mínimo de 12 meses contra defeitos de fabricação com
+                              assistência autorizada no Brasil ou logística reversa sem custos para
+                              o órgão.
+
+
+
+
+          Edital de Licitação 5 (4581593)   SEI 476921.000518/2026-49 / pg. 6
+                                              Telefone de mesa com fio
+
+                          1. Recursos, Operação e Conectividade
+                                Telefone analógico com fio e identificador de chamadas, uso em
+                                mesa ou parede, compatível com FSK e DTMF, cor preta ou grafite.
+                                Visor LCD com ajuste de contraste (data, hora, número discado e
+                                tempo de chamada), teclado com teclas de função, memória para no
+                                mínimo 10 números de discagem rápida e registro de ao menos 30
+                                chamadas recebidas e 5 efetuadas.
+9    10
+                                Funções obrigatórias: flash, rediscagem, mudo, pausa, ajuste de
+                                volume e melodia da campainha (mínimo 2 níveis) e cordão
+                                espiralado de longo alcance.
+                          2. Alimentação, Homologação e Garantia
+                                Alimentação pela linha telefônica (com pilhas/baterias para
+                                visor/identificador, se necessário), homologação ANATEL e
+                                garantia mínima de 12 meses contra defeitos de fabricação, contados
+                                do recebimento definitivo.
+
+                                    Transmissor Receptor Hdmi Sem Fio Wireless
+
+                          1. Transmissão, Compatibilidade e Estrutura
+                                Conjunto TX/RX ponto a ponto de áudio e vídeo digital via
+                                radiofrequência (2,4 GHz e/ou 5 GHz), resolução Full HD 1080p a
+                                60 Hz, alcance de até 50 metros em campo aberto e baixa latência.
+                                Compatibilidade com HDMI 1.3 ou superior e HDCP 1.2 ou
+                                superior; operação Plug and Play sem necessidade de drivers ou
+                                rede Wi-Fi prévia.
+10   1    Unidade
+                                Transmissor com entrada HDMI macho, receptor com saída HDMI
+                                (macho ou fêmea), alimentação via USB e corpo em ABS de alta
+                                resistência ou alumínio.
+                          2. Acessórios e Garantia
+                                Acessórios: 01 transmissor (TX), 01 receptor (RX), 02 cabos USB e
+                                manual.
+                                Garantia: Mínimo de 12 meses contra defeitos de fabricação,
+                                contados do recebimento definitivo.
+
+
+
+
+            Edital de Licitação 5 (4581593)   SEI 476921.000518/2026-49 / pg. 7
+                      Gravador de reuniões com sistema de gestão de dados via inteligência
+                                                   artificial
+
+                         1. Hardware (Dispositivo de Captura)
+                               Espessura Máxima: 3,5 mm (design ultra-slim para portabilidade).
+                               Armazenamento: Mínimo de 64 GB interno.
+                               Modos de Operação Físicos: Chave seletora física para alternância
+                               entre "Gravação de Ambiente" e "Gravação de Chamadas
+                               Telefônicas" (via sensor de condução óssea/vibratória).
+                               Autonomia: Bateria recarregável com suporte a no mínimo 30 horas
+                               de gravação contínua.
+                         2. Ecossistema de Software (Aplicativo e Web)
+                               O equipamento deve obrigatoriamente acompanhar acesso a uma
+                               plataforma de software (App para iOS/Android e versão
+                               Web/Desktop) com as seguintes capacidades:
+                                      Sincronização Híbrida: Download de arquivos via Bluetooth e
+                                      Wi-Fi (Dual-band) para processamento rápido.
+                                      Transcrição Multilíngue: Conversão de áudio em texto com
+                                      suporte a Português (Brasil), com identificação automática de
+                                      locutores (Diarização).
+                                      Integração com LLM (Modelos de Linguagem): Interface
+                                      direta com modelos de IA de última geração (equivalente ou
+                                      superior a tecnologias como GPT-4o) para criação de resumos
+11   2   Unidade                      estruturados automáticos, extração de "Action Items" (tarefas
+                                      pendentes) de reuniões e geração de mapas mentais baseados
+                                      no conteúdo gravado.
+                                      Modelos de Resumo Customizáveis: Biblioteca com modelos
+                                      pré-definidos para diferentes contextos (reuniões, consultas,
+                                      entrevistas, etc.).
+                                      Ferramenta de Busca: Capacidade de pesquisar palavras-
+                                      chave dentro do texto transcrito em toda a biblioteca de
+                                      gravações.
+                         3. Licenciamento e Serviços de IA
+                               Assinatura Inclusa: Inclusão, sem custo adicional para a
+                               administração, de licença de uso dos serviços de IA (transcrição e
+                               sumarização) por período mínimo de 12 meses, com franquia
+                               mínima de 1.200 minutos mensais.
+                               Exportação de Dados: Suporte à exportação de áudio (MP3 e
+                               WAV), texto (PDF, DOCX, TXT e SRT) e mapas mentais em
+                               formato de imagem (JPG/PNG).
+                         4. Segurança e Privacidade (LGPD)
+                               Conformidade: Software de gestão em estrita conformidade com a
+                               Lei Geral de Proteção de Dados (LGPD - Lei nº 13.709/2018).
+                               Criptografia: Armazenamento em nuvem com criptografia de ponta
+                               a ponta.
+                               Certificações: Serviço com certificações internacionais de segurança
+                               da informação (como SOC 2 ou ISO 27001).
+
+
+
+
+           Edital de Licitação 5 (4581593)    SEI 476921.000518/2026-49 / pg. 8
+                                                      Access Point
+
+                         1. Padrões, Desempenho e Hardware
+                               Ponto de acesso Wi-Fi 6 (802.11ax) para ambientes internos e semi-
+                               externos, compatível com 802.11a/b/g, Wi-Fi 4 (n) e Wi-Fi 5 (ac),
+                               operação Dual-Band simultânea (2,4 GHz e 5 GHz) e suporte a mais
+                               de 300 clientes simultâneos.
+                               Taxa agregada mínima de 3,0 Gbps (até 2,4 Gbps em 5 GHz com
+                               4x4 MU-MIMO e OFDMA; até 600 Mbps em 2,4 GHz com 4x4
+                               MIMO) e no mínimo 8 fluxos espaciais.
+                               01 porta RJ-45 Gigabit Ethernet, processador Dual-Core (mín. 1,3
+                               GHz), memória RAM mínima de 512 MB, gerenciamento via
+12   2   Unidade               Ethernet e BLE (app móvel) e antenas internas (mín. 4 dBi em 2,4
+                               GHz e 5,5 dBi em 5 GHz).
+                         2. Alimentação, Segurança e Garantia
+                               Alimentação PoE+ (802.3at, 44–57V DC), kit de montagem para
+                               teto e parede e proteção mínima IP54.
+                               Segurança WPA-PSK e WPA-Enterprise (WPA/WPA2/WPA3),
+                               suporte a VLAN (802.1Q), QoS avançado, isolamento de visitantes,
+                               mínimo de 8 BSSIDs por rádio e compatibilidade com gerenciador
+                               centralizado (nuvem ou local).
+                               Garantia: Mínimo de 12 meses contra defeitos de fabricação,
+                               contados do recebimento definitivo.
+
+                                             Teleprompter Portátil e Dobrável
+
+                         1. Estrutura, Vidro e Compatibilidade
+                               Estrutura dobrável em liga de alumínio de alta resistência,
+                               montagem/desmontagem sem ferramentas e peso aproximado de até
+                               3,0 kg.
+                               Vidro divisor de feixe (beam splitter) de aprox. 14",
+                               transmissão/reflexão mínima de 75%/25% (ou 70/30), dobradiça
+                               ajustável em até 135°, alcance de leitura nítida de até 3 metros e
+                               compatibilidade com lentes a partir de 28–35 mm sem vinhetas.
+13   1   Unidade               Suporte expansível para tablets até 12,9" (ou largura aprox. 22 cm) e
+                               smartphones; roscas 1/4" e 3/8" para tripé, sapatas frias (cold shoes)
+                               e coifa flexível opaca com fechamento magnético ou por cordão.
+                         2. Controle, Acessórios e Garantia
+                               Controle remoto Bluetooth para velocidade, pausa e rolagem,
+                               compatível com apps gratuitos para iOS e Android.
+                               Acessórios: 01 maleta rígida com espuma, 01 controle remoto
+                               Bluetooth e 01 pano de limpeza em microfibra.
+                               Garantia: Mínimo de 12 meses contra defeitos de fabricação,
+                               contados do recebimento definitivo.
+
+
+
+
+           Edital de Licitação 5 (4581593)      SEI 476921.000518/2026-49 / pg. 9
+                                                   Servidor Torre
+
+                        1. Chassi, Processamento e Memória
+                               Servidor formato torre (chassi equivalente a 3U, conversível para
+                               rack 19" via trilhos opcionais), com suporte a trava física, sensor de
+                               intrusão e painel frontal com chave.
+                               Processador x86 de 64 bits de geração recente, mínimo de 6 núcleos
+                               físicos e 12 threads, clock base mínimo de 2,8 GHz, Turbo
+                               Boost/Max de pelo menos 4,8 GHz, cache L3/Smart Cache mínimo
+                               de 18 MB e PassMark CPU Mark igual ou superior a 20.000 pontos.
+                               Memória RAM mínima de 16 GB DDR5 ECC (mín. 4800 MT/s),
+                               expansível até 128 GB com ao menos 4 slots DIMM.
+                        2. Armazenamento, Sistema Operacional e Gerenciamento
+                               02 SSDs corporativos/Enterprise/Data Center (mín. 960 GB cada,
+                               SATA III ou SAS, operação 24/7), chassi com ao menos 4 baias e
+                               controladora RAID com suporte nativo a RAID 0, 1 e 10.
+14   1   Unidade               01 licença original do Microsoft Windows Server 2022 64-bit ou
+                               superior (edição Standard ou equivalente) com as respectivas CALs
+                               necessárias.
+                               Gerenciamento remoto independente via web (inventário, saúde,
+                               alertas, energia e console HTML5/KVM), TPM 2.0 integrado e
+                               firmware assinado digitalmente.
+                        3. Conectividade, Energia e Garantia
+                               Mínimo de 2 portas RJ-45 Gigabit Ethernet (agregação de link e
+                               failover), mínimo de 4 portas USB (incluindo USB 3.0/3.2), 1 saída
+                               de vídeo (VGA ou DisplayPort) e ao menos 2 slots PCIe Gen4
+                               (sendo ao menos um x16 mecânico).
+                               Fonte bivolt automática (100–240V, 50/60 Hz), eficiência mínima
+                               80 Plus Bronze e ventilação para operação 24/7.
+                               Garantia: Mínimo de 36 meses On-Site no local de instalação, com
+                               reposição de peças pela rede autorizada, contados do recebimento
+                               definitivo.
+
+
+
+
+          Edital de Licitação 5 (4581593)    SEI 476921.000518/2026-49 / pg. 10
+                                 Impressora Multifuncional Laser Monocromática
+
+                        1. Funções, Desempenho e Digitalização
+                               Multifuncional laser monocromática (impressão, cópia e
+                               digitalização), ciclo mensal máximo de ao menos 80.000 páginas e
+                               volume mensal recomendado entre 750 e 4.000 páginas.
+                               Processador mínimo de 1.200 MHz, RAM mínima de 512 MB,
+                               velocidade mínima de 40 ppm em A4 (simplex) e 33 ipm (duplex
+                               automático) e resolução mínima de 1200 x 1200 dpi.
+                               Scanner de mesa com ADF para no mínimo 50 folhas; resolução
+15   1   Unidade               óptica mínima de 1200 x 1200 dpi (mesa) e 600 x 600 dpi (ADF).
+                        2. Papel, Conectividade, Segurança e Garantia
+                               Bandeja principal (mín. 250 folhas), bandeja multiuso (mín. 100
+                               folhas), saída (mín. 150 folhas) e suporte a A4, Carta, Ofício,
+                               Executivo e envelopes.
+                               USB 2.0, Ethernet Gigabit, Wi-Fi; Tela (mín. 2,7").
+                               Cartucho de toner inicial OEM (mín. 1.500 páginas) e unidade de
+                               imagem/tambor instalados.
+                               Garantia: Mínimo de 12 meses (On-Site ou rede autorizada),
+                               contados do recebimento definitivo.
+
+                                        Scanner Profissional de Documentos
+
+                        1. Tipo, Velocidade e Mídias
+                               Scanner departamental alimentado por folha (sheetfed), ciclo diário
+                               mínimo de 6.000 páginas e duplex automático em passagem única.
+                               Velocidade mínima de 40 ppm / 80 ipm a 300 dpi (P&B e cores),
+                               ADF para no mínimo 80 folhas (80 g/m²) e resolução óptica nativa
+                               mínima de 600 x 600 dpi (interpolada 1200 x 1200 dpi).
+                               Suporte a papéis de 40 a 200 g/m², cartões rígidos/RG/CNH, A4,
+                               Ofício e documentos longos até 5.000 mm, com detecção de
+16   1   Unidade               alimentação dupla por ultrassom.
+                        2. Conectividade, Processamento e Garantia
+                               USB 3.0 ou superior, USB Host, Ethernet Gigabit e Wi-Fi; envio
+                               direto para pastas SMB, FTP/SFTP, e-mail, nuvem e pen drive.
+                               Remoção de páginas em branco, correção de inclinação, rotação
+                               automática, remoção de furos, realce de texto e remoção de fundo;
+                               exportação em PDF pesquisável, PDF/A, PDF protegido, JPEG,
+                               TIFF e PNG; drivers TWAIN, WIA e ISIS (Windows, macOS e
+                               Linux).
+                               Garantia: Mínimo de 12 meses, contados do recebimento definitivo.
+
+
+
+
+          Edital de Licitação 5 (4581593)   SEI 476921.000518/2026-49 / pg. 11
+                                         Scanner de Mesa com Flatbed e ADF
+
+                         1. Tipo, Velocidade e Mídias
+                                Scanner híbrido (mesa plana/flatbed + ADF), ciclo diário mínimo de
+                                1.500 páginas, duplex automático no ADF e velocidade mínima de
+                                25 ppm / 50 ipm a 200/300 dpi (P&B e cores).
+                                ADF para no mínimo 50 folhas (75/80 g/m²); resolução óptica
+                                mínima de 1200 x 1200 dpi (mesa plana) e 600 x 600 dpi (ADF).
+                                Suporte a 50–120 g/m² no ADF, Ofício/Legal e documentos longos
+                                até 3.000 mm, além de livros/documentos encadernados, A4/Carta e
+                                cartões/RG/CNH na mesa plana.
+17   1    Unidade        2. Conectividade, Processamento, Energia e Garantia
+                                USB 3.0 (compatível com USB 2.0), acompanhado de cabo USB
+                                3.0 e fonte bivolt automática (100–240V, 50/60 Hz); peso máximo
+                                de 4,5 kg.
+                                Remoção de páginas em branco, correção de inclinação, detecção
+                                automática de tamanho, ajuste de brilho/contraste e remoção de
+                                fundo; formatos PDF pesquisável, PDF/A, JPEG, TIFF e PNG;
+                                drivers TWAIN e ISIS (compatível com GED/SEI, Windows e
+                                macOS).
+                                Garantia: Mínimo de 12 meses, contados do recebimento definitivo.
+
+
+                                                  Nobreak 1.500 VA
+
+                         1. Potência, Tensão e Baterias
+                                Nobreak (UPS) interativo com regulação, estabilizador e filtro de
+                                linha; potência nominal mínima de 1.500 VA, fator de potência
+                                mínimo de 0,7 (potência real mínima de 1.050 W) e forma de onda
+                                senoidal por aproximação no modo bateria.
+                                Entrada bivolt automática (115V/127V/220V, 60 Hz ± 4 Hz), saída
+                                bivolt 115V/220V, plugue NBR 14136 e no mínimo 8 tomadas de
+                                saída (2 de 20A e 6 de 10A).
+18   10   Unidade               Baterias internas seladas VRLA/AGM (barramento 24VDC),
+                                recarga em múltiplos estágios e possibilidade de expansão com
+                                módulo externo.
+                         2. Proteções, Gabinete e Garantia
+                                Proteção contra blackout, surtos, ruídos, sobretensão e subtensão,
+                                com DC Start, religamento automático, True RMS, chave
+                                liga/desliga temporizada, alarme configurável e LEDs de status.
+                                Gabinete torre em material antichama ou metálico e garantia mínima
+                                de 12 meses, contados do recebimento definitivo
+
+
+
+
+           Edital de Licitação 5 (4581593)    SEI 476921.000518/2026-49 / pg. 12
+                                                     Headset Binaural com Microfone
+
+                                 1. Construção, Áudio e Microfone
+                                        Headset estéreo binaural (supra-aural ou circumaural), isolamento
+                                        acústico passivo, arco ajustável, almofadas estofadas e peso total de
+                                        até 200 g.
+                                        Alto-falantes de no mínimo 30 mm, áudio estéreo 2.0, resposta de
+                                        frequência de 20 Hz a 20.000 Hz e sensibilidade mínima de 90 dB
+                                        SPL.
+     19   10    Unidade
+                                        Microfone boom mic ajustável/flexível com recurso Mute dedicado
+                                        ou por movimento da haste.
+                                 2. Conectividade, Compatibilidade e Garantia
+                                        Conector P2/P3 (3,5 mm, padrão TRRS de 4 vias), cabo de no
+                                        mínimo 1,5 m, controle físico de volume, operação Plug & Play e
+                                        compatibilidade com Windows, macOS, Linux, Chrome OS,
+                                        Android e iOS.
+                                        Garantia: Mínimo de 12 meses, contados do recebimento definitivo.
+
+                                                            Webcam Full HD
+
+                                 1. Vídeo, Áudio e Conectividade
+                                        Resolução mínima Full HD 1080p a 30 fps, campo de visão
+                                        diagonal mínimo de 78°, foco automático, correção de
+                                        iluminação/luz fraca e tampa/proteção física de privacidade.
+                                        Mínimo de 2 microfones omnidirecionais estéreo, alcance de
+                                        captação de pelo menos 1 metro e redução de ruído de fundo.
+     20   10    Unidade
+                                        Conexão USB-A (2.0 ou superior), cabo de no mínimo 1,5 m, Plug
+                                        & Play e compatibilidade com Windows, macOS e Chrome OS
+                                        (Teams, Zoom, Google Meet e Cisco Webex).
+                                 2. Fixação e Garantia
+                                        Clipe de montagem universal ajustável com rosca padrão de 1/4"
+                                        para tripé.
+                                        Garantia: Mínimo de 12 meses, contados do recebimento definitivo.
+
+1.2.          A contratação compreende o fornecimento de equipamentos novos, de primeiro uso, em
+linha normal de fabricação, incluindo todos os acessórios, componentes, manuais, licenças, cabos, fontes
+de alimentação e demais itens necessários ao pleno funcionamento dos equipamentos.
+1.3.          O julgamento das propostas será realizado pelo critério de menor preço por item,
+observadas as especificações técnicas constantes do Termo de Referência.
+1.4.         O objeto deverá ser executado em conformidade com as especificações técnicas constantes
+do Termo de Referência, parte integrante deste Edital.
+1.5.           A contratação será formalizada por meio de Termo de Contrato (ou, quando cabível nos
+termos do art. 95 da Lei nº 14.133/2021, mediante Nota de Empenho acompanhada de Anexo de Cláusulas
+Contratuais), vinculando a Contratada às obrigações de garantia técnica, assistência on-site,
+suporte/licenciamento de software e IA, manutenção das condições de habilitação (art. 92, XVI) e sujeição
+às sanções dos arts. 155 a 163 da Lei nº 14.133/2021..
+
+
+2.             DOS RECURSOS ORÇAMENTÁRIOS
+2.1.         As despesas decorrentes da presente contratação correrão à conta dos recursos
+orçamentários próprios do Conselho Regional de Administração do Acre – CRA-AC, previstos no
+                   Edital de Licitação 5 (4581593)      SEI 476921.000518/2026-49 / pg. 13
+orçamento vigente, observadas as dotações correspondentes ao Projeto de Desenvolvimento Integrado
+aprovado no âmbito do Programa de Desenvolvimento dos Conselhos Regionais de Administração –
+PRODER.
+2.2.           A indicação da dotação orçamentária será formalizada na Nota de Empenho emitida para a
+presente contratação.
+
+
+3.            DO CREDENCIAMENTO
+3.1.         Poderão participar deste Pregão os interessados previamente credenciados no Sistema de
+Cadastramento Unificado de Fornecedores – SICAF e cadastrados no Portal de Compras do Governo
+Federal – Compras.gov.br.
+3.2.          O credenciamento no sistema eletrônico implica a responsabilidade do licitante pelas
+transações efetuadas em seu nome, assumindo como firmes e verdadeiras as propostas e os lances
+ofertados.
+3.3.           É de responsabilidade do licitante manter atualizadas as informações constantes no SICAF,
+especialmente aquelas relativas à habilitação jurídica, regularidade fiscal, qualificação econômico-
+financeira e qualificação técnica.
+3.4.          O uso da senha de acesso ao sistema eletrônico é de inteira responsabilidade do licitante,
+incluindo quaisquer transações realizadas diretamente ou por seu representante.
+
+
+4.            DA PARTICIPAÇÃO NO PREGÃO
+4.1.           Poderão participar deste Pregão as pessoas jurídicas legalmente constituídas cujo ramo de
+atividade seja compatível com o objeto da contratação e que atendam às exigências estabelecidas neste
+Edital.
+4.2.        Será assegurado tratamento favorecido, diferenciado e simplificado às microempresas
+(ME), empresas de pequeno porte (EPP) e microempreendedores individuais (MEI), nos termos da Lei
+Complementar nº 123/2006 e do art. 4º da Lei nº 14.133/2021, observadas as seguintes diretrizes:
+4.2.1.        Participação exclusiva de ME, EPP e equiparadas nos itens cujo valor estimado seja de até
+R$ 80.000,00 (oitenta mil reais), nos termos do art. 48, inciso I, da LC nº 123/2006, salvo na ocorrência
+das hipóteses de afastamento previstas no art. 49 do mesmo diploma legal, devidamente justificadas nos
+autos do processo administrativo;
+4.2.2.       Preferência de contratação por empate ficto, na forma do art. 44, § 2º, e do art. 45 da LC nº
+123/2006, quando a proposta mais bem classificada não pertencer a ME ou EPP e houver lance ou
+proposta de ME/EPP até 5% (cinco por cento) superior ao melhor lance registrado;
+4.2.3.         Prazo de até 05 (cinco) dias úteis, contados da convocação do Pregoeiro (prorrogável por
+igual período, a critério da Administração), para regularização fiscal e trabalhista tardia de ME ou EPP que
+apresentar alguma restrição na comprovação dessa regularidade, sob pena de decadência do direito à
+contratação, sem prejuízo das sanções cabíveis (art. 43, § 1º, da LC nº 123/2006);
+4.2.4.          A obtenção dos benefícios da LC nº 123/2006 fica limitada às licitantes que, no ano-
+calendário de realização da licitação, ainda não tenham celebrado contratos com a Administração Pública
+cujos valores somados extrapolem a receita bruta máxima admitida para fins de enquadramento como
+empresa de pequeno porte, devendo apresentar declaração de observância desse limite na licitação (art. 4º,
+§ 2º, da Lei nº 14.133/2021).
+4.3.          Não poderão participar da presente licitação:
+4.3.1.        Empresas impedidas de licitar ou contratar com a Administração Pública.
+4.3.2.        Empresas declaradas inidôneas.
+4.3.3.        Empresas que se enquadrem nas hipóteses previstas no art. 14 da Lei nº 14.133/2021.
+4.3.4.        Empresas em processo de falência, dissolução ou liquidação.
+
+
+                   Edital de Licitação 5 (4581593)   SEI 476921.000518/2026-49 / pg. 14
+4.3.5.        Empresas reunidas em consórcio.
+4.3.6.        Pessoas físicas.
+4.4.           A participação nesta licitação implica plena aceitação das condições estabelecidas neste
+Edital e no Termo de Referência.
+
+
+5.            DA APRESENTAÇÃO DA PROPOSTA
+5.1.           A proposta deverá ser encaminhada exclusivamente por meio do sistema eletrônico, até a
+data e o horário estabelecidos para abertura da sessão pública.
+5.2.          A proposta deverá conter:
+5.2.1.        Descrição detalhada dos equipamentos ofertados.
+5.2.2.        Marca.
+5.2.3.        Fabricante.
+5.2.4.        Modelo.
+5.2.5.        Valor unitário.
+5.2.6.        Valor total do item.
+5.2.7.        Prazo de garantia.
+5.2.8.        Prazo de entrega.
+5.3.           Os valores propostos deverão contemplar todos os custos necessários ao fornecimento do
+objeto, incluindo tributos, fretes, seguros, encargos sociais, trabalhistas, previdenciários, transporte,
+descarga e demais despesas incidentes.
+5.4.           A proposta terá validade mínima de 60 (sessenta) dias, contados da data de abertura da
+sessão pública.
+
+
+6.            DO PREENCHIMENTO DA PROPOSTA
+6.1.          A proposta deverá atender integralmente às especificações técnicas constantes do Termo de
+Referência.
+6.2.           Os equipamentos ofertados deverão possuir características iguais ou superiores às
+especificações mínimas estabelecidas pela Administração.
+6.3.         O licitante deverá informar, quando solicitado pelo Pregoeiro, a marca, fabricante, modelo e
+demais informações técnicas necessárias para comprovação do atendimento das especificações.
+6.4.         A Administração poderá solicitar, em diligência, a apresentação de catálogos, folders,
+manuais técnicos, datasheets, certificados ou qualquer outro documento oficial emitido pelo fabricante
+para comprovação das especificações ofertadas.
+6.5.           A não comprovação das especificações técnicas implicará a desclassificação da proposta
+para o respectivo item.
+
+
+7.            DA ABERTURA DA SESSÃO PÚBLICA
+7.1.          A abertura da sessão pública ocorrerá na data, horário e endereço eletrônico indicados neste
+Edital.
+7.2.          Compete ao Pregoeiro conduzir a sessão pública, promovendo todos os atos necessários ao
+regular desenvolvimento da licitação.
+7.3.           O sistema eletrônico ordenará automaticamente as propostas classificadas, permitindo a
+participação na fase de lances apenas das propostas que atenderem às exigências deste Edital.
+7.4.          A desclassificação de proposta será sempre fundamentada e registrada no sistema,
+
+                   Edital de Licitação 5 (4581593)   SEI 476921.000518/2026-49 / pg. 15
+permitindo o acompanhamento pelos licitantes.
+
+
+8.            DA FASE DE LANCES
+8.1.           Aberta a etapa competitiva, a licitante poderá encaminhar lances, em campo próprio da
+plataforma eletrônica.
+8.1.1.        A licitante poderá oferecer lances sucessivos, considerando o valor unitário do item,
+observando o horário fixado e as regras de aceitação dos mesmos.
+8.2.           O licitante somente poderá oferecer lance de valor inferior ao último por ele ofertado e
+registrado pelo sistema.
+8.3.          O intervalo mínimo de diferença de valores ou percentuais entre os lances, que incidirá
+tanto em relação aos lances intermediários quanto em relação à proposta que cobrir a melhor oferta deverá
+ser de R$ 1,00 (um real).
+8.4.         O licitante poderá, uma única vez, excluir seu último lance ofertado, no intervalo de quinze
+segundos após o registro no sistema, na hipótese de lance inconsistente ou inexequível.
+8.5.           Não serão aceitos dois ou mais lances de mesmo valor, prevalecendo aquele que for
+recebido e registrado em primeiro lugar.
+8.6.           Durante a sessão pública a licitante será informada em tempo real do menor lance
+registrado, vedada a identificação do seu detentor.
+8.7.           A etapa de lances da sessão pública será no modo de disputa Aberto nos termos da Lei
+Federal n° 14.133, de 2021 e Instrução Normativa SEGES/ME Nº 73, de 2022, conforme segue:
+8.7.1.        A etapa de envio de lances durará dez minutos e, após isso, será prorrogada
+automaticamente pelo sistema quando houver lance ofertado nos últimos dois minutos do período de
+duração desta etapa.
+8.7.2.          A prorrogação automática da etapa de envio de lances será de dois minutos e ocorrerá
+sucessivamente sempre que houver lances enviados nesse período de prorrogação, inclusive quando se
+tratar de lances intermediários.
+8.7.3.        Na hipótese de não haver novos lances, a etapa será encerrada automaticamente.
+8.8.          Definida a melhor proposta, se a diferença em relação à proposta classificada em segundo
+lugar for de pelo menos 5% (cinco por cento), o(a) Pregoeiro(a) poderá admitir o reinício da disputa
+aberta.
+8.8.1.         Após o reinício previsto no item 7.7, os licitantes serão convocados para apresentar lances
+intermediários.
+8.8.2.       Encerrada a etapa de que trata o item 7.7.1 o sistema ordenará e divulgará os lances em
+ordem crescente.
+8.8.3.         Em caso de empate entre duas ou mais propostas, serão utilizados os critérios de desempate
+previstos no art. 60 da Lei nº 14.133, de 2021.
+8.9.          Durante o modo de disputa aberto, se algum licitante de forma equivocada, ofertar um lance
+com valor inexequível poderá solicitar o cancelamento deste, em campo próprio na plataforma eletrônica,
+sendo analisado pelo (a) Pregoeiro(a) o seu deferimento.
+8.10.         Na hipótese de o sistema eletrônico desconectar para o (a) Pregoeiro(a), no decorrer da
+etapa de envio de lances da sessão pública e permanecer acessível aos licitantes, os lances continuarão
+sendo recebidos, sem prejuízo dos atos realizados.
+8.11.           Quando a desconexão do sistema eletrônico para o (a) Pregoeiro(a) persistir por tempo
+superior a 10 (dez) minutos, a sessão pública será suspensa e reiniciada após a comunicação do fato aos
+participantes, no sítio eletrônico utilizado para divulgação.
+8.12.         O licitante é inteiramente responsável por todas as transações assumidas em seu nome no
+sistema eletrônico, assumindo como firme e verdadeira sua proposta, assim como os lances inseridos
+
+                   Edital de Licitação 5 (4581593)   SEI 476921.000518/2026-49 / pg. 16
+durante a sessão pública.
+8.13.         Caberá ao licitante acompanhar as operações no sistema eletrônico durante a sessão pública
+do pregão eletrônico, ficando responsável pelo ônus decorrente da perda de negócios diante
+da inobservância de qualquer mensagem emitida pelo sistema ou de sua desconexão.
+
+
+9.            DA ACEITABILIDADE DA PROPOSTA
+9.1.           Encerrada a etapa de lances, o Pregoeiro examinará a proposta classificada em primeiro
+lugar quanto à compatibilidade do preço, ao atendimento das especificações técnicas e à exequibilidade.
+9.2.         Poderão ser realizadas diligências destinadas ao esclarecimento de informações,
+saneamento de falhas formais ou comprovação das especificações técnicas apresentadas.
+9.3.          Serão desclassificadas as propostas que:
+9.3.1.        Não atenderem às especificações técnicas constantes do Termo de Referência.
+9.3.2.        Apresentarem preços manifestamente inexequíveis.
+9.3.3.        Contiverem informações incompatíveis com o objeto da contratação.
+9.3.4.         Não apresentarem, quando solicitados, os documentos técnicos necessários à comprovação
+das especificações ofertadas.
+9.4.             Após a análise da proposta, o Pregoeiro verificará a documentação de habilitação do
+licitante classificado em primeiro lugar.
+
+
+10.           DA HABILITAÇÃO
+10.1.        A habilitação dos licitantes será realizada mediante consulta ao SICAF e análise da
+documentação complementar exigida neste Edital.
+10.1.1.        Além da consulta ao SICAF e da verificação da documentação de habilitação exigida neste
+Edital, o Pregoeiro realizará consulta consolidada ou individualizada aos cadastros oficiais de restrição ao
+direito de contratar com a Administração Pública, abrangendo:
+                 a) Cadastro Nacional de Empresas Inidôneas e Suspensas (CEIS), mantido pela
+                 Controladoria-Geral da União (CGU);
+                 b) Cadastro Nacional de Empresas Punidas (CNEP), mantido pela CGU;
+                 c) Cadastro Nacional de Condenações Cíveis por Atos de Improbidade Administrativa e
+                 Inelegibilidade, mantido pelo Conselho Nacional de Justiça (CNJ);
+                 d) Lista de Inidôneos mantida pelo Tribunal de Contas da União (TCU).
+10.1.2.       Constatada a existência de sanção impeditiva ativa que atinja o certame ou o licitante nos
+termos da Lei nº 14.133/2021, o licitante será inabilitado, assegurados o contraditório e a ampla defesa.
+10.2.         Para fins de habilitação, os licitantes deverão comprovar:
+10.2.1.       Habilitação jurídica.
+10.2.2.       Regularidade fiscal, social e trabalhista.
+10.2.3.       Qualificação econômico-financeira.
+10.2.4.       Qualificação técnica.
+10.3.         A qualificação técnica será comprovada mediante a apresentação de, no mínimo, um
+atestado de capacidade técnica emitido por pessoa jurídica de direito público ou privado, que comprove o
+fornecimento de bens compatíveis em características, quantidades e complexidade com o objeto desta
+licitação.
+10.4.         O Pregoeiro poderá solicitar documentação complementar para comprovação das
+especificações técnicas dos equipamentos ofertados, incluindo catálogos, manuais, folders, datasheets ou
+declarações emitidas pelo fabricante.
+                   Edital de Licitação 5 (4581593)    SEI 476921.000518/2026-49 / pg. 17
+10.5.          Constatado o atendimento às exigências de habilitação, o licitante será declarado vencedor
+do certame. Caso contrário, será convocado o licitante subsequente, observada a ordem de classificação,
+até a apuração da proposta que atenda às exigências deste Edital.
+
+
+11.           DOS RECURSOS ADMINISTRATIVOS
+11.1.         Declarado o vencedor, qualquer licitante poderá, durante o prazo concedido na sessão
+pública, manifestar imediata e motivadamente a intenção de recorrer, em campo próprio do sistema
+eletrônico.
+11.2.          A falta de manifestação imediata e motivada importará na decadência do direito de recorrer
+e autorizará o Pregoeiro a adjudicar o objeto ao licitante vencedor.
+11.3.          Admitida a intenção de recurso, o recorrente terá o prazo de 03 (três) dias úteis para
+apresentar as razões do recurso, exclusivamente por meio do sistema eletrônico.
+11.4.           Os demais licitantes ficarão intimados para apresentar contrarrazões no prazo de 03 (três)
+dias úteis, contado da data do término do prazo do recorrente.
+11.5.        O acolhimento do recurso importará na invalidação apenas dos atos insuscetíveis de
+aproveitamento.
+11.6.         Os recursos serão dirigidos à autoridade competente, por intermédio do Pregoeiro, que
+poderá reconsiderar sua decisão ou encaminhá-los para julgamento.
+
+
+12.           DA ADJUDICAÇÃO E DA HOMOLOGAÇÃO
+12.1.         Não havendo interposição de recurso, o Pregoeiro adjudicará o objeto ao licitante vencedor.
+12.2.         Havendo recurso, a adjudicação será realizada pela autoridade competente após o respectivo
+julgamento.
+12.3.         Concluída a fase recursal, a autoridade competente procederá à homologação da licitação,
+observadas as disposições da Lei nº 14.133/2021.
+
+
+13.           DA FORMALIZAÇÃO DA CONTRATAÇÃO
+13.1.         A contratação decorrente desta licitação será formalizada mediante celebração de Termo de
+Contrato ou emissão de Nota de Empenho acompanhada do respectivo Anexo de Cláusulas Contratuais,
+nos termos do art. 95, caput, e art. 92 da Lei nº 14.133/2021, em razão das obrigações posteriores ao
+fornecimento (garantia técnica de 12 a 36 meses, assistência técnica on-site, suporte/licenciamento de
+software e IA e manutenção das condições de habilitação).
+13.2.         A Nota de Empenho substituirá o instrumento contratual e vinculará a contratada ao
+cumprimento integral das condições estabelecidas neste Edital, no Termo de Referência, na proposta
+vencedora e na legislação aplicável.
+13.3.         A recusa injustificada da adjudicatária em aceitar ou retirar a Nota de Empenho no prazo
+estabelecido pela Administração caracterizará o descumprimento total da obrigação assumida, sujeitando-a
+às penalidades previstas neste Edital e na Lei nº 14.133/2021.
+13.4.           A Administração poderá convocar o licitante remanescente, observada a ordem de
+classificação, na hipótese de não aceitação da Nota de Empenho pelo adjudicatário.
+
+
+14.           DO PRAZO, LOCAL E CONDIÇÕES DE ENTREGA
+14.1.         Os equipamentos deverão ser entregues no prazo máximo de 30 (trinta) dias corridos,
+contados do recebimento da Nota de Empenho.
+14.2.         A entrega será realizada na sede do Conselho Regional de Administração do Acre – CRA-
+AC, localizada na Rua Bom Destino, nº 173, Bairro Isaura Parente, Rio Branco/AC, CEP 69918-306, em
+
+                   Edital de Licitação 5 (4581593)   SEI 476921.000518/2026-49 / pg. 18
+dias úteis, no horário de expediente da Autarquia.
+14.3.         Todos os custos relativos ao transporte, frete, seguro, carga, descarga, tributos e demais
+despesas necessárias ao fornecimento correrão por conta exclusiva da contratada.
+14.4.         Os equipamentos deverão ser entregues em suas embalagens originais, devidamente
+lacrados, acompanhados dos respectivos manuais, certificados de garantia, licenças, acessórios e demais
+componentes necessários ao seu pleno funcionamento.
+14.5.         Não serão aceitos equipamentos usados, recondicionados, remanufaturados, provenientes de
+mostruário ou fora de linha de fabricação.
+
+
+15.           DO RECEBIMENTO DO OBJETO
+15.1.         O recebimento do objeto ocorrerá em duas etapas:
+15.1.1.       Recebimento provisório.
+15.1.2.       Recebimento definitivo.
+15.2.         O recebimento provisório ocorrerá mediante conferência quantitativa dos equipamentos
+entregues.
+15.3.        O recebimento definitivo será realizado após a verificação da conformidade dos
+equipamentos com as especificações técnicas estabelecidas no Termo de Referência.
+15.4.        O prazo para realização do recebimento definitivo será de até 10 (dez) dias úteis, contados
+do recebimento provisório.
+15.5.          Constatada qualquer irregularidade, a contratada será notificada para promover a
+substituição ou correção dos equipamentos no prazo estabelecido pela Administração.
+15.6.          O recebimento definitivo não exclui a responsabilidade da contratada quanto à qualidade,
+garantia e perfeito funcionamento dos equipamentos fornecidos.
+
+
+16.           DA GARANTIA DOS EQUIPAMENTOS
+16.1.        Os equipamentos deverão possuir garantia mínima de 12 (doze) meses, contados da data do
+recebimento definitivo, salvo quando houver prazo superior previsto nas especificações técnicas.
+16.2.        Durante o período de garantia, a contratada deverá reparar ou substituir, sem qualquer ônus
+para a Administração, os equipamentos que apresentarem defeitos de fabricação ou funcionamento.
+16.3.           O atendimento aos chamados de garantia deverá ocorrer no prazo máximo de 05 (cinco)
+dias úteis, contados da comunicação formal da Administração.
+16.4.         Caso o reparo não seja concluído no prazo máximo de 30 (trinta) dias corridos a contar da
+abertura do chamado técnico, sem prejuízo da disponibilização de equipamento substituto temporário
+(backup) de características equivalentes ou superiores após 15 (quinze) dias corridos quando aplicável
+conforme o Termo de Referência, a Contratada deverá substituir definitivamente o equipamento por outro
+novo, de primeiro uso e de características iguais ou superiores, sem ônus ao CRA-AC.
+
+
+17.           DAS OBRIGAÇÕES DA CONTRATADA
+17.1.         Constituem obrigações da contratada:
+17.1.1.       Fornecer equipamentos novos, de primeiro uso e em linha de fabricação.
+17.1.2.       Cumprir integralmente as especificações técnicas constantes do Termo de Referência.
+17.1.3.       Entregar os equipamentos no prazo estabelecido.
+17.1.4.       Responsabilizar-se por todas as despesas decorrentes do fornecimento.
+17.1.5.       Substituir os equipamentos recusados pela fiscalização.
+
+
+                   Edital de Licitação 5 (4581593)   SEI 476921.000518/2026-49 / pg. 19
+17.1.6.       Manter durante toda a execução da contratação as condições de habilitação exigidas na
+licitação.
+17.1.7.       Fornecer todos os acessórios necessários ao pleno funcionamento dos equipamentos.
+17.1.8.       Prestar assistência durante todo o período de garantia.
+
+
+18.           DAS OBRIGAÇÕES DO CRA-AC
+18.1.         Constituem obrigações do Conselho Regional de Administração do Acre:
+18.1.1.       Receber os equipamentos na forma estabelecida neste Edital.
+18.1.2.       Designar servidor responsável pela fiscalização do fornecimento.
+18.1.3.       Efetuar o pagamento nas condições estabelecidas.
+18.1.4.       Comunicar formalmente à contratada quaisquer irregularidades constatadas.
+18.1.5.       Rejeitar equipamentos que não atendam às especificações estabelecidas.
+18.1.6.       Exigir o cumprimento integral das obrigações assumidas pela contratada.
+
+
+19.           DO PAGAMENTO
+19.1.         O pagamento será efetuado após o recebimento definitivo dos equipamentos e mediante
+apresentação da Nota Fiscal devidamente atestada pelo fiscal da contratação.
+19.2.          O pagamento será realizado por ordem bancária, em conta indicada pela contratada, no
+prazo de até 10 (dez) dias úteis, contados da liquidação da despesa.
+19.3.          A Nota Fiscal deverá conter a descrição completa dos equipamentos fornecidos, os
+quantitativos, os valores unitários e o valor total da contratação.
+19.4.          O pagamento ficará condicionado à manutenção das condições de habilitação e
+regularidade fiscal da contratada.
+19.5.        Havendo erro na Nota Fiscal ou qualquer circunstância que impeça sua liquidação, o
+pagamento ficará suspenso até a regularização da pendência.
+
+
+20.           DAS SANÇÕES ADMINISTRATIVAS
+20.1.          O licitante ou a contratada que descumprir as obrigações assumidas ficará sujeito às sanções
+previstas nos arts. 155 a 163 da Lei nº 14.133/2021.
+20.2.         Poderão ser aplicadas, conforme a gravidade da infração:
+20.2.1.       Advertência.
+20.2.2.       Multa.
+20.2.3.       Impedimento de licitar e contratar com a Administração Pública.
+20.2.4.       Declaração de inidoneidade para licitar ou contratar com a Administração Pública.
+20.3.         A aplicação das sanções observará o contraditório e a ampla defesa, na forma da legislação
+vigente.
+20.4.         A aplicação das penalidades não afasta a obrigação da contratada de reparar integralmente
+os danos eventualmente causados à Administração.
+
+
+21.           DA IMPUGNAÇÃO AO EDITAL E DO PEDIDO DE ESCLARECIMENTO
+21.1.          Qualquer pessoa poderá impugnar os termos deste Edital, por meio eletrônico, na forma
+prevista no sistema Compras.gov.br, até 03 (três) dias úteis antes da data fixada para a abertura da sessão
+pública.
+
+                   Edital de Licitação 5 (4581593)   SEI 476921.000518/2026-49 / pg. 20
+21.2.         Os pedidos de esclarecimentos deverão ser encaminhados ao Pregoeiro, exclusivamente por
+meio do sistema eletrônico, até 03 (três) dias úteis anteriores à data fixada para abertura da sessão pública.
+21.3.          Caberá ao Pregoeiro, auxiliado pelos responsáveis pela elaboração dos documentos
+técnicos, responder aos pedidos de esclarecimentos e às impugnações no prazo legal.
+21.4.         O acolhimento da impugnação implicará, quando necessário, alteração do Edital e
+designação de nova data para realização do certame, observada a legislação vigente.
+21.5.         As respostas aos pedidos de esclarecimentos e às impugnações integrarão este Edital e
+serão disponibilizadas no Portal Compras.gov.br, vinculando todos os participantes.
+
+
+22.            DA REVOGAÇÃO E DA ANULAÇÃO
+22.1.         A autoridade competente poderá revogar a presente licitação por razões de interesse público
+decorrentes de fato superveniente devidamente comprovado.
+22.2.          A licitação poderá ser anulada, de ofício ou por provocação de terceiros, quando constatada
+ilegalidade, mediante decisão fundamentada, assegurados o contraditório e a ampla defesa.
+22.3.          A anulação do procedimento licitatório não gera obrigação de indenizar, ressalvado o
+disposto na legislação aplicável.
+22.4.         A revogação ou a anulação do procedimento não impedirá a realização de nova licitação
+para atendimento da necessidade administrativa.
+
+
+23.            DA PROTEÇÃO DE DADOS PESSOAIS
+23.1.         As partes comprometem-se a observar o disposto na Lei nº 13.709, de 14 de agosto de 2018
+(Lei Geral de Proteção de Dados Pessoais – LGPD), adotando as medidas necessárias para proteção dos
+dados pessoais eventualmente tratados em razão desta contratação.
+23.2.         Os dados pessoais fornecidos pelos licitantes serão utilizados exclusivamente para os fins
+relacionados à presente licitação e à futura contratação, observadas as hipóteses legais de tratamento e
+divulgação.
+
+
+24.            DA SUSTENTABILIDADE
+24.1.          A contratada deverá observar, sempre que aplicável, critérios de sustentabilidade ambiental
+durante o fornecimento dos equipamentos.
+24.2.          Os equipamentos deverão atender às normas técnicas vigentes, privilegiando produtos com
+maior eficiência energética, menor impacto ambiental e maior durabilidade.
+24.3.        As embalagens utilizadas deverão possibilitar o adequado acondicionamento dos
+equipamentos, reduzindo riscos de avarias e, sempre que possível, utilizando materiais recicláveis ou
+reciclados.
+24.4.        A contratada deverá orientar a Administração quanto às recomendações do fabricante para
+descarte ambientalmente adequado de componentes e equipamentos ao final de sua vida útil, quando
+aplicável.
+
+
+25.            DAS DISPOSIÇÕES GERAIS
+25.1.          A participação nesta licitação implica aceitação plena e irretratável de todas as condições
+estabelecidas neste Edital e em seus anexos.
+25.2.        Os licitantes são responsáveis pela fidelidade e legitimidade das informações e dos
+documentos apresentados em qualquer fase da licitação.
+25.3.         A simples apresentação da proposta implica conhecimento integral do objeto licitado e das
+condições estabelecidas neste Edital.
+
+                    Edital de Licitação 5 (4581593)   SEI 476921.000518/2026-49 / pg. 21
+25.4.          As normas disciplinadoras desta licitação serão interpretadas em favor da ampliação da
+disputa entre os interessados, desde que não comprometam o interesse público, a finalidade e a segurança
+da contratação.
+25.5.         Na contagem dos prazos estabelecidos neste Edital, excluir-se-á o dia do início e incluir-se-
+á o do vencimento, considerando-se apenas os dias úteis.
+25.6.         Os casos omissos serão resolvidos pelo Pregoeiro e, quando necessário, pela autoridade
+competente, observadas as disposições da Lei nº 14.133/2021 e demais normas aplicáveis.
+25.7.         O resultado da licitação será divulgado no Portal Compras.gov.br, no Portal Nacional de
+Contratações Públicas – PNCP e no sítio eletrônico oficial do Conselho Regional de Administração do
+Acre – CRA-AC.
+25.8.          É facultado ao Pregoeiro ou à autoridade competente, em qualquer fase da licitação,
+promover diligências destinadas a esclarecer ou complementar a instrução do processo, vedada a inclusão
+posterior de documento ou informação que deveria constar originariamente da proposta, ressalvada a
+possibilidade de entrega de documento comprobatório de condição atendida pelo licitante quando
+apresentada sua proposta, que não foi juntado com os demais comprovantes de habilitação e/ou da
+proposta por equívoco ou falha, o qual deverá ser solicitado e avaliado pelo Pregoeiro nos termos do art.
+64 da Lei nº 14.133/2021.
+25.9.          Os licitantes assumem todos os custos de preparação e apresentação de suas propostas, não
+cabendo ao CRA-AC qualquer responsabilidade por tais despesas, independentemente da condução ou do
+resultado do certame.
+25.10.         O foro competente para dirimir quaisquer questões decorrentes deste procedimento será o
+da Justiça Federal, Seção Judiciária do Estado do Acre, renunciando as partes a qualquer outro, por mais
+privilegiado que seja.
+25.11.        O    Edital    está    disponibilizado,  na     íntegra,  no    endereço     eletrônico
+https://www.compras.gov.br e http://www.craac.org.br, e também poderão ser lidos e/ou obtidos no
+endereço Rua Bom Destino 173, CEP 69.918-306 nos dias úteis, no horário das 08h às 16h, mesmo
+endereço e período no qual os autos do processo administrativo permanecerão com vista franqueada aos
+interessados.
+
+
+                                          Esp. Agostinho F. L. Neto
+                                        Agente de Contratação CRA-AC
+                                         Portaria CRA-AC nº 04/2026
+
+
+             Documento assinado eletronicamente por Agostinho Ferreira Lima Neto, Pregoeiro(a), em
+             16/12/2026, às 16:31, conforme horário oficial de Brasília.
+
+
+
+
+             A autenticidade deste documento pode ser conferida no site sei.cfa.org.br/conferir, informando o código
+             verificador 4581593 e o código CRC 4D69EC16.
+
+
+
+
+                    Edital de Licitação 5 (4581593)      SEI 476921.000518/2026-49 / pg. 22
+Referência: Processo nº 476921.000518/2026-49                                                  SEI nº 4581593
+
+
+
+
+                        Edital de Licitação 5 (4581593)   SEI 476921.000518/2026-49 / pg. 23
+

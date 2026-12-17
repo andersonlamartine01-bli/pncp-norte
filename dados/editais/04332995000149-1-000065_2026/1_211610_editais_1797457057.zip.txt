@@ -1,0 +1,1751 @@
+===== 01.2 - Termo de Referencia - Equipamentos de informática - SEMSA.pdf =====
+       TERMO DE REFERÊNCIA - AQUISIÇÃO DE BENS – DISPENSA DE LICITAÇÃO
+                        SECRETARIA MUNICIPAL DE SAÚDE
+                    Art. 75, inciso II, da Lei Federal nº 14.133/2021
+
+                                                   O presente Termo de Referência é elaborado em
+                                                   conformidade no Art. 6º, inciso XXIII da Nova
+                                                   Lei de Licitações nº 14.133/2021.”
+
+DADOS DO ÓRGÃO SOLICITANTE
+DADOS CADASTRAIS:
+UNIDADE REQUISITANTE: Secretaria Municipal de Saúde – SEMSA
+RESPONSÁVEL: Nayara Rego de Luna
+CARGO/FUNÇÃO: Secretária Municipal de Saúde
+EMAIL: semsacareiro1234@gmail.com
+
+1.      DO OBJETO DA CONTRATAÇÃO:
+1.1. Constitui objeto da presente contratação, por meio de Dispensa de Licitação na forma eletrônica,
+fundamentada no art. 75, inciso II, da Lei Federal nº 14.133/2021, a contratação de empresa para
+aquisição de equipamentos de informática destinados a atender às demandas da Secretaria Municipal
+de Saúde – SEMSA e de suas unidades vinculadas.
+1.2. A contratação compreende o fornecimento de 11 (onze) itens, organizados em 4 (quatro) grupos
+– componentes internos e upgrades, cabeamento estruturado e conectividade, impressoras e
+computadores e notebooks –, conforme especificações técnicas, quantitativos e demais condições
+estabelecidas neste Termo de Referência.
+1.3. Os bens objeto desta contratação são bens comuns, nos termos do art. 6º, inciso XIII, da Lei
+Federal nº 14.133/2021, por terem padrões de desempenho e qualidade que podem ser
+objetivamente definidos por meio de especificações usuais de mercado.
+1.4. Os quantitativos e as especificações técnicas foram definidos com base no Documento de
+Formalização da Demanda – DFD elaborado pela Secretaria Municipal de Saúde – SEMSA e na
+pesquisa de preços que instrui a contratação.
+2.      DA FUNDAMENTAÇÃO LEGAL:
+2.1. A presente contratação observará as disposições da Lei Federal nº 14.133, de 1º de abril de
+2021, especialmente o art. 75, inciso II, que autoriza a dispensa de licitação para compras de valor
+inferior a R$ 65.492,11 (sessenta e cinco mil, quatrocentos e noventa e dois reais e onze centavos),
+valor atualizado pelo Decreto Federal nº 12.807, de 29 de dezembro de 2025.
+2.2. A contratação será processada na forma de dispensa eletrônica, com divulgação de aviso para
+recebimento de propostas, nos termos do art. 75, § 3º, da Lei Federal nº 14.133/2021 e do Decreto
+Municipal nº 004, de 03 de janeiro de 2024. A pesquisa de preços observou o Decreto Municipal nº
+003/2024 e, no que couber, a IN SEGES/ME nº 65/2021.
+2.3. Para verificação do limite de dispensa, será considerado o somatório das despesas realizadas no
+exercício com bens do mesmo ramo de atividade, nos termos do art. 75, § 1º, da Lei Federal nº
+14.133/2021.
+2.4. Aplicam-se, ainda, a Lei Federal nº 8.078/1990 (Código de Defesa do Consumidor), quanto à
+garantia e aos vícios dos produtos, e as normas técnicas e de homologação aplicáveis aos
+equipamentos, inclusive a homologação da Agência Nacional de Telecomunicações – ANATEL, quando
+exigida.
+3.      JUSTIFICATIVA DA CONTRATAÇÃO:
+3.1. A presente contratação justifica-se pela necessidade de dotar a Secretaria Municipal de Saúde –
+SEMSA e suas unidades vinculadas de equipamentos de informática adequados ao registro dos
+atendimentos nos sistemas de informação do SUS, à emissão de receitas, requisições e relatórios e
+às rotinas administrativas da Secretaria, conforme o Documento de Formalização da Demanda.
+3.2. Equipamentos com memória insuficiente, discos lentos ou com defeito e impressoras sem
+capacidade para o volume de trabalho atrasam o registro dos atendimentos, geram filas e retrabalho
+e comprometem o envio de informações aos sistemas do Ministério da Saúde.
+3.3. A aquisição de unidades SSD e de memórias permite recuperar o desempenho dos computadores
+e notebooks em uso a um custo menor que o da substituição. Os computadores, notebooks e
+impressoras novos atendem aos casos em que o reparo não é viável ou em que não há equipamento.
+3.4. O cabo de rede destina-se à manutenção e à ampliação dos pontos de rede das unidades,
+necessários ao acesso aos sistemas de informação.
+3.5. O valor estimado da contratação é inferior ao limite do art. 75, inciso II, da Lei Federal nº
+14.133/2021, o que permite a contratação direta por dispensa eletrônica, procedimento mais célere
+e econômico, com divulgação pública e disputa de preços entre os fornecedores interessados.
+3.6. As especificações foram definidas com requisitos técnicos mínimos e objetivos, sem indicação de
+marca, de forma a ampliar a competição e garantir a compatibilidade com os equipamentos já
+existentes na Secretaria.
+3.7. A Prefeitura Municipal de Careiro está elaborando processo licitatório, na modalidade Pregão
+Eletrônico, para a aquisição geral de equipamentos de informática destinados aos órgãos do
+Município. A presente dispensa tem caráter pontual e destina-se a atender às necessidades imediatas
+da Secretaria Municipal de Saúde – SEMSA até a conclusão daquele certame, sem prejuízo do Pregão
+Eletrônico em construção, que será o instrumento para as aquisições regulares desses bens.
+4. ESPECIFICAÇÃO, QUANTIDADE, ORÇAMENTO ESTIMATIVO:
+4.1. A presente contratação visa à aquisição de equipamentos de informática para a Secretaria
+Municipal de Saúde – SEMSA e suas unidades vinculadas, conforme as especificações técnicas
+mínimas e os quantitativos apresentados a seguir.
+4.1.1. Os quantitativos foram definidos pela SEMSA no Documento de Formalização da Demanda, de
+acordo com a necessidade de suas unidades.
+4.1.2. Os valores estimados foram obtidos na pesquisa de preços realizada conforme o Decreto
+Municipal nº 003/2024 e, no que couber, a IN SEGES/ME nº 65/2021, com preços coletados em sítios
+eletrônicos de varejo de abrangência nacional, adotando-se como valor de referência o menor preço
+válido de cada item.
+4.2. A seguir, apresentam-se as especificações técnicas, os quantitativos estimados e os respectivos
+valores de referência dos itens, organizados em grupos:
+4.2.1. Especificação, Quantidade e Orçamento Estimativo:
+ Item                  Descrição                    Unid. Quant. Valor Unit.          Valor Total
+                          Grupo 1 – Componentes internos e upgrades
+         SSD SATA III 2,5" (480GB ou 512GB):
+         interface SATA III 6Gb/s, formato 2,5",
+   01                                               Unid.       3       R$ 439,99      R$ 1.319,97
+         leitura sequencial mínima de 500 MB/s,
+         gravação mínima de 450 MB/s,
+     tecnologia 3D NAND, suporte a TRIM e
+     S.M.A.R.T.
+     SSD M.2 NVMe (500GB ou 512GB):
+     interface PCIe Gen3 x4 ou Gen4 x4,
+02   fator de forma M.2 2280, leitura         Unid.     2    R$ 749,99    R$ 1.499,98
+     sequencial mínima de 2.000 MB/s,
+     gravação mínima de 1.500 MB/s.
+     Memória RAM desktop DDR3 8GB:
+03   padrão DDR3, 1600MHz (PC3-12800),        Unid.     3    R$ 106,99     R$ 320,97
+     UDIMM 240 pinos, 1,5V, sem ECC.
+     Memória RAM desktop DDR4 8GB:
+     padrão DDR4, mínimo 3200MHz (PC4-
+04   25600, retrocompatível com 2666MHz e     Unid.     2    R$ 384,81     R$ 769,62
+     2400MHz), UDIMM 288 pinos, 1,2V,
+     sem ECC.
+     Memória RAM notebook DDR3L 8GB:
+     padrão DDR3L, 1600MHz (PC3L-
+05   12800), SODIMM 204 pinos, 1,35V          Unid.     3    R$ 119,90     R$ 359,70
+     (retrocompatível com DDR3 1,5V), sem
+     ECC.
+     Memória RAM notebook DDR4 8GB:
+     padrão DDR4, mínimo 3200MHz (PC4-
+06   25600, retrocompatível com 2666MHz e     Unid.     3    R$ 419,99    R$ 1.259,97
+     2400MHz), SODIMM 260 pinos, 1,2V,
+     sem ECC.
+        SUBTOTAL DO GRUPO 1                               R$ 5.530,21
+                  Grupo 2 – Cabeamento estruturado e conectividade
+     Cabo de rede UTP Cat5e: 4 pares
+     trançados, condutores 100% cobre
+     sólido 24 AWG, revestimento em PVC
+07                                            Caixa     3    R$ 827,08    R$ 2.481,24
+     retardante     à   chama     (CM/CMX),
+     certificado pela ANATEL. Caixa com 305
+     m.
+        SUBTOTAL DO GRUPO 2                               R$ 2.481,24
+                                  Grupo 3 – Impressoras
+     Impressora multifuncional colorida com
+     tanque de tinta original de fábrica:
+     impressão, cópia e digitalização,
+     scanner de mesa e alimentador
+08   automático de documentos (ADF),          Unid.     5   R$ 2.899,99   R$ 14.499,95
+     frente e verso automático, Wi-Fi,
+     Ethernet (RJ45) e USB, rendimento
+     mínimo de 4.500 páginas em preto e
+     7.500 coloridas por conjunto de refis.
+         Impressora multifuncional corporativa
+         de alto volume (laser ou tanque
+         corporativo): mínimo 40 ppm, ciclo
+         mensal máximo mínimo de 80.000
+   09                                                 Unid.       2     R$ 3.491,03     R$ 6.982,06
+         páginas, impressão e digitalização
+         frente e verso automática em passagem
+         única (DADF), bandeja de 250 a 500
+         folhas, Gigabit Ethernet e USB.
+            SUBTOTAL DO GRUPO 3                                       R$ 21.482,01
+                                Grupo 4 – Computadores e notebooks
+         Computador          desktop     completo:
+         processador mínimo Intel Core i5 (12ª
+         ou 13ª geração) ou AMD Ryzen 5 (série
+         5000G ou superior), 16GB de RAM
+         DDR4/DDR5, SSD M.2 NVMe de 512GB,
+   10                                                Conjunto     6     R$ 3.616,79 R$ 21.700,74
+         saídas HDMI e DisplayPort/VGA, rede
+         Gigabit, fonte com PFC ativo e 80 Plus,
+         monitor LED de 21,5" Full HD, teclado
+         ABNT2 e mouse USB, Windows 11 Pro
+         original, garantia mínima de 12 meses.
+         Notebook corporativo: tela 15,6" Full
+         HD antirreflexo, processador mínimo
+         Intel Core i5 (12ª ou 13ª geração) ou
+         AMD Ryzen 5 (série 5000 ou superior),
+         16GB de RAM DDR4/DDR5, SSD M.2
+   11                                                 Unid.       2     R$ 6.793,14 R$ 13.586,28
+         NVMe de 512GB, teclado ABNT2 com
+         numérico, Wi-Fi 6, Bluetooth, RJ45
+         Gigabit (nativa ou adaptador incluso),
+         HDMI, USB-A e USB-C, Windows 11 Pro
+         original, garantia mínima de 12 meses.
+            SUBTOTAL DO GRUPO 4                                       R$ 35.287,02
+                   TOTAL GERAL                                        R$ 64.780,48
+4.2.2. Será admitida a oferta de produto com características iguais ou superiores às especificadas,
+desde que atenda a todos os requisitos mínimos deste Termo de Referência.
+4.2.3. O critério de julgamento será o menor preço global por grupo. O fornecedor deverá cotar todos
+os itens do grupo para o qual apresentar proposta, e os grupos poderão ser adjudicados a
+fornecedores distintos.
+4.2.3.1. O agrupamento justifica-se porque cada grupo reúne bens da mesma natureza, fornecidos
+pelo mesmo segmento de mercado: componentes de informática (Grupo 1), cabeamento de rede
+(Grupo 2), impressoras (Grupo 3) e computadores e notebooks (Grupo 4). A reunião desses itens em
+grupos não restringe a competição, pois os bens de cada grupo são comercializados em conjunto
+pelos mesmos fornecedores, e evita que itens de baixo valor fiquem sem proposta.
+4.2.3.2. O agrupamento também reduz o número de fornecedores, entregas e documentos a
+gerenciar, facilita a fiscalização e a garantia dos bens e assegura a compatibilidade entre os itens do
+mesmo grupo, em atenção ao art. 40, inciso V, alínea "b", e § 3º, inciso I, da Lei Federal nº
+14.133/2021.
+4.2.3.3. A proposta do grupo deverá indicar o preço unitário e total de cada item, e nenhum preço
+unitário poderá ser superior ao valor de referência do respectivo item constante da planilha.
+4.2.4. Todos os bens deverão ser novos, de primeiro uso, em embalagem original lacrada do
+fabricante, sem sinais de uso, reforma ou recondicionamento, acompanhados dos cabos, manuais e
+acessórios que os acompanham de fábrica, e com garantia mínima de 12 (doze) meses, contada do
+recebimento definitivo.
+4.2.5. Os computadores e notebooks deverão ser entregues com licença original do Windows 11 Pro
+instalada e ativada.
+4.3. Do Orçamento Estimado da Contratação:
+4.3.1. O orçamento estimado da presente contratação foi estabelecido com base na pesquisa de
+preços que instrui a contratação, conforme a memória de cálculo nela apresentada.
+4.3.2. O valor global estimado da presente contratação é de R$ 64.780,48 (sessenta e quatro mil,
+setecentos e oitenta reais e quarenta e oito centavos), conforme demonstrado na planilha de
+orçamento estimativo integrante deste Termo de Referência.
+4.3.3. O orçamento estimado possui caráter referencial e será utilizado para subsidiar a análise da
+compatibilidade e vantajosidade da proposta apresentada, observados os princípios da
+economicidade, eficiência e seleção da proposta mais vantajosa para a Administração Pública, nos
+termos da Lei Federal nº 14.133/2021.
+5.      PRAZO DE ENTREGA E EXECUÇÃO:
+5.1. Os bens deverão ser entregues no prazo máximo de 30 (trinta) dias corridos, contados do
+recebimento da Ordem de Fornecimento ou da Nota de Empenho emitida pela Secretaria Municipal
+de Saúde – SEMSA.
+5.2. A Administração poderá solicitar a entrega de forma parcelada, mediante Ordens de
+Fornecimento que indiquem as quantidades, o local e a data de entrega, conforme a necessidade das
+unidades.
+5.3. Os bens deverão ser entregues em embalagens originais lacradas, sem avarias, acompanhados
+da Nota Fiscal e do termo ou certificado de garantia, observadas as especificações estabelecidas
+neste Termo de Referência.
+5.4. A entrega deverá ser realizada na sede da Secretaria Municipal de Saúde – SEMSA, localizada na
+Rua Trinta e Um de Maio, nº 300, Bairro Vista Alegre, CEP 69.250-000, Careiro/AM, ou em outro local
+previamente indicado pela Administração na sede do Município.
+5.5. Serão de responsabilidade exclusiva da Contratada todas as despesas necessárias à execução do
+objeto, incluindo os bens, as embalagens, o transporte, o frete até Careiro/AM, a carga e descarga,
+os seguros, os tributos e demais encargos diretos ou indiretos.
+5.6. Em caso de recusa de produto, por desconformidade com as especificações, avaria ou defeito, a
+Contratada deverá promover a substituição no prazo máximo de 15 (quinze) dias corridos, contados
+da notificação da Administração, sem ônus para a Contratante e sem prejuízo da aplicação das
+penalidades cabíveis.
+5.7. O pedido de prorrogação do prazo de entrega somente será analisado se apresentado antes do
+término do prazo, com justificativa fundamentada e comprovação do fato que impede o seu
+cumprimento, cabendo à Administração decidir sobre a sua aceitação.
+6. PRAZO DE VIGÊNCIA DO CONTRATO:
+6.1. O contrato ou instrumento equivalente terá vigência de 12 (doze) meses, contados da data de
+sua assinatura ou da emissão da Nota de Empenho, nos termos do art. 105 da Lei Federal nº
+14.133/2021.
+6.2. Nos termos do art. 95, inciso I, da Lei Federal nº 14.133/2021, o instrumento de contrato poderá
+ser substituído por Nota de Empenho ou outro instrumento hábil, por se tratar de dispensa de licitação
+em razão do valor.
+6.3. A execução do objeto deverá ocorrer conforme as Ordens de Fornecimento emitidas pela
+Secretaria Municipal de Saúde – SEMSA.
+6.4. Entregues e recebidos todos os quantitativos contratados, o contrato poderá ser encerrado
+antecipadamente, mediante termo próprio, sem prejuízo das obrigações assumidas pela Contratada,
+inclusive quanto à garantia dos bens.
+6.5. O término da vigência contratual não afasta a responsabilidade da Contratada por danos,
+encargos e demais obrigações decorrentes da execução do objeto, permanecendo aplicáveis as
+disposições legais e contratuais pertinentes.
+6.6. A garantia dos bens permanecerá vigente pelo prazo previsto no subitem 4.2.4, ainda que
+encerrada a vigência contratual.
+7. DO RECEBIMENTO E ACEITAÇÃO DO OBJETO:
+7.1. O recebimento dos bens será realizado pela Secretaria Municipal de Saúde – SEMSA, por meio
+do fiscal do contrato: provisoriamente, no ato da entrega, para posterior verificação da conformidade
+com as especificações; e definitivamente, em até 10 (dez) dias úteis, após a conferência e os testes
+de funcionamento, mediante termo de recebimento assinado pelo fiscal.
+7.2. A aceitação do objeto ficará condicionada à verificação, no mínimo:
+a)      da entrega no prazo, quantidade e local indicados na Ordem de Fornecimento;
+b)      da conformidade dos bens com as especificações técnicas deste Termo de Referência e com
+a proposta apresentada;
+c)      da integridade das embalagens e dos produtos, sem sinais de uso, avaria ou violação;
+d)      do funcionamento dos equipamentos, mediante testes realizados pela fiscalização;
+e)      da entrega do termo ou certificado de garantia e, nos computadores e notebooks, da licença
+original do sistema operacional;
+f)      do registro das quantidades efetivamente entregues e recebidas.
+7.3. Serão recusados, ou não serão computados para fins de pagamento, os bens que:
+a)      estiverem em desacordo com as especificações técnicas deste Termo de Referência;
+b)      apresentarem defeito, avaria, sinais de uso, reforma ou recondicionamento;
+c)      forem entregues sem embalagem original, sem garantia ou sem os acessórios que os
+acompanham de fábrica;
+d)      forem entregues fora do local ou em quantidade diversa da indicada na Ordem de
+Fornecimento.
+7.4. Os produtos recusados deverão ser substituídos pela Contratada, sem qualquer ônus para a
+Administração, no prazo máximo de 15 (quinze) dias corridos, contados da ciência da notificação
+emitida pela fiscalização do contrato.
+7.5. O objeto será medido por unidade efetivamente entregue, recebida e atestada pelo fiscal do
+contrato, conforme as Ordens de Fornecimento emitidas.
+8. PAGAMENTO:
+8.1. O pagamento será efetuado à Contratada em até 10 (dez) dias úteis, contados do recebimento
+da Nota Fiscal/Fatura devidamente atestada pelo Fiscal do Contrato, compreendendo nesse período
+a conferência do recebimento, a liquidação da despesa e os demais procedimentos administrativos
+necessários, observada a disponibilidade financeira do Município.
+8.2. A Nota Fiscal/Fatura deverá ser emitida em nome da Prefeitura Municipal de Careiro/AM,
+contendo obrigatoriamente a descrição detalhada dos bens fornecidos, com a indicação das marcas,
+modelos e quantidades entregues, o número do processo administrativo, o número do contrato ou
+da Nota de Empenho, os dados bancários da Contratada (Banco, Agência e Conta Corrente), bem
+como as demais informações exigidas pela legislação vigente.
+8.3. Para fins de pagamento, a Contratada deverá apresentar, juntamente com a Nota Fiscal/Fatura,
+os seguintes documentos:
+a)      Nota Fiscal/Fatura referente aos bens efetivamente entregues;
+b)      Requerimento formal solicitando o pagamento;
+c)      Termo de recebimento atestado pelo Fiscal do Contrato;
+d)      Certificado de Regularidade do FGTS – CRF, emitido pela Caixa Econômica Federal, dentro do
+prazo de validade;
+e)      Certidão Negativa de Débitos Municipais da sede da empresa, dentro do prazo de validade;
+f)      Certidão Negativa de Débitos Estaduais da sede da empresa, dentro do prazo de validade;
+g)      Certidão Conjunta Negativa de Débitos Relativos aos Tributos Federais e à Dívida Ativa da
+União, emitida pela Receita Federal do Brasil e Procuradoria-Geral da Fazenda Nacional, dentro do
+prazo de validade;
+h)      Certidão Negativa de Débitos Trabalhistas – CNDT, emitida pela Justiça do Trabalho, dentro
+do prazo de validade.
+8.4. O pagamento somente será realizado após o atesto do recebimento pelo Fiscal do Contrato e a
+comprovação da regular execução do fornecimento, conforme as especificações e condições
+estabelecidas neste Termo de Referência.
+8.5. Havendo erro na Nota Fiscal/Fatura, divergência de informações, ausência de documentos,
+irregularidade fiscal ou qualquer outra circunstância que impeça a liquidação da despesa, o
+pagamento ficará suspenso até que a Contratada providencie a regularização das pendências
+apontadas pela Administração.
+8.6. Regularizadas as pendências, o prazo para pagamento será reiniciado a partir da reapresentação
+da documentação devidamente corrigida, sem qualquer ônus adicional para a Administração.
+8.7. O pagamento será efetuado mediante Ordem Bancária ou Transferência Eletrônica para conta
+bancária de titularidade da própria Contratada, vedado o pagamento em conta de terceiros.
+8.8. Antes da efetivação de cada pagamento, a Administração poderá consultar os sistemas oficiais
+competentes para verificar a manutenção das condições de habilitação, da regularidade fiscal,
+trabalhista e previdenciária da Contratada, nos termos da legislação vigente.
+8.9. Sobre os valores devidos serão efetuadas as retenções tributárias, previdenciárias e demais
+descontos legalmente exigíveis, observada a legislação federal, estadual e municipal aplicável.
+8.10. Nenhum pagamento será efetuado enquanto houver pendência de cumprimento de obrigação
+contratual imputável à Contratada, inclusive quanto à substituição de produtos recusados, aplicação
+de penalidades ou outras irregularidades que impeçam a liquidação da despesa.
+8.11. Os pagamentos corresponderão exclusivamente às quantidades efetivamente entregues,
+recebidas e atestadas pelo Fiscal do Contrato, vedado o pagamento por quantidades não entregues
+ou em desacordo com as especificações deste Termo de Referência.
+9. DAS OBRIGAÇÕES DA CONTRATADA:
+9.1. Executar o objeto da contratação em estrita conformidade com as especificações, quantitativos,
+condições e prazos estabelecidos neste Termo de Referência, na proposta apresentada e no
+instrumento contratual.
+9.2. Entregar os bens no prazo de 30 (trinta) dias corridos, contados do recebimento da Ordem de
+Fornecimento ou da Nota de Empenho, no local indicado pela Secretaria Municipal de Saúde – SEMSA.
+9.3. Garantir a qualidade dos bens fornecidos e prestar a garantia mínima de 12 (doze) meses,
+contada do recebimento definitivo, substituindo ou reparando, sem ônus para a Administração, os
+itens que apresentarem defeito nesse período.
+9.4. Responsabilizar-se integralmente pelos encargos trabalhistas, previdenciários e fiscais de seus
+empregados, bem como pelo transporte, frete, carga, descarga, seguros, tributos e demais despesas
+decorrentes do fornecimento.
+9.5. Substituir, sem qualquer ônus para a Administração, no prazo máximo de 15 (quinze) dias
+corridos, os produtos recusados por desconformidade, avaria ou defeito.
+9.6. Manter, durante a execução contratual, as condições de habilitação e qualificação exigidas para
+a contratação, comunicando à Administração qualquer alteração que possa comprometer o
+cumprimento das obrigações assumidas.
+9.7. Comunicar imediatamente à Contratante qualquer fato superveniente que possa comprometer a
+entrega dos bens ou o cumprimento dos prazos e demais obrigações assumidas.
+9.8. Responsabilizar-se pelos danos causados diretamente à Administração ou a terceiros decorrentes
+de culpa ou dolo na execução do contrato, não excluindo ou reduzindo essa responsabilidade a
+fiscalização exercida pela Contratante.
+9.9. Observar e cumprir as normas técnicas, de segurança e de certificação aplicáveis aos
+equipamentos fornecidos, inclusive a homologação da ANATEL, quando exigida.
+9.10. Embalar e transportar os bens de forma adequada, protegendo-os contra umidade, choques e
+demais danos até a efetiva entrega à Contratante.
+9.11. Fornecer, sempre que solicitado pela Administração, catálogos, fichas técnicas ou manuais que
+comprovem as especificações dos bens ofertados.
+9.12. Não transferir, ceder ou subcontratar, total ou parcialmente, as obrigações decorrentes da
+contratação sem prévia e expressa autorização da Administração, quando admitida.
+9.13. Atender prontamente às determinações da fiscalização e às solicitações da Secretaria Municipal
+de Saúde – SEMSA relacionadas à execução do objeto.
+9.14. Informar, na proposta e em cada entrega, a marca e o modelo de cada item fornecido, que
+deverão corresponder aos produtos efetivamente entregues.
+9.15. Cumprir integralmente as disposições deste Termo de Referência, da proposta apresentada, do
+instrumento contratual e da Lei Federal nº 14.133/2021, respondendo pelas consequências
+decorrentes do descumprimento das obrigações assumidas.
+10. DAS OBRIGAÇÕES DA CONTRATANTE:
+10.1. Proporcionar as condições necessárias para que a Contratada possa executar o objeto da
+contratação de forma regular e eficiente, observadas as disposições deste Termo de Referência e da
+legislação aplicável.
+10.2. Emitir as Ordens de Fornecimento ou a Nota de Empenho, indicando as quantidades, o local e
+a data de entrega dos bens.
+10.3. Fiscalizar a execução do fornecimento, controlando e atestando as quantidades efetivamente
+entregues, conforme as condições estabelecidas neste Termo de Referência.
+10.4. Recusar os produtos em desacordo com as exigências estabelecidas, determinando sua
+substituição.
+10.5. Designar servidor ou comissão responsável pelo acompanhamento, fiscalização e recebimento
+do objeto contratado, nos termos da Lei Federal nº 14.133/2021.
+10.6. Comunicar formalmente à Contratada quaisquer irregularidades ou desconformidades
+verificadas na execução do objeto, estabelecendo prazo para a adoção das medidas corretivas
+cabíveis.
+10.7. Efetuar o pagamento à Contratada na forma e nos prazos estabelecidos neste Termo de
+Referência e no instrumento contratual, após a comprovação da regular execução do objeto e o
+cumprimento das condições exigidas para o pagamento.
+10.8. Prestar as informações e os esclarecimentos necessários à adequada execução do contrato,
+sempre que solicitados pela Contratada.
+10.9. Aplicar, quando cabíveis, as penalidades previstas na legislação vigente, no instrumento
+contratual e neste Termo de Referência, em razão do descumprimento das obrigações assumidas
+pela Contratada, assegurados o contraditório e a ampla defesa.
+10.10. Exercer o acompanhamento e a fiscalização da execução contratual, sem que essa atuação
+implique transferência ou redução da responsabilidade da Contratada pela adequada execução do
+objeto.
+10.11. Disponibilizar local adequado para o recebimento dos bens e promover a sua distribuição às
+unidades da SEMSA, com o registro patrimonial dos bens permanentes.
+10.12. Adotar as providências administrativas necessárias para assegurar a adequada execução da
+contratação.
+11. DA RESPONSABILIDADE DA CONTRATADA:
+11.1. A Contratada será integralmente responsável pela execução do objeto contratado, respondendo
+pelos atos praticados por si, seus empregados, prepostos ou representantes que resultem em danos
+ou prejuízos à Administração ou a terceiros.
+11.2. A Contratada responderá pela qualidade, procedência, integridade e conformidade dos bens
+fornecidos, devendo assegurar sua conformidade com as especificações estabelecidas neste Termo
+de Referência e na proposta apresentada.
+11.3. Serão de exclusiva responsabilidade da Contratada os encargos trabalhistas, previdenciários,
+fiscais, tributários, comerciais e demais encargos decorrentes da execução do objeto, não se
+estabelecendo qualquer vínculo empregatício entre seus empregados e o Município.
+11.4. A Contratada responderá pelos danos causados diretamente à Administração ou a terceiros
+decorrentes de culpa ou dolo na execução do contrato, ficando obrigada a reparar ou indenizar os
+prejuízos comprovadamente causados, na forma da legislação aplicável.
+11.5. A fiscalização e o acompanhamento realizados pela Contratante não excluem nem reduzem a
+responsabilidade da Contratada pela adequada execução do objeto e pelo cumprimento das
+obrigações assumidas.
+11.6. A Contratada será responsável pela substituição dos produtos recusados pela Administração em
+razão de defeitos, avarias, irregularidades ou desconformidade com as especificações estabelecidas
+neste Termo de Referência.
+11.7. A Contratada responderá pela veracidade das informações prestadas e pela autenticidade dos
+documentos apresentados durante a contratação e a execução contratual.
+11.8. A Contratada responderá pelos vícios e defeitos dos produtos fornecidos, nos termos do Código
+de Defesa do Consumidor, sem prejuízo da garantia prevista neste Termo de Referência.
+11.9. A Contratada deverá observar e cumprir a legislação e as normas técnicas aplicáveis à
+fabricação, comercialização, embalagem e transporte dos equipamentos fornecidos.
+11.10. O descumprimento das obrigações assumidas sujeitará a Contratada às medidas e sanções
+administrativas previstas na Lei Federal nº 14.133/2021, no instrumento contratual e neste Termo
+de Referência, sem prejuízo das responsabilidades civil e penal eventualmente cabíveis.
+12.     LOCAL DE ENTREGA:
+12.1. Os bens objeto da presente contratação deverão ser entregues na sede da Secretaria Municipal
+de Saúde – SEMSA, localizada na Rua Trinta e Um de Maio, nº 300, Bairro Vista Alegre, CEP 69.250-
+000, Município de Careiro/AM, ou em outro local indicado na Ordem de Fornecimento.
+12.2. A distribuição dos bens às unidades vinculadas será realizada pela Secretaria Municipal de Saúde
+– SEMSA, não integrando o objeto desta contratação.
+12.3. As entregas deverão ser realizadas em dias úteis, no horário de 08h00 às 17h00, ou em outro
+dia e horário previamente ajustado com a SEMSA.
+12.4. Todas as despesas decorrentes do transporte, carga e descarga dos bens até o local de entrega
+correrão integralmente por conta da Contratada, sem qualquer ônus para a Administração.
+12.5. Na entrega, a Contratada deverá informar a marca e o modelo dos bens, que deverão
+corresponder aos indicados na proposta, salvo autorização expressa da Administração para produto
+equivalente ou superior.
+13. DOTAÇÃO ORÇAMENTARIA:
+13.1. As despesas decorrentes da presente contratação correrão à conta dos recursos consignados
+no orçamento vigente do Fundo Municipal de Saúde de Careiro, por meio da seguinte dotação
+orçamentária: Órgão: 03.000 – FUNDOS MUNICIPAIS; Unidade Orçamentária: 03.003 – FUNDO
+MUNICIPAL DE SAÚDE; Projeto/Atividade: 2.028 – Manutenção e Funcionamento do Bloco de Atenção
+Primária; Elementos de Despesa: 3.3.90.30.00 – Material de Consumo (Grupos 1 e 2) e 4.4.90.52.00
+– Equipamentos e Material Permanente (Grupos 3 e 4).
+13.2. Havendo necessidade, a Administração poderá utilizar dotações orçamentárias complementares
+compatíveis com o objeto da contratação, observadas as disposições da Lei Federal nº 4.320/1964,
+da Lei Complementar nº 101/2000 e demais normas aplicáveis.
+13.3. A indicação definitiva da dotação orçamentária será formalizada pelo setor competente quando
+da emissão da Nota de Empenho, observada a disponibilidade orçamentária e financeira do Município.
+14. UNIDADE FISCALIZADORA:
+14.1. A gestão e a fiscalização da execução contratual serão exercidas pela Secretaria Municipal
+de Saúde – SEMSA, por meio de servidor(es) formalmente designado(s) pela autoridade
+competente, nos termos dos arts. 117 e seguintes da Lei Federal nº 14.133/2021.
+14.2. Compete ao fiscal do contrato acompanhar, fiscalizar e atestar a execução do objeto, verificando
+o cumprimento das especificações técnicas, quantitativos, prazos de entrega, condições dos bens e
+demais obrigações assumidas pela Contratada.
+14.3. Constituem atribuições da fiscalização, entre outras:
+a)      acompanhar a execução contratual e registrar as ocorrências relevantes verificadas durante
+as entregas;
+b)      verificar a conformidade dos bens entregues com as especificações, quantitativos e condições
+estabelecidas neste Termo de Referência;
+c)      solicitar à Contratada a substituição de produtos que apresentem falhas, irregularidades ou
+desconformidades;
+d)      controlar as quantidades recebidas, as marcas, os modelos e os números de série dos
+equipamentos entregues;
+e)      elaborar e atestar os termos de recebimento das quantidades efetivamente entregues, para
+fins de liquidação e pagamento da despesa;
+f)      comunicar à autoridade competente as ocorrências que possam ensejar a aplicação de
+sanções administrativas ou a adoção de outras providências cabíveis.
+14.4. A fiscalização exercida pela Administração não exclui nem reduz a responsabilidade da
+Contratada pela adequada execução do objeto, permanecendo esta responsável pela qualidade e
+conformidade dos bens fornecidos, bem como pelos danos eventualmente causados à Administração
+ou a terceiros decorrentes de sua atuação.
+14.5. O gestor e o fiscal do contrato poderão solicitar à Contratada informações, documentos,
+esclarecimentos, catálogos, fichas técnicas, termos de garantia ou outros elementos necessários à
+verificação do cumprimento das obrigações contratuais, devendo a Contratada apresentá-los no prazo
+estabelecido pela Administração.
+15.     DATA DE APROVAÇÃO DO TERMO:
+15.1. O presente Termo de Referência foi elaborado pela Secretaria Municipal de Saúde – SEMSA,
+em conformidade com o art. 6º, inciso XXIII, da Lei Federal nº 14.133/2021, com a finalidade de
+subsidiar a aquisição de equipamentos de informática destinados a atender às demandas da SEMSA
+e de suas unidades vinculadas.
+15.2. O presente Termo de Referência contém os elementos necessários à caracterização do objeto
+e à adequada instrução da contratação, incluindo as especificações, quantitativos, condições de
+execução, critérios de recebimento, fiscalização, pagamento e demais requisitos aplicáveis à execução
+do objeto.
+15.3. Após a análise e aprovação pela autoridade competente, o presente Termo de Referência
+integrará o processo administrativo a ser autuado para a contratação, mediante Dispensa de Licitação
+na forma eletrônica, fundamentada no art. 75, inciso II, da Lei Federal nº 14.133/2021.
+15.4. A aprovação deste Termo de Referência deverá ser formalizada pela autoridade competente,
+mediante assinatura, para fins de prosseguimento da instrução e dos demais atos necessários à
+contratação.
+16.     AUTORIDADE RESPONSÁVEL PELA APROVAÇÃO:
+16.1. Aprovo o presente Termo de Referência, por atender às necessidades da Administração e
+        apresentar os elementos necessários à contratação, autorizando o prosseguimento da
+        contratação, mediante Dispensa de Licitação na forma eletrônica, com fundamento no art. 75,
+        inciso II, da Lei Federal nº 14.133/2021, para a aquisição de equipamentos de informática
+        destinados a atender às demandas da Secretaria Municipal de Saúde e de suas unidades
+        vinculadas.
+                          Careiro/AM, 08 de dezembro de 2026.
+
+
+
+
+ NAYARA REGO DE LUNA
+Secretária Municipal de Saúde
+
+===== 08 - EDITAL - Dispensa de Licitacao N 021-2026.pdf =====
+                  EDITAL DE DISPENSA ELETRÔNICA Nº 021/2026 – CML/PMC
+                PROCESSO ADMINISTRATIVO Nº 102/2026 – AQUISIÇÃO DE BENS
+                            LEI Nº 14.133, DE 1º DE ABRIL DE 2021
+
+A PREFEITURA MUNICIPAL DE CAREIRO/AM, por intermédio da SECRETARIA MUNICIPAL DE SAÚDE
+– SEMSA, torna público, para conhecimento dos interessados, o presente procedimento de
+DISPENSA DE LICITAÇÃO NA FORMA ELETRÔNICA, com fundamento no art. 75, inciso II, da Lei
+Federal nº 14.133, de 1º de abril de 2021, em conformidade com a Lei Complementar nº 123, de 14
+de dezembro de 2006, o Decreto Municipal nº 004, de 03 de janeiro de 2024, o Decreto Municipal
+nº 007, de 07 de fevereiro de 2024, bem como demais normas legais e regulamentares aplicáveis.
+    CRITÉRIO DE JULGAMENTO:                            MENOR PREÇO POR GRUPO
+                                      Contratação de empresa para aquisição de equipamentos de
+              OBJETO:                 informática destinados a atender às demandas da Secretaria
+                                      Municipal de Saúde – SEMSA e de suas unidades vinculadas.
+  PROCESSO ADMINISTRATIVO:                                     102/2026
+      ÓRGÃO GERENCIADOR:                          Prefeitura Municipal do Careiro – PMC
+      ÓRGÃO PARTICIPANTE:                        Secretaria Municipal de Saúde – SEMSA
+
+    EDITAL DISPONÍVEL DIA:                Conforme Aviso de Dispensa de Licitação publicado.
+ LIMITE PARA RECEBIMENTO DE
+                                          Conforme Aviso de Dispensa de Licitação publicado.
+   PROPOSTA E HABILITAÇÃO
+                    Dia, horário e local para leitura ou obtenção deste edital:
+             DIAS:                             Segunda a Sexta-feira dias úteis e de expediente
+           HORÁRIOS:                                        De 08 às 14 horas
+                                     Comissão de Licitação situada na Av. Mário Jorge Guedes, n°
+              LOCAL:                 391,      Centro,     Careiro/AM        ou     pelo     E-mail:
+                                     cmlprefcareiro@gmail.com.
+                                      O Edital em mídia encontra-se à disposição dos interessados
+                                      na Comissão de Licitação, no período fixado no Aviso de
+      OBTENÇÃO DO EDITAL:
+                                      Dispensa de Licitação publicado, no horário das 08h às 12h
+                                      (Horário de Careiro-AM).
+O aviso da presente Dispensa Eletrônica será publicado no Diário Oficial dos Municípios do Estado do
+Amazonas, no Portal Nacional de Contratações Públicas – PNCP e nos demais meios oficiais de
+divulgação utilizados pelo Município, assegurando ampla publicidade e transparência ao
+procedimento, nos termos do art. 75, § 3º, da Lei Federal nº 14.133/2021.
+                            DISPENSA ELETRÔNICA Nº 021/2026 – CML/PMC
+                    Artigo 75, inciso II, da Lei Federal nº 14.133, de 1º de abril de 2021
+
+                                             PREÂMBULO
+A PREFEITURA MUNICIPAL DE CAREIRO/AM, por intermédio da COMISSÃO MUNICIPAL DE LICITAÇÃO –
+CML, torna público, para conhecimento dos interessados, que realizará procedimento de CONTRATAÇÃO
+DIRETA POR DISPENSA DE LICITAÇÃO, NA FORMA ELETRÔNICA, com fundamento no art. 75, inciso II, da
+Lei Federal nº 14.133, de 1º de abril de 2021, na Lei Complementar nº 123, de 14 de dezembro de 2006,
+no Decreto Municipal nº 004, de 03 de janeiro de 2024, e no Decreto Municipal nº 007, de 07 de fevereiro
+de 2024, bem como nas demais normas legais e regulamentares aplicáveis.
+O presente procedimento tem por objeto a contratação de empresa para aquisição de equipamentos de
+informática destinados a atender às demandas da Secretaria Municipal de Saúde – SEMSA e de suas
+unidades vinculadas.
+O julgamento das propostas observará o critério de MENOR PREÇO POR GRUPO, observadas as
+exigências estabelecidas neste Edital e em seus anexos.
+O procedimento será conduzido pelo Agente de Contratação, com o apoio da Equipe de Apoio designada
+pela Administração Municipal, observadas as disposições da Lei Federal nº 14.133/2021, deste Edital e
+de seus anexos.
+A participação neste procedimento implica o pleno conhecimento e a integral aceitação das condições
+estabelecidas neste Edital, bem como da legislação aplicável.
+Os pedidos de esclarecimentos, impugnações, retificações e demais comunicações referentes a este
+procedimento serão divulgados pelos mesmos meios utilizados para a publicação deste Edital.
+A Administração Municipal poderá revogar este procedimento por razões de interesse público
+superveniente, devidamente comprovadas, ou anulá-lo, no todo ou em parte, por ilegalidade, de ofício
+ou por provocação de terceiros, mediante decisão fundamentada, observado o disposto na Lei Federal
+nº 14.133/2021.
+
+1. DO OBJETO DA CONTRATAÇÃO:
+1.1. O presente procedimento de Contratação Direta, por Dispensa de Licitação na forma eletrônica, tem
+por objeto a contratação de empresa para aquisição de equipamentos de informática destinados a atender
+às demandas da Secretaria Municipal de Saúde – SEMSA e de suas unidades vinculadas, conforme
+especificações, quantitativos e condições estabelecidos no Termo de Referência – Anexo I.
+1.2. A presente contratação fundamenta-se no art. 75, inciso II, da Lei Federal nº 14.133, de 1º de abril de
+2021, que autoriza a dispensa de licitação para compras de valor inferior a R$ 65.492,11 (sessenta e cinco
+mil, quatrocentos e noventa e dois reais e onze centavos), valor atualizado pelo Decreto Federal nº 12.807,
+de 29 de dezembro de 2025, conforme justificativa constante do Processo Administrativo nº 102/2026 e
+do Termo de Referência.
+1.3. As especificações técnicas, os quantitativos estimados, as condições de entrega, os prazos de
+execução, os critérios de recebimento, as obrigações da contratada e as demais condições de execução do
+objeto encontram-se estabelecidos no Termo de Referência – Anexo I, que integra este Edital para todos
+os fins e efeitos.
+1.4. O objeto está dividido em 4 (quatro) grupos – Grupo 1: Componentes internos e upgrades; Grupo 2:
+Cabeamento estruturado e conectividade; Grupo 3: Impressoras; Grupo 4: Computadores e notebooks –,
+e deverá ser executado em estrita observância às especificações constantes neste Edital, no Termo de
+Referência e na proposta vencedora, vedada a substituição da marca ou do modelo dos produtos ofertados
+sem prévia e expressa autorização da Administração.
+1.5. A presente contratação destina-se a atender às necessidades imediatas da Secretaria Municipal de
+Saúde – SEMSA, enquanto se conclui o processo licitatório, na modalidade Pregão Eletrônico, que a
+Prefeitura Municipal de Careiro está elaborando para a aquisição geral de equipamentos de informática.
+2. DOS RECURSOS FINANCEIROS:
+2.1. As despesas decorrentes da presente contratação correrão à conta dos recursos orçamentários
+consignados no Orçamento Geral do Município de Careiro/AM, observada a seguinte classificação
+orçamentária:
+    • Órgão: 03.000 – FUNDOS MUNICIPAIS;
+    • Unidade Orçamentária: 03.003 – FUNDO MUNICIPAL DE SAÚDE;
+    • Projeto/Atividade: 2.028 – Manutenção e Funcionamento do Bloco de Atenção Primária;
+    • Elementos de Despesa: 3.3.90.30.00 – Material de Consumo (Grupos 1 e 2) e 4.4.90.52.00 –
+        Equipamentos e Material Permanente (Grupos 3 e 4).
+2.2. A disponibilidade orçamentária para a presente contratação encontra-se devidamente demonstrada
+nos autos do Processo Administrativo nº 102/2026, observadas as disposições da Lei Federal nº
+14.133/2021, da Lei Federal nº 4.320/1964 e da Lei Complementar nº 101/2000.
+2.3. A emissão da Nota de Empenho ou instrumento equivalente constitui condição indispensável para a
+execução da despesa, observado o disposto na legislação orçamentária, financeira e patrimonial vigente.
+2.4. Na hipótese de necessidade de suplementação ou remanejamento de dotação orçamentária, serão
+observados os procedimentos previstos na legislação vigente e nos instrumentos de planejamento e
+orçamento do Município.
+3. DAS CONDIÇÕES DE PARTICIPAÇÃO:
+3.1. Poderão participar da presente Dispensa Eletrônica as pessoas jurídicas legalmente constituídas, que
+possuam atividade econômica compatível com o objeto da contratação e que atendam integralmente às
+exigências de habilitação e qualificação estabelecidas neste Edital, em seus anexos e na legislação
+vigente.
+3.2. Os interessados deverão encaminhar proposta de preços e documentação de habilitação dentro do
+prazo estabelecido neste Edital, observando rigorosamente as especificações técnicas, condições de
+execução e demais requisitos constantes do Termo de Referência.
+3.3. Os documentos relativos à habilitação jurídica, regularidade fiscal e trabalhista, qualificação
+econômico-financeira e qualificação técnica deverão ser apresentados na forma prevista na Lei Federal
+nº 14.133/2021 e nas exigências específicas deste Edital.
+3.4. As Microempresas (ME) e Empresas de Pequeno Porte (EPP) farão jus ao tratamento diferenciado e
+favorecido previsto na Lei Complementar nº 123/2006, desde que comprovem sua condição na forma da
+legislação aplicável.
+3.5. As empresas detentoras de Certificado de Registro Cadastral – CRC emitido pela Prefeitura Municipal
+de Careiro poderão utilizá-lo para fins de comprovação das condições de habilitação nele abrangidas,
+desde que esteja válido e atualizado.
+3.6. Não poderão participar deste procedimento:
+    a) empresas reunidas sob a forma de consórcio;
+    b) empresas declaradas inidôneas para licitar ou contratar com a Administração Pública;
+    c) empresas suspensas ou impedidas de licitar e contratar com quaisquer órgãos ou entidades da
+        Administração Pública, na forma da legislação vigente;
+    d) empresas em processo de falência, dissolução, liquidação ou extinção;
+    e) pessoas físicas ou jurídicas enquadradas nas hipóteses de impedimento previstas nos artigos 9º e
+        14 da Lei Federal nº 14.133/2021;
+    f) empresas que possuam objeto social incompatível com o objeto desta contratação;
+    g) empresas que mantenham vínculo capaz de caracterizar conflito de interesses com agentes
+        públicos envolvidos no procedimento.
+3.7. A participação neste procedimento implica o pleno conhecimento e a aceitação integral das
+condições estabelecidas neste Edital e em seus anexos, não podendo os participantes alegar
+desconhecimento de quaisquer de suas disposições.
+4. DA APRESENTAÇÃO DE HABILITAÇÃO DE PROPOSTA PREÇOS:
+4.1. As propostas de preços e os documentos de habilitação deverão ser encaminhados pelos
+interessados até a data e horário estabelecidos neste Edital, exclusivamente por meio do endereço
+eletrônico cmlprefcareiro@gmail.com.
+4.2. A proposta de preços deverá ser apresentada em papel timbrado da empresa, sem emendas, rasuras
+ou entrelinhas, devidamente assinada pelo representante legal ou procurador devidamente constituído,
+contendo, no mínimo:
+    a) Razão social, CNPJ, endereço, telefone e e-mail;
+    b) Indicação do(s) grupo(s) cotado(s), com todos os itens que o(s) compõem, e descrição dos
+        produtos ofertados, com a indicação da marca e do modelo de cada item, em conformidade com
+        as especificações constantes do Termo de Referência;
+    c) Valor unitário e valor total de cada item e valor global de cada grupo cotado, não podendo o valor
+        unitário de nenhum item ser superior ao valor de referência constante do Termo de Referência;
+    d) Prazo de validade da proposta, não inferior a 60 (sessenta) dias;
+    e) Declaração de que nos preços propostos estão incluídos todos os custos diretos e indiretos
+        necessários à execução do objeto, inclusive embalagens, transporte, frete até Careiro/AM, carga
+        e descarga até o local de entrega.
+4.3. Os documentos de habilitação deverão ser apresentados em formato PDF, de forma legível e dentro
+dos respectivos prazos de validade.
+4.4. Serão desconsideradas as propostas apresentadas em desacordo com as exigências deste Edital,
+contendo preços inexequíveis, excessivos ou incompatíveis com o objeto da contratação.
+4.5. A Administração poderá promover diligências destinadas a esclarecer ou complementar a instrução
+do processo, vedada a inclusão posterior de documento ou informação que deveria constar
+originalmente da proposta ou da documentação de habilitação.
+4.6. A apresentação da proposta implica plena aceitação de todas as condições estabelecidas neste Edital,
+no Termo de Referência e na legislação aplicável.
+
+5. DA HABILITAÇÃO:
+5.1. Os interessados deverão encaminhar os documentos de habilitação, juntamente com a proposta de
+preços, até a data e horário limite estabelecidos neste Edital, exclusivamente por meio do endereço
+eletrônico cmlprefcareiro@gmail.com. A documentação exigida para fins de habilitação deverá atender
+às disposições dos artigos 62 a 70 da Lei Federal nº 14.133/2021, bem como às demais exigências
+previstas neste instrumento convocatório.
+5.1.1. HABILITAÇÃO JURÍDICA:
+    a) Comprovante de inscrição e situação cadastral no Cadastro Nacional da Pessoa Jurídica – CNPJ,
+        emitido pela Receita Federal do Brasil, com data de emissão não superior a 60 (sessenta) dias;
+    b) Registro Comercial, no caso de empresa individual;
+    c) Ato Constitutivo, Estatuto ou Contrato Social em vigor, devidamente registrado na Junta Comercial
+        competente, acompanhado de todas as alterações contratuais ou da consolidação respectiva;
+    d) Ata de eleição ou documento de designação dos administradores, quando aplicável;
+    e) Cópia da Cédula de Identidade e CPF dos sócios e administradores da empresa, ou,
+        alternativamente, Carteira Nacional de Habilitação – CNH contendo dados legíveis, ou documento
+        digital oficial equivalente.
+5.1.2. REGULARIDADE FISCAL, SOCIAL E TRABALHISTA:
+    a) Prova de inscrição no Cadastro de Contribuintes Estadual e/ou Municipal, relativo ao domicílio ou
+        sede da licitante, compatível com o ramo de atividade pertinente ao objeto da contratação;
+    b) Certidão Conjunta Negativa de Débitos Relativos aos Tributos Federais e à Dívida Ativa da União;
+    c) Certificado de Regularidade do FGTS – CRF;
+    d) Certidão Negativa de Débitos Trabalhistas – CNDT;
+    e) Certidão Negativa de Débitos Estaduais;
+    f) Certidão Negativa de Débitos Municipais;
+    g) Demais certidões exigidas pela legislação aplicável.
+5.1.3. QUALIFICAÇÃO ECONÔMICO-FINANCEIRA:
+    a) Certidão Negativa de Falência, Recuperação Judicial ou Extrajudicial, expedida pelo distribuidor
+        da sede da licitante;
+    b) Balanço Patrimonial e Demonstrações Contábeis dos 02 (dois) últimos exercícios sociais, na forma
+        da lei, comprovando a boa situação financeira da empresa, conforme disposto no artigo 69, inciso
+        I, da Lei Federal nº 14.133/2021;
+    c) O Balanço Patrimonial e as Demonstrações Contábeis deverão estar devidamente registrados na
+        Junta Comercial competente ou no órgão de registro equivalente, acompanhados dos respectivos
+        Termos de Abertura e Encerramento do Livro Diário;
+    d) As empresas constituídas no exercício financeiro em curso poderão apresentar o balanço de
+        abertura, na forma da legislação vigente.
+5.1.4. QUALIFICAÇÃO TÉCNICA:
+    a) A licitante deverá apresentar um ou mais Atestados de Capacidade Técnica emitidos por pessoa
+        jurídica de direito público ou privado, comprovando aptidão para o fornecimento de bens
+        compatíveis com o(s) grupo(s) cotado(s);
+    b) Os atestados deverão demonstrar experiência anterior no fornecimento de equipamentos,
+        componentes ou materiais de informática, conforme a natureza do(s) grupo(s) cotado(s);
+    c) Quando emitidos por pessoa jurídica de direito privado, os atestados deverão estar
+        acompanhados de documento que possibilite a identificação e validação do emitente, podendo a
+        Administração promover diligências para confirmação de sua autenticidade;
+    d) Para fins de comprovação da capacidade técnica, serão considerados válidos os atestados que
+        demonstrem a execução anterior de quantitativos correspondentes a, no mínimo, 10% (dez por
+        cento) dos quantitativos previstos no Termo de Referência para o(s) grupo(s) cotado(s);
+    e) A Administração Municipal poderá promover diligências para verificar a veracidade das
+        informações constantes dos atestados apresentados, podendo solicitar documentos
+        complementares que comprovem a efetiva execução do objeto declarado.
+5.1.5. DECLARAÇÕES:
+    a) Declaração Unificada, conforme modelo constante dos anexos deste Edital;
+    b) Declaração de inexistência de fato impeditivo para licitar ou contratar com a Administração
+        Pública;
+    c) Declaração de cumprimento do disposto no inciso XXXIII do artigo 7º da Constituição Federal;
+    d) Declaração de pleno conhecimento e aceitação das condições estabelecidas neste Edital.
+5.2. A Administração realizará consulta junto aos sistemas oficiais de controle e fiscalização, incluindo a
+Consulta Consolidada da Pessoa Jurídica do Tribunal de Contas da União – TCU, Cadastro Nacional de
+Empresas Inidôneas e Suspensas – CEIS e Cadastro Nacional de Empresas Punidas – CNEP.
+5.3. A ausência de qualquer documento exigido, a apresentação de documento inválido ou a constatação
+de irregularidade não sanável implicará a inabilitação do participante, sem prejuízo das demais sanções
+cabíveis.
+
+6. DO JULGAMENTO DAS PROPOSTAS E DA SELEÇÃO DA PROPOSTA MAIS VANTAJOSA:
+6.1. O julgamento das propostas será realizado pelo critério de MENOR PREÇO POR GRUPO, observadas
+as especificações técnicas, quantidades, condições de execução e demais exigências estabelecidas neste
+Edital e em seus anexos, podendo o participante apresentar proposta para um ou mais grupos, desde que
+cote todos os itens do grupo.
+6.2. Encerrado o prazo para recebimento das propostas e documentos de habilitação, o Agente de
+Contratação procederá à análise das propostas apresentadas, verificando sua compatibilidade com o
+objeto da contratação e sua conformidade com as exigências do Edital.
+6.3. Será considerada mais vantajosa a proposta que atender integralmente às condições estabelecidas
+neste Edital e apresentar o menor valor global para o respectivo grupo, observado que nenhum preço
+unitário poderá ser superior ao valor de referência do item.
+6.4. Serão desclassificadas as propostas que:
+    a) não atenderem às exigências estabelecidas neste Edital e seus anexos;
+    b) apresentarem preços manifestamente inexequíveis ou incompatíveis com os valores praticados
+        no mercado;
+    c) contiverem vícios, omissões, irregularidades ou inconsistências que inviabilizem sua análise;
+    d) apresentarem condições divergentes das especificações constantes do Termo de Referência.
+6.5. Após a classificação das propostas, será analisada a documentação de habilitação da participante
+detentora da melhor proposta para cada grupo.
+6.6. Caso a participante classificada em primeiro lugar seja inabilitada ou tenha sua proposta
+desclassificada, serão examinadas as propostas subsequentes, observada a ordem de classificação, até a
+identificação de participante que atenda às exigências deste Edital.
+6.7. O Agente de Contratação poderá realizar diligências destinadas a esclarecer ou complementar
+informações constantes das propostas ou dos documentos apresentados, vedada a inclusão posterior de
+documento ou informação que deveria constar originalmente da proposta ou da habilitação.
+6.8. A Administração Municipal poderá promover negociação com a participante melhor classificada,
+visando obter condições mais vantajosas para a contratação, observados os princípios da economicidade,
+eficiência e interesse público.
+6.9. Concluída a análise das propostas e da documentação de habilitação, o resultado será submetido à
+autoridade competente para adjudicação e homologação, nos termos da legislação vigente.
+6.10. O resultado do procedimento será divulgado nos meios oficiais utilizados pela Administração
+Municipal, garantindo-se a publicidade, transparência e legalidade dos atos praticados.
+
+7. DAS FASES DA DISPENSA:
+7.1. PRIMEIRA FASE: ANÁLISE DAS PROPOSTAS DE PREÇOS:
+   7.1.1. Encerrado o prazo para recebimento das propostas e documentos de habilitação, o Agente de
+   Contratação procederá à análise das propostas de preços apresentadas pelos participantes.
+   7.1.2. O julgamento das propostas será realizado pelo critério de MENOR PREÇO POR GRUPO, sendo
+   considerada mais vantajosa a proposta que atender integralmente às exigências deste Edital e
+   apresentar o menor valor global para o respectivo grupo.
+   7.1.3. Não serão admitidas propostas que apresentem preços simbólicos, irrisórios, inexequíveis ou
+   incompatíveis com os valores praticados no mercado, ressalvadas as hipóteses legalmente admitidas.
+   7.1.4. Compete ao Agente de Contratação, com o apoio da equipe de apoio, proceder ao recebimento,
+   análise e julgamento das propostas, bem como decidir sobre dúvidas, omissões e questões relativas
+   ao presente procedimento.
+   7.1.5. Em caso de empate entre duas ou mais propostas, serão observados os critérios de desempate
+   previstos no artigo 60 da Lei Federal nº 14.133/2021.
+   7.1.6. Será assegurado tratamento favorecido às Microempresas (ME) e Empresas de Pequeno Porte
+   (EPP), nos termos da Lei Complementar nº 123/2006.
+   7.1.7. Considera-se empate ficto quando a proposta apresentada por Microempresa ou Empresa de
+   Pequeno Porte seja igual ou até 5% (cinco por cento) superior à proposta mais bem classificada.
+   7.1.8. Ocorrendo empate ficto, será oportunizado à Microempresa ou Empresa de Pequeno Porte mais
+   bem classificada apresentar proposta de valor inferior àquela considerada vencedora, hipótese em
+   que lhe será adjudicado o objeto.
+   7.1.9. Serão desclassificadas as propostas que não atenderem às exigências deste Edital ou que
+   apresentem preços manifestamente inexequíveis ou excessivos em relação aos valores estimados pela
+   Administração.
+   7.1.10. Havendo indícios de inexequibilidade ou necessidade de esclarecimentos, o Agente de
+   Contratação poderá promover diligências destinadas à verificação da exequibilidade da proposta, nos
+   termos da Lei Federal nº 14.133/2021.
+7.2. SEGUNDA FASE: ANÁLISE DA DOCUMENTAÇÃO DE HABILITAÇÃO:
+   7.2.1. Concluída a fase de julgamento das propostas, será analisada a documentação de habilitação
+   do participante detentor da proposta mais vantajosa.
+   7.2.2. A habilitação será verificada conforme os critérios e exigências estabelecidos neste Edital e na
+   legislação aplicável.
+   7.2.3. No caso de Microempresa (ME) ou Empresa de Pequeno Porte (EPP), havendo alguma restrição
+   na comprovação da regularidade fiscal e trabalhista, será assegurado o prazo de 05 (cinco) dias úteis
+   para regularização, prorrogável por igual período, a critério da Administração, nos termos da Lei
+   Complementar nº 123/2006.
+   7.2.4. A não regularização da documentação no prazo estabelecido implicará a decadência do direito
+   à contratação, facultando à Administração convocar os participantes remanescentes, obedecida a
+   ordem de classificação.
+   7.2.5. Verificado o atendimento de todas as exigências de habilitação, o participante será declarado
+   vencedor do procedimento.
+   7.2.6. Concluídas as fases de julgamento e habilitação, o processo será encaminhado à autoridade
+   competente para adjudicação e homologação.
+8. DOS RECURSOS:
+8.1. Dos atos praticados no âmbito do presente procedimento administrativo caberá recurso
+administrativo, nos termos da Lei Federal nº 14.133/2021.
+8.2. O participante que desejar recorrer deverá manifestar sua intenção de forma fundamentada no prazo
+de até 24 (vinte e quatro) horas, contadas da divulgação do resultado do julgamento.
+8.3. As razões recursais e, quando cabíveis, as contrarrazões deverão ser encaminhadas para o endereço
+eletrônico cmlprefcareiro@gmail.com, dentro dos prazos estabelecidos pela Administração.
+8.4. A ausência de manifestação tempestiva e motivada importará na decadência do direito de recorrer.
+8.5. Interposto o recurso, o Agente de Contratação poderá reconsiderar sua decisão ou encaminhá-lo,
+devidamente instruído, à autoridade competente para julgamento.
+8.6. O recurso administrativo terá efeito suspensivo apenas em relação aos atos que não puderem ser
+aproveitados, observadas as disposições da Lei Federal nº 14.133/2021.
+8.7. Decididos os recursos eventualmente interpostos e constatada a regularidade dos atos praticados, o
+procedimento será encaminhado à autoridade competente para adjudicação e homologação.
+8.8. Não serão conhecidos recursos apresentados fora do prazo, sem fundamentação ou manifestamente
+protelatórios.
+8.9. Será assegurado aos participantes o acesso aos documentos necessários ao exercício do contraditório
+e da ampla defesa, observadas as restrições legais aplicáveis.
+9. DA ADJUDICAÇÃO E HOMOLOGAÇÃO:
+9.1. Concluídas as fases de julgamento das propostas, habilitação e apreciação dos recursos
+eventualmente interpostos, o Agente de Contratação adjudicará o objeto ao participante vencedor e
+encaminhará o processo à autoridade competente para homologação.
+9.2. Decididos os recursos administrativos, ou constatada a ausência de sua interposição, o processo será
+encaminhado à Exma. Sra. Prefeita Municipal de Careiro para homologação do procedimento e adoção
+das providências necessárias à formalização da contratação.
+9.3. A homologação constitui ato de controle da legalidade e regularidade dos procedimentos praticados,
+não gerando, por si só, direito à contratação.
+9.4. Homologado o resultado, o adjudicatário será convocado para assinatura do Termo de Contrato,
+retirada da Nota de Empenho ou recebimento da Ordem de Fornecimento, conforme o instrumento
+adotado pela Administração, no prazo de até 02 (dois) dias úteis, prorrogável por igual período mediante
+justificativa aceita pela Administração.
+9.5. A Secretaria Municipal de Saúde – SEMSA será responsável pela elaboração do instrumento
+contratual ou da Nota de Empenho, observada a minuta constante dos anexos deste Edital.
+9.6. O adjudicatário deverá manter, durante a formalização da contratação e toda a execução contratual,
+as mesmas condições de habilitação e qualificação exigidas neste procedimento.
+9.7. A recusa injustificada do adjudicatário em formalizar a contratação dentro do prazo estabelecido
+caracterizará descumprimento da obrigação assumida, sujeitando-o às penalidades previstas neste Edital
+e na legislação vigente.
+9.8. Caso a formalização da contratação não possa ocorrer dentro do prazo de validade da proposta, a
+Administração poderá solicitar sua prorrogação por até 60 (sessenta) dias, admitida nova prorrogação
+por igual período, desde que haja concordância do participante e interesse da Administração.
+9.9. O resultado final do procedimento será divulgado nos meios oficiais utilizados pela Administração
+Municipal, garantindo-se a publicidade, transparência e legalidade dos atos praticados.
+10. DO PRAZO DE VIGÊNCIA E DA EXECUÇÃO:
+10.1. O prazo de vigência da contratação será de 12 (doze) meses, contados da assinatura do Termo de
+Contrato ou da emissão da Nota de Empenho, nos termos do art. 105 da Lei Federal nº 14.133/2021, sem
+prejuízo da garantia dos bens prevista no Termo de Referência.
+10.2. O fornecimento dos bens poderá ocorrer de forma parcelada, conforme solicitação da Secretaria
+Municipal de Saúde – SEMSA, mediante emissão da respectiva Ordem de Fornecimento.
+10.3. Os bens deverão ser entregues no prazo máximo de 30 (trinta) dias corridos, contados do
+recebimento da Ordem de Fornecimento ou da Nota de Empenho emitida pela Secretaria Municipal de
+Saúde – SEMSA, conforme o Termo de Referência.
+10.4. A eficácia do instrumento contratual ficará condicionada à publicação do respectivo extrato nos
+meios oficiais de divulgação do Município, na forma da legislação vigente.
+10.5. Em caso de recusa de produto por desconformidade, avaria ou defeito, a contratada deverá
+promover a substituição no prazo máximo de 15 (quinze) dias corridos, contados da notificação da
+Administração.
+10.6. Os bens deverão ser novos, de primeiro uso, entregues em embalagem original lacrada do
+fabricante, acompanhados do termo de garantia, com garantia mínima de 12 (doze) meses, observando
+rigorosamente as especificações constantes do Termo de Referência e da proposta vencedora.
+10.7. A entrega deverá ocorrer na sede da Secretaria Municipal de Saúde – SEMSA, localizada na Rua
+Trinta e Um de Maio, nº 300, Bairro Vista Alegre, ou em outro local indicado na Ordem de Fornecimento,
+na sede do Município de Careiro/AM.
+10.8. As entregas serão controladas por servidor ou comissão designada pela Administração, mediante
+termo de recebimento, conforme o Termo de Referência.
+10.9. A distribuição dos bens às unidades vinculadas será realizada pela Secretaria Municipal de Saúde –
+SEMSA, não integrando o objeto da contratação.
+10.10. Verificada qualquer irregularidade, defeito, avaria ou desconformidade no produto entregue, a
+contratada será notificada para promover a substituição, sem qualquer ônus para a Administração.
+10.11. Todas as despesas relacionadas à execução do objeto, inclusive embalagens, transporte, frete,
+carga, descarga, seguros, tributos, encargos trabalhistas, previdenciários, fiscais e comerciais, correrão
+integralmente por conta da contratada.
+10.12. A contratada responderá integralmente pelos danos causados à Administração ou a terceiros
+decorrentes da execução do objeto, sem prejuízo das demais responsabilidades previstas na legislação
+vigente.
+11. DO RECEBIMENTO E DA ACEITAÇÃO:
+11.1. O objeto será recebido pela Secretaria Municipal de Saúde – SEMSA, por servidor ou comissão
+designada, provisoriamente no ato da entrega e definitivamente mediante termo de recebimento, na
+forma do artigo 140 da Lei Federal nº 14.133/2021, observando-se sua conformidade com as
+especificações, quantidades e condições estabelecidas neste Edital, no Termo de Referência e na proposta
+vencedora.
+11.2. A contratada deverá entregar os bens em estrita conformidade com as especificações constantes
+deste Edital e seus anexos, responsabilizando-se integralmente por sua qualidade, procedência e
+integridade.
+11.3. Compete à Secretaria Municipal de Saúde – SEMSA acompanhar, fiscalizar e atestar as quantidades
+efetivamente entregues, registrando as ocorrências verificadas durante a execução contratual.
+11.4. Verificada qualquer irregularidade, defeito, avaria ou desconformidade no produto, a contratada
+será notificada para promover a substituição no prazo máximo de 15 (quinze) dias corridos, sem qualquer
+ônus para a Administração Municipal.
+11.5. Somente serão considerados para pagamento os bens efetivamente entregues, recebidos e
+atestados pela fiscalização, em conformidade com as especificações e condições estabelecidas neste
+Edital e no Termo de Referência.
+11.6. É vedada a cessão, transferência ou subcontratação total ou parcial do objeto contratado, salvo
+mediante autorização prévia e expressa da Administração, nos termos da legislação vigente.
+12. DO PAGAMENTO:
+12.1. O pagamento será efetuado pela Prefeitura Municipal de Careiro/AM, por intermédio da Secretaria
+Municipal de Finanças, mediante apresentação da Nota Fiscal/Fatura devidamente atestada pela
+Secretaria Municipal de Saúde – SEMSA, após o atesto do recebimento do produto fornecido.
+12.2. O pagamento será realizado no prazo de até 10 (dez) dias úteis, contados da data do protocolo da
+Nota Fiscal/Fatura junto ao setor competente, desde que devidamente acompanhada da documentação
+comprobatória da regularidade fiscal, trabalhista e previdenciária da contratada.
+12.3. A Nota Fiscal/Fatura deverá conter a descrição dos bens fornecidos, com indicação das marcas,
+modelos e quantidades entregues, número do contrato ou instrumento equivalente, número do processo
+administrativo e demais informações exigidas pela legislação aplicável.
+12.4. A Administração poderá exigir, para fins de pagamento, a apresentação das certidões de
+regularidade fiscal e trabalhista atualizadas, quando necessário.
+12.5. Nenhum pagamento será efetuado à contratada enquanto houver pendência de liquidação de
+obrigação financeira, fiscal, trabalhista ou contratual, sem que isso gere direito a reajustamento de preços
+ou atualização monetária.
+12.6. Ocorrendo erro, inconsistência ou qualquer irregularidade na documentação apresentada, o prazo
+para pagamento será suspenso até que a contratada promova a devida regularização.
+12.7. Sobre os pagamentos efetuados incidirão as retenções tributárias previstas na legislação federal,
+estadual e municipal vigente.
+12.8. O pagamento será realizado mediante crédito em conta bancária de titularidade da contratada,
+informada na proposta ou em documento próprio apresentado à Administração.
+12.9. O simples pagamento não implicará reconhecimento pela Administração do cumprimento integral
+das obrigações assumidas pela contratada, permanecendo resguardado o direito de apurar eventuais
+irregularidades posteriormente constatadas.
+13. DAS OBRIGAÇÕES DA CONTRATADA:
+13.1. Executar o objeto contratado em estrita conformidade com as disposições deste Edital, do Termo
+de Referência, da proposta apresentada e do instrumento contratual.
+13.2. Entregar os bens nas quantidades, especificações, prazos e condições estabelecidos pela
+Administração, responsabilizando-se integralmente por sua qualidade, procedência e integridade.
+13.3. Substituir, às suas expensas, no prazo máximo de 15 (quinze) dias corridos, os produtos que
+apresentarem defeito, avaria ou desconformidade com as especificações.
+13.4. Manter, durante toda a execução da contratação, as condições de habilitação e qualificação exigidas
+neste procedimento.
+13.5. Responsabilizar-se por todos os custos diretos e indiretos decorrentes da execução do objeto,
+incluindo embalagens, transporte, frete, carga, descarga, seguros, tributos, encargos trabalhistas,
+previdenciários, fiscais e comerciais.
+13.6. Comunicar imediatamente à Administração qualquer fato superveniente que possa comprometer
+a execução do objeto contratado.
+13.7. Atender prontamente às solicitações, notificações e determinações emitidas pela fiscalização
+designada pela contratante.
+13.8. Substituir, às suas expensas, os produtos que apresentarem irregularidades ou não atenderem às
+especificações exigidas.
+13.9. Responder integralmente pelos danos causados à Administração ou a terceiros, decorrentes de sua
+culpa ou dolo na execução do objeto, não excluindo ou reduzindo essa responsabilidade a fiscalização
+exercida pela contratante.
+13.10. Não ceder, transferir ou subcontratar, total ou parcialmente, o objeto da contratação sem prévia
+e expressa autorização da Administração Municipal.
+13.11. Cumprir todas as obrigações previstas na legislação trabalhista, previdenciária, fiscal, sanitária,
+ambiental e demais normas aplicáveis à execução do objeto contratado.
+13.12. Garantir que os bens fornecidos atendam às normas técnicas, de segurança e de certificação
+aplicáveis, inclusive a homologação da ANATEL, quando exigida, e prestar a garantia mínima de 12 (doze)
+meses prevista no Termo de Referência.
+13.13. Manter sigilo sobre informações e documentos a que tiver acesso em razão da execução
+contratual, quando aplicável.
+13.14. Cumprir fielmente todas as obrigações assumidas, responsabilizando-se pelos prejuízos
+decorrentes de sua eventual inadimplência ou execução inadequada do objeto contratado.
+14. DAS OBRIGAÇÕES DA CONTRATANTE:
+14.1. Proporcionar todas as condições necessárias para que a contratada possa executar o objeto de
+forma adequada e em conformidade com as disposições deste Edital, do Termo de Referência e do
+instrumento contratual.
+14.2. Acompanhar, fiscalizar e avaliar a execução do objeto por intermédio de servidor ou comissão
+formalmente designada, verificando o cumprimento das obrigações assumidas pela contratada.
+14.3. Controlar e atestar as entregas dos bens, verificando sua conformidade com as especificações,
+quantidades e condições estabelecidas neste Edital e seus anexos.
+14.4. Recusar, no todo ou em parte, os produtos que não atendam às exigências contratuais,
+determinando sua substituição, sem qualquer ônus para a Administração Municipal.
+14.5. Notificar formalmente a contratada sobre quaisquer falhas, irregularidades ou descumprimentos
+constatados durante a execução contratual, fixando prazo para adoção das medidas corretivas cabíveis.
+14.6. Efetuar o pagamento devido à contratada, na forma e nos prazos estabelecidos neste Edital, após o
+recebimento e atesto da regular execução do objeto.
+14.7. Indicar o local de entrega, providenciar o armazenamento adequado dos bens recebidos e prestar
+as informações e os esclarecimentos que se fizerem necessários à execução da contratação.
+14.8. Aplicar as penalidades previstas neste Edital, no contrato e na legislação vigente, quando constatado
+o descumprimento das obrigações assumidas pela contratada.
+14.9. Atestar as notas fiscais e demais documentos apresentados pela contratada, após a verificação da
+efetiva entrega do produto e da conformidade com as condições contratadas.
+14.10. Zelar pelo fiel cumprimento das cláusulas contratuais e adotar as providências necessárias à
+preservação do interesse público, observando os princípios da legalidade, eficiência, economicidade e
+transparência.
+14.11. Exercer todas as demais prerrogativas e competências atribuídas à Administração Pública pela Lei
+Federal nº 14.133/2021 e demais normas aplicáveis à contratação.
+15. DAS ATRIBUIÇÕES DO AGENTE DE CONTRATAÇÃO:
+15.1. Compete ao Agente de Contratação conduzir o presente procedimento de Dispensa Eletrônica,
+observando as disposições da Lei Federal nº 14.133/2021, deste Edital e demais normas aplicáveis.
+15.2. São atribuições do Agente de Contratação:
+    a) receber, analisar e processar as propostas de preços e os documentos de habilitação apresentados
+        pelos participantes;
+    b) promover a análise da conformidade das propostas em relação às exigências estabelecidas neste
+        Edital e no Termo de Referência;
+    c) verificar o atendimento das condições de habilitação exigidas para a contratação;
+    d) realizar diligências destinadas a esclarecer ou complementar informações constantes das
+        propostas e da documentação apresentada, observados os limites legais;
+    e) solicitar apoio técnico das unidades competentes da Administração sempre que necessário à
+        adequada instrução do procedimento;
+    f) decidir acerca da aceitação ou desclassificação das propostas e da habilitação ou inabilitação dos
+        participantes, mediante fundamentação;
+    g) receber, analisar e instruir os recursos administrativos eventualmente interpostos;
+    h) elaborar atas, relatórios, pareceres e demais documentos necessários à formalização dos atos
+        praticados no procedimento;
+    i) encaminhar o processo devidamente instruído à autoridade competente para adjudicação,
+        homologação e demais providências cabíveis;
+    j) praticar os demais atos necessários à regular condução do procedimento, observados os
+        princípios da legalidade, impessoalidade, moralidade, publicidade, eficiência, economicidade e
+        interesse público.
+15.3. O Agente de Contratação poderá contar com o apoio da equipe de apoio, de servidores públicos e
+de assessorias técnicas ou jurídicas da Administração, sempre que a complexidade da matéria exigir
+análise especializada.
+15.4. As decisões proferidas pelo Agente de Contratação deverão ser devidamente motivadas e
+registradas nos autos do processo administrativo.
+15.5. O Agente de Contratação responderá pelos atos praticados no exercício de suas atribuições, nos
+limites de sua competência e na forma da legislação vigente.
+16. DAS SANÇÕES ADMINISTRATIVAS:
+16.1. O participante ou a contratada que praticar quaisquer das infrações previstas na Lei Federal nº
+14.133/2021 ficará sujeito, garantidos o contraditório e a ampla defesa, às sanções administrativas
+cabíveis, sem prejuízo das responsabilidades civil e criminal eventualmente aplicáveis.
+16.2. Constituem infrações administrativas, dentre outras previstas em lei:
+    a) deixar de entregar a documentação exigida para o procedimento;
+    b) apresentar documentação falsa ou prestar declaração falsa durante o procedimento ou a
+        execução contratual;
+    c) não manter a proposta apresentada, sem motivo devidamente justificado e aceito pela
+        Administração;
+    d) retardar injustificadamente a execução do objeto;
+    e) falhar ou fraudar a execução da contratação;
+    f) comportar-se de modo inidôneo;
+    g) praticar atos destinados a frustrar os objetivos da contratação;
+    h) recusar-se injustificadamente a assinar o contrato ou retirar instrumento equivalente dentro do
+         prazo estabelecido pela Administração;
+    i) descumprir total ou parcialmente as obrigações assumidas;
+    j) entregar produto em desacordo com as especificações estabelecidas neste Edital, no Termo de
+         Referência ou na proposta apresentada.
+16.3. Pela prática das infrações previstas neste Edital poderão ser aplicadas, isolada ou cumulativamente,
+as seguintes sanções:
+    a) advertência;
+    b) multa moratória de 2% (dois por cento) por dia de atraso injustificado na disponibilização do
+         objeto, limitada a 20% (vinte por cento) do valor total da contratação;
+    c) multa compensatória de até 20% (vinte por cento) do valor total da contratação, em caso de
+         inexecução total ou parcial do objeto;
+    d) impedimento de licitar e contratar com a Administração Pública, pelo prazo previsto na Lei Federal
+         nº 14.133/2021;
+    e) declaração de inidoneidade para licitar ou contratar com a Administração Pública, enquanto
+         perdurarem os motivos determinantes da punição ou até que seja promovida a reabilitação
+         perante a autoridade competente.
+16.4. A aplicação das multas não impede a rescisão unilateral do contrato, nem a aplicação das demais
+sanções previstas neste Edital e na legislação vigente.
+16.5. As sanções previstas nas alíneas "a", "d" e "e" poderão ser aplicadas cumulativamente com as
+multas previstas nas alíneas "b" e "c".
+16.6. A recusa injustificada da adjudicatária em assinar o contrato ou aceitar instrumento equivalente,
+após regularmente convocada, caracterizará descumprimento total da obrigação assumida, sujeitando-a
+às penalidades previstas neste Edital.
+16.7. As multas aplicadas deverão ser recolhidas aos cofres do Município no prazo máximo de 05 (cinco)
+dias úteis, contados da notificação oficial, podendo ser descontadas dos créditos eventualmente devidos
+à contratada.
+16.8. O não recolhimento das multas no prazo estabelecido autorizará sua inscrição em Dívida Ativa do
+Município, sem prejuízo da cobrança judicial e demais medidas legais cabíveis.
+16.9. Verificada a ocorrência de irregularidade grave, fraude, falsidade documental ou qualquer ato lesivo
+à Administração Pública, a Administração poderá encaminhar os autos aos órgãos de controle,
+fiscalização e persecução competentes para adoção das medidas cabíveis.
+16.10. Nenhuma penalidade será aplicada sem a instauração do devido processo administrativo,
+assegurados o contraditório e a ampla defesa, nos termos da Lei Federal nº 14.133/2021.
+16.11. A aplicação das penalidades previstas neste Edital não exime a contratada da obrigação de reparar
+integralmente os prejuízos causados à Administração Municipal ou a terceiros em decorrência de sua
+conduta.
+17. DAS DISPOSIÇÕES GERAIS:
+17.1. Os participantes respondem pela veracidade, autenticidade e legitimidade dos documentos e das
+informações apresentados, sujeitando-se às sanções administrativas, civis e penais cabíveis.
+17.2. A participação neste procedimento implica o pleno conhecimento e a aceitação das condições
+estabelecidas neste Edital, em seus anexos e na legislação aplicável.
+17.3. A Administração poderá, a qualquer tempo, promover diligências destinadas a esclarecer ou
+complementar a instrução do processo, observado o disposto no art. 64 da Lei Federal nº 14.133/2021.
+17.4. O presente procedimento poderá ser revogado por razões de interesse público superveniente,
+devidamente motivadas, ou anulado por ilegalidade, de ofício ou por provocação de terceiros, nos termos
+da Lei Federal nº 14.133/2021.
+17.5. A revogação ou a anulação do procedimento observará os direitos dos interessados, na forma da
+legislação vigente.
+17.6. A execução do objeto não gera vínculo empregatício entre a Administração Municipal e os
+empregados, prepostos ou representantes da contratada, competindo exclusivamente a esta a
+responsabilidade pelos encargos trabalhistas, previdenciários, fiscais, comerciais e demais obrigações
+legais.
+17.7. Os pedidos de esclarecimentos relativos a este Edital deverão ser encaminhados ao endereço
+eletrônico cmlprefcareiro@gmail.com, durante o período de divulgação do procedimento.
+17.8. Eventuais esclarecimentos, retificações ou alterações deste Edital serão divulgados pelos mesmos
+meios utilizados para sua publicação, passando a integrá-lo para todos os fins.
+17.9. Os prazos previstos neste Edital serão contados na forma da Lei Federal nº 14.133/2021.
+17.10. Os casos omissos serão resolvidos pelo Agente de Contratação e, quando necessário, submetidos
+à autoridade competente, observadas as disposições da Lei Federal nº 14.133/2021 e demais normas
+aplicáveis.
+17.11. Integram este Edital, para todos os fins de direito, os seguintes anexos:
+Anexo I – Termo de Referência e seus Anexos;
+Anexo II – Modelo de Proposta de Preços;
+Anexo III – Modelo de Declaração Unificada;
+Anexo IV – Modelo de Declaração de Enquadramento como ME/EPP (quando aplicável);
+Anexo V – Minuta do Termo de Contrato.
+17.12. Fica eleito o Foro da Comarca de Careiro/AM para dirimir quaisquer dúvidas ou controvérsias
+oriundas deste procedimento e da contratação dele decorrente, com renúncia expressa a qualquer outro,
+por mais privilegiado que seja.
+
+                                                                 Careiro/Am, 09 de dezembro de 2026
+
+
+
+
+                                        MARA ALVES DE LIMA
+                                             Prefeita
+ANEXO I – TERMO DE REFERÊNCIA
+          (EM ANEXO)
+                            ANEXO II – MODELO DE PROPOSTA DE PREÇOS
+[PAPEL TIMBRADO DA EMPRESA]
+A PREFEITURA MUNICIPAL DE CAREIRO/AM, ATRAVÉS DA COMISSÃO DE LICITAÇÃO.
+End. AV: MARIO GUEDES Nº 391 CENTRO. C.E.P. 69250-000 – Careiro/AM
+Ref.: Dispensa de Licitação nº 021/2026 – CML/PMC – Processo Administrativo nº 102/2026
+Objeto: Contratação de empresa para aquisição de equipamentos de informática destinados a atender
+às demandas da Secretaria Municipal de Saúde – SEMSA e de suas unidades vinculadas.
+Recebimento de Documentação: 15/12/2026, às 12h00min (Horário de Brasília).
+                                          DADOS DA EMPRESA
+ RAZÃO SOCIAL:
+ CNPJ:                                                        OPTANTE PELO SIMPLES:
+ NOME FANTASIA:
+ ENDEREÇO:
+ BAIRRO:                                                      CIDADE/UF:
+ CEP:                                                         E-MAIL:
+ TELEFONE:
+ BANCO: AGÊNCIA:                                              CONTA BANCÁRIA:
+
+  ITEM                 DESCRIÇÃO                 UND     QTDE        VLR UNIT         VLR TOTAL
+ GRUPO 1 – COMPONENTES INTERNOS E UPGRADES
+         SSD SATA III 2,5" (480GB ou 512GB):
+         interface SATA III 6Gb/s, formato 2,5",
+         leitura sequencial mínima de 500
+ 01                                              Unid.    3                R$            R$
+         MB/s, gravação mínima de 450 MB/s,
+         tecnologia 3D NAND, suporte a TRIM e
+         S.M.A.R.T.
+         SSD M.2 NVMe (500GB ou 512GB):
+         interface PCIe Gen3 x4 ou Gen4 x4,
+ 02      fator de forma M.2 2280, leitura Unid.           2                R$            R$
+         sequencial mínima de 2.000 MB/s,
+         gravação mínima de 1.500 MB/s.
+         Memória RAM desktop DDR3 8GB:
+ 03      padrão DDR3, 1600MHz (PC3-12800), Unid.          3                R$            R$
+         UDIMM 240 pinos, 1,5V, sem ECC.
+         Memória RAM desktop DDR4 8GB:
+         padrão DDR4, mínimo 3200MHz (PC4-
+ 04      25600,       retrocompatível      com Unid.      2                R$            R$
+         2666MHz e 2400MHz), UDIMM 288
+         pinos, 1,2V, sem ECC.
+         Memória RAM notebook DDR3L 8GB:
+         padrão DDR3L, 1600MHz (PC3L-
+ 05      12800), SODIMM 204 pinos, 1,35V Unid.            3                R$            R$
+         (retrocompatível com DDR3 1,5V),
+         sem ECC.
+         Memória RAM notebook DDR4 8GB:
+ 06      padrão DDR4, mínimo 3200MHz (PC4- Unid.          3                R$            R$
+         25600,       retrocompatível      com
+        2666MHz e 2400MHz), SODIMM 260
+        pinos, 1,2V, sem ECC.
+VALOR TOTAL DO GRUPO 1                        R$
+GRUPO 2 – CABEAMENTO ESTRUTURADO E CONECTIVIDADE
+        Cabo de rede UTP Cat5e: 4 pares
+        trançados, condutores 100% cobre
+        sólido 24 AWG, revestimento em PVC
+07                                            Caixa 3   R$   R$
+        retardante à chama (CM/CMX),
+        certificado pela ANATEL. Caixa com
+        305 m.
+VALOR TOTAL DO GRUPO 2                        R$
+GRUPO 3 – IMPRESSORAS
+        Impressora multifuncional colorida
+        com tanque de tinta original de
+        fábrica:     impressão,    cópia    e
+        digitalização, scanner de mesa e
+        alimentador        automático      de
+08                                            Unid. 5   R$   R$
+        documentos (ADF), frente e verso
+        automático, Wi-Fi, Ethernet (RJ45) e
+        USB, rendimento mínimo de 4.500
+        páginas em preto e 7.500 coloridas
+        por conjunto de refis.
+        Impressora multifuncional corporativa
+        de alto volume (laser ou tanque
+        corporativo): mínimo 40 ppm, ciclo
+        mensal máximo mínimo de 80.000
+09      páginas, impressão e digitalização Unid.    2   R$   R$
+        frente e verso automática em
+        passagem única (DADF), bandeja de
+        250 a 500 folhas, Gigabit Ethernet e
+        USB.
+VALOR TOTAL DO GRUPO 3                        R$
+GRUPO 4 – COMPUTADORES E NOTEBOOKS
+        Computador desktop completo:
+        processador mínimo Intel Core i5 (12ª
+        ou 13ª geração) ou AMD Ryzen 5 (série
+        5000G ou superior), 16GB de RAM
+        DDR4/DDR5, SSD M.2 NVMe de
+                                              Conju
+10      512GB,        saídas     HDMI       e       6   R$   R$
+                                               nto
+        DisplayPort/VGA, rede Gigabit, fonte
+        com PFC ativo e 80 Plus, monitor LED
+        de 21,5" Full HD, teclado ABNT2 e
+        mouse USB, Windows 11 Pro original,
+        garantia mínima de 12 meses.
+        Notebook corporativo: tela 15,6" Full
+        HD antirreflexo, processador mínimo
+        Intel Core i5 (12ª ou 13ª geração) ou
+11      AMD Ryzen 5 (série 5000 ou superior), Unid. 2   R$   R$
+        16GB de RAM DDR4/DDR5, SSD M.2
+        NVMe de 512GB, teclado ABNT2 com
+        numérico, Wi-Fi 6, Bluetooth, RJ45
+          Gigabit (nativa ou adaptador incluso),
+          HDMI, USB-A e USB-C, Windows 11
+          Pro original, garantia mínima de 12
+          meses.
+  VALOR TOTAL DO GRUPO 4                         R$
+  VALOR TOTAL DA PROPOSTA                        R$
+  VALOR EXTENSO (GLOBAL DA PROPOSTA)
+
+ A empresa RAZÃO SOCIAL DA EMPRESA, declara que:
+ a)      nos v alores d as p ropostas d e p reços e stão i ncluídas t odas a s d espesas c om t ributos e
+ fornecimento de certidões e documentos, bem como encargos fiscais, sociais, trabalhistas,
+ previdenciários, comerciais e outros de qualquer natureza e, ainda, gastos com embalagens,
+ transporte, frete, carga e descarga até o local de entrega, conforme caso;
+ b)      atende todas as especificações, exigências técnicas mínimas, prazos de entrega, cronograma
+ de fornecimento e as respectivas quantidades, conforme caso;
+ c)      Caso seja vencedora no certame, submete-se a todas as condições estabelecidas neste Edital
+ e na minuta do contrato que o integra, sob pena de rescisão unilateral do contrato.
+ d)      Validade mínima da Proposta: 60 (sessenta) dias a contar da data da apresentação dos
+ envelopes de proposta de preços e de documentos para habilitação à Comissão de Licitação.
+ e)      Prazo de entrega / execução e demais especificações de acordo com as previsões do Anexo I.
+
+Careiro/AM, _____de_____________de___________
+
+ Observação:
+ (l) Os percentuais referentes a tributos deverão ser cotados de acordo com o regime de tributação de
+ cada empresa.
+ (II) Os licitantes não deverão incluir o CSLL e IRPJ nas Planilhas de Preços no quadro de Tributos,
+ conforme Acórdão 1.319/2010, I .696/20 IO, I .442/2010 e 950/2007 do Tribunal de Contas da União.
+
+
+
+
+                            CONTRATADA REPRESENTANTE LEGAL DA EMPRESA
+                                (Nome, cargo e carimbo da empresa)
+                       ANEXO III – MODELO DE DECLARAÇÃO UNIFICADA
+
+DISPENSA ELETRÔNICA Nº 021/2026 – CML/PMC
+PROCESSO ADMINISTRATIVO Nº 102/2026
+
+A empresa ________________________________________, inscrita no CNPJ sob o nº
+________________________, por intermédio de seu representante legal, o(a) Sr.(a)
+________________________________________, portador(a) do CPF nº __________________ e do
+RG nº __________________, DECLARA, para os devidos fins de direito, sob as penas da lei, que:
+    I – cumpre plenamente os requisitos de habilitação exigidos no Edital e está apta a contratar com
+    a Administração Pública, nos termos da Lei Federal nº 14.133/2021;
+    II – não possui fatos impeditivos para licitar ou contratar com a Administração Pública,
+    comprometendo-se a comunicar imediatamente qualquer fato superveniente que venha a alterar
+    esta condição;
+    III – cumpre o disposto no inciso XXXIII do art. 7º da Constituição Federal, não empregando menor
+    de dezoito anos em trabalho noturno, perigoso ou insalubre, nem menor de dezesseis anos em
+    qualquer trabalho, salvo na condição de aprendiz, a partir de quatorze anos;
+    IV – cumpre a reserva de cargos prevista em lei para pessoa com deficiência e para reabilitado da
+    Previdência Social, bem como as demais normas de acessibilidade, quando aplicáveis, nos termos
+    do art. 63, inciso IV, da Lei Federal nº 14.133/2021;
+    V – não incorre nas hipóteses previstas no art. 90, § 1º, da Lei Federal nº 14.133/2021, quando
+    aplicáveis;
+    VI – inexiste, em sua estrutura societária ou administrativa, situação que configure nepotismo ou
+    conflito de interesses com agentes públicos envolvidos neste procedimento, nos termos da
+    legislação vigente;
+    VII – elaborou sua proposta de forma independente, sem qualquer acordo, ajuste ou prática que
+    restrinja ou comprometa a competitividade do certame;
+    VIII – todas as informações prestadas e os documentos apresentados são verdadeiros, autênticos
+    e correspondem à realidade, responsabilizando-se civil, administrativa e penalmente por sua
+    veracidade.
+
+Por ser expressão da verdade, firma a presente declaração.
+
+
+
+                          Careiro/AM, ____ de ______________ de 2026.
+
+
+
+
+                         CONTRATADA REPRESENTANTE LEGAL DA EMPRESA
+                             (Nome, cargo e carimbo da empresa)
+        ANEXO IV – MODELO DE DECLARAÇÃO DE ENQUADRAMENTO COMO ME/EPP
+
+DISPENSA ELETRÔNICA Nº 021/2026 – CML/PMC
+PROCESSO ADMINISTRATIVO Nº 102/2026
+
+
+
+A empresa ________________________________________, inscrita no CNPJ sob o nº
+________________________, por intermédio de seu representante legal, o(a) Sr.(a)
+________________________________________, portador(a) do CPF nº ________________ e do
+RG nº ________________, DECLARA, para os devidos fins de direito e sob as penas da lei, que se
+enquadra na condição de Microempresa (ME) ou Empresa de Pequeno Porte (EPP), nos termos da
+Lei Complementar nº 123, de 14 de dezembro de 2006, fazendo jus ao tratamento diferenciado e
+favorecido previsto na referida legislação.
+Declara, ainda, que não se enquadra em nenhuma das hipóteses impeditivas previstas no § 4º do
+art. 3º da Lei Complementar nº 123/2006, permanecendo atendidos todos os requisitos legais para
+o seu enquadramento.
+
+Por ser expressão da verdade, firma a presente declaração para que produza os efeitos legais.
+
+
+
+
+                         CONTRATADA REPRESENTANTE LEGAL DA EMPRESA
+                             (Nome, cargo e carimbo da empresa)
+ANEXO V – MINUTA DE CONTRATO
+          (EM ANEXO)
+
+===== 08.1 Anexo V - Minuta do Contrato - DL 021-2026.pdf =====
+                              ANEXO V – MINUTA DE CONTRATO
+                             LEI Nº 14.133, DE 1º DE ABRIL DE 2021
+
+                                           TERMO DE CONTRATO Nº ___/2026, QUE ENTRE SI
+                                           CELEBRAM O MUNICÍPIO DE CAREIRO/AM, POR
+                                           INTERMÉDIO DA PREFEITURA MUNICIPAL, E A EMPRESA
+                                           ________________________, PARA A PRESTAÇÃO DE
+                                           SERVIÇOS DE LIMPEZA E ESGOTAMENTO DE FOSSAS
+                                           SÉPTICAS DAS UNIDADES BÁSICAS DE SAÚDE DA ZONA
+                                           RURAL DO MUNICÍPIO, NOS TERMOS DO
+                                           PROCEDIMENTO DE DISPENSA DE LICITAÇÃO Nº
+                                           020/2026 – CML/PMC, COM FUNDAMENTO NO ART. 75,
+                                           INCISO II, DA LEI Nº 14.133, DE 1º DE ABRIL DE 2021
+
+1 – PREÂMBULO:
+1.1. CONTRATANTE: O MUNICÍPIO DE CAREIRO, por intermédio da PREFEITURA MUNICIPAL DE
+CAREIRO, pessoa jurídica de direito público interno, inscrita no CNPJ sob o nº 04.332.995/0001-49,
+com sede administrativa situada na Avenida Mário Jorge Tomé, s/nº, Bairro Centro, Município de
+Careiro, Estado do Amazonas, CEP 69250-000, neste ato representado por sua Chefe do Poder
+Executivo, Excelentíssima Senhora MARA ALVES DE LIMA, brasileira, casada, portadora da Cédula de
+Identidade nº ____________ expedida pela SSP/AM, inscrita no CPF nº ____________, residente e
+domiciliada neste município, no uso de suas atribuições legais, doravante denominada simplesmente
+CONTRATANTE.
+
+1.2. CONTRATADA: A empresa ____________________________, pessoa jurídica de direito privado,
+regularmente inscrita no CNPJ sob o nº ____________/0001-, com sede localizada na Rua
+__________________________, nº _____, Bairro __________________, CEP ____________,
+Município de __________________, Estado do Amazonas, devidamente representada neste ato por
+seu representante legal, Sr.(a). __________________________, nacionalidade ______________,
+estado civil ___________, portador(a) da Cédula de Identidade nº ____________ expedida pela SSP/,
+e inscrito(a) no CPF sob o nº ________________, com poderes para representá-la nos termos do seu
+Contrato Social, doravante denominado(a) CONTRATADO(A).
+
+1.3. FUNDAMENTO LEGAL E FORMALIZAÇÃO: O presente instrumento contratual tem por finalidade
+a formalização da contratação direta, com base no PROCESSO ADMINISTRATIVO Nº 101/2026,
+instaurado pela Secretaria Municipal de Saúde, nos termos do artigo 75, inciso II, da LEI Nº 14.133,
+DE 1º DE ABRIL DE 2021, para garantir a continuidade dos serviços de limpeza das fossas sépticas das
+Unidades Básicas de Saúde da zona rural durante o período necessário à conclusão do Pregão
+Eletrônico em andamento para o mesmo objeto. A contratação foi devidamente ratificada por
+despacho de homologação da Excelentíssima Senhora Prefeita Municipal, datado de ___ de
+____________ de 2026, conforme autorizado pela legislação vigente, observando-se os princípios da
+legalidade, impessoalidade, moralidade, publicidade e eficiência.
+
+1.4. DOCUMENTAÇÃO: A CONTRATADA, neste ato, declara que apresentou à Administração Pública
+Municipal todos os documentos exigidos para a formalização do presente instrumento contratual,
+comprovando o pleno atendimento às condições de habilitação jurídica, regularidade fiscal e
+trabalhista, qualificação técnica e econômico-financeira, nos termos do que dispõe o artigo 62 da LEI
+Nº 14.133, DE 1º DE ABRIL DE 2021, bem como demais dispositivos legais pertinentes.
+Declara, ainda, estar quite com todas as obrigações tributárias e previdenciárias perante as Fazendas
+Públicas Federal, Estadual e Municipal, inclusive em relação às contribuições perante o FGTS e à
+Seguridade Social, não incidindo quaisquer impedimentos à sua participação contratual com o Poder
+Público.
+A CONTRATADA compromete-se expressamente a manter atualizadas e válidas todas as condições de
+habilitação e qualificação exigidas para a assinatura do contrato durante toda a sua vigência, inclusive
+como condição indispensável para o recebimento de pagamentos, conforme previsto no §1º do artigo
+62 da referida lei.
+A apresentação dos documentos se deu por meio físico e/ou eletrônico, conforme determinado nos
+autos do processo administrativo correspondente, e encontra-se arquivada junto ao respectivo
+processo, integrando este contrato para todos os fins legais.
+
+1.5. GARANTIA: Nos termos do artigo 96 da LEI Nº 14.133, DE 1º DE ABRIL DE 2021, que trata das
+garantias nas contratações públicas, a CONTRATANTE declara, de forma expressa, a dispensa da
+exigência de prestação de garantia contratual para a presente contratação, tendo em vista o valor e a
+natureza do objeto contratado, executado sob demanda e remunerado somente pelos serviços
+efetivamente prestados, e a avaliação de que os riscos envolvidos não justificam a imposição dessa
+obrigação adicional à CONTRATADA.
+A decisão de não exigir garantia está fundamentada nos princípios da razoabilidade, proporcionalidade,
+eficiência e interesse público, observados os parâmetros legais que regem os contratos administrativos,
+especialmente em casos de contratação direta por dispensa de licitação em razão do valor, conforme
+previsto no artigo 75, inciso II, da Lei nº 14.133/2021.
+
+2. DO OBJETO DO CONTRATO:
+2.1. O presente contrato tem por objeto a CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NA
+PRESTAÇÃO DE SERVIÇOS DE LIMPEZA E ESGOTAMENTO DE FOSSAS SÉPTICAS das Unidades Básicas
+de Saúde (UBS) localizadas na zona rural do Município de Careiro/AM, estimados em 102 (cento e
+duas) carradas de 8.000 (oito mil) litros, para atender às necessidades da Secretaria Municipal de
+Saúde – SEMSA, conforme quantitativo e especificações discriminados no Anexo I deste contrato.
+2.2. A execução contratual deverá observar integralmente as especificações técnicas, quantitativos
+estimados e condições de execução descritas no Termo de Referência e demais documentos
+integrantes do PROCESSO ADMINISTRATIVO Nº 101/2026, os quais passam a integrar este
+instrumento contratual, independentemente de transcrição.
+2.3. A execução será remunerada com base nos valores unitários e globais constantes da proposta
+comercial apresentada pela CONTRATADA, considerada vencedora da seleção direta com base no
+critério de menor preço por item, conforme autorizado pela dispensa de licitação nos termos do art.
+75, inciso II, da Lei Federal nº 14.133/2021.
+
+3. DAS OBRIGAÇÕES DA CONTRATADA:
+PARÁGRAFO PRIMEIRO – A CONTRATADA assume, perante a CONTRATANTE, o compromisso
+irrevogável de observar, cumprir e executar fielmente todas as disposições contidas neste instrumento
+contratual, responsabilizando-se integralmente pelas obrigações a seguir descritas, sem prejuízo de
+outras que lhe sejam legalmente atribuídas:
+I – Empregar todo o zelo, diligência e técnica necessários para a perfeita execução do objeto
+contratado, garantindo que os serviços prestados atendam às especificações técnicas, prazos e
+condições previstas, visando a plena satisfação dos interesses públicos;
+II – Iniciar os serviços no prazo máximo de 72 (setenta e duas) horas do recebimento de cada Ordem
+de Serviço, ou de 24 (vinte e quatro) horas nos casos de transbordamento ou de risco iminente à
+saúde ou ao funcionamento da unidade, assegurando a continuidade e a regularidade do
+atendimento às demandas da CONTRATANTE;
+III – Responder integralmente por todas as obrigações trabalhistas, previdenciárias, fiscais, tributárias,
+sanitárias e securitárias, bem como quaisquer outras despesas decorrentes da execução do contrato,
+assumindo a responsabilidade pelos encargos relativos aos seus empregados, prepostos e
+fornecedores, isentando a CONTRATANTE de quaisquer ônus relacionados;
+IV – Acatar e atender prontamente às Ordens de Serviço expedidas pela CONTRATANTE, executando
+os serviços nas unidades, quantidades e datas nelas indicadas;
+V – Reparar, a seu exclusivo custo, quaisquer danos, prejuízos ou perdas que sejam causados à
+CONTRATANTE ou a terceiros em decorrência de atos ou omissões seus, de seus empregados,
+prepostos ou subcontratados, sejam estes dolosos ou culposos, respondendo ainda por eventuais
+sanções administrativas, civis e criminais cabíveis;
+VI – Refazer, às suas expensas, os serviços executados de forma incompleta ou inadequada; dar
+destinação final aos resíduos coletados exclusivamente em estação de tratamento ou outro local
+licenciado pelo órgão ambiental competente, apresentando, para cada carrada, o comprovante de
+descarga e o Registro de Execução de Serviço assinado pelo responsável da unidade; manter válidas,
+durante toda a vigência, a Licença de Operação e os demais licenciamentos e cadastros ambientais
+exigidos; arcar com deslocamento, combustível, mão de obra, equipamentos, equipamentos de
+proteção individual, taxas de descarte e demais despesas da execução; e atender às normas
+ambientais, sanitárias e de segurança do trabalho aplicáveis.
+PARÁGRAFO SEGUNDO – A CONTRATADA não poderá ser responsabilizada por:
+I – Eventos imprevisíveis e inevitáveis caracterizados como caso fortuito ou força maior, devidamente
+comprovados nos termos da legislação aplicável;
+II – Obrigações, serviços ou responsabilidades que não estejam expressamente contemplados no
+presente contrato.
+PARÁGRAFO TERCEIRO – É expressamente vedada a cessão, transferência ou subcontratação total ou
+parcial das responsabilidades assumidas pela CONTRATADA, exceto mediante prévia e expressa
+autorização formal da CONTRATANTE, permanecendo intransferível a obrigação pelo fiel
+cumprimento do contrato.
+
+4. DAS OBRIGAÇÕES DA CONTRATANTE:
+PARÁGRAFO PRIMEIRO – A CONTRATANTE, por meio de seus órgãos e agentes competentes, obriga-
+se a cumprir, de forma tempestiva e eficaz, as seguintes disposições, durante a vigência deste Contrato:
+I – Proporcionar à CONTRATADA todas as condições, meios e informações indispensáveis à adequada
+execução do objeto contratual, inclusive assegurando o livre acesso de seus representantes,
+previamente identificados, às unidades de saúde e às fossas objeto dos serviços, nos dias e horários
+previamente agendados;
+II – Efetuar os pagamentos devidos à CONTRATADA no prazo e forma estabelecidos neste instrumento
+contratual, desde que comprovada, de forma regular, a execução das obrigações assumidas, observadas
+as condições de liquidação da despesa e a disponibilidade orçamentária e financeira;
+III – Emitir, sempre que solicitado e desde que plenamente atendidas as cláusulas contratuais,
+declarações ou atestados de capacidade técnica relativos à execução do objeto, nos limites da
+competência administrativa, com vistas à comprovação de experiência da CONTRATADA perante
+terceiros ou em futuras licitações públicas;
+IV – Designar formalmente, após a assinatura do contrato, 1 (um) ou mais agentes públicos para
+exercerem a fiscalização do contrato, nos termos do art. 117 da Lei nº 14.133/2021, os quais terão
+poderes para acompanhar, controlar, registrar ocorrências, solicitar providências e adotar medidas
+cabíveis, de acordo com as normas legais, regulamentares e contratuais aplicáveis;
+V – Emitir as Ordens de Serviço, indicando a unidade a ser atendida e a quantidade estimada de
+carradas, e prestar esclarecimentos e dirimir dúvidas quanto à interpretação de cláusulas contratuais
+ou especificações técnicas, sempre que solicitado pela CONTRATADA, com vistas à boa execução do
+objeto pactuado.
+PARÁGRAFO SEGUNDO – O descumprimento injustificado de qualquer das obrigações ora assumidas
+poderá ensejar a revisão, rescisão ou outras consequências legais previstas neste contrato e na
+legislação vigente, resguardado o contraditório e a ampla defesa.
+
+5. DA RESPONSABILIDADE DA CONTRATADA:
+A CONTRATADA será única e integralmente responsável por quaisquer danos, prejuízos, perdas ou
+encargos, de natureza civil, administrativa, trabalhista, previdenciária, fiscal, ambiental ou de qualquer
+outra ordem, causados à CONTRATANTE ou a terceiros em razão da execução do objeto deste contrato,
+seja por ação ou omissão própria ou de seus prepostos, empregados, subcontratados ou quaisquer
+pessoas físicas ou jurídicas a ela vinculadas.
+A CONTRATADA se obriga, ainda, a isentar a CONTRATANTE de toda e qualquer responsabilidade
+decorrente de reivindicações, reclamações, ações judiciais ou extrajudiciais que venham a ser
+formuladas em decorrência direta ou indireta da execução contratual, arcando, integralmente, com os
+encargos que delas resultarem.
+PARÁGRAFO ÚNICO. A CONTRATADA será também responsável por todos os ônus e obrigações
+decorrentes da legislação trabalhista, previdenciária, fiscal, securitária e demais normas legais
+incidentes sobre a execução do objeto contratual, inclusive quanto ao pagamento de salários, encargos
+sociais, tributos, seguros, indenizações, bem como quaisquer outras obrigações que resultem de sua
+condição de empregadora ou contratante de terceiros.
+
+6. DO PRAZO:
+O prazo de vigência do presente Contrato será de 6 (seis) meses, contados a partir da data de sua
+assinatura.
+§1º Os serviços deverão ser iniciados no prazo de até 72 (setenta e duas) horas, contadas a partir do
+recebimento de cada Ordem de Serviço emitida formalmente pela CONTRATANTE, sob demanda, até o
+limite do quantitativo contratado.
+§2º Nos casos de transbordamento ou de risco iminente à saúde ou ao funcionamento da unidade,
+assim indicados na Ordem de Serviço, o atendimento deverá ser iniciado no prazo máximo de 24 (vinte
+e quatro) horas, contadas do recebimento da Ordem de Serviço.
+§3º O contrato poderá ser encerrado antecipadamente, mediante termo próprio, quando ocorrer o
+esgotamento do quantitativo contratado ou o início da execução do contrato decorrente do Pregão
+Eletrônico em andamento para o mesmo objeto, o que ocorrer primeiro, sem direito a indenização pelo
+saldo não executado e sem prejuízo das obrigações assumidas pela CONTRATADA.
+7. DO VALOR GLOBAL, DO PAGAMENTO E DA DOTAÇÃO ORÇAMENTÁRIA:
+7.1. DO VALOR GLOBAL: O valor global do presente contrato é de R$____________
+(_________________________), conforme os termos constantes na proposta vencedora, no Termo de
+Referência e nos demais documentos integrantes do Processo Administrativo nº 101/2026, que
+fundamentam e instruem esta contratação, observadas as especificações e condições pactuadas entre
+as partes.
+7.2. DO PAGAMENTO: O pagamento será efetuado pela CONTRATANTE com base nas carradas
+efetivamente executadas, comprovadas e atestadas, multiplicadas pelo valor unitário contratado,
+mediante a apresentação de Nota Fiscal eletrônica e Fatura, acompanhadas do termo de recebimento
+atestado pela fiscalização da Secretaria Municipal de Saúde do Município de Careiro/AM.
+§1º O pagamento será realizado no prazo de até 10 (dez) dias úteis, contados a partir da data de
+protocolização da nota fiscal e demais documentos exigidos, desde que devidamente atestados pela
+fiscalização.
+§2º Constituem condição para o pagamento a regularidade fiscal e trabalhista da CONTRATADA, além
+do cumprimento integral das obrigações contratuais.
+§3º Na hipótese de atraso injustificado por parte da Administração, incidirão os encargos previstos no
+art. 137 da Lei nº 14.133/2021.
+7.3. DA DOTAÇÃO ORÇAMENTÁRIA: As despesas decorrentes da execução do presente contrato
+correrão à conta dos recursos consignados no orçamento vigente, conforme a seguinte dotação
+orçamentária:
+• Órgão: ____________;
+• Unidade Orçamentária: ____________ – FUNDO MUNICIPAL DE SAÚDE;
+• Programa/Projeto Atividade: ____________;
+• Elemento de Despesa: 3.3.90.39.00 – Outros Serviços de Terceiros – Pessoa Jurídica.
+
+
+PARÁGRAFO ÚNICO. A execução orçamentária e financeira observará os princípios da legalidade, da
+responsabilidade fiscal e da disponibilidade de recursos, bem como as disposições previstas na Lei
+Federal nº 4.320/1964, na Lei Complementar nº 101/2000 e na Lei Federal nº 14.133/2021.
+
+8. DAS PENALIDADES SOBRE A CONTRATADA:
+8.1 Nos termos do art. 156 da Lei Federal nº 14.133/2021, a CONTRATADA ficará sujeita às seguintes
+sanções administrativas, sem prejuízo da responsabilidade civil e penal cabível, na hipótese de
+inexecução total ou parcial, execução irregular ou atraso injustificado no cumprimento das obrigações
+assumidas:
+a) Advertência por escrito, em caso de infrações leves ou passíveis de correção imediata;
+b) Multa moratória de 2% (dois por cento) ao dia sobre o valor do item ou parcela inadimplida, limitada
+a 20% (vinte por cento) do valor total do contrato, aplicada por atraso na disponibilização ou execução,
+recolhida no prazo máximo de 5 (cinco) dias úteis a contar da notificação oficial;
+c) Multa compensatória de 20% (vinte por cento) sobre o valor total contratado, nos casos de
+inexecução total ou parcial do objeto, recolhida no prazo de até 5 (cinco) dias úteis, a partir da
+notificação formal;
+d) Suspensão temporária de participação em licitação e impedimento de contratar com a Administração
+Pública Municipal, por prazo não superior a 3 (três) anos, conforme disposto no art. 156, inciso III, da
+Lei nº 14.133/2021;
+e) Declaração de inidoneidade para licitar ou contratar com a Administração Pública em todas as esferas
+federativas, enquanto perdurarem os motivos da punição ou até a reabilitação, nos termos do art. 156,
+inciso IV e § 6º da mesma lei.
+8.2 A aplicação das penalidades previstas nas alíneas “a”, “d” e “e” poderá ocorrer cumulativamente às
+multas previstas nas alíneas “b” e “c”, observando-se o devido processo legal, com garantia de ampla
+defesa e contraditório.
+8.3 Será assegurado à CONTRATADA o direito à defesa prévia no prazo de 5 (cinco) dias úteis, contados
+da notificação oficial, nos casos das alíneas “a” e “d”, e de 10 (dez) dias úteis nos casos da alínea “e”.
+8.4 As sanções de suspensão e declaração de inidoneidade poderão ser aplicadas nos seguintes casos:
+I – apresentação de documentação falsa;
+II – prática de fraudes fiscais;
+III – comportamentos que revelem inidoneidade para contratar com a Administração;
+IV – atos ilícitos que visem frustrar os objetivos da contratação.
+8.5 As penalidades serão obrigatoriamente registradas no Cadastro de Fornecedores da Prefeitura
+Municipal de Careiro/AM e poderão ser comunicadas aos demais órgãos e entidades da Administração
+Pública, inclusive para fins de impedimento nacional.
+8.6 A desistência imotivada pela CONTRATADA após a formalização da adjudicação ensejará a aplicação
+de multa de 10% (dez por cento) sobre o valor global do contrato ou do(s) item(ns) adjudicado(s),
+conforme o caso, salvo se justificada por motivo superveniente aceito pela Administração.
+8.7 Na hipótese de a CONTRATADA se recusar, sem justa causa, a assinar o contrato, ou deixar de
+apresentar a regularidade fiscal e trabalhista exigida no ato da contratação, incorrerá na mesma
+penalidade prevista no item anterior.
+8.8 O valor mínimo da multa por desistência será fixado em R$ __________________(valor por
+extenso), independentemente da fase do procedimento em que se verifique a ocorrência.
+8.9 As multas aplicadas deverão ser recolhidas no prazo máximo de 5 (cinco) dias úteis, a contar da
+ciência formal da penalidade. O não pagamento no prazo implicará inscrição na Dívida Ativa do
+Município.
+8.10 Os valores de multas poderão ser descontados dos créditos eventualmente devidos pela
+Administração à CONTRATADA, sem prejuízo da cobrança por via administrativa ou judicial, conforme
+o caso.
+8.11 Da decisão que aplicar qualquer das penalidades caberá recurso administrativo à autoridade
+superior, no prazo de 5 (cinco) dias úteis, exceto nos casos de declaração de inidoneidade, cujo prazo
+será de 10 (dez) dias úteis.
+
+9. DAS ALTERAÇÕES DO CONTRATO:
+9.1. O presente contrato poderá ser alterado, mediante TERMO ADITIVO, desde que presentes as
+hipóteses legalmente admitidas, observado o interesse público e a conveniência administrativa, nos
+termos do art. 124 e do art. 125 da Lei Federal nº 14.133/2021.
+9.2. Constituem fundamentos legais para a alteração contratual, entre outras hipóteses previstas em
+lei:
+I – a necessidade de modificação do valor contratual em decorrência de acréscimo ou diminuição
+quantitativa de seu objeto, nos limites permitidos pela legislação;
+II – a modificação do projeto ou das especificações para melhor adequação técnica aos seus objetivos;
+III – a necessidade de modificação do cronograma de execução, nos casos de justificado impedimento
+da execução por fato superveniente e alheio à vontade das partes;
+IV – a necessidade de restabelecimento do equilíbrio econômico-financeiro do contrato, por fato
+imprevisível ou previsível de consequências incalculáveis, devidamente comprovado;
+V – a substituição da garantia contratual, por outro tipo admitido em lei, que assegure igual cobertura;
+VI – a alteração da forma de pagamento, por conveniência da Administração, desde que não resulte
+em ônus para a CONTRATADA.
+9.3. As alterações unilaterais por parte da Administração Pública observarão os estritos limites legais,
+devendo ser precedidas de motivação formal e assegurado o contraditório, quando for o caso,
+conforme disposto na legislação aplicável.
+9.4. As modificações contratuais somente terão validade e produzirão efeitos jurídicos após a
+formalização por escrito, mediante termo aditivo regularmente assinado pelas partes ou seu
+representante legalmente habilitado, ressalvadas as hipóteses de apostilamento permitidas em lei.
+
+10. DO AUMENTO OU SUPRESSÃO:
+PARÁGRAFO PRIMEIRO – A CONTRATANTE poderá promover o aumento do valor inicialmente
+contratado, até o limite máximo de 25% (vinte e cinco por cento), observando o disposto no artigo 125,
+inciso I, da Lei nº 14.133/2021, desde que haja justificativa devidamente fundamentada e prévia
+autorização formal, para atender às necessidades que eventualmente surjam durante a vigência
+contratual.
+PARÁGRAFO SEGUNDO – A CONTRATADA fica obrigada a aceitar, nas mesmas condições estabelecidas
+neste instrumento, quaisquer acréscimos ou supressões no objeto do contrato, dentro do limite
+percentual legalmente previsto, sem prejuízo do equilíbrio econômico-financeiro e da qualidade da
+prestação dos serviços ou fornecimento dos bens.
+PARÁGRAFO TERCEIRO – Os acréscimos que ultrapassarem o limite de 25% (vinte e cinco por cento)
+somente poderão ser efetuados mediante celebração de novo contrato ou licitação, salvo nas hipóteses
+previstas em lei.
+PARÁGRAFO QUARTO – A supressão do objeto contratual poderá ocorrer mediante acordo entre as
+partes, respeitando-se o limite máximo previsto em lei, desde que não comprometa a finalidade do
+contrato e o interesse público, não cabendo à CONTRATADA direito à indenização pela supressão, salvo
+se houver alteração substancial que acarrete desequilíbrio contratual.
+
+11. DA FISCALIZAÇÃO E DO RECEBIMENTO:
+A execução do presente contrato será acompanhada e fiscalizada pela Secretaria Municipal de Saúde do
+Município de Careiro/AM, por meio de servidor ou comissão formalmente designada pela autoridade
+competente, nos termos do art. 140 da Lei nº 14.133/2021, que exercerá o controle técnico,
+administrativo e operacional das atividades contratadas.
+§1º Compete à fiscalização do contrato, sem prejuízo de outras atribuições previstas na legislação
+aplicável:
+I – diligenciar, solicitar, verificar e obter da CONTRATADA e/ou da própria Administração,
+tempestivamente, todas as informações, providências, documentos e medidas necessárias à boa
+execução contratual, registrando tais ocorrências nos autos do processo administrativo correspondente;
+II – controlar as Ordens de Serviço e o saldo de carradas, conferir os Registros de Execução de Serviço e
+os comprovantes de descarga, elaborar e atestar os termos de recebimento dos serviços efetivamente
+executados e informar, sempre que necessário, as irregularidades, falhas ou inadimplementos
+constatados;
+III – encaminhar à autoridade competente documentos que comprovem ocorrências contratuais
+relevantes, tais como descumprimentos contratuais, aplicação de penalidades, retenções, glosas,
+inadimplências e demais fatos que possam comprometer a execução do ajuste.
+§2º A atuação da fiscalização contratual não afasta ou reduz a integral responsabilidade da CONTRATADA
+pela execução do objeto contratado, tampouco exime os riscos assumidos perante a Administração, nos
+termos do art. 117, §1º da Lei nº 14.133/2021.
+§3º O objeto será recebido:
+I – provisoriamente, após cada atendimento, para efeito de posterior verificação da conformidade dos
+serviços com as especificações, nos termos do art. 140, inciso I, alínea “a”, da Lei nº 14.133/2021;
+II – definitivamente, em até 05 (cinco) dias úteis, mediante termo de recebimento atestado pela
+fiscalização, após a verificação dos Registros de Execução de Serviço e dos comprovantes de descarga,
+conforme previsto no art. 140, inciso I, alínea “b”, da Lei nº 14.133/2021.
+§4º Constatada a execução de serviço em desacordo com as especificações contratuais, a CONTRATADA
+será notificada para, no prazo de até 24 (vinte e quatro) horas, refazer o serviço, sob pena de aplicação
+das penalidades legais e contratuais, inclusive rescisão unilateral, se configurada a inexecução total ou
+parcial do ajuste.
+§5º As carradas sem Registro de Execução de Serviço assinado pelo responsável da unidade, sem
+comprovante de descarga em local licenciado ou executadas em desacordo com as especificações não
+serão computadas para fins de pagamento, sem prejuízo da aplicação das penalidades cabíveis.
+
+ 12. DA RESCISÃO CONTRATUAL:
+ §1º O presente Contrato poderá ser rescindido, a qualquer tempo, nas hipóteses previstas nos artigos
+ 137 a 139 da Lei nº 14.133/2021, por ato unilateral e escrito da Administração, por acordo entre as
+ partes, por decisão judicial ou por inadimplemento de cláusulas contratuais, hipóteses que ensejarão,
+ conforme o caso, as consequências contratuais e legais cabíveis.
+ §2º Constituem motivos para a rescisão contratual, entre outros:
+ I – o não cumprimento das obrigações pactuadas;
+ II – o cumprimento irregular das disposições contratuais, especificações, projetos ou prazos;
+ III – o atraso injustificado na execução do objeto;
+ IV – a paralisação da execução do contrato, sem justificativa aceita pela Administração;
+ V – o desatendimento às determinações regulares da fiscalização do contrato;
+ VI – a subcontratação total ou parcial do objeto contratual sem autorização expressa;
+ VII – o cometimento reiterado de faltas na execução do contrato;
+ VIII – razões de interesse público de alta relevância e amplo conhecimento, justificadas e determinadas
+ pela autoridade competente e devidamente motivadas nos autos;
+ IX – a ocorrência de caso fortuito ou força maior, regularmente comprovada, impeditiva da execução
+ do contrato;
+ X – a decretação de falência ou insolvência civil da CONTRATADA.
+ §3º Na hipótese de rescisão unilateral por parte da Administração, devidamente motivada, serão
+ assegurados à CONTRATADA o contraditório e a ampla defesa, nos termos do art. 138 da Lei nº
+ 14.133/2021, ressalvados os casos de rescisão motivada por situação de urgência ou relevante
+ interesse público.
+ §4º Em caso de rescisão contratual por inadimplemento da CONTRATADA, esta não fará jus a qualquer
+ indenização, sendo de sua exclusiva responsabilidade os prejuízos eventualmente causados à
+ Administração, sem prejuízo da aplicação das penalidades previstas neste contrato e na legislação
+ vigente.
+ §5º Ocorrendo rescisão contratual por acordo entre as partes, a CONTRATANTE somente pagará os
+ serviços efetivamente executados e atestados até a data da rescisão, mediante apresentação de
+ documentação comprobatória e desde que não haja inadimplemento contratual por parte da
+ CONTRATADA.
+ §6º A rescisão contratual deverá ser formalmente instruída nos autos do processo administrativo
+ correspondente, mediante lavratura de termo próprio, subscrito pelas partes ou unilateralmente pela
+ Administração, conforme o caso.
+13. DA VINCULAÇÃO AO EDITAL E A PROPOSTA DA CONTRATADA:
+Este Contrato vincula-se integralmente:
+I – aos termos da Dispensa de Licitação nº 020/2026 – CML/PMC, fundamentada no art. 75, inciso II,
+da Lei nº 14.133/2021, cujos documentos e justificativas integram o respectivo Processo Administrativo
+nº 101/2026;
+II – à proposta de preços apresentada pela CONTRATADA, devidamente adjudicada e aceita pela
+Administração, a qual passa a integrar este instrumento como anexo, para todos os fins de direito;
+III – ao Termo de Referência e demais documentos técnicos que instruem o processo de contratação
+e definem as condições, especificações e obrigações relativas à execução do objeto.
+Parágrafo único. Em caso de divergência entre os documentos acima referidos e o presente Contrato,
+prevalecerão as disposições contratuais, desde que não impliquem violação aos princípios da
+legalidade, da vinculação ao instrumento convocatório, da isonomia e da segurança jurídica.
+
+14. DA PUBLICAÇÃO:
+Nos termos do § 1º do art. 94 da Lei nº 14.133, de 1º de abril de 2021, a eficácia deste Contrato está
+condicionada à sua publicação em extrato, o que será providenciado pela Administração Pública.
+§ 1º. O extrato do presente Termo será publicado:
+I – no Diário Oficial dos Municípios do Estado do Amazonas;
+II – no Portal Nacional de Contratações Públicas – PNCP (www.gov.br/pncp);
+III – e, sempre que possível, no site institucional da Prefeitura Municipal de Careiro.
+§ 2º. A publicação deverá conter, no mínimo, as seguintes informações: número do contrato, número
+do processo e da contratação direta, nome e CNPJ do contratado, valor global, objeto, vigência e o
+fundamento legal da contratação.
+§ 3º. A responsabilidade pela realização da publicação será da Secretaria requisitante, que deverá
+assegurar o cumprimento dos prazos e requisitos legais estabelecidos para a transparência e controle
+social.
+
+15. FORO:
+Para dirimir quaisquer dúvidas, controvérsias ou litígios que possam advir da interpretação, execução,
+rescisão ou validade do presente Contrato, as partes elegem, com exclusão de qualquer outro, o foro
+da Comarca de Careiro, Estado do Amazonas, como único competente para o julgamento de todas as
+demandas judiciais ou extrajudiciais relacionadas a este ajuste.
+As partes declaram que este foro é adequado e suficiente para a resolução de quaisquer conflitos,
+renunciando expressamente a qualquer outro, por mais privilegiado que seja, inclusive na hipótese de
+futura modificação da legislação aplicável.
+Este CONTRATO É FIRMADO EM 03 (TRÊS) VIAS de igual teor e forma, que, depois de lidas e achadas
+conformes, são assinadas pelos representantes legais da CONTRATANTE e da CONTRATADA, bem como
+pelas testemunhas abaixo identificadas, para que produzam seus jurídicos e legais efeitos.
+                                                        Careiro/AM, ____ de ______________ de 2026.
+                                      MARA ALVES DE LIMA
+                                   Prefeita Municipal de Careiro
+                              Representante Legal do CONTRATANTE
+
+
+
+
+                      [NOME DO REPRESENTANTE LEGAL DA CONTRATADA]
+                          [Cargo do Representante da Contratada]
+                           Representante Legal do CONTRATADO
+
+
+
+
+  TESTEMUNHAS:
+
+  NOME:______________________________
+  CPF:________________________________
+
+
+
+  NOME:______________________________
+  CPF:________________________________
+
+
+
+
+                                 ANEXO I DO CONTRATO – ITENS
+                                        CONTRATADOS
+
+Item             Descrição/Especificação            Unid.      Quant.   V. Unit   V. Total
+    Serviço de limpeza e esgotamento de fossa
+    séptica, com caminhão limpa-fossa equipado com
+    sistema de sucção a vácuo e capacidade mínima
+    de 8.000 (oito mil) litros, compreendendo a
+1   sucção total do conteúdo, o transporte e a CARRADA   102   R$   R$
+    destinação final dos resíduos em local licenciado,
+    nas Unidades Básicas de Saúde da zona rural do
+    Município de Careiro/AM. Execução sob
+    demanda, conforme Ordem de Serviço da SEMSA.
+                                      VALOR GLOBAL: R$
+
