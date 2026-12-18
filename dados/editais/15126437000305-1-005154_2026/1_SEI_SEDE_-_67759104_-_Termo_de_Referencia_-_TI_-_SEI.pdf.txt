@@ -1,0 +1,1644 @@
+SEI/SEDE - 67759104 - Termo de Referência - TI - SEI                                               https://sei.ebserh.gov.br/sei/controlador.php?acao=documento_impri...
+
+
+
+
+                                                  HOSPITAL UNIVERSITÁRIO GETÚLIO VARGAS DA UNIVERSIDADE FEDERAL DO AMAZONAS
+                                                                 Rua Tomás de Vila Nova, número 300 - Bairro Centro
+                                                                             Manaus-AM, CEP 69020-545
+                                                                         - https://hugv-ufam.hubrasil.gov.br
+
+                 Termo de Referência - TI - SEI
+
+                                                                              TERMO DE REFERÊNCIA de tic
+
+                                                                                 DISPENSA DE LICITAÇÃO
+
+          1.             DEFINIÇÃO DO OBJETO
+
+          1.1.          Este Termo de Referência tem como objeto a contratação, por meio de dispensa eletrônica, de empresa especializada para fornecimento de
+          componentes de Tecnologia da Informação destinados à reposição e sustentação da infraestrutura tecnológica do Hospital Universitário Getúlio Vargas da
+          Universidade Federal do Amazonas (HUGV-Ufam).
+
+          1.2.          O objeto desta contratação caracteriza-se como fornecimento de bens comuns de Tecnologia da Informação e Comunicação (TIC), destinados à
+          reposição e sustentação da infraestrutura tecnológica do Hospital Universitário Getúlio Vargas da Universidade Federal do Amazonas (HUGV-UFAM). Os produtos
+          possuem padrões de desempenho e qualidade objetivamente definidos neste Termo de Referência, amplamente disponíveis e conhecidos no mercado fornecedor,
+          permitindo sua especificação de forma clara e precisa no instrumento convocatório, em conformidade com a Lei nº 13.303/2016, com o Regulamento de Compras
+          e Contratos da HU Brasil (RCC v3.0) e com as diretrizes aplicáveis às contratações de TIC.
+
+          1.3.           Em razão do caráter de pronta entrega e pagamento da aquisição, não se fará necessário a formalização de contrato, de acordo com o Anexo I, inciso
+          X, do RCC 3.0. Ademais, a aquisição será formalizada mediante emissão de Nota de Empenho, conforme dispõe o art. 194, §1º, do RCC 3.0, assim como através de
+          emissão de ordem de fornecimento de bens.
+
+          1.4.           O Aceite da Nota de Empenho ou do instrumento equivalente, emitida à empresa adjudicada, implica o reconhecimento de que:
+
+                               I-       Referida Nota está substituindo o contrato;
+
+                               II -     A contratada se vincula à sua proposta e às previsões contidas no Edital e seus Anexos.
+
+          1.5.           Descrição Detalhada do objeto
+
+                                                             Tabela I - Especificação - Bens que compõem o processo licitatório
+                                                  Item          Descrição                                        Quantidade
+
+                                                                Fonte para Mini Computador Dell OptiPlex 3080
+                                                    Item 1                                                                    5
+                                                                Micro
+
+
+                                                                Fonte para Mini Computador Positivo POS Master
+                                                    Item 2                                                                   10
+                                                                C6400 H3-03840 ME G2
+
+
+                                                                Fonte para Mini Computador Positivo POS Master
+                                                    Item 3                                                                   10
+                                                                C6300 H3-03394 MPDG-DF
+
+                                                                                Total estimado: 25 unidades
+
+
+          1.6.          Caso haja divergência entre o descritivo dos itens no Edital, seus Anexos e no Portal de Compras do Governo Federal, prevalecerá o descritivo
+          constante no Edital e seus Anexo.
+
+
+          2.             JUSTIFICATIVA DA CONTRATAÇÃO
+
+          2.1.          A HU Brasil, instituída pela Lei nº 12.550/2011, tem como finalidade a prestação de serviços gratuitos de assistência médico-hospitalar, ambulatorial
+          e de apoio diagnóstico e terapêutico à comunidade, bem como o apoio às instituições públicas federais de ensino no desenvolvimento das atividades de ensino,
+          pesquisa e extensão na área da saúde.
+
+          2.2.           Desde 09 de dezembro de 2015, a gestão do Hospital Universitário Getúlio Vargas da Universidade Federal do Amazonas (HUGV-Ufam) passou a ser
+          realizada pela HU Brasil, constituindo importante unidade de referência em assistência à saúde no Estado do Amazonas e desempenhando papel estratégico na
+          formação de profissionais, na pesquisa e no desenvolvimento tecnológico aplicado à saúde.
+
+          2.3.           A adequada execução das atividades assistenciais, administrativas, acadêmicas, de ensino e pesquisa depende diretamente da disponibilidade da
+          infraestrutura de Tecnologia da Informação e Comunicação (TIC), responsável pelo funcionamento dos sistemas corporativos, ambientes de virtualização, recursos
+          de armazenamento de dados, rede de comunicação, serviços digitais e estações de trabalho utilizadas pelas diversas áreas da instituição.
+
+          2.4.           A presente contratação decorre da necessidade de aquisição de componentes destinados à sustentação da infraestrutura de TIC atualmente em
+          operação no HUGV-Ufam, visando garantir a continuidade dos serviços tecnológicos que suportam as atividades institucionais. A indisponibilidade desses
+          componentes pode aumentar o tempo de recuperação de falhas, dificultar ações de manutenção corretiva e preventiva e comprometer a disponibilidade dos
+          serviços de tecnologia utilizados pelas áreas assistenciais e administrativas do Hospital.
+
+          2.5.          Da mesma forma, a manutenção do parque computacional institucional exige a disponibilidade de peças de reposição compatíveis com os
+          equipamentos atualmente utilizados pela instituição. O Inventário Geral de Computadores do HUGV-Ufam identificou a existência de 556 computadores
+          inventariados, dos quais 332 são classificados como Mini PCs, correspondendo a aproximadamente 59,7% do parque computacional institucional. Dentre esses
+
+
+
+
+1 of 18                                                                                                                                                           17/12/2026, 16:16
+SEI/SEDE - 67759104 - Termo de Referência - TI - SEI                                                      https://sei.ebserh.gov.br/sei/controlador.php?acao=documento_impri...
+
+
+          equipamentos, destacam-se 98 computadores Positivo Master C6400 H3-03840 ME G2, 60 computadores Positivo Master C6300 H3-03394 MPDG-DF e 26
+          computadores Dell OptiPlex 3080 Micro, totalizando 184 equipamentos diretamente relacionados aos modelos de fontes de alimentação contemplados nesta
+          contratação.
+
+          2.6.          A indisponibilidade de fontes de alimentação compatíveis para esses equipamentos pode prolongar o tempo de indisponibilidade das estações de
+          trabalho e ocasionar a substituição prematura de ativos que permanecem aptos ao uso.
+
+          2.7.            Nesse contexto, mostra-se necessária a aquisição dos seguintes componentes:
+
+                      • 5 Fontes para Mini Computador Dell OptiPlex 3080 Micro;
+                      • 10 Fontes para Mini Computador Positivo POS Master C6400 H3-03840 ME G2;
+                      • 10 Fontes para Mini Computador Positivo POS Master C6300 H3-03394 MPDG-DF.
+
+
+          2.8.           A contratação encontra-se alinhada ao Plano Diretor de Tecnologia da Informação e Saúde Digital (PDTIS 2024-2028) do HUGV-UFAM, especialmente
+          às Diretrizes N02 (Modernizar e Ampliar Ativos de Infraestrutura) e N12 (Apoiar Outros Setores do Hospital em Serviços que Envolvam Tecnologia), bem como aos
+          Objetivos Estratégicos de TIC OETIC 4 (Buscar a Robustez e Confiabilidade dos Serviços Essenciais), OETIC 7 (Garantir e Melhorar os Recursos de Conectividade do
+          Hospital) e OETIC 9 (Trabalhar para a Transformação Digital Alinhada ao Planejamento Institucional).
+
+          2.9.          A disponibilização desses componentes contribuirá para a redução do tempo de recuperação de falhas, aumento da confiabilidade da infraestrutura
+          tecnológica, manutenção da disponibilidade dos serviços de TIC e suporte adequado às atividades assistenciais, administrativas, acadêmicas, de ensino e pesquisa
+          desenvolvidas pelo HUGV-Ufam.
+
+          2.10.           A não realização da contratação poderá acarretar impactos negativos relevantes, tais como:
+
+                                a)           comprometimento da manutenção corretiva e preventiva da infraestrutura tecnológica;
+
+                                b)           redução da capacidade de resposta a incidentes e falhas de hardware;
+
+                                c)           prejuízo à continuidade operacional dos serviços suportados por tecnologia da informação.
+
+
+          2.11.        Diante do exposto, conclui-se que a aquisição dos componentes de infraestrutura de TIC previstos neste processo constitui medida necessária e
+          adequada para assegurar a continuidade operacional da infraestrutura tecnológica do HUGV-Ufam, reduzir riscos de indisponibilidade e garantir condições
+          adequadas para a manutenção e sustentação dos serviços de Tecnologia da Informação e Comunicação da instituição.
+
+          2.12.        Ressalta-se que os quantitativos previstos foram definidos com base na demanda atual identificada pela área de Tecnologia da Informação,
+          destinando-se à reposição e manutenção dos equipamentos e componentes em operação no HUGV-Ufam, sem caracterizar formação excessiva de estoque,
+          observando os princípios da economicidade, da eficiência e do planejamento das contratações públicas.
+
+          2.13.           Assim, a contratação por dispensa de licitação, fundamenta-se no art. 84, inciso II, do Regulamento de Compras e Contratos da HU Brasil - RCC
+          3.0:
+
+                                     Art. 84. É dispensável a realização de licitação para contratação direta nas seguintes situações:
+                                     [...]
+                                     II - para outros serviços e compras de valor até R$ 74.000,00 (setenta e quatro mil reais), e para alienações, nos casos previstos neste Regulamento,
+                                     desde que não se refiram a parcelas de um mesmo serviço, compra ou alienação de maior vulto que possa ser realizado de uma só vez, no mesmo local
+                                     e dentro do mesmo exercício orçamentário;
+
+          3.              DESCRIÇÃO Dos Itens de tic COMO UM TODO
+
+          3.1.          Os itens objeto desta contratação consiste na aquisição de componentes de infraestrutura de Tecnologia da Informação e Comunicação (TIC),
+          destinados à manutenção corretiva, reposição de componentes defeituosos e sustentação da infraestrutura tecnológica atualmente utilizada pelo Hospital
+          Universitário Getúlio Vargas da Universidade Federal do Amazonas (HUGV-Ufam). Os itens foram definidos com base nas necessidades identificadas nos
+          levantamentos realizados pelo SETISD e nas características da infraestrutura tecnológica institucional.
+
+          3.2.            A contratação tem como objetivo disponibilizar componentes compatíveis com os equipamentos e ambientes atualmente existentes, possibilitando
+          a execução tempestiva de atividades de manutenção corretiva e preventiva, a expansão da conectividade de ambientes computacionais, a reposição de peças
+          críticas e a redução dos riscos operacionais decorrentes da indisponibilidade de componentes essenciais à prestação dos serviços de TIC.
+
+          3.3.            O processo contempla a aquisição dos seguintes componentes:
+
+
+                  Peças de Reposição para Mini Computadores
+
+                  Item 1 - Fonte para Mini Computador Dell OptiPlex 3080 Micro
+
+                  Quantidade: 5 unidades.
+
+                  Fonte Carregador
+                  Marca: Dell
+                  modelo: DA65PM111
+                  Saída: 19.5v 3.34a
+                  Entrada: Bivolt 110v/220v
+                  Pino: Plug 4.5mm x 3.0 mm
+
+                  Destinada à manutenção corretiva e à reposição de componentes defeituosos dos equipamentos Dell OptiPlex 3080 Micro atualmente identificados no inventário
+                  institucional.
+
+
+
+                  Item 2 - Fonte para Mini Computador Positivo POS Master C6400 H3-03840 ME G2
+
+                  Quantidade: 10 unidades.
+
+
+
+
+2 of 18                                                                                                                                                                       17/12/2026, 16:16
+SEI/SEDE - 67759104 - Termo de Referência - TI - SEI                                                https://sei.ebserh.gov.br/sei/controlador.php?acao=documento_impri...
+
+
+                  Fonte Carregador
+                  Marca: Positivo
+                  Modelo: PI-ADAP090-L (01)
+                  Saída: 19V x 4.74A
+                  Entrada: 100~240V
+                  Pino: Fino 4.5 x 3.0mm
+
+                  Destinada à manutenção corretiva e ao atendimento das necessidades de reposição dos equipamentos Positivo Master C6400 atualmente em operação no HUGV-
+                  UFAM.
+
+
+
+
+                  Item 3 - Fonte para Mini Computador Positivo POS Master C6300 H3-03394 MPDG-DF
+
+                  Quantidade: 10 unidades.
+
+                  Fonte Carregador
+                  Marca: Positivo
+                  Modelo: PI-ADAP065-L (01)
+                  Saída: 19V x 3.42A
+                  Entrada: 100~240V
+                  Pino: Fino 4.5 x 3.0mm
+
+                  Destinada à manutenção corretiva e à reposição de componentes dos equipamentos Positivo Master C6300 atualmente utilizados pela instituição.
+
+          3.4.            Estimativa da demanda
+
+          3.5.           A estimativa da demanda foi elaborada com base nos levantamentos técnicos realizados pelo SETISD, nas necessidades de sustentação da
+          infraestrutura tecnológica institucional, no Inventário Geral de Computadores do HUGV-UFAM e nos registros operacionais relacionados à manutenção dos
+          ambientes de TIC. Os quantitativos foram definidos considerando necessidades de expansão, reposição de componentes, inexistência de estoque compatível e
+          constituição de reserva técnica para atendimento tempestivo das atividades de manutenção corretiva.
+
+          3.6.            Compatibilidade dos itens
+
+          3.7.           Os componentes a serem adquiridos deverão ser compatíveis com a infraestrutura tecnológica atualmente utilizada pelo HUGV-UFAM, observando-
+          se as especificações técnicas constantes deste Termo de Referência.
+
+          3.8.            A compatibilidade dos itens foram validados com base:
+
+
+                      • na infraestrutura de conectividade atualmente existente;
+                      • nos equipamentos identificados no Inventário Geral de Computadores;
+                      • nos processos operacionais executados pelo SETISD.
+
+
+          3.9.            Parcelamento dos itens de TIC
+
+          3.10.        Foi avaliada a possibilidade de parcelamento do objeto, considerando a existência de itens tecnologicamente distintos. Entretanto, os itens possuem
+          ampla disponibilidade no mercado e não apresentam dependência técnica que exija contratação conjunta obrigatória.
+
+          3.11.         Dessa forma, a Administração poderá adotar contratação por item, visando ampliar a competitividade, possibilitar maior participação de
+          fornecedores especializados e promover a obtenção da proposta mais vantajosa para a Administração, observados os princípios da economicidade,
+          competitividade e eficiência..
+
+          3.12.           Requisitos complementares de qualidade e Conformidade
+
+          3.13.           Os componentes fornecidos deverão:
+
+                      • ser novos e de primeiro uso;
+                      • não possuir sinais de utilização, recondicionamento ou remanufatura;
+                      • possuir identificação de fabricante, modelo e part number;
+                      • ser acompanhados de documentação técnica oficial;
+                      • possuir garantia contra defeitos de fabricação;
+                      • apresentar compatibilidade comprovada com os equipamentos aos quais se destinam;
+                      • atender integralmente às especificações estabelecidas neste Termo de Referência.
+
+          3.14.       A comprovação dos requisitos poderá ocorrer por meio de catálogos, manuais, datasheets, documentação técnica do fabricante ou outros
+          documentos equivalentes.
+
+          3.15.           Resultados e benefícios Esperados
+
+          3.16.           A contratação deverá proporcionar os seguintes benefícios institucionais:
+
+                      • disponibilidade de componentes para manutenção corretiva e preventiva da infraestrutura de TIC;
+                      • redução do tempo de indisponibilidade de equipamentos e serviços;
+                      • ampliação da capacidade de conectividade dos ambientes de rede e servidores;
+                      • reposição tempestiva de componentes críticos;
+                      • aumento da confiabilidade da infraestrutura tecnológica;
+                      • redução dos riscos de interrupção dos serviços de TIC;
+                      • melhoria da capacidade de sustentação dos sistemas corporativos utilizados pelo HUGV-UFAM;
+                      • fortalecimento da infraestrutura necessária aos ambientes de virtualização e armazenamento de dados;
+                      • redução da necessidade de aquisições emergenciais;
+                      • melhoria da gestão dos ativos de TIC;
+                      • apoio à continuidade dos serviços assistenciais, administrativos, acadêmicos, de ensino e pesquisa;
+
+
+
+3 of 18                                                                                                                                                          17/12/2026, 16:16
+SEI/SEDE - 67759104 - Termo de Referência - TI - SEI                                                https://sei.ebserh.gov.br/sei/controlador.php?acao=documento_impri...
+
+
+                   • fortalecimento das iniciativas de transformação digital previstas no PDTIS 2024-2028.
+
+          3.17.         Dessa forma, os itens selecionados atendem integralmente às necessidades identificadas durante a fase de planejamento da contratação,
+          contribuindo para a continuidade operacional, confiabilidade, expansão e sustentação da infraestrutura tecnológica do HUGV-Ufam.
+
+          3.18.         Estudo Técnico Preliminar
+
+          3.19.          Como regra, é obrigatória na instrução processual que as Equipes de Planejamento da Contratação (EPC) realizem estudo técnico preliminar (ETP),
+          bem como gerenciamento de riscos em todas as contratações realizadas pelos hospitais da Rede Ebserh. Contudo, por se tratar de contratação direta por meio de
+          dispensa de licitação, o art. 20, § 1º, inciso II, do RCC 3.0 expressa que pode ser dispensada a elaboração do ETP e do gerenciamento de riscos da fase de
+          Planejamento da Contratação e de Seleção de Fornecedor, quando se tratar de contratações diretas cujo valor se enquadrem nos limites do art. 84, inciso I, para
+          obras e serviços de engenharia e, inciso II, para bens e serviços.
+
+          3.20.          No presente caso, após análise pela Equipe de Planejamento da Contratação, entende-se aplicável a hipótese de dispensa prevista no art. 20, § 1º,
+          inciso II, do RCC 3.0, uma vez que o valor estimado da contratação se encontra dentro dos limites legais para contratação direta, além de o objeto estar
+          suficientemente delimitado e caracterizado, não se vislumbrando a necessidade de estudos adicionais para definição da solução mais adequada.
+
+                                  Art. 20. § 1º Pode ser dispensada a elaboração do estudo técnico preliminar e o gerenciamento de riscos da fase de Planejamento da Contratação e de
+                                  Seleção de Fornecedor, quando se tratar de:
+                                  [...]
+                                  II - contratações diretas cujos valores se enquadrem nos limites do art. 84, inciso I, para obras e serviços de engenharia, e inciso II, para bens e
+                                  serviços. grifos nossos
+
+          3.21.         Ciclo de Vida do Objeto
+
+          3.22.          O ciclo de vida do objeto se inicia com o atendimento da demanda, com a observância do fornecimento dos materiais elencados neste instrumento
+          e, posteriormente, a verificação do material a ser entregue e da qualidade esperada, com intuito de assegurar que os materiais adquiridos sejam eficazes e
+          seguros. Adicionalmente, é realizada a análise do impacto econômico, social e ambiental do bem.
+
+          3.23.         Em seguida, ocorre a execução do objeto, na qual é realizado o fornecimento dos materiais contratados, em conformidade com as condições e
+          especificações estabelecidas neste Termo de Referência, assegurando que foram realizados de forma ambientalmente corretas dentro nas normas vigentes.
+
+          4.            REQUISITOS DA CONTRATAÇÃO
+
+          4.1.           Em observância ao art. 6º, inciso II, do Regulamento de Compras e Contratos da HU Brasil (RCC 3.0), bem como às disposições aplicáveis da Lei nº
+          13.303/2016, o objeto da presente contratação foi concebido como solução de Tecnologia da Informação destinada à manutenção, expansão e sustentação da
+          infraestrutura tecnológica do Hospital Universitário Getúlio Vargas da Universidade Federal do Amazonas (HUGV-UFAM), estruturada de modo a assegurar
+          eficiência operacional, continuidade dos serviços institucionais, segurança da informação, economicidade e adequada governança contratual.
+
+          4.2.           A contratação visa suprir a necessidade de reposição e ampliação de componentes críticos da infraestrutura de tecnologia da informação, garantindo
+          a disponibilidade dos ambientes computacionais e de comunicação de dados que suportam as atividades assistenciais, administrativas, acadêmicas, de ensino,
+          pesquisa e gestão do HUGV-UFAM.
+
+          4.3.           Os bens objeto da contratação apresentam características padronizadas e amplamente disponíveis no mercado especializado de Tecnologia da
+          Informação e Comunicação (TIC), enquadrando-se como bens comuns de consumo, cujos padrões de desempenho e qualidade podem ser objetivamente definidos
+          por especificações técnicas usuais de mercado, em conformidade com a Lei nº 13.303/2016 e com o RCC/HU Brasil 3.0.
+
+          4.4.           Os equipamentos, componentes e acessórios fornecidos deverão observar rigorosamente as especificações técnicas constantes neste Termo de
+          Referência, garantindo plena compatibilidade com os equipamentos e ativos atualmente instalados na infraestrutura tecnológica institucional.
+
+          4.5.          Requisitos gerais
+
+          4.6.           Os bens objeto da contratação deverão atender às necessidades de manutenção, reposição, atualização tecnológica e sustentação da infraestrutura de
+          Tecnologia da Informação e Comunicação do Hospital Universitário Getúlio Vargas da Universidade Federal do Amazonas (HUGV-UFAM), observando integralmente
+          os requisitos técnicos, operacionais, funcionais e de qualidade estabelecidos neste Termo de Referência.
+
+          4.7.          A Contratada deverá fornecer produtos novos, de primeiro uso, sem qualquer indício de utilização anterior, não sendo admitidos equipamentos,
+          componentes ou acessórios recondicionados, remanufaturados, reciclados ou provenientes de processos de reaproveitamento. Os itens fornecidos deverão
+          possuir procedência comprovada, disponibilidade regular no mercado e elevado padrão de qualidade, confiabilidade e desempenho, compatível com sua utilização
+          em ambiente corporativo e institucional.
+
+          4.8.          Os produtos deverão ser originais do fabricante ou, quando expressamente admitido neste Termo de Referência, tecnicamente compatíveis com os
+          equipamentos aos quais se destinam, devendo possuir identificação inequívoca de fabricante, modelo, versão e part number, sempre que aplicável. Além disso,
+          deverão estar em linha de fabricação na data do fornecimento e, quando couber, não poderão possuir condição de obsolescência declarada pelo fabricante, tais
+          como End of Sale (EOS), End of Support (EoS) ou equivalente.
+
+          4.9.          Os bens fornecidos deverão apresentar plena compatibilidade com a infraestrutura tecnológica atualmente utilizada pelo HUGV-UFAM, permitindo
+          sua integração aos ambientes de rede, processamento e suporte existentes sem a necessidade de adaptações não previstas, aquisições complementares ou
+          alterações significativas na arquitetura tecnológica institucional. Os componentes deverão assegurar interoperabilidade com os equipamentos, interfaces,
+          conectores, protocolos e padrões atualmente empregados pela Contratante.
+
+          4.10.           Para fins de comprovação do atendimento às especificações exigidas, os produtos deverão estar acompanhados de documentação técnica oficial do
+          fabricante, incluindo catálogos, manuais, datasheets ou documentos equivalentes que permitam a verificação objetiva de suas características e funcionalidades. A
+          documentação apresentada deverá estar redigida em língua portuguesa ou inglesa e possibilitar a validação das especificações pela equipe responsável pela
+          fiscalização contratual.
+
+          4.11.           A comprovação da conformidade dos produtos com os requisitos estabelecidos neste Termo de Referência ocorrerá mediante análise da
+          documentação técnica apresentada pela Contratada, podendo a Contratante realizar diligências complementares sempre que necessário para confirmação das
+          características dos itens ofertados.
+
+          4.12.         Os produtos fornecidos deverão ser entregues em perfeitas condições de uso, devidamente acondicionados e protegidos contra danos decorrentes
+          de transporte, armazenamento e manuseio. A Contratada será responsável pelo fornecimento, transporte, embalagem, acondicionamento, carga, descarga,
+          entrega e eventual substituição dos materiais que apresentarem defeitos de fabricação, vícios de qualidade, danos de transporte ou incompatibilidade com as
+          especificações exigidas.
+
+
+
+
+4 of 18                                                                                                                                                                   17/12/2026, 16:16
+SEI/SEDE - 67759104 - Termo de Referência - TI - SEI                                               https://sei.ebserh.gov.br/sei/controlador.php?acao=documento_impri...
+
+
+          4.13.         Todos os custos necessários à execução do objeto deverão estar contemplados na proposta comercial da Contratada, incluindo despesas com
+          transporte, frete, seguro, embalagem, tributos, encargos trabalhistas, previdenciários e comerciais, bem como custos relacionados à garantia, reposição,
+          substituição de itens defeituosos e demais despesas necessárias ao fornecimento integral dos bens, não sendo admitida qualquer cobrança adicional durante a
+          execução contratual.
+
+          4.14.          Por fim, os materiais fornecidos deverão apresentar desempenho compatível com sua finalidade, garantindo sua utilização nos ambientes
+          tecnológicos institucionais com segurança, estabilidade e confiabilidade, sem a necessidade de customizações, adaptações ou aquisição de componentes adicionais
+          não previstos nesta contratação.
+
+          4.15.           Requisitos de negócios
+
+          4.16.          Os itens de Tecnologia da Informação e Comunicação (TIC) a ser contratados deverão contribuir para a manutenção da disponibilidade da
+          infraestrutura tecnológica institucional, assegurando a reposição tempestiva de componentes defeituosos, danificados ou indisponíveis, de forma a minimizar
+          impactos nas operações do HUGV-UFAM. A contratação deverá proporcionar condições adequadas para a sustentação dos ambientes de conectividade,
+          processamento e armazenamento de dados, bem como possibilitar a ampliação da capacidade de comunicação da infraestrutura tecnológica sempre que
+          necessário ao adequado funcionamento dos serviços institucionais.
+
+          4.17.         Os itens deverão ainda contribuir para a redução do tempo de indisponibilidade de equipamentos e serviços de TIC, ampliando a confiabilidade e a
+          continuidade operacional dos ambientes tecnológicos utilizados pela Instituição. Espera-se, também, o aumento da vida útil dos equipamentos atualmente em
+          operação, por meio da reposição de componentes compatíveis e da manutenção das condições adequadas de funcionamento da infraestrutura existente.
+
+          4.18.          A contratação deverá reduzir a dependência de aquisições emergenciais para substituição de componentes críticos, promovendo maior
+          previsibilidade no atendimento das demandas de tecnologia da informação e mitigando riscos relacionados à indisponibilidade de recursos tecnológicos essenciais.
+          Como resultado, deverá garantir a continuidade dos serviços assistenciais, administrativos, acadêmicos, de ensino, pesquisa e gestão que dependem diretamente
+          da infraestrutura tecnológica do Hospital.
+
+          4.19.          Além disso, os itens deverão fortalecer a capacidade operacional do Setor de Tecnologia da Informação e Saúde Digital (SETISD), proporcionando
+          melhores condições para a execução das atividades de manutenção corretiva e preventiva dos ativos de TIC, contribuindo para o aumento da eficiência operacional
+          e da disponibilidade dos serviços prestados aos usuários internos e externos da instituição.
+
+          4.20.         Por fim, a contratação deverá estar alinhada às diretrizes estratégicas, objetivos institucionais e iniciativas previstas no Plano Diretor de Tecnologia
+          da Informação e Saúde Digital (PDTIS) 2024-2028 do HUGV-UFAM, apoiando a modernização, a continuidade e a evolução da infraestrutura tecnológica necessária
+          ao suporte das atividades finalísticas e administrativas da organização.
+
+          4.21.           Requisitos legais
+
+          4.22.         A presente contratação deverá observar a Lei nº 13.303, de 30 de junho de 2016, e o Regulamento de Compras e Contratos da HU Brasil - RCC 3.0, a
+          Lei 14.133/2021, bem como demais normas aplicáveis ao regime das empresas estatais.
+
+          4.23.         Adicionalmente, deverão ser observadas, no que couber e quando aplicáveis ao objeto da contratação, as diretrizes e boas práticas relacionadas à
+          contratação de soluções de Tecnologia da Informação e Comunicação, em especial:
+
+                                a)      Instrução Normativa SGD/ME nº 94, de 23 de dezembro de 2022, no que couber, especialmente quanto às diretrizes de planejamento,
+                                contratação e gestão de soluções de TIC;
+
+                                b)      Lei nº 13.709, de 14 de agosto de 2018 (Lei Geral de Proteção de Dados – LGPD), no que se refere ao tratamento, proteção e
+                                confidencialidade de dados pessoais eventualmente envolvidos na execução contratual;
+
+                                c)     Lei Complementar nº 123, de 14 de dezembro de 2006, no que se refere ao tratamento diferenciado e favorecido às microempresas e
+                                empresas de pequeno porte;
+
+                                d)      Normas, políticas e diretrizes de Segurança da Informação e Comunicação vigentes no âmbito da CONTRATANTE.
+
+          4.24.           Requisitos Técnicos
+
+          4.25.           A contratação deverá contemplar o fornecimento dos seguintes componentes:
+
+
+                  Item 1 – Fonte para Mini Computador Dell OptiPlex 3080 Micro
+
+                        Deverá apresentar compatibilidade integral com o modelo Dell OptiPlex 3080 Micro.
+
+
+
+                  Item 2 – Fonte para Mini Computador Positivo POS Master C6400 H3-03840 ME G2
+
+                        Deverá apresentar compatibilidade integral com o modelo informado.
+
+
+
+                  Item 3 – Fonte para Mini Computador Positivo POS Master C6300 H3-03394 MPDG-DF
+
+                        Deverá apresentar compatibilidade integral com o modelo informado.
+
+
+          4.26.           Requisitos temporais
+
+          4.27.           A CONTRATADA deverá observar os prazos e condições temporais estabelecidos abaixo, visando garantir a adequada disponibilização dos itens de
+          TIC:
+
+          4.28.           Prazo de Entrega dos Equipamentos
+
+          4.29.        A CONTRATADA deverá realizar a entrega integral dos materiais em até 30 (trinta) dias corridos, contados do recebimento da Ordem de
+          Fornecimento ou instrumento equivalente.
+
+          4.30.           Recebimento
+
+
+
+
+5 of 18                                                                                                                                                              17/12/2026, 16:16
+SEI/SEDE - 67759104 - Termo de Referência - TI - SEI                                             https://sei.ebserh.gov.br/sei/controlador.php?acao=documento_impri...
+
+
+          4.31.        Os bens serão submetidos à inspeção e verificação de conformidade técnica pela equipe responsável do HUGV-Ufam, podendo ser rejeitados total
+          ou parcialmente caso apresentem desconformidades em relação às especificações exigidas.
+
+          4.32.         Materiais, Embalagem e Transporte
+
+          4.33.        A CONTRATADA deverá disponibilizar todos os meios necessários para o transporte seguro dos produtos até o local de entrega. Os materiais deverão
+          ser acondicionados em embalagens originais do fabricante ou em condições equivalentes que garantam sua integridade física durante o transporte,
+          armazenamento e manuseio. Produtos danificados durante o transporte ou entrega deverão ser imediatamente substituídos sem ônus para a Administração.
+
+          4.34.         Garantia e Substituição
+
+          4.35.          Todos os produtos fornecidos deverão possuir garantia mínima de 12 (doze) meses, contados do recebimento definitivo, abrangendo defeitos de
+          fabricação, falhas de funcionamento, vícios ocultos e problemas de desempenho. A CONTRATADA deverá promover, sem custos adicionais para a Contratante, a
+          substituição de produtos defeituosos ou incompatíveis. Os itens que apresentarem defeitos de fabricação (DOA - Dead on Arrival) deverão ser substituídos em até
+          15 (quinze) dias corridos após a notificação formal. Todos os custos relacionados à garantia, logística reversa, transporte e substituição correrão por conta da
+          CONTRATADA.
+
+          4.36.         Requisitos de Sustentabilidade
+
+          4.37.         Os itens de TIC deverá ser compatível com a arquitetura tecnológica adotada pela CONTRATANTE, garantindo integração, interoperabilidade e
+          padronização com o ambiente existente.
+
+          4.38.         Os critérios de sustentabilidade observarão:
+
+                          • Lei nº 12.305/2010 (Política Nacional de Resíduos Sólidos);
+                          • Lei nº 13.303/2016;
+                          • RCC 3.0;
+                          • Guia Nacional de Contratações Sustentáveis da AGU;
+                          • demais normas ambientais aplicáveis.
+
+          4.39.         A CONTRATADA deverá adotar, sempre que possível:
+
+                          • fornecimento de equipamentos energeticamente eficientes;
+                          • utilização de embalagens recicláveis ou recicladas;
+                          • redução da geração de resíduos eletrônicos;
+                          • destinação ambientalmente adequada de componentes substituídos;
+                          • observância dos mecanismos de logística reversa previstos na legislação vigente;
+                          • cumprimento da Resolução CONAMA nº 401/2008 para pilhas e baterias eventualmente aplicáveis;
+                          • práticas que promovam a redução do impacto ambiental decorrente da fabricação, transporte, utilização e descarte dos produtos fornecidos.
+
+          4.40.        Os materiais fornecidos deverão privilegiar padrões de durabilidade, eficiência energética, sustentabilidade, manutenção simplificada e redução dos
+          impactos ambientais ao longo de seu ciclo de vida.
+
+          4.41.         Apresentação da Proposta
+
+          4.42.         Durante a dispensa de licitação, ao ser convocado, o licitante deverá enviar sua proposta contendo as seguintes informações:
+
+                              I-      Cadastro Nacional da Pessoa Jurídica - CNPJ da empresa que efetivamente vai fornecer o objeto da contratação e as respectivas
+                              Faturas/Notas Fiscais;
+
+                              II -     Nome completo e identificação do responsável pela proposta;
+
+                              III -    Endereços físico e eletrônico e telefone de contato;
+
+                              IV -     Data de emissão e prazo de validade da proposta, que deverá ser de no mínimo 90 dias;
+
+                              V-     Dados bancários da empresa como conta corrente, agência, banco, cidade, e os dados do representante legal da empresa, caso o
+                              mesmo ainda não tenha sido oportunamente informado a título de atualização/informação, junto ao Sistema de Cadastro de Fornecedores -
+                              SICAF;
+
+                              VI -     Descrição detalhada do item;
+
+                              VII -    Quantidade ofertada, com os respectivos valores unitários e total;
+
+          4.43.         A critério do agente de contratação, poderá ser exigido do licitante o envio de proposta consolidada, contendo todos os itens em que se encontre,
+          provisoriamente, em primeiro lugar, de modo a reunir, em um único documento, todas as informações necessárias. Na hipótese de desclassificação ou inabilitação
+          em relação a algum item no qual figure, provisoriamente, em primeiro lugar, caberá ao licitante atualizar sua proposta, mantendo apenas os itens remanescentes.
+
+          4.44.           Deverão constar na(s) proposta(s) os dados bancários das empresas como: conta corrente, agência, banco, cidade e os dados do representante legal
+          da empresa, caso os mesmos ainda não tenham sido oportunamente informados a título de atualização/informação, junto ao Cadastro de fornecedores da HU
+          Brasil. Na falta de tal informação, a Administração poderá solicitá-la em outro momento;
+
+          4.45.         O CNPJ indicado nos documentos e na(s) proposta(s) de preços deverá ser do mesmo estabelecimento da empresa que efetivamente vai fornecer o
+          objeto da presente contratação e a respectiva Fatura/Nota Fiscal;
+
+          4.46.         Destaca-se que os preços ofertados deverão contemplar todos os custos e despesas, tais como: custos diretos e indiretos, tributos, incidentes, taxas
+          de administração, materiais, serviços, encargos fiscais e trabalhistas, embalagem, seguro, lucro, transporte (carga e descarga), mão de obra e demais custos e
+          despesas necessárias ao cumprimento integral do objeto, bem como o do envio das documentações referentes à habilitação e apresentação de propostas.
+
+          4.47.        Fica facultada ao HUGV-Ufam solicitar por diligências, informações adicionais para complemento da proposta, inclusive informações técnicas, como
+          normas técnicas, certificados de boas práticas, informações sobre o emprego correto e seguro do produto, suas características, dentre outros, quando aplicáveis.
+
+          4.48.         Não serão admitidas nem aceitas, ofertas de registro/identificadores com especificações diversas da originalmente solicitadas no certame.
+
+          5.            MODELO DE EXECUÇÃO DO objeto e gestão do processo
+
+
+
+
+6 of 18                                                                                                                                                                 17/12/2026, 16:16
+SEI/SEDE - 67759104 - Termo de Referência - TI - SEI                                           https://sei.ebserh.gov.br/sei/controlador.php?acao=documento_impri...
+
+
+          5.1.          O modelo de gestão, descrevendo como a execução do objeto será acompanhada e fiscalizada pelo HUGV/Ufam, que constará:
+
+          5.2.          Notas de Empenho
+
+          5.3.        Após o cadastramento da dispensa eletrônica e finalizado os trâmites da fase externa da contratação, a unidade contratante emitirá Nota de
+          Empenho em favor do fornecedor contratado para fornecimento dos materiais previstos neste instrumento.
+
+          5.4.           Registra-se que o procedimento padrão do HUGV-Ufam é a emissão de uma Nota de Empenho no mês, por natureza de despesa, para cada
+          fornecedor. Contudo, a unidade contratante poderá, a seu critério, efetuar a emissão de mais de um pedido dentro do mesmo mês, a qualquer tempo, devido a
+          oscilações de consumo ou por situações intempestivas que ensejam demandas adicionais.
+
+          5.5.           A Nota de Empenho e a Ordem de Fornecimento, quando for o caso, deverão respeitar a proposta aprovada, bem como a legislação vigente que
+          trata sobre o tema.
+
+          5.6.          O valor mínimo para emissão de uma Nota de Empenho e Emissão da Ordem de Fornecimento por parte das unidades contratantes será o
+          equivalente a 1% do valor estabelecido no art. 84, inciso II, do RCC 3.0.
+
+          5.7.            Caso o valor máximo registrado na dispensa de licitação não atinja o percentual mencionado no item anterior, a Nota de Empenho contemplará o
+          valor total da dispensa de licitação, observadas a natureza de despesa do bem e respeitados os quantitativos por participante.
+
+          5.8.          A unidade contratante poderá emitir dois tipos de Notas de Empenho para execução das despesas:
+
+                             a)        Empenho Ordinário - Utilizado quando o valor da despesa é conhecido pela administração e será pago em uma única vez.
+
+                             b)        Empenho Global - Utilizado quando o valor da despesa é conhecido pela administração, mas será pago de forma parcelada.
+
+          5.9.          As Notas de Empenho emitidas pelo valor mínimo descrito neste tópico serão do tipo ordinário. As demais Notas de Empenho serão do tipo global.
+
+          5.10.          As Notas de Empenho emitidas continuarão válidas mesmo após o término da vigência da dispensa de licitação, bem como quando inscritas em
+          restos à pagar, quando alterado o exercício financeiro.
+
+          5.11.        A unidade contratante emitirá Nota de Empenho para formalizar a contratação que será encaminhada ao fornecedor juntamente com uma Ordem
+          de Fornecimento, conforme Termo de Referência.
+
+          5.12.         Ordem de Fornecimento
+
+          5.13.         As unidades contratantes enviarão ao fornecedor Ordens de Fornecimento, em que constarão no mínimo as seguintes informações:
+
+                             I-        Identificação da Unidade Solicitante;
+
+                             II -      UASG do Órgão Gerenciador
+
+                             III -     UASG do Órgão Participante e solicitante da Compra
+
+                             IV -      Número da dispensa de licitação;
+
+                             V-        Dados da Nota de Empenho;
+
+                             VI -      Código do Catálogo Padronizado de Materiais do Governo Federal - Catmat;
+
+                             VII -     Código Interno de Padronização da Empresa - Código Ebserh;
+
+                             VIII -    Código Interno do Sistema de Controle - Código AGHUx;
+
+                             IX -      Descrição do Produto,;
+
+                             X-        Valor Unitário do Item;
+
+                             XI -      Quantidade a ser empenhada do item;
+
+                             XII -     Valor total;
+
+                             XIII -    Prazo para Entrega;
+
+                             XIV -     Data Prevista para Entrega;
+
+                             XV -      Endereço, horários e contatos para entrega;
+
+                             XVI -     Informações gerais sobre a execução do objeto e sanções administrativas.
+
+          5.14.          A Ordem de Fornecimento só poderá ser enviada por representantes do (da) SETISD - Setor de Tecnologia e Saúde Digital e/ou UISTI - Unidade de
+          Infraestrutura, Suporte e Segurança de TI.
+
+          5.15.         Os setores/unidades/clínicas e demais profissionais de destino dos produtos não estão autorizados a solicitar pedidos de compras diretamente à
+          contratada.
+
+          5.16.         Após o recebimento da Ordem de Fornecimento, o fornecedor deverá enviar a previsão de entrega dos insumos em até 5 (cinco) dias úteis para o
+          endereço eletrônico setisd.hugv-ufam@hubrasil.gov.br e/ou uisti.hugv-ufam@hubrasil.gov.br, contendo:
+
+                           I-         Número do Documento Fiscal;
+
+                           II -       Data de emissão do Documento Fiscal;
+
+                           III -      Data prevista para entrega.
+
+          5.17.         Nota Fiscal
+
+          5.18.         A contratada deverá emitir notas fiscais de venda de materiais de consumo, devendo encaminhar o Documento Auxiliar da Nota Fiscal Eletrônica
+
+
+
+7 of 18                                                                                                                                                         17/12/2026, 16:16
+SEI/SEDE - 67759104 - Termo de Referência - TI - SEI                                            https://sei.ebserh.gov.br/sei/controlador.php?acao=documento_impri...
+
+
+          (DANFE) para a área que enviou a Ordem de Fornecimento, conforme o modelo de comunicação estabelecido neste Termo de Referência.
+
+          5.19.       Os itens entregues sempre deverão ser acompanhados de Nota Fiscal, que, além dos dados obrigatórios pela legislação vigente, deverá
+          minimamente conter:
+
+                              I-       Número da Ordem de Fornecimento;
+
+                              II -     Nota de Empenho;
+
+                              III -    Número da dispensa de licitação;
+
+                              IV -     Dados bancários para a realização do pagamento (banco, agência e conta corrente);
+
+                              V-       Descrição do item contratado.
+
+          5.20.         A Contratada deverá obrigatoriamente destacar na Nota Fiscal a tributação a ser retida, conforme artigo 2º, § 6º, da Instrução Normativa RFB nº
+          1.234, de 11 de janeiro de 2012.
+
+          5.21.          Adicionalmente, a Nota Fiscal emitida deverá obrigatoriamente expressar os seguintes elementos essenciais:
+
+                              I-       Data de emissão posterior à de emissão da Nota de Empenho;
+
+                              II -     CNPJ e endereço do HUGV/Ufam, conforme emissão da Nota de Empenho;
+
+                              III -  CNPJ da empresa vencedora, que deverá ser o mesmo informado nos documentos de habilitação da licitação que deu origem à Nota
+                              de Empenho.
+
+          5.22.         As informações sobre os lotes e validades deverão constar na Nota Fiscal e precisam convergir com o material entregue. Caso existam divergências, a
+          área responsável pelo envio da Ordem de Fornecimento formalizará junto ao fornecedor a necessidade de Carta de Correção de informações.
+
+          5.23.          Execução do Fornecimento
+
+          5.24.          A execução do objeto compreenderá o fornecimento dos componentes de Tecnologia da Informação e Comunicação (TIC) especificados neste Termo
+          de Referência, observando rigorosamente as características técnicas, quantitativos, prazos e condições estabelecidos no instrumento convocatório e seus anexos.
+
+          5.25.          A contratação será executada por fornecimento integral, mediante emissão de Ordem de Fornecimento pela CONTRATANTE, cabendo à
+          CONTRATADA providenciar a entrega dos materiais no local indicado, devidamente acondicionados, identificados e acompanhados da documentação técnica
+          necessária à comprovação do atendimento das especificações exigidas.
+
+          5.26.         Os produtos deverão ser entregues em suas embalagens originais, preservando sua integridade física e funcional durante as etapas de transporte,
+          armazenamento e manuseio. Todos os custos relacionados ao transporte, seguro, embalagem, carga, descarga e demais despesas necessárias ao fornecimento dos
+          materiais serão de responsabilidade exclusiva da CONTRATADA.
+
+          5.27.          Juntamente com os itens fornecidos, a CONTRATADA deverá disponibilizar as informações necessárias para sua adequada identificação e
+          rastreabilidade, incluindo, quando aplicável, fabricante, modelo, part number, número de série, prazo de garantia e documentação técnica correspondente.
+
+          5.28.         Compete à CONTRATANTE realizar a fiscalização da execução contratual, promover a conferência dos materiais entregues, verificar a conformidade
+          técnica dos produtos e formalizar os procedimentos de recebimento provisório e definitivo.
+
+          5.29.        Compete à CONTRATADA fornecer os materiais em conformidade com as especificações contratadas, substituir prontamente os produtos que
+          apresentarem defeitos, vícios, avarias ou incompatibilidades, bem como prestar o suporte necessário durante todo o período de garantia contratual.
+
+          5.30.          Critérios de aceitação
+
+          5.31.         Somente serão considerados aceitos os produtos que atenderem integralmente aos requisitos técnicos estabelecidos neste Termo de Referência e às
+          especificações apresentadas pela CONTRATADA durante o processo de contratação.
+
+          5.32.          A aceitação dos materiais ficará condicionada à verificação da conformidade dos itens entregues, abrangendo aspectos relacionados à integridade
+          física, compatibilidade técnica, funcionalidade, identificação do fabricante, modelo e part number, quando aplicável, bem como à apresentação da documentação
+          comprobatória exigida.
+
+          5.33.        Serão rejeitados, total ou parcialmente, os materiais que apresentarem divergência em relação ao objeto contratado, incompatibilidade técnica com
+          o ambiente tecnológico da CONTRATANTE, ausência de documentação comprobatória, danos físicos, sinais de uso anterior ou qualquer característica que indique
+          desconformidade com as especificações mínimas estabelecidas.
+
+          5.34.          O pagamento somente será autorizado após a emissão do Termo de Recebimento Definitivo e a comprovação do atendimento integral das exigências
+          contratuais.
+
+          5.35.          Procedimentos de Verificação e Teste
+
+          5.36.           Com a finalidade de assegurar a conformidade dos materiais fornecidos, a CONTRATANTE poderá realizar inspeções, conferências técnicas,
+          diligências e testes de funcionamento compatíveis com a natureza dos itens adquiridos.
+
+          5.37.         As verificações poderão contemplar a análise da documentação técnica do fabricante, a conferência física dos materiais entregues e a validação de
+          compatibilidade com a infraestrutura tecnológica existente.
+
+          5.38.          Quando aplicável, especialmente para componentes de conectividade e infraestrutura de rede, poderão ser realizados testes de reconhecimento dos
+          dispositivos, estabelecimento de enlaces de comunicação, validação de interfaces de rede e verificação de interoperabilidade com os equipamentos atualmente
+          utilizados pelo HUGV-Ufam.
+
+          5.39.          No caso de fontes de alimentação e componentes destinados à manutenção de estações de trabalho ou equipamentos computacionais, poderão ser
+          realizados testes de energização, reconhecimento do componente instalado e verificação do funcionamento adequado do equipamento após a substituição.
+
+          5.40.          A realização dos testes de aceitação não exime a CONTRATADA de suas responsabilidades relativas à garantia dos produtos fornecidos.
+
+          5.41.          Tratamento de Não Conformidade
+
+
+
+
+8 of 18                                                                                                                                                         17/12/2026, 16:16
+SEI/SEDE - 67759104 - Termo de Referência - TI - SEI                                               https://sei.ebserh.gov.br/sei/controlador.php?acao=documento_impri...
+
+
+          5.42.         Qualquer falha, defeito, avaria, incompatibilidade técnica ou desconformidade identificada durante o recebimento dos materiais ou durante o
+          período de garantia deverá ser formalmente registrada pela fiscalização da aquisição do objeto e comunicada à CONTRATADA.
+
+          5.43.          Recebida a notificação, a CONTRATADA deverá adotar as providências necessárias para correção da ocorrência, promovendo, quando necessário, a
+          substituição do material ou o saneamento da irregularidade identificada, sem qualquer ônus para a CONTRATANTE.
+
+          5.44.         O atendimento às solicitações decorrentes de não conformidades deverá ocorrer dentro dos prazos estabelecidos neste Termo de Referência ou, na
+          ausência de previsão específica, nos prazos definidos pela fiscalização da aquisição do objeto, observada a natureza e a criticidade da ocorrência.
+
+          5.45.          Comunicação Entre as Partes
+
+          5.46.         Toda comunicação relacionada à aquisição do objeto contratado deverá ocorrer formalmente entre a CONTRATANTE e a CONTRATADA,
+          preferencialmente por meio de correio eletrônico institucional, Sistema Eletrônico de Informações (SEI), notificações administrativas, ofícios ou outros meios
+          oficialmente admitidos pela Administração.
+
+          5.47.          As comunicações realizadas deverão ser preservadas para fins de rastreabilidade, acompanhamento contratual, fiscalização e eventual instrução
+          processual.
+
+          5.48.          Recebimento Provisório e Definitivo
+
+          5.49.          Recebimento Provisório
+
+          5.50.          O recebimento provisório ocorrerá após a entrega dos materiais, mediante conferência dos quantitativos recebidos, verificação da integridade física
+          das embalagens e análise preliminar da documentação apresentada pela CONTRATADA. Os materiais serão recebidos provisoriamente no prazo de até 5 (cinco)
+          dias úteis após a entrega, mediante conferência:
+
+          5.51.          O recebimento provisório não implica aceitação definitiva do objeto, constituindo apenas reconhecimento de sua entrega física.
+
+          5.52.          Recebimento Definitivo
+
+          5.53.        O recebimento definitivo ocorrerá após a conclusão das verificações técnicas julgadas necessárias pela fiscalização da aquisição do objeto, incluindo
+          a análise das especificações dos produtos, da documentação comprobatória, da compatibilidade com a infraestrutura tecnológica existente e dos testes
+          eventualmente realizados.
+
+          5.54.        Constatada qualquer irregularidade, a CONTRATANTE poderá rejeitar total ou parcialmente os materiais fornecidos, devendo a CONTRATADA
+          promover sua substituição ou regularização, sem prejuízo da aplicação das sanções cabíveis.
+
+          5.55.        A emissão do Termo de Recebimento Definitivo não exclui a responsabilidade da CONTRATADA pelos vícios ocultos, defeitos de fabricação ou
+          problemas de compatibilidade que venham a ser identificados durante o prazo de garantia dos produtos fornecidos.
+
+          6.             MODELO DE GESTÃO DO objeto
+
+          6.1.           A CONTRATADA deve conceder garantia das peças, na forma a seguir:
+
+          6.2.           Os materiais adquiridos devem apresentar garantia mínima de 12 (doze) meses, contados da entrega dos materiais.
+
+          6.3.           A garantia das peças deverá ser cumprida, mesmo após o recebimento definitivo.
+
+          6.4.           O modelo de gestão do contrato tem por finalidade estabelecer os mecanismos de acompanhamento, fiscalização, recebimento, controle e avaliação da
+          execução contratual, assegurando o cumprimento das obrigações assumidas pela CONTRATADA e o atendimento integral da necessidade administrativa que motivou a
+          presente contratação.
+
+          6.5.           A gestão da contratação do objeto será conduzida em observância aos princípios da eficiência, economicidade, transparência, segregação de funções,
+          gestão de riscos e controle dos resultados esperados, em conformidade com a Lei nº 13.303/2016, com o Regulamento de Compras e Contratos da HU Brasil (RCC 3.0),
+          com as normas internas da Ebserh e, subsidiariamente, com as boas práticas aplicáveis às contratações de Tecnologia da Informação e Comunicação.
+
+          6.6.           Por se tratar de aquisição de bens de TIC, a gestão do objeto contratado estará voltada principalmente ao acompanhamento do fornecimento, à verificação
+          da conformidade técnica dos materiais entregues, à validação do atendimento dos requisitos estabelecidos neste Termo de Referência e ao monitoramento das obrigações
+          de garantia assumidas pela CONTRATADA.
+
+          6.7.           Equipe de Gestão e Fiscalização
+
+          6.8.             A gestão e a fiscalização do objeto contratado serão realizadas por equipe formalmente designada pela CONTRATANTE, composta por Gestor do Contrato,
+          Fiscal Técnico, Fiscal Administrativo e Fiscal Requisitante, observadas as atribuições definidas nos normativos internos da Ebserh e na legislação aplicável.
+
+          6.9.           O Gestor do Contrato será responsável pela coordenação das atividades de fiscalização, pelo acompanhamento geral da execução do objeto contratado,
+          pela consolidação das informações produzidas pela equipe de fiscalização e pela adoção das medidas administrativas necessárias ao adequado cumprimento do contrato,
+          incluindo os procedimentos relacionados ao recebimento do objeto, aplicação de penalidades, gestão de riscos e encerramento contratual.
+
+          6.10.           O Fiscal Técnico atuará na verificação da conformidade dos produtos entregues, realizando análises técnicas, conferências de especificações, avaliação da
+          compatibilidade dos materiais com a infraestrutura tecnológica institucional e validação do atendimento dos requisitos estabelecidos neste Termo de Referência. Caberá
+          ainda ao Fiscal Técnico acompanhar eventuais demandas relacionadas à garantia e registrar ocorrências que possam comprometer a adequada execução da contratação.
+
+          6.11.          O Fiscal Administrativo será responsável pelo acompanhamento dos aspectos administrativos e documentais da execução contratual, incluindo a verificação
+          da regularidade fiscal, trabalhista e previdenciária da CONTRATADA, a instrução dos processos de liquidação e pagamento e o controle dos documentos produzidos
+          durante a execução contratual.
+
+          6.12.         O Fiscal Requisitante acompanhará o atendimento da necessidade institucional que deu origem à contratação, auxiliando na verificação da aderência dos
+          produtos fornecidos às necessidades da área demandante e participando dos procedimentos de recebimento e aceitação do objeto.
+
+          6.13.          Gestão de Riscos
+
+          6.14.          Durante a execução contratual deverão ser observados os riscos identificados no Mapa de Gerenciamento de Riscos elaborado para a contratação.
+
+          6.15.          A equipe de gestão e fiscalização deverá monitorar continuamente eventos que possam comprometer o fornecimento dos materiais, o cumprimento dos
+
+
+
+
+9 of 18                                                                                                                                                                 17/12/2026, 16:16
+SEI/SEDE - 67759104 - Termo de Referência - TI - SEI                                                https://sei.ebserh.gov.br/sei/controlador.php?acao=documento_impri...
+
+
+           prazos estabelecidos, a qualidade dos produtos entregues, a compatibilidade técnica dos itens fornecidos ou a adequada execução do objeto contratado.
+
+           6.16.          As ocorrências verificadas deverão ser registradas e tratadas mediante adoção das medidas preventivas e corretivas cabíveis, observando-se as
+           responsabilidades atribuídas às partes e as diretrizes estabelecidas no respectivo Mapa de Riscos.
+
+           6.17.          Obrigações da Contratada
+
+           6.18.          A CONTRATADA deverá fornecer os materiais em conformidade com todas as especificações técnicas estabelecidas neste Termo de Referência, observando
+           os prazos de entrega contratados e garantindo que os produtos sejam novos, sem uso anterior e em perfeitas condições de funcionamento.
+
+           6.19.          Será igualmente responsável pela apresentação da documentação técnica necessária à comprovação das características dos produtos fornecidos, pela
+           substituição dos itens que apresentarem defeitos, vícios de fabricação ou incompatibilidade comprovada, bem como pela manutenção das condições de habilitação
+           exigidas durante toda a execução contratual.
+
+           6.20.         A CONTRATADA deverá ainda colaborar com as atividades de fiscalização, prestar os esclarecimentos solicitados pela Administração, disponibilizar
+           informações sempre que requisitado e manter canal de comunicação adequado para atendimento das demandas relativas à garantia dos produtos.
+
+           6.21.          Obrigações da Contratante
+
+           6.22.         Compete à CONTRATANTE designar formalmente os agentes responsáveis pela gestão e fiscalização do objeto contratado, emitir a Ordem de
+           Fornecimento, realizar o recebimento dos materiais, promover as verificações técnicas e administrativas necessárias e acompanhar a execução contratual até sua conclusão.
+
+           6.23.          Cabe também à CONTRATANTE comunicar formalmente à CONTRATADA quaisquer irregularidades identificadas, promover os registros de fiscalização
+           pertinentes, processar os pagamentos devidos após a verificação do cumprimento das condições contratuais e aplicar as medidas administrativas cabíveis em caso de
+           descumprimento da exexução do objeto contratado.
+
+           6.24.          Recebimento, Liquidação e Pagamento
+
+           6.25.         O pagamento ficará condicionado à emissão do Termo de Recebimento Definitivo e à comprovação do atendimento integral das condições estabelecidas
+           neste Termo de Referência.
+
+           6.26.           A liquidação da despesa dependerá da verificação da conformidade do objeto entregue, da regularidade da CONTRATADA perante os órgãos competentes
+           e da inexistência de pendências relacionadas à execução contratual.
+
+           6.27.          Os procedimentos de recebimento, liquidação e pagamento observarão as normas internas da Ebserh, as disposições contratuais e a legislação vigente
+           aplicável à matéria.
+
+           7.             CRITÉRIOS DE MEDIÇÃO E DE PAGAMENTO
+
+           7.1.           CRITÉRIOS DE MEDIÇÃO
+
+           7.2.           A medição do objeto será realizada por meio da verificação quantitativa e qualitativa dos materiais efetivamente entregues pela CONTRATADA, observando
+           os quantitativos, especificações técnicas, requisitos de compatibilidade e condições de fornecimento estabelecidos neste Termo de Referência.
+
+           7.3.           A MEDIÇÃO COMPREENDERÁ:
+
+                                I-       conferência física dos materiais entregues;
+
+                                II -     verificação da integridade das embalagens e das condições de acondicionamento;
+
+                                III -    conferência dos quantitativos fornecidos;
+
+                                IV -     verificação da identificação de fabricante, modelo, part number e demais informações necessárias à rastreabilidade dos itens;
+
+                                V-       análise da documentação técnica, catálogos, datasheets ou documentos equivalentes;
+
+                                VI -     validação da compatibilidade dos produtos com os requisitos estabelecidos neste Termo de Referência;
+
+                                VII -    realização dos testes técnicos de funcionamento, quando aplicáveis;
+
+                                VIII -   confirmação da garantia ofertada.
+
+           7.4.           O recebimento provisório ocorrerá após a entrega dos materiais e a conferência inicial dos quantitativos e das condições físicas dos produtos.
+
+           7.5.         O recebimento definitivo ocorrerá após a conclusão das verificações técnicas e administrativas realizadas pela equipe designada pela CONTRATANTE,
+           mediante emissão do respectivo Termo de Recebimento Definitivo.
+
+           7.6.           SOMENTE SERÃO CONSIDERADOS PARA FINS DE MEDIÇÃO OS MATERIAIS QUE:
+
+                                a)       tenham sido efetivamente entregues;
+
+                                b)       estejam em conformidade com as especificações técnicas exigidas;
+
+                                c)       tenham sido aceitos pela fiscalização;
+
+                                d)       possuam documentação comprobatória de compatibilidade e garantia quando exigida.
+
+           7.7.           NÃO SERÃO OBJETO DE MEDIÇÃO E PAGAMENTO OS PRODUTOS:
+
+                                a)       entregues em desacordo com as especificações técnicas;
+
+                                b)       incompatíveis com os equipamentos ou infraestrutura indicados neste Termo de Referência;
+
+                                c)       defeituosos, avariados ou com indícios de uso anterior;
+
+                                d)       sem comprovação de procedência ou garantia;
+
+
+
+
+10 of 18                                                                                                                                                                 17/12/2026, 16:16
+SEI/SEDE - 67759104 - Termo de Referência - TI - SEI                                               https://sei.ebserh.gov.br/sei/controlador.php?acao=documento_impri...
+
+
+                               e)       rejeitados pela fiscalização contratual.
+
+           7.8.          CRITÉRIOS DE RECEBIMENTO E ACEITE
+
+           7.9.          O aceite técnico dos materiais observará os requisitos definidos no Estudo Técnico Preliminar e compreenderá, quando aplicável:
+
+           7.10.         Fontes de Alimentação
+
+                           • compatibilidade com os modelos indicados:
+                                 ◦ Dell OptiPlex 3080 Micro;
+                                 ◦ Positivo Master C6400 H3-03840 ME G2;
+                                 ◦ Positivo Master C6300 H3-03394 MPDG-DF;
+                           • funcionamento adequado após instalação;
+                           • ausência de falhas ou incompatibilidades.
+
+           7.11.          Serão rejeitados os produtos que apresentarem divergência de modelo, part number, fabricante, especificação técnica ou desempenho em relação
+           às exigências deste Termo de Referência.
+
+           7.12.         GARANTIA E SUBSTITUIÇÃO
+
+           7.13.         A CONTRATADA será responsável pela substituição dos produtos que apresentarem:
+
+                               I-       defeitos de fabricação;
+
+                               II -     falhas de funcionamento decorrentes de vício do produto;
+
+                               III -    incompatibilidade comprovada com os requisitos estabelecidos neste Termo de Referência;
+
+                               IV -     divergência entre o item entregue e o item contratado.
+
+           7.14.         A substituição deverá ocorrer no prazo máximo de 15 (quinze) dias corridos contados da notificação formal da CONTRATANTE, salvo prazo inferior
+           oferecido pelo fabricante ou pela própria CONTRATADA.
+
+           7.15.         A substituição não acarretará qualquer custo adicional para a CONTRATANTE.
+
+           7.16.         CRITÉRIOS DE PAGAMENTO
+
+           7.16.1.       Recebida a Nota Fiscal ou documento de cobrança equivalente, após o atesto definitivo do documento por parte da Equipe de fiscalização, ocorrerá
+           a liquidação. Para fins de liquidação, a área competente deverá verificar se a nota fiscal ou instrumento de cobrança equivalente apresentado expressa os
+           elementos necessários e essenciais do documento, tais como:
+
+                               a)       data da emissão;
+
+                               b)       dados da nota de empenho;
+
+                               c)       valor a pagar; e
+
+                               d)       eventual destaque do valor de retenções tributárias cabíveis.
+
+           7.16.2.       O pagamento será realizado em parcela única, correspondente aos quantitativos efetivamente recebidos e aceitos pela CONTRATANTE.
+
+           7.16.3.       O prazo para pagamento será de até 30 (trinta) dias contados da data do recebimento definitivo da Nota Fiscal/Fatura devidamente atestada.
+
+           7.16.4.       A Nota Fiscal deverá conter, no mínimo:
+
+                           • identificação da CONTRATADA;
+                           • número da dispensa eletrônica;
+                           • número da nota de empenho;
+                           • descrição detalhada dos itens fornecidos;
+                           • quantitativos entregues;
+                           • valores unitários e totais;
+                           • dados bancários para pagamento.
+
+           7.16.5.         Antes de cada pagamento, a CONTRATANTE realizará a verificação da manutenção das condições de habilitação e regularidade fiscal, trabalhista e
+           previdenciária da CONTRATADA.
+
+           7.16.6.        Havendo erro na apresentação da nota fiscal ou instrumento de cobrança equivalente, ou circunstância que impeça a liquidação da despesa, esta
+           ficará sobrestada até que a contratada providencie as medidas saneadoras, reiniciando-se o processo após a comprovação da regularização da situação, sem ônus
+           ao HUGV-Ufam.
+
+           7.16.7.      A nota fiscal ou instrumento de cobrança equivalente deverá ser obrigatoriamente acompanhado da comprovação da regularidade fiscal, constatada
+           por meio de consulta on-line ao Sicaf ou, na impossibilidade de acesso ao referido Sistema, mediante consulta aos sítios eletrônicos oficiais ou à documentação
+           mencionada no art. 65, inciso II, da RCC 3.0.
+
+           7.16.8.       O HUGV-Ufam realizará consulta ao Sicaf para:
+
+                               I-       Verificar a manutenção das condições de habilitação exigidas;
+
+                               II -     Identificar possível razão que impeça a participação em licitação/contratação no âmbito da Ebserh, como a suspensão temporária de
+                               participação em licitação e impedimento de contratar com a Ebserh, bem como ocorrências impeditivas indiretas.
+
+           7.16.9.        Constatando-se, junto ao Sicaf, a situação de irregularidade da contratada, será providenciada sua notificação, por escrito, para que, no prazo de 5
+           (cinco) dias úteis, regularize sua situação ou, no mesmo prazo, apresente sua defesa. O prazo poderá ser prorrogado uma vez, por igual período, a critério da
+           contratante.
+
+           7.16.10.      Não havendo regularização ou sendo a defesa considerada improcedente, a contratante deverá comunicar aos órgãos responsáveis pela fiscalização
+
+
+
+
+11 of 18                                                                                                                                                              17/12/2026, 16:16
+SEI/SEDE - 67759104 - Termo de Referência - TI - SEI                                                      https://sei.ebserh.gov.br/sei/controlador.php?acao=documento_impri...
+
+
+           da regularidade fiscal quanto à inadimplência da contratada, bem como quanto à existência de pagamento a ser efetuado, para que sejam acionados os meios
+           pertinentes e necessários para garantir o recebimento de seus créditos.
+
+           7.16.11.     Persistindo a irregularidade, a contratante deverá adotar as medidas necessárias à rescisão contratual nos autos do processo administrativo
+           correspondente, assegurada à contratado a ampla defesa.
+
+           7.16.12.      Havendo a efetiva execução do objeto, os pagamentos serão realizados normalmente, até que se decida pela rescisão do instrumento contratual ou
+           equivalente, caso a contratada não regularize sua situação junto ao Sistema de Cadastramento Unificado de Fornecedores - SICAF e demais certidões de
+           regularidade.
+
+           7.16.13.       Os pagamentos serão realizados em conformidade com os produtos efetivamente entregues, até o 30º (trigésimo) dia após o recebimento
+           definitivo da Nota Fiscal, por intermédio de crédito em conta corrente indicados pelos Contratados.
+
+           7.16.14.          Será considerada data do pagamento o dia em que constar como emitida a ordem bancária para pagamento.
+
+           7.16.15.          Não será permitida a antecipação do pagamento antes do cumprimento do objeto.
+
+           7.16.16.       No caso de atraso pela contratante, os valores devidos à contratada serão atualizados monetariamente entre o termo final do prazo de pagamento
+           até a data de sua efetiva realização, mediante aplicação do IPCA/IBGE - Índice Nacional de Preços Consumidor Amplo de correção monetária.
+
+           7.16.17.          Quando do pagamento, será efetuada a retenção tributária prevista na legislação aplicável.
+
+           7.16.18.      Independentemente do percentual de tributo, quando houver, serão retidos na fonte, quando da realização do pagamento, os percentuais
+           estabelecidos na legislação vigente.
+
+           7.16.19.     A contratada regularmente optante pelo Simples Nacional, nos termos da Lei Complementar nº 123/2006, não sofrerá a retenção tributária quanto
+           aos impostos e contribuições abrangidos por aquele regime. No entanto, o pagamento ficará condicionado à apresentação de comprovação, por meio de
+           documento oficial, de que faz jus ao tratamento tributário favorecido previsto na referida Lei Complementar.
+
+           7.16.20.     A HU Brasil não se responsabilizará por qualquer despesa que venha a ser efetuada pela Contratada que porventura não tenha sido acordada na
+           contratação.
+
+           7.17.             SANÇÕES ADMINISTRATIVAS
+
+           7.18.             Comete infração administrativa nos termos da Lei nº 13.303/2016 e do Regulamento de Compras e Contratos da HU Brasil, a empresa vencedora
+           que:
+
+                   7.18.1.         Inexecutar total ou parcialmente qualquer das obrigações assumidas;
+
+                   7.18.2.         Ensejar o retardamento da execução do objeto;
+
+                   7.18.3.         Falhar ou fraudar na execução do objeto;
+
+                   7.18.4.         Comportar-se de modo inidôneo, inclusive com a prática de atos lesivos à EBSERH previstos na Lei nº 12.846/2013;
+
+                   7.18.5.         Não mantiver a proposta;
+
+                   7.18.6.         Convocada dentro do prazo de validade da sua proposta, não aceitar a Nota de Empenho ou instrumento equivalente;
+
+                   7.18.7.         Deixar de entregar a documentação exigida;
+
+                   7.18.8.         Apresentar documentação falsa.
+
+           7.19.          A empresa vencedora que cometer qualquer das infrações discriminadas no item acima ficará sujeita, sem prejuízo da responsabilidade civil e
+           criminal, às seguintes sanções:
+
+                         7.19.1.      Advertência por faltas leves, assim entendidas aquelas que não acarretem prejuízos significativos para o Hospital Universitário Getúlio
+                         Vargas - HUGV-Ufam;
+
+                         7.19.2.        Multa moratória de 0,3% (três décimos por cento) por dia de atraso injustificado sobre o valor da parcela inadimplida, até o limite de 30
+                         (trinta) dias;
+
+                         7.19.3.       Multa moratória de 0,5% (cinco décimos por cento) por dia de atraso injustificado sobre a parcela inadimplida, após o trigésimo dia, até
+                         o limite de 20% (vinte por cento);
+
+                         7.19.4.           Multa compensatória de 20% (vinte por cento) sobre o valor total do empenho, no caso de inexecução total do objeto;
+
+                   7.19.5.         Poderá ser emitida Guia de Recolhimento da União (GRU) para pagamento da multa devida pela Empresa Vencedora.
+
+                   7.19.6.       Em caso de inexecução parcial, a multa compensatória, no mesmo percentual do subitem 8.8.13, será aplicada de forma proporcional à
+                   obrigação inadimplida;
+
+                   7.19.7.      O atraso injustificado acima de 60 (sessenta) dias caracterizará a inexecução parcial ou total do objeto, cabendo a multa compensatória
+                   conforme o subitem 7.21.4;
+
+                   7.19.8.         Suspensão temporária de participação em licitação e impedimento de contratar com HU Brasil, por prazo não superior a 2 (dois) anos.
+
+                   7.19.9.         As sanções previstas nos itens 7.21.1 e 7.21.8 poderão ser aplicadas com as previstas nos itens 7.21.2, 7.21.3 e 7.21.4.
+
+           7.20.             Também ficam sujeitas à penalidade do item 7.21.9 as empresas ou profissionais que:
+
+                                   I-        tenha sofrido condenação definitiva por praticar, por meios dolosos, fraude fiscal no recolhimento de quaisquer tributos;
+
+                                   II -      tenha praticado atos ilícitos visando a frustrar os objetivos da licitação;
+
+                                   III -     demonstre não possuir idoneidade para contratar com a Ebserh em virtude de atos ilícitos praticados;
+
+
+
+
+12 of 18                                                                                                                                                                 17/12/2026, 16:16
+SEI/SEDE - 67759104 - Termo de Referência - TI - SEI                                                            https://sei.ebserh.gov.br/sei/controlador.php?acao=documento_impri...
+
+
+                                  IV -       convocado dentro do prazo de validade da sua proposta ou do prazo de aceite da Nota de Empenho, não celebrar o contrato;
+
+                                  V-         deixar de entregar a documentação exigida para o certame;
+
+                                  VI -       apresentar documentação falsa exigida para o certame;
+
+                                  VII -      ensejar o retardamento da execução do objeto da licitação;
+
+                                  VIII -     não mantiver a proposta;
+
+                                  IX -       falhar ou fraudar na execução do contrato;
+
+                                  X-         comportar-se de modo inidôneo, inclusive com a prática de atos lesivos à Administração Pública previstos na Lei nº 12.846/2013.
+
+           7.21.         A aplicação de qualquer das penalidades previstas realizar-se-á em processo administrativo que assegurará o contraditório e a ampla defesa à
+           Empresa Vencedora, observando-se o procedimento previsto na Lei nº 13.303/2016, no Regulamento de Compras e Contratos da HU Brasil e, subsidiariamente, na
+           Lei nº 9.784/1999.
+
+           7.22.         Caberá apresentação de defesa prévia, a ser apresentada no prazo de 10 (dez) dias úteis, a contar da notificação da instauração do processo
+           administrativo para apuração de descumprimento de obrigação contratual.
+
+           7.23.        A autoridade competente, na aplicação das sanções, levará em consideração a gravidade da conduta do infrator, o caráter educativo da pena, bem
+           como o dano causado à Administração, observado o princípio da proporcionalidade.
+
+           7.24.           As penalidades serão obrigatoriamente registradas no SICAF e informadas ao Cadastro Nacional de Empresas Inidôneas e Suspensas (CEIS) de que
+           trata a Lei nº 12.846/2013.
+
+           8.               FORMA E CRITÉRIOS DE SELEÇÃO DO FORNECEDOR
+
+           8.1.              Forma de Seleção do Fornecedor
+
+           8.2.          A forma de seleção do fornecedor se dará por meio de Dispensa de Licitação, nos termos do art. 84, inciso II, do RCC 3.0. A adoção deste modelo se justifica
+           em razão do referido artigo dispor que as dispensas de licitação serão conduzidas preferencialmente por dispensa eletrônica ou por meio de chamamento público de
+           propostas.
+
+
+           8.3.             Critérios de seleção do Fornecedor
+
+           8.4.           O procedimento será conduzido com base na documentação produzida durante o planejamento da contratação, por meio de Dispensa de Licitação, em
+           sua forma eletrônica, no Portal de Compras do Governo Federal - Compras.gov, de acesso público na internet, de acordo com o art. 6º, inciso VI, do RCC 3.0, com adoção
+           dos seguintes parâmetros:
+
+                                I-         O critério de julgamento será pelo menor preço unitário;
+
+                                II -       O modo de disputa será do tipo "aberto";
+
+                                III -    Será adotada a utilização de 4 (quatro) casas decimais para composição e classificação dos lances, considerando os valores unitários ofertados. Para fins de
+                                lançamentos operacionais das ARPs e/ou Contratos no sistema Contratos.gov, será realizado o arredondamento para 2 (duas) casas decimais do valor total da proposta.
+
+                                IV -       O intervalo mínimo entre os lances será definido conforme o preço estimado de cada item, observando os respectivos percentuais do quadro abaixo:
+             Valor Unitário Referencial do Item    Referencial de Intervalo de Lances (%) Intervalo de Lances que será utilizado (%)
+                   P(est,unit) < R$ 500,00                      0,75 a 1,50                                 0,75
+           R$ 500,00 < P(est,unit) < R$ 100.000,00              0,50 a 0,75                                 0,50
+                 P(est,unit) > R$ 100.000,00                    0,25 a 0,50                                 0,25
+
+           8.5.             A variável "P(est,unit)" é o preço estimado unitário para cada item do Anexo I - Modelos de Proposta e Quantitativos do Objeto.
+
+           8.6.          A adoção do julgamento individual dos itens amplia a competitividade do certame, estimula a participação de um maior número de licitantes e possibilita à
+           Administração obter as propostas economicamente mais vantajosas para cada item, observados os requisitos de qualidade e compatibilidade técnica estabelecidos neste
+           Termo de Referência.
+
+           8.7.             Condições de participação
+
+           8.8.           Poderão participar da licitação as empresas que exerçam atividade econômica compatível com o objeto da contratação, possuam regular credenciamento
+           nos sistemas exigidos para participação do certame e atendam às condições de habilitação previstas no Edital.
+
+           8.9.          Não será admitida a participação de empresas que se encontrem impedidas de contratar com a Administração Pública, suspensas de licitar ou que incorram
+           em quaisquer das hipóteses de vedação previstas na Lei nº 13.303/2016, no RCC 3.0 ou nas normas corporativas da Rede HU Brasil.
+
+           8.9.1.         Os participantes deverão observar ainda as disposições relacionadas à ética, integridade, conflito de interesses, proteção de dados pessoais,
+           sustentabilidade e demais normas institucionais aplicáveis.
+
+           8.10.            Qualificação econômica-financeira
+
+                    8.10.1.        Dispensa-se o requisito de habilitação econômico-financeira com base no § 9º do art. 65 do RCC 3.0. Esse dispositivo estabelece que, nos
+                    casos de aquisições cujos valores se enquadrem nos limites do art. 84, inciso II (para bens e serviços), deverão ser exigidos apenas os requisitos de
+                    habilitação previstos nos incisos I e II do caput do referido artigo, sendo facultada a dispensa dos requisitos constantes dos incisos III a V.
+
+                    8.10.2.          Além disso, o § 9º também admite, nos casos de aquisições de bens para entrega imediata, cujo valor seja superior ao limite estabelecido no
+                    art. 84, inciso II, a dispensa do requisito de habilitação previsto no inciso IV do caput (capacidade econômico-financeira), desde que haja prévia avaliação de
+                    riscos.
+
+                    8.10.3.       Nesse contexto, serão dispensados os requisitos de capacidade econômico-financeira, considerando que nesta contratação, que visa a
+                    aquisição imediata de produtos, não se mostra necessária a exigência de documentos comprobatórios de capacidade econômico-financeira dos licitantes.
+
+                    8.10.4.     Destaca-se também a natureza do objeto da contratação, cujo risco operacional é limitado, diferente da execução de obras, serviços
+                    complexos ou de outras contratações que exigem comprometimento significativo de capital. Desta forma, a comprovação econômico-financeira não se
+
+
+
+
+13 of 18                                                                                                                                                                                      17/12/2026, 16:16
+SEI/SEDE - 67759104 - Termo de Referência - TI - SEI                                                  https://sei.ebserh.gov.br/sei/controlador.php?acao=documento_impri...
+
+
+                   configura essencial para garantir a execução do objeto.
+
+                   8.10.5.       A dispensa da exigência visa ainda ampliar a competitividade e a participação de fornecedores, alinhando-se ao princípio da ampla
+                   concorrência.
+
+                   8.10.6.      Por fim, a dispensa dos requisitos de capacidade econômico-financeira demostra uma decisão adequada e tecnicamente justificável,
+                   observando os princípios de proporcionalidade, eficiência e competitividade.
+
+           8.11.            Qualificação técnica
+
+           8.11.1.       Considerando tratar-se de aquisição de bens de TIC amplamente disponíveis no mercado, a qualificação técnica será exigida em nível compatível com a
+           complexidade do objeto, buscando assegurar que a futura contratada possua experiência prévia no fornecimento de materiais semelhantes.
+
+           8.11.2.        A aptidão da licitante poderá ser comprovada mediante apresentação de um ou mais atestados de capacidade técnica emitidos por pessoas jurídicas de
+           direito público ou privado, demonstrando fornecimento satisfatório de equipamentos, componentes ou materiais de tecnologia da informação com características
+           compatíveis às do objeto desta contratação.
+
+           8.11.3.       Serão aceitos atestados relacionados ao fornecimento de periféricos de informática, peças de reposição para computadores e demais materiais equivalentes
+           compatíveis com a contratação pretendida.
+
+           8.11.4.         Será admitido o somatório de atestados para fins de comprovação da experiência da licitante, podendo a Administração promover diligências destinadas à
+           verificação da autenticidade e da veracidade das informações apresentadas.
+
+           8.11.5.         Quando necessário para validação da proposta, a licitante deverá disponibilizar documentação técnica oficial do fabricante, tais como catálogos, datasheets,
+           fichas técnicas ou documentos equivalentes que permitam comprovar, de forma objetiva, o atendimento das especificações exigidas neste Termo de Referência.
+
+           8.12.            Proposta de preços
+
+           8.12.1.       A proposta comercial deverá ser apresentada de forma clara e completa, contendo a identificação do produto ofertado, respectivo fabricante, marca,
+           modelo e part number, quando aplicável, além dos valores unitários e totais, prazo de entrega e prazo de garantia.
+
+           8.12.2.         A proposta deverá demonstrar de forma inequívoca que os produtos ofertados atendem integralmente às especificações técnicas estabelecidas neste Termo
+           de Referência, sendo de responsabilidade da licitante a correta identificação dos itens ofertados.
+
+           8.12.3.          O CNPJ constante da proposta deverá corresponder ao mesmo estabelecimento responsável pelo fornecimento dos materiais e pela emissão da respectiva
+           Nota Fiscal.
+
+           8.13.            Critérios de aceitabilidade da proposta
+
+           8.13.1.          O orçamento estimado da contratação possuirá caráter sigiloso, nos termos do art. 34 da Lei nº 13.303/2016 e do art. 30 do RCC da Rede HU Brasil.
+
+           8.13.2.         Serão consideradas aceitáveis apenas as propostas que demonstrarem atendimento integral aos requisitos técnicos e comerciais estabelecidos neste Termo
+           de Referência. A Administração poderá solicitar documentação complementar, catálogos, manuais, fichas técnicas ou quaisquer outros elementos que julgar necessários
+           para subsidiar a análise da proposta apresentada.
+
+           8.13.3.       Serão desclassificadas as propostas que apresentarem produtos incompatíveis com as especificações exigidas, informações insuficientes para avaliação,
+           preços manifestamente inexequíveis ou qualquer condição que comprometa a adequada execução do objeto.
+
+           8.13.4.          Da mesma forma, não serão aceitas propostas que apresentem divergência entre as características ofertadas e as características mínimas definidas pela
+           Administração.
+
+           8.14.            Critérios de aceitabilidade técnica
+
+           8.14.1.         Os materiais ofertados deverão apresentar plena compatibilidade com a infraestrutura tecnológica atualmente utilizada pelo HUGV-Ufam, observando-se os
+           requisitos funcionais, técnicos e de interoperabilidade definidos neste Termo de Referência.
+
+           8.14.2.         A comprovação do atendimento dos requisitos técnicos ocorrerá mediante análise da documentação oficial do fabricante e, quando necessário, por meio
+           de diligências ou testes realizados durante a fase de recebimento dos materiais.
+
+           8.14.3.       Somente serão aceitos produtos novos, sem uso anterior, em perfeitas condições de funcionamento, acompanhados de garantia válida e sem indícios de
+           recondicionamento, remanufatura ou reaproveitamento. A Administração poderá rejeitar, a qualquer tempo, produtos cuja compatibilidade, autenticidade ou
+           conformidade técnica não seja devidamente comprovada pela licitante ou pela contratada.
+
+           9.10           Vedações à Contratada
+
+           9.10.1      É vedada a participação ou contratação de empresa que se enquadre nas hipóteses de impedimento previstas na legislação aplicável, bem como a prática de
+           atos que comprometam a lisura do certame, a execução contratual ou os princípios que regem a Administração Pública.
+
+           9.10.2       Também será vedada a utilização do nome, da marca ou da imagem institucional da Rede HU Brasil, da Ebserh ou do HUGV-UFAM para fins publicitários sem
+           prévia autorização formal da Administração.
+
+           9.10.3       A apresentação da proposta implica plena ciência e aceitação das condições estabelecidas no Edital, no Termo de Referência e em seus anexos, não sendo
+           admitida alegação posterior de desconhecimento de suas disposições.
+
+           8.15.            Tratamento diferenciado para ME e EPP
+
+           8.16.        Durante a pesquisa de preços realizada para instrução do presente processo, não foi constatada a existência de, no mínimo, três fornecedores competitivos
+           enquadrados como microempresas ou empresas de pequeno porte sediados local ou regionalmente e aptos a atender integralmente às especificações e condições da
+           contratação.
+
+           8.17.         Dessa forma, não se mostra viável a aplicação de tratamento diferenciado com restrição de participação exclusivamente para ME e EPP, uma vez que tal
+           medida poderia comprometer a competitividade da contratação e a obtenção da proposta mais vantajosa para a Administração.
+
+           8.18.            Ressalta-se que a não adoção do tratamento diferenciado encontra amparo nas exceções previstas nos incisos II e III do art. 49 da Lei Complementar nº
+
+
+
+
+14 of 18                                                                                                                                                                   17/12/2026, 16:16
+SEI/SEDE - 67759104 - Termo de Referência - TI - SEI                                                   https://sei.ebserh.gov.br/sei/controlador.php?acao=documento_impri...
+
+
+           123/2006:
+
+                                    Art. 49. Não se aplica o disposto nos arts. 47 e 48 desta Lei Complementar quando:
+                                    II - não houver um mínimo de 3 (três) fornecedores competitivos enquadrados como
+                                    microempresas ou empresas de pequeno porte sediados local ou regionalmente e
+                                    capazes de cumprir as exigências estabelecidas no instrumento convocatório.
+                                    III - o tratamento diferenciado e simplificado para as microempresas e empresas
+                                    de pequeno porte não for vantajoso para a administração pública ou representar
+                                    prejuízo ao conjunto ou complexo do objeto a ser contratado.
+
+           8.19.         Assim, considerando os resultados obtidos na pesquisa de mercado e a necessidade de assegurar a ampla competitividade e a obtenção da proposta
+           mais vantajosa para a Administração, conclui-se pela não aplicação de restrição de participação exclusiva para microempresas e empresas de pequeno porte nesta
+           Dispensa de Licitação Eletrônica, com fundamento no art. 49, incisos II e III, da Lei Complementar nº 123/2006.
+
+           9.            INDICAÇÃO DO SIGILO DO ORÇAMENTO
+
+           9.1.          A estimativa de preços para a contratação foi acostada aos autos do Processo SEI 23531.009319/2026-45 e será mantida em sigilo, sem prejuízo da
+           divulgação do detalhamento dos quantitativos e das demais informações necessárias para a elaboração das propostas pelos licitantes nos termos do Art. 34 da Lei
+           13.303, de 30 de junho de 2016 e do art. 30, §1º do Regulamento de Compras e Contratos da HU Brasil - RCC 3.0.
+
+           10.           ADEQUAÇÃO ORÇAMENTÁRIA
+
+           10.1.          As despesas decorrentes desta aquisição correrão por conta dos recursos provenientes do Orçamento Geral da União, a cargo do Hospital
+           Universitário Getúlio Vargas - HUGV-Ufam, cujo elemento de despesa específico deverá constar nas respectivas notas de empenho e expressamente indicado no
+           presente processo pela autoridade competente.
+
+           10.2.         A declaração de disponibilidade orçamentária integrará o presente processo de contratação em momento anterior a divulgação da Dispensa
+           Eletrônica.
+
+           11.           POSSIBILIDADE DE SUBCONTRATAÇÃO E PARTICIPAÇÃO DE CONSÓRCIOS
+
+           11.1.          Não será admitida a subcontratação, em observância aos princípios da responsabilidade integral da contratada, da segurança jurídica, da
+           rastreabilidade da execução e da efetividade da fiscalização, tendo em vista que a terceirização parcial comprometeria a uniformidade da execução.
+
+           11.2.         Ademais, considerando as características do objeto, a natureza comum do fornecimento dos bens, a existência de competidores individuais em
+           número suficiente para garantir a competitividade do certame, NÃO SERÁ ADMITIDA a participação de consórcios e cooperativas.
+
+           11.3.         Alteração subjetiva
+
+           11.4.         É admissível a fusão, cisão ou incorporação da Contratada com/em outra pessoa jurídica, desde que sejam observados pela nova pessoa jurídica
+           todos os requisitos de habilitação exigidos na licitação original; sejam mantidas as demais clausulas e condições do contrato; não haja prejuízo a execução do
+           objeto pactuado e haja a anuência expressa da Administração a continuidade do contrato.
+
+           12.           ANEXOS
+
+           12.1.         Anexo - Caso contenha
+
+
+
+           Designação da Equipe de Planejamento: Portaria - SEI 119 (64349265).
+                                                                           Equipe de Planejamento da Contratação:
+
+
+                                                                                  (Assinado eletronicamente)
+                                                                                   Marilene Gomes da Silva
+                                                                             Analista de Tecnologia da Informação
+                                                                                          SETISD/UISTI
+                                                                                    Coordenador (a) da EPC
+
+
+                                                                               (Assinado eletronicamente)
+                                                                                Valmor Jorge Dibo da Silva
+                                                  Chefe da Unidade de Infraestrutura, Suporte e Segurança de Tecnologia da Informação
+                                                                                      SETISD/UISTI
+                                                                            Integrante Demandante da EPC
+
+
+                                                                                  (Assinado eletronicamente)
+                                                                                       Felipe Lira Ferreira
+                                                                             Analista de Tecnologia da Informação
+                                                                                          SETISD/UISTI
+                                                                               Integrante Demandante da EPC
+
+
+                                                                                  (Assinado eletronicamente)
+                                                                                  Amanda Tavares Cavalcanti
+                                                                                   Assistente Administrativo
+                                                                                            SETISD
+                                                                                Integrante Demandante da EPC
+
+
+
+
+15 of 18                                                                                                                                                       17/12/2026, 16:16
+SEI/SEDE - 67759104 - Termo de Referência - TI - SEI                                                    https://sei.ebserh.gov.br/sei/controlador.php?acao=documento_impri...
+
+
+           12.2.   De acordo.
+
+           12.3.   Encaminhe-se à Gerência Administrativa para apreciação.
+
+                                                                                (Assinado eletronicamente)
+                                                                                     Cícero Paes Leite
+                                                                Chefe do Setor de Tecnologia da Informação e Saúde Digital
+                                                                                         217****
+
+
+
+           12.4.   De acordo.
+
+           12.5.   A contratação do serviço em tela se mostra adequada e atende aos objetivos da instituição.
+
+           12.6.   Sendo assim, aprovo o Termo de Referência conforme seus próprios fundamentos.
+
+           12.7.   Encaminhe-se ao Setor de Administração para início da fase de Seleção de Fornecedor.
+
+
+                                                                                 (Assinado eletronicamente)
+                                                                                     Luiz André Mourão
+                                                                                   Gerente Administrativo
+                                                                     Portaria - SEI nº 545, de 30 de setembro de 2025
+
+
+
+
+                                                                       ANEXO I - MODELO DA PROPOSTA DE PREÇO
+                                                   DADOS PROCESSUAIS
+
+                                                   DLE nº:
+                                                   Data:
+                                                   Horário:
+
+
+
+
+                                                   DADOS DA LICITANTE
+
+                                                   Nome:                                             CNPJ:
+                                                   Responsável:                                      E-mail:
+                                                   Endereço:                                         Telefones:
+
+
+
+
+                                                   VALOR GLOBAL DA PROPOSTA
+
+                                                   Descrição                            Valor (R$)
+                                                   A) Valor individual dos materiais
+                                                   Valor global da proposta
+
+                                                       Validade da proposta: ___/ ___/ _____            Data da Proposta: ___/ ___/ _____
+
+                                                                                ____________________________
+                                                                                 Assinatura do responsável legal
+                                                                               Carimbo (ou dados de identificação)
+
+
+
+
+                                                              ANEXO II - MODELO DO TERMO DE RECEBIMENTO PROVISÓRIO
+                                TERMO DE RECEBIMENTO PROVISÓRIO
+
+
+                                Contratante: Hospital Universitário Getúlio Vargas/UASG: 155018
+
+
+                                Endereço: Rua Tomás de Vila Nova, número 300 – Centro CEP:69020 - 545, Manaus-AM, Brasil
+
+
+                                Dispensa Eletrônica:
+
+
+                                Nota de Empenho:
+
+
+                                Fornecedor:
+
+
+                                Nota Fiscal: Data do recebimento provisório:
+
+
+                                Objeto: Marca: QTD de volume(s) recebido(s):
+
+
+                                CHECK LIST
+
+
+
+
+16 of 18                                                                                                                                                   17/12/2026, 16:16
+SEI/SEDE - 67759104 - Termo de Referência - TI - SEI                                                             https://sei.ebserh.gov.br/sei/controlador.php?acao=documento_impri...
+
+
+
+                                          1 – Recebimento do bem.
+
+                                          ( ) O Bem foi recebido Sem Conferência Interna dos Volumes (caixa          1.1– O valor da Nota Fiscal está de acordo com a Nota de
+                                                                                                                     Empenho?
+                                          fechada, conferência somente no ato da instalação do equipamento a
+                                          ser realizado pela equipe técnica/setor solicitante e fornecedor) .
+                                                                                                                     Sim ( ) Não ( )
+                                          ( ) Com conferência do material .
+
+
+                                          1.2 – Existe alguma pendência identificada no recebimento provisório
+                                                                                                                     1.3 – Existe solução acordada para a pendência?
+                                          dos bens?
+                                                                                                                     Sim ( ) Não ( ) Não se aplica ( )
+                                          (caixa aberta, amassada e etc...)
+                                                                                                                     Se “sim”, qual(is)?
+                                          Sim ( ) Não ( ) Se “sim”, qual(is)?
+
+
+
+
+                                                                                                      Assinaturas:
+
+                                                                                                _______________________
+                                                                                          (ASSINATURA DO REPRESENTANTE DA TI)
+
+
+
+                                                                                               ________________________
+                                                                                (ASSINATURA DO REPRESENTANTE DA UNIDADE DE PATRIMÔNIO)
+
+
+
+                                                                                           ___________________________
+                                                                           (ASSINATURA DO REPRESENTANTE DO DEMANDANTE DA SOLICITAÇÃO)
+
+
+
+
+                                                                        ANEXO III - MODELO DO TERMO DE RECEBIMENTO DEFINITIVO
+           TERMO DE RECEBIMENTO DEFINITIVO
+
+
+           Contratante: Hospital Universitário Getúlio Vargas
+
+
+           Endereço: Rua Tomás de Vila Nova, número 300 – Centro CEP:69020 - 545, Manaus-AM
+
+
+           Dispensa Eletrônica:
+
+
+           Nota de Empenho:
+
+
+           Fornecedor:
+
+
+           Nota Fiscal: Data do recebimento definitivo:
+
+
+           Objeto: Marca:
+
+
+           CHECK LIST
+
+
+                                                                                                                            1.1 – o bem necessita de instalação?
+           1 – A especificação técnica do bem atende as condições do TR? (tamanho, qtd, documentos apresentados,
+           marca, modelo)                                                                                                   ( ) Sim ( ) Não ( ) Não se aplica
+           ( ) Sim ( ) Não
+
+
+                                                                                                                            1.3 – todos os acessórios, foram conferidos e testados e documentos exigidos
+           1.2 – O bem foi testado e está funcionando?
+                                                                                                                            entregues?
+           ( ) Sim ( ) Não
+                                                                                                                            ( ) Sim ( ) Não
+
+
+           1.4 - Os treinamentos operacionais foram executados?                                                             1.5 - Existe alguma pendência no recebimento definitivo?
+
+           ( ) Sim Não ( )                                                                                                  ( ) Sim Não ( )
+
+                                                                                                                            Solução acordada: .............................................................
+
+
+
+
+                                                                                                      Assinaturas:
+
+                                                                                                _______________________
+                                                                                          (ASSINATURA DO REPRESENTANTE DA TI)
+
+
+
+                                                                                               ________________________
+                                                                                (ASSINATURA DO REPRESENTANTE DA UNIDADE DE PATRIMÔNIO)
+
+
+
+
+17 of 18                                                                                                                                                                                                      17/12/2026, 16:16
+SEI/SEDE - 67759104 - Termo de Referência - TI - SEI                                              https://sei.ebserh.gov.br/sei/controlador.php?acao=documento_impri...
+
+
+
+
+                                                                               ___________________________
+                                                               (ASSINATURA DO REPRESENTANTE DO DEMANDANTE DA SOLICITAÇÃO)
+
+
+
+
+                      Documento assinado eletronicamente por Amanda Tavares Cavalcanti, Assistente Administrativo, em 01/12/2026, às 15:37, conforme horário oficial de Brasília,
+                      com fundamento no art. 6º, caput, do Decreto nº 8.539, de 8 de outubro de 2015.
+
+
+                      Documento assinado eletronicamente por Marilene Gomes Da Silva, Analista de Tecnologia da Informação, em 01/12/2026, às 15:41, conforme horário oficial
+                      de Brasília, com fundamento no art. 6º, caput, do Decreto nº 8.539, de 8 de outubro de 2015.
+
+
+                      Documento assinado eletronicamente por Felipe Lira Ferreira, Analista de Tecnologia da Informação, em 01/12/2026, às 15:50, conforme horário oficial de
+                      Brasília, com fundamento no art. 6º, caput, do Decreto nº 8.539, de 8 de outubro de 2015.
+
+
+                      Documento assinado eletronicamente por Cicero Paes Leite, Chefe de Setor, em 01/12/2026, às 15:54, conforme horário oficial de Brasília, com fundamento no
+                      art. 6º, caput, do Decreto nº 8.539, de 8 de outubro de 2015.
+
+
+                      Documento assinado eletronicamente por Valmor Jorge Dibo da Silva, Analista de Tecnologia da Informação, em 02/12/2026, às 15:09, conforme horário oficial
+                      de Brasília, com fundamento no art. 6º, caput, do Decreto nº 8.539, de 8 de outubro de 2015.
+
+
+                      Documento assinado eletronicamente por Luiz Andre Mourao, Gerente, em 05/12/2026, às 15:40, conforme horário oficial de Brasília, com fundamento no art.
+                      6º, caput, do Decreto nº 8.539, de 8 de outubro de 2015.
+
+
+
+                     A autenticidade deste documento pode ser conferida no site https://sei.ebserh.gov.br/sei/controlador_externo.php?
+                     acao=documento_conferir&id_orgao_acesso_externo=0, informando o código verificador 67759104 e o código CRC 34BDFA62.
+
+
+
+
+              Referência: Processo nº 23531.014509/2026-84 SEI nº 67759104
+
+
+
+
+18 of 18                                                                                                                                                                17/12/2026, 16:16
+

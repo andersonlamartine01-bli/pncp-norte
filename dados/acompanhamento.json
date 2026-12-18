@@ -5,7 +5,7 @@
   "cnpj": "01612675000154",
   "ano": 2026,
   "seq": 22,
-  "encerramento": "2026-12-10T09:00:00"
+  "encerramento": "2026-12-31T08:00:00"
  },
  {
   "controle": "04197166000109-1-000110/2026",
@@ -622,5 +622,85 @@
   "ano": 2027,
   "seq": 1,
   "encerramento": "2027-01-12T11:00:00"
+ },
+ {
+  "controle": "15126437000305-1-005154/2026",
+  "nome": "EMPRESA BRASILEIRA DE SERVICOS HOSPITALARES - EBSERH 51/2026",
+  "cnpj": "15126437000305",
+  "ano": 2026,
+  "seq": 5154,
+  "encerramento": "9999"
+ },
+ {
+  "controle": "04332995000149-1-000072/2026",
+  "nome": "MUNICIPIO DE CAREIRO 014/2026",
+  "cnpj": "04332995000149",
+  "ano": 2026,
+  "seq": 72,
+  "encerramento": "9999"
+ },
+ {
+  "controle": "14345748000130-1-000003/2027",
+  "nome": "CONSELHO REGIONAL DE MEDICINA DO ESTADO DO ACRE 5/2027",
+  "cnpj": "14345748000130",
+  "ano": 2027,
+  "seq": 3,
+  "encerramento": "9999"
+ },
+ {
+  "controle": "63761902000160-1-000170/2026",
+  "nome": "MUNICIPIO DE CANDEIAS DO JAMARI 034/2026",
+  "cnpj": "63761902000160",
+  "ano": 2026,
+  "seq": 170,
+  "encerramento": "2027-01-12T10:00:00"
+ },
+ {
+  "controle": "00733062000102-1-000575/2026",
+  "nome": "FUNDO ESTADUAL DE SAUDE 602/2026",
+  "cnpj": "00733062000102",
+  "ano": 2026,
+  "seq": 575,
+  "encerramento": "2026-12-23T08:00:00"
+ },
+ {
+  "controle": "05705777000175-1-000021/2026",
+  "nome": "CAMARA MUNICIPAL DE OURO PRETO DO OESTE 08/2026",
+  "cnpj": "05705777000175",
+  "ano": 2026,
+  "seq": 21,
+  "encerramento": "2026-12-24T08:00:00"
+ },
+ {
+  "controle": "03693136000112-1-000032/2026",
+  "nome": "SUPERINTENDENCIA DE GESTAO DOS GASTOS PUBLICOS ADMINISTRATIVOS 208/2026",
+  "cnpj": "03693136000112",
+  "ano": 2026,
+  "seq": 32,
+  "encerramento": "9999"
+ },
+ {
+  "controle": "10571912000177-1-000021/2026",
+  "nome": "INSTITUTO DE PREVIDENCIA DE IRANDUBA - INPREVI 003/2026",
+  "cnpj": "10571912000177",
+  "ano": 2026,
+  "seq": 21,
+  "encerramento": "2026-12-22T10:30:00"
+ },
+ {
+  "controle": "01612675000154-1-000023/2026",
+  "nome": "MUNICIPIO DE PACARAIMA 21/2026",
+  "cnpj": "01612675000154",
+  "ano": 2026,
+  "seq": 23,
+  "encerramento": "2027-01-05T09:00:00"
+ },
+ {
+  "controle": "63761977000141-1-000077/2026",
+  "nome": "MUNICIPIO DE RIO CRESPO 025/2026",
+  "cnpj": "63761977000141",
+  "ano": 2026,
+  "seq": 77,
+  "encerramento": "9999"
  }
 ]

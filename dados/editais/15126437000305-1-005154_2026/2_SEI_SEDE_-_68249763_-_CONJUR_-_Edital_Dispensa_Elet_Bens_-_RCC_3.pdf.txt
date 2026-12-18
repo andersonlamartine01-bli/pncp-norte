@@ -1,0 +1,959 @@
+SEI/SEDE - 68249763 - CONJUR - Edital Dispensa Elet Bens - RCC 3.0                              https://sei.ebserh.gov.br/sei/controlador.php?acao=documento_impri...
+
+
+
+
+                                                HOSPITAL UNIVERSITÁRIO GETÚLIO VARGAS DA UNIVERSIDADE FEDERAL DO AMAZONAS
+                                                               Rua Tomás de Vila Nova, número 300 - Bairro Centro
+                                                                           Manaus-AM, CEP 69020-545
+                                                                       - https://hugv-ufam.hubrasil.gov.br
+
+             CONJUR - Edital Dispensa Elet Bens - RCC 3.0
+
+             CONJUR - Edital - Dispensa - Bens - RCC 3.0 - atualizado em 15/01/2026
+
+
+
+                                                                      EDITAL DE AVISO DE DISPENSA ELETRÔNICA Nº 51/2026
+                                                                       (Processo administrativo nº 23531.014509/2026-84)
+
+             OBJETO: Fornecimento de componentes de Tecnologia da Informação destinados à manutenção, reposição e sustentação da infraestrutura tecnológica
+             do Hospital Universitário Getúlio Vargas da Universidade Federal do Amazonas (HUGV-Ufam, conforme especificações e demais condições estabelecidas
+             neste instrumento.
+
+             CRITÉRIO DE JULGAMENTO: menor preço por item
+
+             EXCLUSIVIDADE ME/EPP/EQUIPARADAS: não
+
+             MARGEM DE PREFERÊNCIA PARA ALGUM ITEM: não
+
+             DATA DA SESSÃO PÚBLICA: 28/12/2026
+
+             HORÁRIO DA SESSÃO PÚBLICA: 09:00 (Horário de Brasília)
+
+             LOCAL: www.gov.br/compras
+
+             UASG:155018
+
+
+
+
+             A Empresa Brasileira de Serviços Hospitalares – Ebserh, unidade Hospital Universitário Getúlio Vargas (HUGV/UFAM), sediado(a) na Rua Tomás de Vila
+             Nova, nº 300 - Centro - Manaus - AM - CEP 69020-545, CNPJ 15.126.437/0011-15, UG-155018, na pessoa do Agente de Contratação/Comissão de
+             Contratação designado pela Portaria constante dos autos, torna público para conhecimento dos interessados que na data, horário e local acima
+             indicados realizará Dispensa Eletrônica, com fundamento no art. 84, inciso II, do Regulamento de Compras e Contratos da Ebserh, versão 3.0 (RCC 3.0),
+             aprovado por meio da Resolução n.º 297/2025 do Conselho de Administração, nos termos do que dispõe esse regulamento, a Lei n.º 13.303, de 30 de
+             junho de 2016, o Decreto n.º 8.945, de 27 de dezembro de 2016, a Lei n.º 14.133, de 1º de abril de 2021 (aplicada em razão da adequação da etapa
+             externa ao sistema de dispensa eletrônica disponível no âmbito do Governo Federal), a Instrução Normativa SEGES/ME n.º 67, de 8 de julho de 2021.
+
+             1.              OBJETO
+
+             1.1.          O objeto do presente Aviso de Dispensa Eletrônica é a escolha da proposta mais vantajosa, por dispensa de licitação, para o fornecimento
+             de componentes de Tecnologia da Informação destinados à manutenção, reposição e sustentação da infraestrutura tecnológica do Hospital Universitário
+             Getúlio Vargas da Universidade Federal do Amazonas (HUGV-Ufam), conforme condições, quantidades e exigências estabelecidas neste Edital e seus
+             anexos.
+
+             1.2.            A contratação contém 03 (três) itens, conforme especificado no Termo de Referência.
+
+             2.              RECURSOS ORÇAMENTÁRIOS
+
+             2.1.           As despesas para atender a esta contratação estão programadas em dotação orçamentária própria, prevista no orçamento da União para
+             o exercício de 2026, na classificação abaixo:
+
+              Gestão/Unidade: 26443/155018
+
+              Fonte: 1002A004QY
+
+              Programa de Trabalho: 234182
+
+              Elemento de Despesa: 339030-17 MATERIAL DE TIC
+
+              PI: IAM60000000
+
+
+             3.              PARTICIPAÇÃO NA DISPENSA ELETRÔNICA
+
+             3.1.         A participação na presente dispensa eletrônica ocorrerá por meio do Sistema de Dispensa Eletrônica, ferramenta informatizada integrante
+             do Sistema de Compras do Governo Federal – Compras.gov.br, disponível no Portal de Compras do Governo Federal, no endereço eletrônico
+             www.gov.br/compras.
+
+                    3.1.1.       O procedimento será divulgado no Compras.gov.br e no Portal Nacional de Contratações Públicas - PNCP, e encaminhado
+                    automaticamente aos fornecedores registrados no Sistema de Cadastramento Unificado de Fornecedores - Sicaf, por mensagem eletrônica, na
+                    correspondente linha de fornecimento que pretende atender.
+
+                    3.1.2.         O Compras.gov.br poderá ser acessado pela web ou pelo aplicativo Compras.gov.br.
+
+                    3.1.3.        O fornecedor é o responsável por qualquer transação efetuada diretamente ou por seu representante no Sistema de Dispensa
+                    Eletrônica, não cabendo ao provedor do Sistema ou ao órgão entidade promotor do procedimento a responsabilidade por eventuais danos
+                    decorrentes de uso indevido da senha, ainda que por terceiros não autorizados.
+
+
+
+
+1 of 11                                                                                                                                                    17/12/2026, 16:15
+SEI/SEDE - 68249763 - CONJUR - Edital Dispensa Elet Bens - RCC 3.0                                https://sei.ebserh.gov.br/sei/controlador.php?acao=documento_impri...
+
+
+             3.2.        Será concedido tratamento favorecido para as microempresas e empresas de pequeno porte, para as sociedades cooperativas
+             mencionadas no art. 34 da Lei n.º 11.488/2007 - quando permitida a sua participação -, para o agricultor familiar, o produtor rural pessoa física e para o
+             microempreendedor individual - MEI, nos limites previstos da Lei Complementar n.º 123/2006.
+
+                    3.2.1.        O tratamento favorecido estabelecido na Lei Complementar n.º 123/2006 somente será aplicável ao item/grupo cujo valor estimado
+                    não seja superior à receita bruta máxima admitida para fins de enquadramento como empresa de pequeno porte, que é de R$ 4.800.000,00
+                    (quatro milhões e oitocentos mil reais), nos termos do art. 3º, inciso II, da Lei Complementar n.º 123/2006, sendo que nas contratações com prazo
+                    de vigência superior a 1 (um) ano, será considerado o valor anual do contrato (Acórdão 1193/2024-TCU-Plenário).
+
+             3.3.              Não poderá participar desta seleção:
+
+                    3.3.1.              aquele que não atenda às condições deste Edital e seu(s) anexo(s);
+
+                    3.3.2.        estrangeiros que não tenham representação legal no Brasil com poderes expressos para receber citação e responder administrativa
+                    ou judicialmente;
+
+                    3.3.3.              empresa que se enquadre em alguma das vedações previstas no art. 70 do RCC 3.0 e na Lei de Diretrizes Orçamentárias, quais
+                    sejam:
+
+                             3.3.3.1.         suspensa no âmbito da Rede Ebserh;
+
+                             3.3.3.2.         declarada inidônea pela União, por Estado ou pelo Distrito Federal, enquanto perdurarem os efeitos da sanção;
+
+                             3.3.3.3.         impedida de licitar e de contratar com a União;
+
+                             3.3.3.4.         constituída por sócio de empresa que estiver suspensa, impedida ou declarada inidônea;
+
+                             3.3.3.5.         cujo administrador seja sócio de empresa suspensa, impedida ou declarada inidônea;
+
+                             3.3.3.6.      constituída por sócio que tenha sido sócio ou administrador de empresa suspensa, impedida ou declarada inidônea, no
+                             período dos fatos que deram ensejo à sanção;
+
+                             3.3.3.7.      cujo administrador tenha sido sócio ou administrador de empresa suspensa, impedida ou declarada inidônea, no período dos
+                             fatos que deram ensejo à sanção;
+
+                             3.3.3.8.      que tiver, nos seus quadros de diretoria, pessoa que participou, em razão de vínculo de mesma natureza, de empresa
+                             declarada inidônea;
+
+                             3.3.3.9.         cujo administrador ou sócio seja empregado, servidor cedido ou em exercício na Ebserh;
+
+                             3.3.3.10.        cujo administrador ou sócio detentor de mais de 5% (cinco por cento) do capital social seja integrante de órgão estatutário da
+                             Ebserh;
+
+                             3.3.3.11.    cujo administrador ou sócio detentor de mais de 5% (cinco por cento) do capital social seja integrante do Ministério da
+                             Educação ou de Instituições Federais de Ensino Superior e congêneres signatárias de contratos de gestão com a Ebserh.
+
+                    3.3.4.              organizações da Sociedade Civil de Interesse Público - OSCIP, atuando nessa condição;
+
+                    3.3.5.              pessoas jurídicas reunidas em consórcio;
+
+                    3.3.6.              empresa consorciada, isoladamente ou por meio de mais de um consórcio;
+
+                    3.3.7.              sociedades cooperativas.
+
+                    3.3.8.              pessoas físicas.
+
+             3.4.              As vedações previstas no item 3.3.3 aplicam-se ainda:
+
+                    3.4.1.              à contratação, como pessoa física, e à participação em procedimentos licitatórios na condição de fornecedor, dos seguintes agentes:
+
+                             3.4.1.1.         integrantes de órgão estatutário;
+
+                             3.4.1.2.         empregados da Ebserh;
+
+                             3.4.1.3.         servidores cedidos ou em exercício na Ebserh;
+
+                             3.4.1.4.         integrantes do Ministério da Educação;
+
+                             3.4.1.5.         integrantes de Instituições Federais de Ensino e congêneres signatárias de contratos de gestão com a Ebserh.
+
+                    3.4.2.              àqueles que possuam relação de parentesco, até o terceiro grau civil, com:
+
+                             3.4.2.1.         integrantes de órgãos estatutários da Ebserh;
+
+                             3.4.2.2.        empregados, servidores cedidos ou em exercício na Ebserh cujas atribuições envolvam a atuação na área responsável pela
+                             licitação ou estejam envolvidos no respectivo processo de contratação;
+
+                             3.4.2.3.         autoridades do Ministério da Educação;
+
+                             3.4.2.4.         autoridades das Instituições Federais de Ensino Superior e congêneres signatárias de contratos de gestão com a Ebserh.
+
+                    3.4.3.       àqueles cujo proprietário, ainda que na condição de sócio, tenha terminado seu prazo de gestão ou rompido seu vínculo com a
+                    Ebserh há menos de 6 (seis) meses.
+
+             3.5.             As vedações previstas no item 3.3.3 serão também aplicadas ao fornecedor que atue em substituição a outra pessoa, física ou jurídica,
+             com o intuito de burlar a efetividade da sanção a ela aplicada, inclusive a sua controladora, controlada ou coligada, desde que devidamente comprovado
+             o ilícito ou a utilização fraudulenta da personalidade jurídica do fornecedor.
+
+
+
+
+2 of 11                                                                                                                                                             17/12/2026, 16:15
+SEI/SEDE - 68249763 - CONJUR - Edital Dispensa Elet Bens - RCC 3.0                              https://sei.ebserh.gov.br/sei/controlador.php?acao=documento_impri...
+
+
+             3.6.          Será verificado o enquadramento dos fornecedores como parte relacionada para o fim de aplicação da Política de Transações com Partes
+             Relacionadas da Ebserh, disponível em www.gov.br/ebserh.
+
+             3.7.        Ao participar da seleção, o fornecedor declara estar ciente de que deve observar o Código de Ética e Conduta da rede Ebserh, disponível
+             em www.gov.br/ebserh.
+
+             4.                orçamento estimado
+
+             4.1.              O orçamento estimado da presente contratação será de caráter sigiloso.
+
+             4.2.          O valor estimado para a contratação será tornado público apenas e imediatamente após o encerramento do envio de lances, sem prejuízo
+             da divulgação do detalhamento dos quantitativos e das demais informações necessárias à elaboração das propostas.
+
+             4.3.              O caráter sigiloso do orçamento estimado para a contratação não prevalecerá para os órgãos de controle interno e externo.
+
+             5.                INGRESSO NA DISPENSA ELETRÔNICA E CADASTRAMENTO DA PROPOSTA INICIAL
+
+             5.1.              O ingresso do fornecedor na disputa da dispensa eletrônica se dará com o cadastramento de sua proposta inicial, na forma desta seção.
+
+             5.2.         O fornecedor interessado, após a divulgação deste Edital, encaminhará, exclusivamente por meio do Sistema de Dispensa Eletrônica, a
+             proposta com a descrição do objeto ofertado, a marca do produto, quando for o caso, e o preço, até a data e o horário estabelecidos para abertura do
+             procedimento.
+
+             5.3.              Todas as especificações do objeto contidas na proposta, em especial o preço ou o desconto ofertado, vinculam a futura Contratada.
+
+             5.4.          Nos valores propostos estarão inclusos todos os custos operacionais, encargos previdenciários, trabalhistas, tributários, comerciais e
+             quaisquer outros que incidam direta ou indiretamente na execução do objeto.
+
+                     5.4.1.       A proposta deverá conter declaração de que compreende a integralidade dos custos para atendimento dos direitos trabalhistas
+                     assegurados na Constituição Federal, nas leis trabalhistas, nas normas infralegais, nas convenções coletivas de trabalho e nos termos de
+                     ajustamento de conduta vigentes na data de entrega das propostas.
+
+                     5.4.2.         Os preços ofertados, tanto na proposta inicial, quanto na etapa de lances, serão de exclusiva responsabilidade do fornecedor, não
+                     lhe assistindo o direito de pleitear qualquer alteração, sob alegação de erro, omissão ou qualquer outro pretexto.
+
+             5.5.         Se o regime tributário da empresa implicar o recolhimento de tributos em percentuais variáveis, a cotação adequada será a que
+             corresponde à média dos efetivos recolhimentos da empresa nos últimos doze meses.
+
+             5.6.           Independentemente do percentual de tributo inserido na proposta, no pagamento serão retidos na fonte os percentuais estabelecidos na
+             legislação vigente.
+
+             5.7.         Na hipótese de a execução contratual estar sujeita à aplicação de normas tributárias que impliquem alteração, extinção, desoneração ou
+             reoneração de tributos, as propostas de preços deverão considerar as alíquotas vigentes na data de sua apresentação.
+
+                     5.7.1.         A pedido do fornecedor, o preço contratado poderá ser revisto, nos termos dos arts. 106, inciso II, 196, § 1º, e 206, inciso I, do RCC
+                     3.0, após a efetiva majoração ou reoneração das alíquotas.
+
+                     5.7.2.       O preço registrado/contratado poderá ser revisto em favor da Ebserh após a efetiva redução das alíquotas ou instituição de
+                     desoneração tributária com repercussão nos preços contratados.
+
+             5.8.          A apresentação das propostas implica obrigatoriedade do cumprimento das disposições nelas contidas, em conformidade com o que
+             dispõe o Termo de Referência, assumindo o proponente o compromisso de fornecer os bens e de substituir aqueles com avarias, defeitos ou fora das
+             especificações.
+
+             5.9.              O prazo de validade da proposta não será inferior a 90 (noventa) dias, a contar da data de sua apresentação.
+
+             5.10.           No cadastramento da proposta inicial, o fornecedor deverá, também, assinalar Termo de Aceitação, em campo próprio do sistema
+             eletrônico, relativo às seguintes declarações:
+
+                     5.10.1.         que inexistem fatos impeditivos para sua habilitação no certame, ciente da obrigatoriedade de declarar ocorrências posteriores;
+
+                     5.10.2.         está ciente e concorda com as condições contidas neste edital e seus anexos;
+
+                     5.10.3.         que se responsabiliza pelas transações que forem efetuadas no sistema, assumindo-as como firmes e verdadeiras;
+
+                     5.10.4.       não emprega menor de 18 anos em trabalho noturno, perigoso ou insalubre e não emprega menor de 16 anos, salvo menor, a partir
+                     de 14 anos, na condição de aprendiz, nos termos do art. 7º, XXXIII, da Constituição;
+
+                     5.10.5.         não possui, em sua cadeia produtiva, empregados executando trabalho degradante ou forçado, observando o disposto nos incisos III
+                     e IV do art. 1º e no inciso III do art. 5º da Constituição Federal;
+
+             5.11.          O fornecedor organizado em cooperativa - quando permitida a sua participação - deverá declarar, ainda, em campo próprio do sistema
+             eletrônico, que cumpre os seguintes requisitos:
+
+                     5.11.1.       a constituição e o funcionamento da cooperativa observam as regras estabelecidas na legislação aplicável, em especial a Lei n.º
+                     5.764/1971, a Lei n.º 12.690/2012, e a Lei Complementar n.º 130/2009;
+
+                     5.11.2.     a cooperativa apresenta demonstrativo de atuação em regime cooperado, com repartição de receitas e despesas entre os
+                     cooperados;
+
+                     5.11.3.         qualquer cooperado, com igual qualificação, é capaz de executar o objeto contratado, vedado à Ebserh indicar nominalmente
+                     pessoas;
+
+                     5.11.4.       o objeto da dispensa de licitação se refere, em se tratando de cooperativas enquadradas na Lei n.º 12.690/2012, a serviços especializados
+                     constantes do objeto social da cooperativa, a serem executados de forma complementar à sua atuação.
+
+             5.12.             O fornecedor deverá declarar em campo próprio do sistema se o produto ofertado é manufaturado nacional beneficiado por um dos
+
+
+
+3 of 11                                                                                                                                                             17/12/2026, 16:15
+SEI/SEDE - 68249763 - CONJUR - Edital Dispensa Elet Bens - RCC 3.0                               https://sei.ebserh.gov.br/sei/controlador.php?acao=documento_impri...
+
+
+             critérios de margem de preferência indicados no Termo de Referência, quando for o caso, para usufruir do benefício.
+
+             5.13.          O fornecedor enquadrado como microempresa, empresa de pequeno porte ou sociedade cooperativa - quando permitida a sua
+             participação - deverá declarar, ainda, em campo próprio do sistema eletrônico, que cumpre os requisitos estabelecidos no art. 3º da Lei Complementar
+             n.º 123/2006, estando apto a usufruir do tratamento favorecido estabelecido em seus arts. 42 a 49.
+
+                     5.13.1.      No item exclusivo para participação de microempresas e empresas de pequeno porte, a assinalação do campo “não” impedirá o
+                     prosseguimento no certame, para aquele item.
+
+                     5.13.2.      Nos itens em que a participação não for exclusiva para microempresas e empresas de pequeno porte, a assinalação do campo “não”
+                     apenas produzirá o efeito de o fornecedor não ter direito ao tratamento favorecido previsto na Lei Complementar n.º 123/2006, mesmo que
+                     microempresa, empresa de pequeno porte ou sociedade cooperativa.
+
+                     5.13.3.        O tratamento favorecido estabelecido nos arts. 42 a 49 da Lei Complementar n.º 123/2006 somente será aplicável ao item/grupo
+                     cujo valor estimado não seja superior à receita bruta máxima admitida para fins de enquadramento como empresa de pequeno porte, que é de R$
+                     4.800.000,00 (quatro milhões e oitocentos mil reais), nos termos do art. 3º, inciso II, da Lei Complementar n.º 123/2006, sendo que nas
+                     contratações com prazo de vigência superior a 1 (um) ano, será considerado o valor anual do contrato (Acórdão TCU n.º 1193/2024-Plenário).
+
+             5.14.          O fornecedor deverá declarar em campo próprio do sistema, quando aplicável, que desenvolve programa de integridade, nos termos do
+             Decreto n.º 12.304/2024 e da Portaria Normativa SE/CGU n.º 226/2025, para fazer jus ao benefício do critério de desempate previsto no art. 60, IV, da
+             Lei n.º 14.133/2021.
+
+             5.15.              A falsidade das declarações mencionadas acima sujeitará o fornecedor às sanções previstas neste Edital.
+
+             5.16.              Os fornecedores poderão retirar ou substituir a proposta até a abertura da sessão pública.
+
+             5.17.        Não haverá ordem de classificação na etapa de apresentação da proposta e dos documentos de habilitação pelo fornecedor, o que
+             ocorrerá somente após os procedimentos de abertura da sessão pública e da fase de envio de lances.
+
+             5.18.         Serão disponibilizados para acesso público os documentos que compõem a proposta dos fornecedores convocados para apresentação de
+             propostas, após a fase de envio de lances.
+
+             5.19.           Desde que disponibilizada a funcionalidade no sistema, fica facultado ao fornecedor, ao cadastrar sua proposta inicial, a parametrização
+             de valor final mínimo, com o registro do seu lance final aceitável (menor preço ou maior desconto, conforme o caso).
+
+                     5.19.1.       Feita essa opção, os lances serão enviados automaticamente pelo sistema, respeitados os limites cadastrados pelo fornecedor e o
+                     intervalo mínimo entre lances previsto neste Edital.
+
+                     5.19.2.          Sem prejuízo do disposto acima, os lances poderão ser enviados manualmente, na forma da seção respectiva deste Edital.
+
+                     5.19.3.        O valor final mínimo poderá ser alterado pelo fornecedor durante a fase de disputa, desde que não assuma valor superior a lance já
+                     registrado por ele no sistema.
+
+                     5.19.4.       O valor mínimo parametrizado possui caráter sigiloso aos demais participantes do certame e para o órgão ou entidade contratante.
+                     Apenas os lances efetivamente enviados poderão ser conhecidos dos fornecedores na forma da seção seguinte deste Edital.
+
+             5.20.         Caberá ao fornecedor acompanhar as operações no sistema eletrônico durante o procedimento da disputa eletrônica e se responsabilizar
+             pelo ônus decorrente da perda de negócios diante da inobservância de mensagens emitidas pela Ebserh ou de sua desconexão.
+
+             5.21.         O fornecedor deverá comunicar imediatamente ao provedor do sistema qualquer acontecimento que possa comprometer o sigilo ou a
+             segurança, para imediato bloqueio de acesso.
+
+             6.                 FASE DE LANCES
+
+             6.1.          A partir da data e horário estabelecidos neste Edital, a sessão pública será automaticamente aberta pelo sistema para o envio de lances
+             públicos e sucessivos, exclusivamente por meio do sistema eletrônico, sendo encerrado no horário de finalização de lances também já previsto neste
+             Edital.
+
+             6.2.        Iniciada a etapa competitiva, os fornecedores deverão encaminhar lances exclusivamente por meio de sistema eletrônico, sendo
+             imediatamente informados do seu recebimento e do valor consignado no registro.
+
+                     6.2.1.           O lance deverá ser ofertado pelo valor unitário do item.
+
+             6.3.           O fornecedor somente poderá oferecer valor inferior ou maior percentual de desconto em relação ao último lance por ele ofertado e
+             registrado pelo sistema.
+
+                              6.3.1.         O fornecedor poderá oferecer lances sucessivos iguais ou superiores ao lance que esteja vencendo o certame, desde que
+                              inferiores ao menor por ele ofertado e registrado pelo sistema, sendo tais lances definidos como “lances intermediários” para os fins deste
+                              Edital.
+
+                              6.3.2.        O intervalo mínimo de diferença de valores ou percentuais entre os lances, que incidirá tanto em relação aos lances
+                              intermediários quanto em relação ao que cobrir a melhor oferta é de 0,75% (setenta e cinco centésimos por cento).
+
+             6.4.               Havendo lances iguais ao menor já ofertado, prevalecerá aquele que for recebido e registrado primeiro no sistema.
+
+             6.5.               Caso o fornecedor não apresente lances, concorrerá com o valor de sua proposta.
+
+             6.6.          Durante o procedimento, os fornecedores serão informados, em tempo real, do valor do menor lance registrado, vedada a identificação
+             do fornecedor.
+
+                     6.6.1.       Havendo eventual empate entre propostas ou lances, o critério de desempate será aquele previsto no art. 60 da Lei n.º
+                     14.133/2021, nesta ordem:
+
+                              6.6.1.1.       disputa final, hipótese em que os fornecedores empatados poderão apresentar nova proposta em ato contínuo à
+                              classificação;
+
+
+
+
+4 of 11                                                                                                                                                          17/12/2026, 16:15
+SEI/SEDE - 68249763 - CONJUR - Edital Dispensa Elet Bens - RCC 3.0                                 https://sei.ebserh.gov.br/sei/controlador.php?acao=documento_impri...
+
+
+                             6.6.1.2.       avaliação do desempenho contratual prévio dos fornecedores, para a qual deverão preferencialmente ser utilizados registros
+                             cadastrais para efeito de atesto de cumprimento de obrigações;
+
+                             6.6.1.3.       desenvolvimento pelo fornecedor de ações de equidade entre homens e mulheres no ambiente de trabalho, conforme art.
+                             5º, § 1º, do Decreto n.º 11.430/2023;
+
+                             6.6.1.4.         desenvolvimento pelo fornecedor de programa de integridade, conforme Decreto n.º 12.304/2024;
+
+                    6.6.2.              Persistindo o empate, será assegurada preferência, sucessivamente, ao objeto executado por:
+
+                             6.6.2.1.         empresas brasileiras;
+
+                             6.6.2.2.         empresas que invistam em pesquisa e no desenvolvimento de tecnologia no País;
+
+                             6.6.2.3.         empresas que comprovem a prática de mitigação, nos termos da Lei n.º 12.187/2009.
+
+                    6.6.3.              Persistindo o empate, será realizado sorteio.
+
+                             6.6.3.1.      O sistema compras.gov.br irá realizar o sorteio de forma automática, verificando, primeiramente, se há proponentes em
+                             situação de empate real e realizando, entre eles, o sorteio automático.
+
+             6.7.           Imediatamente após o término do prazo estabelecido para a fase de lances, haverá o seu encerramento, com o ordenamento e divulgação
+             dos lances, pelo sistema, em ordem crescente de classificação.
+
+                             6.7.1.         O encerramento da fase de lances ocorrerá de forma automática pontualmente no horário indicado, sem qualquer
+                             possibilidade de prorrogação e não havendo tempo aleatório ou mecanismo similar.
+
+             7.                julgamento E ACEITAÇÃO DAS PROPOSTAS
+
+             7.1.         Encerrada a etapa de envio de lances da sessão pública, na hipótese da proposta do primeiro colocado permanecer acima dos preços
+             máximos por grupo e por item ou inferior ao desconto definido para a contratação, o Agente de Contratação negociará com o primeiro colocado
+             condições mais vantajosas.
+
+                    7.1.1.       Quando se tratar de contratação em grupo, a contratação posterior de item específico do grupo exigirá prévia pesquisa de mercado
+                    e demonstração de sua vantagem para a Ebserh e serão observados como critério de aceitabilidade os preços unitários definidos no Termo de
+                    Referência.
+
+                    7.1.2.         A negociação poderá ser feita com os demais fornecedores, segundo a ordem de classificação inicialmente estabelecida, quando o
+                    primeiro colocado, mesmo após a negociação, for desclassificado em razão de sua proposta permanecer acima dos preços máximos por grupo e
+                    por item definidos pela Ebserh.
+
+                    7.1.3.              A negociação será realizada por meio do sistema, podendo ser acompanhada pelos demais fornecedores.
+
+                    7.1.4.              Em qualquer caso, concluída a negociação, o resultado será registrado na ata do procedimento da dispensa eletrônica.
+
+                    7.1.5.        O Agente de Contratação solicitará ao fornecedor mais bem classificado que, no prazo de 2 (duas) horas, envie a proposta adequada
+                    ao último lance ofertado após a negociação realizada, acompanhada, se for o caso, dos documentos complementares, quando necessários à
+                    confirmação daqueles exigidos neste Edital e já apresentados.
+
+                    7.1.6.       É facultado ao Agente de Contratação prorrogar o prazo estabelecido, a partir de solicitação fundamentada feita no chat pelo
+                    fornecedor ou, quando não disponível, pelo endereço de e-mail constante no edital, antes de findo o prazo.
+
+             7.2.           Caso o fornecedor provisoriamente classificado em primeiro lugar tenha se utilizado de algum tratamento favorecido às ME/EPPs ou tenha
+             se valido da aplicação da margem de preferência, o Agente de Contratação verificará se o fornecedor faz jus ao benefício aplicado.
+
+                    7.2.1.        Caso o fornecedor não venha a comprovar o atendimento dos requisitos para fazer jus ao benefício da margem de preferência, as
+                    propostas serão reclassificadas, para fins de nova aplicação da margem de preferência.
+
+             7.3.          Ainda que o valor esteja dentro do estimado pela Ebserh, será formalizada negociação com o proponente que apresentar a melhor
+             proposta, observando-se a exequibilidade dos valores propostos.
+
+             7.4.         Constatada a compatibilidade entre o valor da proposta e o estipulado para a contratação, será solicitado ao fornecedor o envio da
+             proposta adequada ao último lance ofertado ou ao valor negociado, se for o caso, acompanhada dos documentos complementares, quando necessários.
+
+             7.5.          Encerrada a etapa de negociação, se houver, o Agente de Contratação verificará se o fornecedor provisoriamente classificado em primeiro
+             lugar atende às condições de participação no certame, especialmente quanto à existência de sanção que impeça a participação no certame ou a futura
+             contratação, mediante a consulta aos seguintes cadastros:
+
+                                        a)      Sicaf;
+
+                                        b)      Cadastro Nacional de Condenações Cíveis por Ato de Improbidade Administrativa e Inelegibilidade (CNIA);
+
+                                        c)      Cadastro Nacional de Empresas Inidôneas e Suspensas (CEIS);
+
+                                        d)      Cadastro Nacional de Empresas Punidas (CNEP);
+
+                                        e)      Lista de licitantes inidôneos, mantida pelo Tribunal de Contas da União.
+
+             7.6.              A consulta aos cadastros será realizada no nome e no CNPJ da empresa fornecedora.
+
+                    7.6.1.       A consulta no CNIA quanto às sanções previstas na Lei n.º 8.429/1992, também ocorrerá no nome e no CPF do sócio majoritário da
+                    empresa fornecedora, se houver, por força do art. 12 da citada lei.
+
+             7.7.          Para a consulta de fornecedores pessoa jurídica poderá haver a substituição das consultas ao CNIA, CEIS, CNEP e Lista de licitantes
+             inidôneos pela Consulta Consolidada de Pessoa Jurídica do TCU (certidoes-apf.apps.tcu.gov.br).
+
+             7.8.              Caso se constate a existência das vedações transcritas nos itens 3.3.3.4, 3.3.3.5, 3.3.3.6, 3.3.3.7, 3.3.3.8 e 3.5, a inabilitação deverá ser
+
+
+
+5 of 11                                                                                                                                                             17/12/2026, 16:15
+SEI/SEDE - 68249763 - CONJUR - Edital Dispensa Elet Bens - RCC 3.0                               https://sei.ebserh.gov.br/sei/controlador.php?acao=documento_impri...
+
+
+             precedida de realização de diligências para verificar se houve tentativa de fraude por parte das empresas apontadas, por meio dos vínculos societários,
+             linhas de fornecimento similares, datas de abertura, dentre outros, sendo necessária a convocação do fornecedor para manifestação previamente à sua
+             desclassificação.
+
+             7.9.              Constatada a existência de vedação, o fornecedor será reputado inabilitado, por falta de condição de participação.
+
+             7.10.         Verificadas as condições de participação, a utilização do tratamento favorecido e a compatibilidade do preço, o Agente de Contratação
+             examinará a proposta classificada em primeiro lugar quanto à adequação ao objeto previsto neste Edital e em seus anexos.
+
+             7.11.             Será desclassificada a proposta vencedora que:
+
+                     7.11.1.         contiver vícios insanáveis;
+
+                     7.11.2.         não obedecer às especificações técnicas pormenorizadas neste Edital ou em seus anexos;
+
+                     7.11.3.         apresentar preços inexequíveis ou permanecerem acima do preço máximo definido para a contratação;
+
+                     7.11.4.         não tiver sua exequibilidade demonstrada, quando exigido pela Administração;
+
+                     7.11.5.         apresentar desconformidade com quaisquer outras exigências deste Edital ou seus anexos, desde que insanável.
+
+             7.12.             É indício de inexequibilidade das propostas valores inferiores a 50% (cinquenta por cento) do valor orçado pela Ebserh.
+
+                     7.12.1.         A inexequibilidade, na hipótese de que trata o item anterior, só será considerada após diligência do Agente de Contratação, que
+                     comprove:
+
+                           7.12.1.1.       que o custo do fornecedor ultrapassa o valor da proposta; e
+
+                           7.12.1.2.       inexistirem custos de oportunidade capazes de justificar o vulto da oferta.
+
+             7.13.        A Ebserh poderá realizar diligências para aferir a efetividade das propostas ou exigir dos fornecedores que ela seja demonstrada, bem
+             como para facultar a correção de vícios sanáveis, sem que se prejudique a atribuição de tratamento isonômico entre os fornecedores.
+
+                     7.13.1.       Qualquer interessado poderá requerer que se realizem diligências para aferir a exequibilidade e a legalidade das propostas, devendo
+                     apresentar as provas ou os indícios que fundamentam a suspeita.
+
+                     7.13.2.       São considerados vícios sanáveis, entre outros, os defeitos materiais atinentes à descrição do objeto da proposta e suas
+                     especificações técnicas, incluindo aspectos relacionados à execução do objeto, às formalidades, aos requisitos de representação, às planilhas de
+                     composição de preços, à inexequibilidade ou ao valor excessivo de preços unitários quando o julgamento não é realizado sob o regime de
+                     empreitada por preço unitário e, de modo geral, aos documentos de conteúdo declaratório sobre situações preexistentes, desde que não alterem
+                     a substância da proposta.
+
+             7.14.          O Agente de Contratação poderá convocar o fornecedor para enviar documento digital complementar, por meio de funcionalidade
+             disponível no sistema, no prazo de 2 (duas) horas, sob pena de não aceitação da proposta.
+
+                     7.14.1.      É facultado ao Agente de Contratação prorrogar o prazo estabelecido, a partir de solicitação fundamentada feita no chat pelo
+                     fornecedor ou, quando não disponível, pelo endereço de e-mail constante no edital, antes de findo o prazo.
+
+             7.15.          Para fins de análise da proposta quanto ao cumprimento das especificações do objeto, poderá ser colhida a manifestação escrita do setor
+             requisitante ou da área especializada no objeto.
+
+             7.16.        Caso o Termo de Referência exija a apresentação de carta de solidariedade emitida pelo fabricante, que assegure a execução do contrato,
+             no caso de fornecedor revendedor ou distribuidor, o fornecedor classificado em primeiro lugar deverá apresentá-la, sob pena de não aceitação da
+             proposta.
+
+             7.17.          Caso o Termo de Referência exija a apresentação de amostra, o fornecedor classificado em primeiro lugar deverá apresentá-la, conforme
+             disciplinado no Termo de Referência, sob pena de não aceitação da proposta.
+
+             7.18.         Por meio de mensagem no sistema, será divulgado o local e horário de realização do procedimento para a avaliação das amostras, cuja
+             presença será facultada a todos os interessados, incluindo os demais fornecedores.
+
+             7.19.             Os resultados das avaliações serão divulgados por meio de mensagem no sistema.
+
+             7.20.        No caso de não haver entrega da amostra ou ocorrer atraso na entrega, sem justificativa aceita pelo Agente de Contratação, ou havendo
+             entrega de amostra fora das especificações previstas neste Edital, a proposta do fornecedor será recusada.
+
+             7.21.         Se a(s) amostra(s) apresentada(s) pelo primeiro classificado não for(em) aceita(s), o Agente de Contratação analisará a aceitabilidade da
+             proposta ou lance ofertado pelo segundo classificado. Seguir-se-á com a verificação da(s) amostra(s) e, assim, sucessivamente, até a verificação de uma
+             que atenda às especificações constantes no Termo de Referência.
+
+             7.22.             Encerrada a análise quanto à aceitação da proposta, será iniciada a fase de habilitação, observado o disposto neste Aviso de Contratação
+             Direta.
+
+             8.                HABILITAÇÃO
+
+             8.1.           Os documentos previstos neste Edital, necessários e suficientes para demonstrar a capacidade do fornecedor de realizar o objeto da
+             seleção, serão exigidos para fins de habilitação, nos termos dos arts. 65 a 69 do RCC 3.0.
+
+             8.2.         Quando permitida a participação de empresas estrangeiras que não funcionem no País, as exigências de habilitação serão atendidas
+             mediante documentos equivalentes, inicialmente apresentados em tradução livre, salvo se comprovada a inidoneidade da entidade emissora.
+
+                     8.2.1.        Na hipótese de o vencedor ser empresa estrangeira que não funcione no País, para ﬁns de assinatura do contrato ou da ata de
+                     registro de preços, os documentos exigidos para a habilitação serão traduzidos por tradutor juramentado no País e apostilados nos termos do
+                     disposto no Decreto nº 8.660, de 29 de janeiro de 2016, ou de outro que venha a substituí-lo, ou consularizados pelos respectivos consulados ou
+                     embaixadas.
+
+
+
+
+6 of 11                                                                                                                                                        17/12/2026, 16:15
+SEI/SEDE - 68249763 - CONJUR - Edital Dispensa Elet Bens - RCC 3.0                             https://sei.ebserh.gov.br/sei/controlador.php?acao=documento_impri...
+
+
+             8.3.              Os documentos exigidos para fins de habilitação poderão ser apresentados em original ou por cópia.
+
+             8.4.           Os documentos exigidos para fins de habilitação poderão ser substituídos por registro cadastral emitido pela Ebserh, desde que o registro
+             tenha sido feito em obediência ao disposto no RCC 3.0.
+
+             8.5.              A habilitação dos fornecedores será verificada por meio do Sicaf, nos documentos por ele abrangidos.
+
+                     8.5.1.         É de responsabilidade do fornecedor, sob pena de desclassificação, conferir a exatidão dos seus dados cadastrais no Sicaf e mantê-
+                     los atualizados junto aos órgãos responsáveis pela informação, devendo proceder, imediatamente, à correção ou à alteração dos registros tão logo
+                     identifique incorreção ou aqueles se tornem desatualizados. (Instrução Normativa SEGES/MP n.º 3/2018, art. 7º, caput).
+
+                     8.5.2.          A não observância do disposto no item anterior poderá ensejar desclassificação no momento da habilitação, exceto se a consulta
+                     aos sítios eletrônicos oficiais emissores de certidões lograr êxito em encontrar a(s) certidão(ões) válida(s).
+
+             8.6.          Havendo a necessidade de envio de documentos de habilitação complementares ou que atestem condição preexistente à apresentação
+             das propostas, indispensáveis à confirmação dos já apresentados para a habilitação, ou de documentos não constantes do Sicaf, o fornecedor será
+             convocado a encaminhá-los, em formato digital, por meio do sistema, no prazo de 2 (duas) horas, sob pena de inabilitação.
+
+             8.7.          Findo o prazo assinalado sem o envio da nova documentação, restará preclusa essa oportunidade conferida ao fornecedor, implicando sua
+             inabilitação.
+
+             8.8.          Somente haverá a necessidade de comprovação do preenchimento de requisitos mediante apresentação dos documentos originais não-
+             digitais quando houver dúvida em relação à integridade do documento digital.
+
+             8.9.           Na análise dos documentos de habilitação, o Agente de Contratação poderá sanar erros ou falhas que não alterem a substância dos
+             documentos e sua validade jurídica, mediante decisão fundamentada, registrada em ata e acessível a todos, atribuindo-lhes eficácia para fins de
+             habilitação e classificação.
+
+             8.10.         A comprovação de regularidade fiscal e trabalhista das microempresas e das empresas de pequeno porte somente será exigida para efeito
+             de contratação, e não como condição para participação na dispensa de licitação (art. 4º do Decreto n.º 8.538/2015).
+
+             8.11.             Não serão aceitos documentos de habilitação com indicação de CNPJ/CPF diferentes, salvo aqueles legalmente permitidos.
+
+             8.12.        Se o fornecedor for a matriz, todos os documentos deverão estar em nome da matriz, e se o fornecedor for a filial, todos os documentos
+             deverão estar em nome da filial, exceto para atestados de capacidade técnica, e no caso daqueles documentos que, pela própria natureza,
+             comprovadamente, forem emitidos somente em nome da matriz.
+
+                     8.12.1.         Os atestados de capacidade técnica poderão ser apresentados em nome da matriz ou da filial do fornecedor.
+
+                     8.12.2.      Serão aceitos registros de CNPJ de fornecedor matriz e filial com diferenças de números de documentos pertinentes ao CND e ao
+                     CRF/FGTS, quando for comprovada a centralização do recolhimento dessas contribuições.
+
+             8.13.             Os documentos a serem apresentados para a comprovação da habilitação jurídica são os seguintes:
+
+                     8.13.1.        No caso de pessoa física: cédula de identidade (RG) ou documento equivalente que, por força de lei, tenha validade para fins de
+                     identificação em todo o território nacional;
+
+                     8.13.2.         No caso de empresário individual: inscrição no Registro Público de Empresas Mercantis, a cargo da Junta Comercial da respectiva
+                     sede;
+
+                     8.13.3.        No caso de microempreendedor individual (MEI): Certificado da Condição de Microempreendedor Individual (CCMEI), cuja
+                     aceitação ficará condicionada à verificação da autenticidade no sítio eletrônico www.gov.br/empresas-e-negocios/pt-br/empreendedor;
+
+                     8.13.4.       No caso de sociedade empresária, sociedade limitada unipessoal (SLU) ou sociedade identificada como empresa individual de
+                     responsabilidade limitada (EIRELI): inscrição do ato constitutivo, estatuto ou contrato social no Registro Público de Empresas Mercantis, a cargo da
+                     Junta Comercial da respectiva sede, acompanhada de documento comprobatório de seus administradores;
+
+                     8.13.5.       No caso de sociedade empresária estrangeira: portaria de autorização de funcionamento no Brasil, publicada no Diário Oficial da
+                     União e arquivada na Junta Comercial da unidade federativa onde se localizar a filial, agência, sucursal ou estabelecimento, a qual será considerada
+                     como sua sede, conforme Instrução Normativa DREI/ME n.º 77/2020;
+
+                     8.13.6.     No caso de sociedade simples: inscrição do ato constitutivo no Registro Civil das Pessoas Jurídicas do local de sua sede,
+                     acompanhada de prova da indicação dos seus administradores;
+
+                     8.13.7.       No caso de filial, sucursal ou agência de sociedade simples ou empresária: inscrição do ato constitutivo da filial, sucursal ou agência
+                     da sociedade simples ou empresária, respectivamente, no Registro Civil das Pessoas Jurídicas ou no Registro Público de Empresas Mercantis onde
+                     opera, com averbação no Registro onde tem sede a matriz;
+
+                     8.13.8.       No caso de sociedade cooperativa: ata de fundação e estatuto social, com a ata da assembleia que o aprovou, devidamente
+                     arquivado na Junta Comercial ou inscrito no Registro Civil das Pessoas Jurídicas da respectiva sede, além do registro de que trata o art. 107 da Lei
+                     n.º 5.764/1971;
+
+                     8.13.9.        No caso de consórcio de empresas: contrato de consórcio devidamente arquivado no Registro Civil das Pessoas Jurídicas ou no
+                     Registro Público de Empresas Mercantis (art. 279 da Lei n.º 6.404/1976) ou compromisso público ou particular de constituição, subscrito pelos
+                     consorciados, com a indicação da empresa líder, responsável por sua representação perante a Administração (art. 69, incisos I e II, do RCC 3.0).
+
+                     8.13.10.       Os documentos acima deverão estar acompanhados de todas as alterações relevantes ao objeto desta seleção e à composição
+                     societária atual da empresa ou da última consolidação.
+
+             8.14.             Os documentos a serem apresentados para a comprovação da habilitação fiscal, seguridade social e trabalhista são os seguintes:
+
+                     8.14.1.         prova de inscrição no Cadastro Nacional de Pessoas Jurídicas ou no Cadastro de Pessoas Físicas, conforme o caso;
+
+                     8.14.2.       prova de inscrição no cadastro de contribuintes estadual e/ou municipal, se houver, relativo ao domicílio ou sede do fornecedor,
+                     pertinente ao seu ramo de atividade e compatível com o objeto contratual;
+
+
+
+
+7 of 11                                                                                                                                                           17/12/2026, 16:15
+SEI/SEDE - 68249763 - CONJUR - Edital Dispensa Elet Bens - RCC 3.0                              https://sei.ebserh.gov.br/sei/controlador.php?acao=documento_impri...
+
+
+                     8.14.3.        prova de regularidade fiscal perante a Fazenda Nacional, mediante apresentação de certidão expedida conjuntamente pela
+                     Secretaria da Receita Federal do Brasil (RFB) e pela Procuradoria-Geral da Fazenda Nacional (PGFN), referente a todos os créditos tributários
+                     federais e à Dívida Ativa da União (DAU) por elas administrados, inclusive aqueles relativos à Seguridade Social, nos termos da Portaria Conjunta
+                     RFB/PGFN n.º 1.751/2014, do Secretário da Receita Federal do Brasil e da Procuradora-Geral da Fazenda Nacional.
+
+                     8.14.4.         prova de regularidade relativa à Seguridade Social e ao FGTS, que demonstre cumprimento dos encargos sociais instituídos por lei;
+
+                     8.14.5.       prova de inexistência de débitos inadimplidos perante a justiça do trabalho, mediante a apresentação de certidão negativa ou
+                     positiva com efeito de negativa, nos termos do Título VII-A da Consolidação das Leis do Trabalho, aprovada pelo Decreto-Lei n.º 5.452/1943;
+
+                     8.14.6.         cumprimento do disposto no inciso XXXIII do art. 7º da Constituição Federal.
+
+             8.15.          Os documentos relacionados à capacidade econômico-financeira e qualificação técnico-profissional e/ou técnico-operacional, quando
+             exigidos, estão previstos no Termo de Referência.
+
+             8.16.        O fornecedor enquadrado como microempreendedor individual que pretenda auferir os benefícios do tratamento diferenciado previstos
+             na Lei Complementar n.º 123/2006, estará dispensado da prova de inscrição no cadastro de contribuintes estadual.
+
+             8.17.          Havendo necessidade de analisar minuciosamente os documentos exigidos, a sessão será suspensa, sendo informada a nova data e
+             horário para a sua continuidade.
+
+             8.18.         Será inabilitado o fornecedor que não comprovar sua habilitação, seja por não apresentar quaisquer dos documentos exigidos, ou
+             apresentá-los em desacordo com o estabelecido neste Edital.
+
+                     8.18.1.      Na hipótese de o fornecedor não atender às exigências para a habilitação, a Ebserh examinará a proposta subsequente e assim
+                     sucessivamente, na ordem de classificação, até a apuração de uma proposta que atenda às especificações do objeto e as condições de habilitação.
+
+             8.19.             A declaração do vencedor acontecerá no momento imediatamente posterior à fase de habilitação.
+
+                     8.19.1.     A existência de restrição relativamente à regularidade fiscal e trabalhista não impede que o fornecedor qualificado como
+                     microempresa ou empresa de pequeno porte seja declarado vencedor, uma vez que atenda a todas as demais exigências do Edital.
+
+             8.20.         Caso a proposta mais vantajosa seja ofertada por fornecedor qualificado como microempresa ou empresa de pequeno porte, e uma vez
+             constatada a existência de alguma restrição no que tange à regularidade fiscal e trabalhista, ele será convocado para, no prazo de 5 (cinco) dias úteis,
+             após a declaração do vencedor, comprovar a regularização. O prazo poderá ser prorrogado por igual período, a critério da Ebserh, quando requerida pelo
+             fornecedor, mediante apresentação de justificativa.
+
+             8.21.           A não-regularização fiscal e trabalhista no prazo previsto no item anterior acarretará a decadência do direito à contratação, sem prejuízo
+             das sanções previstas neste Edital, sendo facultada a convocação dos fornecedores remanescentes, na ordem de classificação. Se, na ordem de
+             classificação, seguir-se outra microempresa, empresa de pequeno porte ou sociedade cooperativa com alguma restrição na documentação fiscal e
+             trabalhista, será concedido o mesmo prazo para regularização.
+
+             8.22.         Constatado o atendimento às exigências de habilitação, será realizada consulta ao Cadin, sendo que a existência de registro constitui fator
+             impeditivo para que o fornecedor seja declarado vencedor, nos termos do art. 6º, inciso III, e art. 6º-A, da Lei n.º 10.522/2002.
+
+                     8.22.1.       Pode ser realizada diligência para oportunizar a comprovação de regularização da situação que deu causa à inclusão no Cadin, nos
+                     termos do art. 2º, §§ 5º e 6º, da Lei n.º 10.522/2002.
+
+             8.23.             Inexistindo registro no Cadin ou comprovada a regularização da situação que deu causa ao registro, será o fornecedor declarado vencedor.
+
+             9.                CONTRATAÇÃO
+
+             9.1.              Após a homologação, em sendo realizada a contratação, será firmado Termo de Contrato ou emitido instrumento equivalente.
+
+             9.2.           O adjudicatário terá o prazo de 10 (dez) dias úteis, contados a partir da data de sua convocação, para assinar o Termo de Contrato ou
+             aceitar instrumento equivalente, conforme o caso, sob pena de decair do direito à contratação, sem prejuízo das sanções previstas neste Edital.
+
+                     9.2.1.       Alternativamente à convocação para comparecer perante a Ebserh para a assinatura do Termo de Contrato ou aceite do
+                     instrumento equivalente, a Ebserh poderá encaminhá-lo para assinatura ou aceite da adjudicatária, mediante correspondência postal com aviso de
+                     recebimento (AR) ou meio eletrônico, para que seja assinado ou aceito no prazo de 10 (dez) dias, a contar da data de seu recebimento.
+
+                     9.2.2.       O prazo de convocação poderá ser prorrogado 1 (uma) vez, por igual período, por solicitação justificada do adjudicatário e aceita
+                     pela Ebserh.
+
+             9.3.              O Aceite da Nota de Empenho ou do instrumento equivalente, emitida à empresa adjudicada, implica o reconhecimento de que:
+
+                     9.3.1.          referida Nota está substituindo o contrato;
+
+                     9.3.2.          a contratada se vincula à sua proposta e às previsões contidas no Edital e seus Anexos;
+
+                     9.3.3.          a contratada reconhece que as hipóteses de rescisão são aquelas previstas nos arts. 227 e 228 do RCC 3.0.
+
+             9.4.              O prazo de vigência da contratação é o estabelecido no Termo de Referência.
+
+             9.5.           Previamente à contratação, a Ebserh realizará consulta ao Sicaf para identificar possível suspensão temporária de participação em
+             licitação, no âmbito da Ebserh, proibição de contratar com o Poder Público, bem como ocorrências impeditivas indiretas, observado o disposto no art. 29
+             da Instrução Normativa SEGES/MP n.º 03/2018 e, nos termos do art. 6º, inciso III, da Lei n.º 10.522/2002, consulta prévia ao Cadin.
+
+                     9.5.1.       Nos casos em que houver necessidade de assinatura do instrumento de contrato, e o fornecedor não estiver inscrito no Sicaf, este
+                     deverá proceder ao seu cadastramento, sem ônus, antes da contratação.
+
+                     9.5.2.         Na hipótese de irregularidade do registro no Sicaf, o contratado deverá regularizar a sua situação perante o cadastro no prazo de até
+                     05 (cinco) dias úteis, sob pena de aplicação das penalidades previstas no Edital e Anexos.
+
+                     9.5.3.          A existência de registro no Cadin constitui fator impeditivo para a celebração do contrato ou instrumento equivalente, nos termos
+                     do art. 6º, inciso III, e art. 6º-A, da Lei n.º 10.522/2002.
+
+
+
+
+8 of 11                                                                                                                                                          17/12/2026, 16:15
+SEI/SEDE - 68249763 - CONJUR - Edital Dispensa Elet Bens - RCC 3.0                                https://sei.ebserh.gov.br/sei/controlador.php?acao=documento_impri...
+
+
+                     9.5.4.        Pode ser realizada diligência para oportunizar a comprovação de regularização da situação que deu causa à inclusão no Cadin, nos
+                     termos do art. 2º, §§ 5º e 6º, da Lei n.º 10.522/2002.
+
+             9.6.          Nas contratações com valores acima de R$ 200.000.000,00 (duzentos milhões de reais), o fornecedor vencedor deverá apresentar
+             programa de integridade, no prazo de 6 (seis) meses, contado a partir da formalização do contrato.
+
+                     9.6.1.          A existência prévia de programa de integridade no fornecedor vencedor, seguida de apresentação sobre sua construção, seus
+                     dispositivos e seus resultados no referido prazo, supre o requisito.
+
+             9.7.         Na assinatura do contrato ou, se for o caso, da ata de registro de preços, será exigida a comprovação das condições de habilitação
+             consignadas no Edital, que deverão ser mantidas pelo fornecedor durante a sua vigência.
+
+             9.8.            Na hipótese de o vencedor da dispensa de licitação se recusar a assinar o contrato ou a ata de registro de preços ou não aceitar ou não
+             retirar o instrumento equivalente, a Ebserh poderá convocar os remanescentes, respeitada a ordem de classificação, para fazê-lo em igual prazo e nas
+             mesmas condições propostas pelo primeiro classificado, inclusive quanto aos preços atualizados em conformidade com este instrumento convocatório.
+
+             9.9.          Caso nenhum dos remanescentes aceite a contratação nos termos do item anterior, observados o valor estimado e sua eventual
+             atualização nos termos deste Edital, a Ebserh poderá:
+
+                     9.9.1.        convocar os remanescentes para negociação, na ordem de classificação, com vistas à obtenção de preço melhor, mesmo que acima
+                     do preço do adjudicatário;
+
+                     9.9.2.           adjudicar e celebrar o contrato ou a ata de registro de preços nas condições ofertadas pelos remanescentes, atendida a ordem
+                     classificatória, quando frustrada a negociação de melhor condição;
+
+                     9.9.3.          revogar a dispensa de licitação.
+
+             9.10.          Os fornecedores convocados terão, em momento anterior à assinatura do contrato ou, se for o caso, da ata de registro de preços, as suas
+             propostas e eventuais documentos complementares analisados, negociarão sua proposta com a Ebserh, bem como deverão comprovar os requisitos
+             para habilitação.
+
+             9.11.         A recusa injustificada do adjudicatário em assinar o contrato ou em aceitar ou retirar o instrumento equivalente no prazo estabelecido
+             pela Ebserh caracterizará descumprimento total da obrigação assumida e o sujeitará às penalidades estabelecidas neste instrumento convocatório e à
+             imediata perda da garantia de proposta, quando exigida, em favor da Ebserh.
+
+             10.               SANÇÕES ADMINISTRATIVAS
+
+             10.1.         Comete infração administrativa, sujeita à sanção de suspensão temporária de participação em licitação e impedimento de contratar com a
+             Ebserh, sem prejuízo de responsabilidade civil e criminal, o fornecedor que:
+
+                     10.1.1.         tenha praticado atos ilícitos visando a frustrar os objetivos do certame;
+
+                     10.1.2.         demonstre não possuir idoneidade para contratar com a Ebserh em virtude de atos ilícitos praticados;
+
+                     10.1.3.         convocado dentro do prazo de validade da sua proposta, não celebrar a ata de registro de preços;
+
+                     10.1.4.         convocado dentro do prazo de validade da sua proposta ou da vigência da ata de registro de preços, não celebrar o contrato;
+
+                     10.1.5.         deixar de entregar a documentação exigida para o certame;
+
+                     10.1.6.         apresentar declaração ou documentação falsa exigida para o certame ou prestar declaração falsa durante a dispensa de licitação;
+
+                     10.1.7.         ensejar o retardamento da execução ou da entrega do objeto da dispensa de licitação sem motivo justificado;
+
+                     10.1.8.         não mantiver a proposta, salvo em decorrência de fato superveniente devidamente justificado; e
+
+                     10.1.9.         fraudar o certame.
+
+             10.2.         A aplicação da sanção de suspensão temporária de participação em licitação e impedimento de contratar nos casos de fraude ao certame
+             não impede a instauração e o julgamento de processo administrativo para apuração da responsabilidade de pessoa jurídica, nos termos do art. 8º da Lei
+             n.º 12.846/2013.
+
+             10.3.        A aplicação das sanções realizar-se-á em processo administrativo que assegurará o devido processo legal ao fornecedor, observando-se o
+             procedimento previsto na Lei n.º 13.303/2016, no RCC 3.0, na Norma Operacional - SEI n.º 7/2023/DAI-EBSERH, aplicando-se subsidiariamente a Lei n.º
+             9.784/1999.
+
+             10.4.        A autoridade competente para a aplicação das sanções levará em consideração a gravidade da conduta do infrator, o caráter educativo da
+             pena, bem como o dano causado à Ebserh, observados os princípios da proporcionalidade e da razoabilidade.
+
+             10.5.          Se, durante o processo de aplicação de penalidade, for identificada a prática de infração administrativa tipificada pela Lei n.º 12.846/2013,
+             será aberto processo relacionado para levantamento preliminar dos indícios vislumbrados, com elaboração de relatório circunstanciado acerca do tema
+             e posterior remessa à Corregedoria-Geral para tratamento nos termos do Decreto n.º 11.129/2022.
+
+                     10.5.1.        O processamento do PAR ou a negociação de acordo de leniência não interfere no seguimento regular dos processos administrativos
+                     específicos para apuração da ocorrência de danos e prejuízos à administração pública federal resultantes de ato lesivo cometido por pessoa
+                     jurídica, com ou sem a participação de agente público.
+
+             10.6.         Após o trânsito em julgado do processo, as sanções administrativas aplicadas pela Ebserh deverão ser registradas e publicadas no Sicaf, no
+             Cadastro Nacional de Empresas Inidôneas e Suspensas (Ceis) e, no caso de sanção de multa, no Cadin, nos termos da Lei n.º 10.522/2002.
+
+                     10.6.1.        Quando a sanção aplicada decorrer de Processo Administrativo de Responsabilização (PAR), os dados relativos à penalidade deverão
+                     ser incluídos no Cadastro Nacional de Empresas Punidas (CNEP), de que trata a Lei n.º 12.846/2013, ou em outras plataformas de cadastro de
+                     inadimplentes de pessoas jurídicas autorizadas pela Ebserh.
+
+             10.7.             As sanções por atos praticados no decorrer da contratação estão previstas no termo de referência, anexo a este Edital.
+
+
+
+
+9 of 11                                                                                                                                                            17/12/2026, 16:15
+SEI/SEDE - 68249763 - CONJUR - Edital Dispensa Elet Bens - RCC 3.0                                https://sei.ebserh.gov.br/sei/controlador.php?acao=documento_impri...
+
+
+             11.               IMPUGNAÇÃO AO EDITAL E PEDIDO DE ESCLARECIMENTOS
+
+             11.1.        Até 02 (dois) dias úteis antes da data designada para a apresentação das propostas, qualquer cidadão poderá impugnar ou solicitar
+             esclarecimentos a este edital.
+
+             11.2.        A impugnação ou pedido de esclarecimento poderá ser apresentado por forma eletrônica, pelo e-mail ucl.hugv-ufam@ebserh.gov.br, até
+             às 23h59min da data limite, ou por escrito, à Unidade de Compras e Licitações, no endereço constante do cabeçalho do Edital, no horário 08:00 às 17:00.
+
+             11.3.       Caberá ao Agente de Contratação, auxiliado pela equipe de planejamento da contratação e pela equipe de apoio, decidir sobre a
+             impugnação ou solicitação de esclarecimentos no prazo de 1 (um) dia útil, contado da data de recebimento.
+
+             11.4.             Não serão conhecidas as impugnações ou pedidos de esclarecimentos interpostos após o prazo previsto nesta seção.
+
+             11.5.         Acolhida a impugnação ou o pedido de esclarecimento, será concedido o prazo de 1 (um) dia útil para a apresentação das propostas pelos
+             fornecedores interessados, se for o caso.
+
+             11.6.             As impugnações e pedidos de esclarecimentos não suspendem os prazos previstos neste Edital.
+
+                     11.6.1.       A concessão de efeito suspensivo à impugnação é medida excepcional e deverá ser motivada pelo Agente de Contratação, nos autos
+                     do processo de contratação.
+
+             11.7.             As respostas aos pedidos de esclarecimentos serão divulgadas pelo sistema e vincularão os participantes e a Ebserh.
+
+             11.8.             O dia da apresentação das propostas não é computado para a contagem dos prazos referidos nesta seção.
+
+             12.               DISPOSIÇÕES GERAIS
+
+             12.1.             No caso de todos os fornecedores restarem desclassificados ou inabilitados (procedimento fracassado), a Ebserh poderá:
+
+                     12.1.1.         republicar o presente Edital com uma nova data;
+
+                     12.1.2.        valer-se, para a contratação, de proposta obtida na pesquisa de preços que serviu de base ao procedimento, se houver,
+                     privilegiando-se os menores preços, sempre que possível, e desde que atendidas às condições de habilitação exigidas.
+
+                           12.1.2.1.       No caso do subitem anterior, a contratação será operacionalizada fora deste procedimento.
+
+                     12.1.3.         fixar prazo para que possa haver adequação das propostas ou da documentação de habilitação, conforme o caso.
+
+             12.2.             No caso de o procedimento restar deserto, a Ebserh poderá:
+
+                     12.2.1.         republicar o presente Edital com uma nova data; ou
+
+                     12.2.2.        valer-se, para a contratação, de proposta obtida na pesquisa de preços que serviu de base ao procedimento, se houver,
+                     privilegiando-se os menores preços, sempre que possível, e desde que atendidas às condições de habilitação exigidas.
+
+             12.3.         Havendo a necessidade de realização de ato de qualquer natureza pelos fornecedores, cujo prazo não conste deste Edital, deverá ser
+             atendido o prazo indicado pelo Agente de Contratação na respectiva notificação.
+
+             12.4.        Caberá ao fornecedor acompanhar as operações, ficando responsável pelo ônus decorrente da perda do negócio diante da inobservância
+             de quaisquer mensagens emitidas pela Ebserh ou de sua desconexão.
+
+             12.5.       Não havendo expediente ou ocorrendo qualquer fato superveniente que impeça a realização do certame na data marcada, a sessão será
+             automaticamente transferida para o primeiro dia útil subsequente, no mesmo horário anteriormente estabelecido, desde que não haja comunicação em
+             contrário.
+
+             12.6.        Os horários estabelecidos na divulgação deste procedimento e durante o envio de lances observarão o horário de Brasília-DF, inclusive
+             para contagem de tempo e registro no Sistema e na documentação relativa ao procedimento.
+
+             12.7.           No julgamento das propostas e da habilitação, a Ebserh poderá sanar erros ou falhas que não alterem a substância das propostas, dos
+             documentos e sua validade jurídica, mediante despacho fundamentado, registrado em ata e acessível a todos, atribuindo-lhes validade e eficácia para
+             fins de habilitação e classificação.
+
+             12.8.      As normas disciplinadoras deste Edital serão sempre interpretadas em favor da ampliação da disputa entre os interessados, desde que não
+             comprometam o interesse da Ebserh, o princípio da isonomia, a finalidade e a segurança da contratação.
+
+             12.9.         Os fornecedores assumem todos os custos de preparação e apresentação de suas propostas e a Ebserh não será, em nenhum caso,
+             responsável por esses custos, independentemente da condução ou do resultado do processo de contratação.
+
+             12.10.       Em caso de divergência entre disposições deste Edital e de seus anexos ou demais peças que compõem o processo, prevalecerão as do
+             Termo de Referência.
+
+             12.11.            Da sessão pública será divulgada Ata no sistema eletrônico.
+
+             13.               ANEXOS
+
+             13.1.             Integram este Edital, para todos os fins e efeitos, os seguintes anexos:
+
+                     13.1.1.         Anexo I - Termo de Referência (67759104);
+
+                     13.1.2.         Anexo II - Modelo de Declaração de Inexistência de Impedimentos (68379520).
+
+
+
+
+                                                                               (assinado eletronicamente)
+                                                                                 LUIZ ANDRÉ MOURÃO
+                                                                     Gerente Administrativo do HUGV/Ufam- HU Brasil
+
+
+
+
+10 of 11                                                                                                                                                    17/12/2026, 16:15
+SEI/SEDE - 68249763 - CONJUR - Edital Dispensa Elet Bens - RCC 3.0                              https://sei.ebserh.gov.br/sei/controlador.php?acao=documento_impri...
+
+
+
+                      Documento assinado eletronicamente por Luiz Andre Mourao, Gerente, em 17/12/2026, às 11:37, conforme horário oficial de Brasília, com fundamento no art.
+                      6º, caput, do Decreto nº 8.539, de 8 de outubro de 2015.
+
+
+
+                     A autenticidade deste documento pode ser conferida no site https://sei.ebserh.gov.br/sei/controlador_externo.php?
+                     acao=documento_conferir&id_orgao_acesso_externo=0, informando o código verificador 68249763 e o código CRC EA4BDE48.
+
+
+
+
+              Referência: Processo nº 23531.014509/2026-84 SEI nº 68249763
+
+
+
+
+11 of 11                                                                                                                                                             17/12/2026, 16:15
+

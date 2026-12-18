@@ -1,0 +1,994 @@
+                                    GOVERNO DO ESTADO DE RONDÔNIA
+                    Superintendência Estadual de Gestão dos Gastos Públicos Administrativos - SUGESP
+                                        Gerência de Compras - SUGESP-GCOM
+
+                                             TERMO DE REFERÊNCIA
+
+1.            IDENTIFICAÇÃO
+1.1.     Unidade Orçamentária:               SUPERINTENDÊNCIA           DE    GESTÃO       DOS     GASTOS       PÚBLICOS
+ADMINISTRATIVOS - SUGESP.
+1.2.          Requisitante: GERÊNCIA DE SEGURANÇA - CASAMILITAR-GESEG
+2.            DA INTRODUÇÃO E BASE LEGAL
+2.1.         O presente Termo de Referência tem por finalidade definir o objeto da contratação, bem como estabelecer os
+elementos técnicos, administrativos e jurídicos necessários e suficientes para a adequada instrução do processo e a boa
+execução, em conformidade com a legislação vigente.
+2.2.        A presente contratação será regida pelas disposições constantes na Lei n.º 14.133/21, bem como pelas normas
+complementares aplicáveis:
+
+                  Decreto Estadual n.º 28.874/24 que regulamenta as contratações públicas no âmbito da Administração
+                  Pública direta, autárquica e fundacional do Estado de Rondônia;
+                  Lei Complementar nº 123/06 que institui o Estatuto Nacional da Microempresa e da Empresa de Pequeno
+                  Porte;
+                  Decreto Estadual n.º 21.675/17 que regulamenta o tratamento favorecido, diferenciado e simplificado para
+                  as Microempresas - ME, Empresas de Pequeno Porte - EPP e demais beneficiários previstos em lei;
+
+2.3.          Da Classificação do objeto
+2.3.1.        O objeto da presente contratação classifica-se como bem comum, nos termos do art. 6º, inciso XIII, da Lei n.º
+14.133/21, por possuir padrões de desempenho e qualidade que podem ser objetivamente definidos por meio de especificações
+usuais de mercado.
+3.            DO OBJETO DA CONTRATAÇÃO
+3.1.          Do Objeto:
+3.1.1.        Aquisição de equipamentos do tipo Nobreaks, destinados ao atendimento das necessidades de monitoramento
+da Casa Militar, visando garantir a continuidade do fornecimento de energia elétrica aos equipamentos e sistemas essenciais,
+assegurando a proteção dos dispositivos eletrônicos, a estabilidade operacional e a manutenção ininterrupta dos serviços de
+monitoramento.
+3.2.          Das Especificações Técnicas/Quantidades do Objeto:
+
+                                 Aquisição de Nobreaks ao monitoramento da Casa Militar
+
+ITEM                           DESCRIÇÃO                             UNIDADE        QUANTIDADE          CATMAT/CATSER
+
+
+
+
+                        Termo de Referência 78857749            SEI 0042.004124/2026-15 / pg. 1
+                                    Aquisição de Nobreaks ao monitoramento da Casa Militar
+
+             Topologia Online Dupla Conversão; Potência Nominal: 3000
+          VA; Potência Ativa Contínua de no mínimo 2700 W; Tempo de
+           transferência igual a zero (0ms); Deve possuir baterias internas
+            seladas VRLA; Compatível com instalação em rack padrão 19
+          polegadas; Deve acompanhar acessórios para Instalação em rack
+          19; O fabricante deverá possuir Sistema de Gestão da Qualidade
+              certificado conforme ABNT NBR ISO 9001 ou certificação
+          equivalente reconhecida, aplicável à fabricação de equipamentos
+                de energia, no-breaks (UPS) ou equipamentos similares,
+            devendo o certificado estar vigente na data da apresentação da
+          proposta; Características da entrada: a) Tensão: 220V autom. b)
+            Frequência: 60 Hz; c) Conexão do plugue NBR 14136 (20A);
+     1       Características da saída: a) Forma da onda: senoidal pura; b)    UND              8                  482633
+            Tensão: 220v; c) Fator de potência mínimo: 0,9; d) Conexões:
+          no mínimo 2 tomadas NBR 14136 (20A); Proteções mínimas: a)
+             Surtos de tensão; b) Sobretensão, subtensão; c) Distorções e
+          variações da rede; Comprovações: As características técnicas do
+          equipamento deverão ser comprovadas mediante documentação
+               oficial do fabricante, tais como fichas técnicas, catálogos,
+                  manuais, declarações ou outros documentos técnicos
+            pertinentes, que permitam verificar o atendimento integral aos
+            requisitos estabelecidos nesta especificação, não serão aceitos
+             documentos emitidos por terceiros (fornecedores) de forma a
+              complementar eventuais informações não apresentadas pelo
+                     fabricante. Possuir garantia de 12 (doze) meses.
+               Fonte: Documento de Formalização de Demanda - DFD nº 19/2026/CASAMILITAR-GESEG ( 78501739).
+
+3.2.1.        O detalhamento do objeto da contratação, suas características e requisitos mencionados no item 3.2, foram
+regularmente determinadas pelo setor demandante, com base em parâmetros técnicos objetivos, para a melhor consecução do
+interesse público conforme o Documento de Formalização de Demanda - DFD nº 19/2026/CASAMILITAR-GESEG
+(78501739).
+3.2.2.        O objeto desta aquisição não se enquadra como sendo de bem de luxo, conforme Decreto nº 10.818, de 27 de
+setembro de 2021.
+3.2.3.         Em caso de discordância existente entre as especificações deste objeto descritas no endereço eletrônico –
+COMPRAS.GOV/CATÁLOGO/CATMAT/CATSER, e as especificações constantes no Termo de Referência, prevalecerão as
+constantes no instrumento.
+4.            DAS JUSTIFICATIVAS
+4.1.          Descrição da necessidade:
+4.1.1.        A presente contratação tem por finalidade a aquisição de 08 (oito) equipamentos nobreak, destinados à
+recomposição imediata da capacidade de proteção elétrica da infraestrutura de segurança eletrônica do Complexo Político-
+Administrativo – CPA, diante da situação crítica atualmente verificada quanto à disponibilidade desses equipamentos.
+4.1.2.        A infraestrutura de segurança eletrônica do CPA encontra-se distribuída pelos 05 (cinco) edifícios que compõem
+o Complexo, além do Data Center, abrangendo sistemas de videomonitoramento (CFTV), controle de acesso, servidores de
+rede e demais equipamentos essenciais à continuidade das atividades de segurança. Os nobreaks são indispensáveis à proteção
+desses equipamentos contra interrupções, oscilações e demais anomalias no fornecimento de energia elétrica, bem como à
+manutenção temporária de seu funcionamento durante eventuais falhas da rede elétrica.
+4.1.3.          A necessidade de reposição tornou-se especialmente relevante em razão da ocorrência registrada em 12/09/2026,
+conforme parte 76647270, referente ao Processo: 0006.001150/2026 28, quando a interrupção e a oscilação do fornecimento
+de energia elétrica ocasionaram danos a 02 (dois) nobreaks de 3 kVA, além de fontes de alimentação de servidores de rede e de
+controladoras de acesso. O fato agravou um cenário de perdas recorrentes, considerando que, somente no exercício de 2026,
+diversos equipamentos utilizados na infraestrutura de segurança eletrônica do CPA foram danificados ou considerados
+inservíveis, resultando na redução progressiva da capacidade de proteção elétrica disponível. A ocorrência acima se soma a um
+cenário de recorrentes perdas de equipamentos. No exercício de 2026, foram danificados e/ou considerados inservíveis 14
+(quatorze) nobreaks utilizados na infraestrutura de segurança eletrônica do CPA, sendo 02 (dois) decorrentes da ocorrência
+mais recente e outros 12 (doze) em razão de diferentes eventos relacionados ao fornecimento de energia elétrica. Conforme
+registrado no Processo SEI n.º 0006.000704/2026-70, 9 (nove) nobreaks já foram descartados. Ressalta-se, ainda, que parte
+significativa dos equipamentos existentes possui mais de 10 (dez) anos de utilização, circunstância que eleva a possibilidade de
+falhas e reduz a confiabilidade da infraestrutura atualmente disponível. Como consequência, verifica-se insuficiência de
+equipamentos nobreak para atendimento adequado de todos os pontos que demandam proteção elétrica nos cinco edifícios do
+Complexo e no Data Center
+4.1.4.        A aquisição imediata mostra-se, portanto, necessária para reduzir o risco de interrupção dos sistemas de
+segurança eletrônica, evitar a exposição dos equipamentos a novas ocorrências de instabilidade elétrica e, principalmente,
+
+                          Termo de Referência 78857749                 SEI 0042.004124/2026-15 / pg. 2
+preservar a continuidade do videomonitoramento, do controle de acesso, dos serviços de rede e dos demais sistemas essenciais
+à segurança do Complexo Político Administrativo.
+4.1.5.       O quantitativo representa uma medida inicial de atendimento à necessidade identificada, destinada à
+recomposição prioritária da capacidade operacional da infraestrutura de segurança eletrônica do CPA.
+4.1.6.         Assim, diante da insuficiência atualmente constatada, da recorrência de danos aos equipamentos, da antiguidade
+de parte da infraestrutura existente e dos riscos decorrentes da indisponibilidade de proteção elétrica, justifica-se a aquisição
+imediata de 08 (oito) nobreaks, como medida de caráter prioritário para mitigação dos riscos e recomposição da capacidade
+operacional da infraestrutura de segurança eletrônica do CPA.
+4.2.          Da Segurança e Continuidade do Serviço:
+4.2.1.         A manutenção da infraestrutura de segurança eletrônica do Complexo Político Administrativo – CPA está
+diretamente relacionada à disponibilidade e ao adequado funcionamento dos equipamentos que compõem os sistemas de
+videomonitoramento, controle de acesso, servidores, equipamentos de rede e demais dispositivos destinados à segurança das
+instalações. Nesse contexto, os nobreaks constituem elementos essenciais, uma vez que proporcionam proteção contra
+interrupções e oscilações do fornecimento de energia elétrica, além de assegurar autonomia temporária aos equipamentos em
+situações de falha ou instabilidade da rede.
+4.2.2.        A insuficiência atualmente verificada no quantitativo de nobreaks compromete a capacidade de proteção elétrica
+dos equipamentos instalados nos 05 (cinco) edifícios do CPA e no Data Center, elevando o risco de interrupção dos sistemas
+de segurança, danos aos equipamentos e indisponibilidade de serviços essenciais. Tal cenário assume especial relevância
+considerando o histórico de ocorrências envolvendo oscilações e interrupções no fornecimento de energia elétrica e a
+consequente perda de equipamentos ao longo dos últimos exercícios.
+4.2.3.         A indisponibilidade dos nobreaks pode produzir efeitos que ultrapassam a simples interrupção do funcionamento
+de equipamentos, podendo comprometer diretamente a continuidade dos serviços de segurança e o controle de acesso às áreas
+protegidas. Em especial, a ausência de autonomia adequada para as controladoras de acesso e fechaduras eletromagnéticas
+poderá ocasionar a abertura de portas em situações de interrupção do fornecimento de energia, reduzindo o nível de controle
+sobre o acesso aos ambientes e ampliando a exposição das instalações.
+4.2.4.         Do mesmo modo, a interrupção de câmeras de segurança, servidores ou equipamentos de rede poderá ocasionar
+perda temporária de monitoramento, indisponibilidade de imagens e comprometimento da capacidade de acompanhamento e
+resposta a ocorrências, prejudicando as atividades de segurança patrimonial e proteção de servidores, colaboradores,
+autoridades, usuários e do patrimônio público.
+4.3.          Do Interesse Público e da Eficiência Administrativa:
+4.3.1.        A aquisição dos equipamentos nobreak atende diretamente ao interesse público, na medida em que se destina à
+preservação da infraestrutura de segurança eletrônica do Complexo Político Administrativo – CPA, responsável pelo suporte
+aos sistemas de videomonitoramento, controle de acesso, servidores, equipamentos de rede e demais dispositivos empregados
+na proteção das instalações, servidores, colaboradores, autoridades, usuários e patrimônio público.
+4.3.2.         A indisponibilidade ou insuficiência desses equipamentos expõe a Administração ao risco de interrupções dos
+sistemas de segurança e de danos aos ativos tecnológicos, podendo ocasionar custos adicionais decorrentes da necessidade de
+manutenção corretiva, substituição emergencial de equipamentos e recuperação de sistemas eventualmente afetados por
+instabilidades no fornecimento de energia elétrica.
+4.3.3.         Nesse contexto, a aquisição de novos nobreaks constitui medida de caráter preventivo e corretivo, destinada não
+apenas à reposição de equipamentos danificados ou inservíveis, mas também à redução dos riscos operacionais associados à
+insuficiência da infraestrutura atualmente disponível. A adoção da medida contribui para preservar os investimentos já
+realizados pela Administração em equipamentos de videomonitoramento, controle de acesso, servidores e demais componentes
+tecnológicos.
+4.3.4.        Sob a perspectiva da eficiência administrativa, a disponibilização de proteção elétrica adequada permite reduzir
+a ocorrência de falhas, minimizar indisponibilidades e evitar a deterioração prematura de equipamentos de elevado valor e
+relevância operacional. A medida também favorece a continuidade dos serviços de segurança sem a necessidade de
+intervenções corretivas recorrentes decorrentes de falhas elétricas previsíveis e mitigáveis.
+4.3.5.         Ressalta-se que a contratação inicial de 08 (oito) unidades possui caráter prioritário e imediato, tendo como
+finalidade atender os pontos de maior criticidade e recompor a capacidade operacional atualmente comprometida. O
+quantitativo representa a totalidade da necessidade identificada para a infraestrutura do CPA, uma medida de resposta imediata
+diante do cenário apresentado.
+4.4.          Justificativa do quantitativo e memória de cálculo:
+4.4.1.        A presente contratação possui caráter imediato e emergencial sob a perspectiva operacional, destinando-se à
+recomposição da capacidade de proteção e à redução dos riscos atualmente existentes. O quantitativo de 08 (oito) unidades foi
+definido como medida inicial e suficiente para atendimento prioritário dos pontos considerados mais críticos, especialmente
+aqueles relacionados ao Data Center, aos equipamentos de rede, às controladoras de acesso e aos sistemas de
+videomonitoramento, permitindo a mitigação imediata dos riscos.
+4.4.2.         Dessa forma, a quantidade ora prevista representa a necessidade de nobreaks identificada para a infraestrutura
+do CPA de caráter prioritário, destinada a restabelecer condições de proteção e continuidade operacional dos sistemas
+essenciais de segurança.
+
+                         Termo de Referência 78857749             SEI 0042.004124/2026-15 / pg. 3
+                      Planilha de Distribuição dos Nobreaks Planilha de Distribuição dos Nobreaks
+                                                    Local                Nobreak
+                                                 Data Center                2
+                                            Edifício Pacaás Novos           2
+                                            Edifício Rio Cautário           1
+                                            Edifício Rio Machado            1
+                                              Edifício Guaporé              1
+                                                Edifício Jamari             1
+                                                  TOTAL                   8
+                                  Fonte: Documento de Formalização de Demanda 19 ( 78501739)
+4.4.3.        Da Necessidade da substituição de Nobreaks.
+4.4.4.         A necessidade da presente contratação decorre, principalmente, da substituição de equipamentos nobreak
+danificados, inservíveis ou que já não apresentam condições adequadas de funcionamento, bem como da necessidade de
+recomposição da capacidade mínima de proteção elétrica da infraestrutura de segurança eletrônica do Complexo Político -
+Administrativo – CPA.
+4.4.5.        A substituição dos equipamentos mostra-se necessária para restabelecer condições adequadas de proteção e
+continuidade operacional dos sistemas de video monitoramento, controle de acesso, servidores, equipamentos de rede e demais
+componentes da infraestrutura de segurança eletrônica. A ausência de proteção elétrica suficiente aumenta o risco de
+interrupção dos serviços, danos aos equipamentos e comprometimento da segurança das instalações.
+4.4.5.1.        Nesse contexto, a aquisição pretendida possui caráter prioritário e imediato, destinando-se inicialmente à
+substituição dos equipamentos danificados ou indisponíveis e à recomposição dos pontos considerados mais críticos da
+infraestrutura existente. O quantitativo previsto nesta contratação constitui, portanto, medida de recomposição, da necessidade
+identificada para os cinco edifícios do CPA e o Data Center
+4.5.          Justificativa para o direcionamento de marca:
+4.5.1.        Não houve direcionamento de marca para contratação pretendida.
+5.            JUSTIFICATIVAS PARA O PARCELAMENTO OU NÃO DA SOLUÇÃO
+5.1.            Nos termos do art. 40, inciso V, alínea "b", da Lei nº 14.133/2021, o parcelamento do objeto constitui regra nas
+contratações públicas, devendo a Administração promover a divisão da solução sempre que esta se mostrar técnica e
+economicamente viável, de forma a ampliar a competitividade, possibilitar a participação do maior número possível de
+licitantes e assegurar a obtenção da proposta mais vantajosa.
+5.2.           Não se mostra necessária a formação de lote ou grupo para a presente contratação, considerando que o objeto
+consiste no fornecimento de equipamentos nobreak de mesma natureza e finalidade, cuja aquisição pode ser realizada de forma
+individualizada, sem prejuízo da compatibilidade, funcionalidade ou integração com a infraestrutura de segurança eletrônica
+existente.
+5.3.           A contratação por item mostra-se mais adequada sob a perspectiva da ampliação da competitividade, permitindo
+a participação de maior número de fornecedores aptos ao fornecimento do equipamento e possibilitando à Administração obter
+condições mais vantajosas, especialmente quanto ao preço.
+5.4.           Ressalta-se que não há necessidade de que os equipamentos sejam fornecidos conjuntamente por um único
+fornecedor, tampouco se verifica dependência técnica que justifique o agrupamento. As unidades poderão ser instaladas e
+configuradas pela equipe técnica da Casa Militar, conforme estabelecido nas informações complementares ao objeto,
+inexistindo, portanto, necessidade de contratação conjunta de bens ou serviços acessórios.
+5.5.          Dessa forma, não será adotada a formação de lote ou grupo, devendo a contratação ocorrer de forma
+individualizada, observadas as especificações técnicas estabelecidas pela Administração, de modo a preservar a
+competitividade, possibilitar a obtenção da proposta mais vantajosa e atender ao interesse público.
+6.            PARTICIPAÇÃO DE EMPRESAS SOB A FORMA DE CONSÓRCIO
+6.1.           Tendo em vista que, é prerrogativa do Poder Público, na condição de contratante, a escolha da participação, ou
+não, de empresas constituídas sob a forma de consórcio, com as devidas justificativas, conforme se depreende da literalidade
+do texto da Lei Federal nº 14.133/2021 e ainda o entendimento do Acórdão TCU nº 1316/2010, que atribui à Administração a
+prerrogativa de admissão de consórcios em licitações por ela promovidas.
+6.2.           Fica vedada a participação de empresas reunidas sob a forma de consórcio, sendo que neste caso o objeto a ser
+licitado não envolve questões de alta complexidade técnica, ao ponto de haver necessidade de parcelamento do objeto, através
+da união de esforços.
+6.3.          Ressalta-se que a vedação à participação de consórcios não compromete a competitividade no processo de
+contratação, ao contrário, tende a ampliá-la, ao evitar a concentração de mercado e incentivar a participação de um maior
+número de interessados, promovendo, assim, melhores condições de proposta para a Administração.
+7.            MODELO DE EXECUÇÃO DO OBJETO
+
+                         Termo de Referência 78857749               SEI 0042.004124/2026-15 / pg. 4
+7.1.          LOCAL DE ENTREGA:
+7.2.          Gerência de Almoxarifado e Patrimônio (GAP) do Palácio Rio Madeira (PRM), localizada na Av. Presidente
+Dutra, n.º 4406, esquina com Rua Padre Ângelo Cerry (entrada principal) - Bairro Pedrinhas - Porto Velho–RO. horário das
+07h30min às 13h30min, de segunda a sexta-feira, exceto feriados, mediante prévio agendamento com o responsável designado.
+7.3.          FORMA DE ENTREGA:
+7.3.1.        ( X) Integral ou () Parcial.
+7.4.          CONDIÇÕES DE ENTREGA:
+7.4.1.        Todas as despesas de custos referentes a frete, taxas, imposto e outros, necessários para o transporte e entrega do
+material de consumo, devem ocorrer por conta da contratada.
+7.4.2.        A qualificação técnica, em consonância ao art. 67 da Lei n.º 14.133, de 1 de abril de 2021, será comprovada
+mediante a apresentação dos documentos:
+7.4.3.          Atestado de Capacidade Técnica (Declaração ou Certidão), fornecidos por pessoa jurídica de direito público ou
+privado comprovando o desempenho da licitante em fornecimento de materiais/produtos pertinentes e compatíveis em
+características e quantidade mencionado na tabela do Item 3.2.
+7.4.4.         A empresa deverá apresentar, no momento da proposta, catálogo técnico, folder ou documento equivalente que
+contenha as especificações detalhadas do objeto ofertado, de forma a permitir a verificação de sua conformidade com as
+especifícações solicitadas.
+7.5.          DAS CONDIÇÕES DE RECEBIMENTO:
+7.5.1.      A conferência e o recebimento dos itens ficarão sob responsabilidade do fiscal e gestor, devidamente nomeados,
+sendo membros da unidade demandante.
+7.5.2.        Se o fornecedor vencedor tiver comprovadamente dificuldades de executar a entrega, poderá ser dispensado das
+sanções, desde que informe oficialmente com antecedência de pelo menos 03 (três) dias corridos, antes de esgotado o prazo
+inicialmente previsto, apresentando uma justificativa circunstanciada formal, que deverá ser encaminhada à Superintendência
+de Gestão dos Gastos Públicos Administrativos que, por sua vez, decidirá a possibilidade de prorrogação do prazo, ou
+determinará a cominação das multas cabíveis, que ocorrerá a partir da efetiva notificação.
+7.5.3.       O recebimento dos materiais será conforme disposto no art. 140, inciso II, alíneas "a" e "b", da Lei Federal n.º
+14.133/2021.
+                 a) Provisoriamente, em até 10 (dez) dias corridos de forma sumária, pelo responsável por seu
+                 acompanhamento e fiscalização, com verificação posterior da conformidade do material com as exigências
+                 deste Termo de Referência.
+                 b) Definitivamente, em até 10 (dez) dias corridos, definitivamente, por servidor ou comissão designada pela
+                 autoridade competente.
+7.5.4.        Os objetos desta aquisição serão recusados, quando:
+                 a) entregues com especificações diferentes das constantes neste Termo de Referência e na proposta comercial
+                 da contratada;
+                 b) apresentar qualquer defeito durante os testes de conformidade e verificação;
+                 c) ocorrendo a recusa, a contratada deverá providenciar a substituição do mesmo prazo de entrega, contados
+                 da comunicação feita pelo contratante.
+                 d) no caso para a solução, pela contratada, de inconsistências na execução do objeto ou de saneamento da
+                 nota fiscal ou de instrumento de cobrança equivalente, verificadas pela Administração durante a análise
+                 prévia à liquidação de despesa, não será computado para os fins do recebimento definitivo.
+8.            DA GARANTIA DO OBJETO
+8.1.        Aplica-se no que couber, reger-se-á ainda pelas normas fixadas do Código de Proteção e Defesa do
+Consumidor Lei nº 8.078, de 11.09.90 e as demais legislações pertinentes.
+8.2.           O prazo de garantia, será contado a partir do termo de recebimento definitivo dos equipamentos deverá ser de,
+no mínimo, 12 (doze) meses, ou ainda, a CONTRATADA deverá repassar à CONTRATANTE a mesma garantia concedida
+pelo fabricante dos equipamentos, caso essa seja superior à exigida.
+8.3.          Os equipamentos deverão ser fornecidos em sua configuração original de fábrica, com componentes compatíveis
+e homologados pelo fabricante, não sendo permitida a integração de itens de terceiros que possam acarretar em perda parcial da
+garantia ou não realização da manutenção técnica pelo próprio fabricante quando solicitada.
+8.4.          No caso da CONTRATADA não ser o próprio fabricante do equipamento, ela deverá apresentar
+declaração/certificado do fabricante, comprovando que o produto ofertado possui a garantia.
+8.5.           Durante a vigência da garantia nenhuma despesa será cobrada a título de manutenção dos equipamentos, sejam
+elas referentes a peças, deslocamentos ou de mão-de-obra, exceto aquelas decorrentes de negligência, imprudência ou
+imperícia dos usuários, devidamente identificadas em relatório técnico emitido pela empresa de assistência técnica, em
+consonância com os técnicos da CONTRATANTE.
+
+                         Termo de Referência 78857749             SEI 0042.004124/2026-15 / pg. 5
+8.6.           A empresa deve entregar os itens no prazo de 30 (trinta) dias corridos a partir da confirmação do recebimento da
+nota de empenho. O material deverá ser entregue de maneira INTEGRAL, no Almoxarifado da Superintendência Estadual de
+Gestão dos Gastos Públicos Administrativos SUGESP, situado na Rua Padre Ângelo Cerri, ao lado da Escola Marisa Castiel,
+bairro: Pedrinhas, na cidade de Porto Velho/RO em horário de expediente que compreende de Segunda a Sexta das 07h30min
+às 13h30min, horário local ou no endereço virtual geseg.casamilitar@gmail.com, ou casamilitar.ro@gmail.com Aos cuidados
+do CAP PM BENFICA , contato (69) 99291-9670.
+8.7.           Durante o prazo de garantia, a empresa obriga-se a substituir ou reparar, às suas expensas, qualquer objeto que
+apresente defeito que não seja decorrente de desgaste natural ou do mau uso;
+8.8.           A Contratada deverá, no ato da entrega dos equipamentos, entregar uma lista com toda a rede de assistência
+técnica à Contratante e mantê-la atualizada;
+8.9.          Os novos equipamentos e dispositivos utilizados em substituição serão do mesmo fabricante dos originais.
+9.            ESTIMATIVA DO VALOR DA CONTRATAÇÃO
+9.1.           Estima-se que o valor desta contratação ficará em torno de R$58.476,00 (cinquenta e oito mil, quatrocentos e
+setenta e seis reais), conforme média das propostas (78421021 e 78421091).
+10.           ADEQUAÇÃO ORÇAMENTÁRIA
+10.1.        Os recursos orçamentários para atender a contratação oriunda deste procedimento licitatório, consta no seguinte
+Quadro de Classificação da Despesa (78606105):
+
+ PROGRAMA                                                                            NATUREZA E
+                                                     QUANTIDADE                                                                       CÓDIGO
+    DE               ITEM             DESCRIÇÃO                          FONTE      SUBELEMENTO               DESCRIÇÃO
+                                                       TOTAL                                                                        FINANCEIRO
+ TRABALHO                                                                            DE DESPESA
+                                        Topologia
+                                                                                                              EQUIP. DE
+                                      Online Dupla
+04.112.1015.2087          1                                 8            1.500.0        44.90.52.35        PROCESSAMENTO                  452
+                                       Conversão
+                                                                                                              DE DADOS.
+                                       (Nobreaks)
+
+10.2.         Vinculação com o Planejamento Estratégico:
+10.2.1.       Houve previsão orçamentária específica no Plano Anual de Contratações (PAC) 2026, de acordo com o Número
+do Documento: 83/2025 (0058903663), conforme processo SEI: 0006.000297/2025-10 para a Aquisição de materiais de
+informática e eletrônicos para manutenção e otimização do Parque Tecnológico de Segurança Eletrônica do Palácio Rio
+Madeira.
+11.           APLICAÇÃO DA LEI COMPLEMENTAR N.º 123/2006
+11.1.        Para a presente contratação, fica autorizada a aplicação do tratamento diferenciado, simplificado e favorecido às
+Microempresas e Empresas de Pequeno Porte, nos termos do art. 42, incisos I da Lei Complementar n.º 123/2006, em
+consonância com o art. 6.º do Decreto Estadual n.º 21.675/2017, visando à ampliação da competitividade e ao fortalecimento
+do desenvolvimento econômico local e regional.
+                              [...]
+                              I - deverá realizar processo licitatório destinado exclusivamente à participação de microempresas e empresas de pequeno
+                              porte nos itens de contratação cujo valor seja de até R$ 80.000,00 (oitenta mil reais);
+11.2.         Dessa forma, será assegurada a participação exclusiva de Microempresas e Empresas de Pequeno Porte nos
+grupos cujo valor estimado seja de até R$ 80.000,00 (oitenta mil reais).
+12.           DOS CRITÉRIOS DE JULGAMENTO DAS PROPOSTAS
+12.1.          Considerando o disposto no art. 42 do Decreto Estadual 28.874/2024 que estabelece os parâmetros e elementos
+descritivos para elaboração do Termo de referencia, e em consonância com o inciso XIII, fica estabelecido o que segue:
+                   I-             Modalidade: Dispensa de Licitação;
+                   II -           Critério de julgamento: Menor preço por ITEM.
+12.1.1.        No julgamento das propostas será adotado o critério de menor preço por grupo, desde que atendidas às
+especificações constantes deste termo.
+12.1.2.        O critério de seleção da proposta justifica-se pela natureza do objeto, que consiste na aquisição de equipamentos
+do tipo Nobreaks, destinados ao atendimento das necessidades operacionais da Casa Militar, especialmente para garantir a
+continuidade do fornecimento de energia elétrica aos equipamentos e sistemas utilizados nas atividades de monitoramento e
+segurança institucional.
+12.1.3.      A adoção do critério de menor preço por item visa assegurar a seleção da proposta mais vantajosa para a
+Administração Pública, possibilitando a análise individualizada dos valores ofertados para cada equipamento, sem
+comprometer a competitividade do procedimento ou restringir a participação de potenciais fornecedores
+12.1.4.        Ressalta-se que a aquisição individualizada dos itens mostra-se adequada à natureza do objeto, uma vez que
+permite maior competitividade entre os fornecedores, amplia as possibilidades de obtenção de propostas economicamente
+vantajosas e favorece a observância dos princípios da economicidade, eficiência, isonomia e interesse público.
+
+                                Termo de Referência 78857749                  SEI 0042.004124/2026-15 / pg. 6
+12.1.5.        Dessa forma, a contratação será realizada considerando o menor preço por item, observadas as especificações
+técnicas, os requisitos de qualidade, a compatibilidade dos equipamentos e as demais condições estabelecidas neste Termo de
+Referência, de modo a garantir o atendimento satisfatório das necessidades da Casa Militar.
+12.2.             DA PROPOSTA:
+12.2.1.      As propostas deverão ser apresentadas de forma clara e objetiva, em conformidade com o termo de referência,
+devendo conter todos os elementos que influenciam no valor final da contratação, detalhando, quando for o caso, os custos com
+mão de obra, materiais, equipamentos, insumos, custos operacionais e outros necessários para a execução dos serviços, além
+de:
+                    a) Conter os preços unitários em algarismos arábicos, com no máximo duas casas decimais. Preço total
+                    expresso em algarismos arábicos e por extenso, em moeda corrente Nacional;
+                    b) Prazo de validade da proposta deverá ser de 60 (sessenta) dias;
+                    c) Indicar em sua Proposta de Preços - CNPJ e os Dados Bancários (Banco, Agência e Conta Corrente), onde
+                    serão creditados os respectivos pagamentos, caso seja vencedora do certame.
+                    d) Preços unitários, e valor total do grupo, conforme especificado neste documento.
+12.3.             DO AGRUPAMENTO:
+12.3.1.           A Lei 14.133/2021, em seu art. 40 diz:
+                          O planejamento de compras deverá considerar a expectativa de consumo anual e observar o seguinte:
+                          [...]
+                          § 2º Na aplicação do princípio do parcelamento, referente às compras, deverão ser considerados:
+                          I - a viabilidade da divisão do objeto em lotes;
+                          II - o aproveitamento das peculiaridades do mercado local, com vistas à economicidade, sempre que possível, desde que
+                          atendidos os parâmetros de qualidade; e
+                          III - o dever de buscar a ampliação da competição e de evitar a concentração de mercado.
+                          § 3º O parcelamento não será adotado quando:
+                          I - a economia de escala, a redução de custos de gestão de contratos ou a maior vantagem na contratação recomendar a
+                          compra do item do mesmo fornecedor;
+                          II - o objeto a ser contratado configurar sistema único e integrado e houver a possibilidade de risco ao conjunto do objeto
+                          pretendido;
+                          III - o processo de padronização ou de escolha de marca levar a fornecedor exclusivo.
+12.3.2.           Nesse sentido, dispõe o Tribunal de Contas da União - TCU (Acórdão 5301/2013-Segunda Câmara):
+                          “É legítima a adoção da licitação por lotes/grupos, quando a licitação por itens isolados exigir elevado número de processos
+                          licitatórios, onerando o trabalho da administração pública, sob o ponto de vista do emprego de recursos humanos e da
+                          dificuldade de controle, colocando em risco a economia de escala e a celeridade processual e comprometendo a seleção da
+                          proposta mais vantajosa para a administração. Não obstante, a licitação por itens poderia exigir a realização de igual
+                          número de contratações, o que, como já ressaltado, constituiria ônus aos servidores encarregados do acompanhamento
+                          desses instrumentos, o que possivelmente oneraria a Administração”.
+12.3.3.       Ainda sobre o tema, a Corte de Contas Federal, através do Acórdão 861/2013-Plenário, trouxe o seguinte
+entendimento:
+                          “É lícito o agrupamento em lotes de itens a serem adquiridos por meio de pregão, desde que possuam mesma natureza e
+                          que guardem relação entre si”.
+12.3.4.           Nos mesmos moldes, o Tribunal de Contas do Estado de Rondônia se manifestou sobre o tema (Súmula 8/2014
+–TCE/RO):
+                          "A Administração Pública em geral deverá restringir a utilização do critério de julgamento menor preço por lote,
+                          reservando-a àquelas situações em que a fragmentação em itens acarretar a perda do conjunto; perda da economia de
+                          escala; redundar em prejuízo à celeridade da licitação; ocasionar a excessiva pulverização de contratos ou resultar em
+                          contratos de pequena expressão econômica”.
+13.               DOS DOCUMENTOS DE HABILITAÇÃO
+13.1.           Será exigida a habilitação: jurídica, técnica, fiscal, social/trabalhista e econômico-financeira, conforme disposto
+nos arts. 66, 67, 68 e 69 da Lei nº 14.133 de 01 de abril de 2021.
+13.2.             JURÍDICA:
+                a) Documento oficial de identificação válido com foto (incluindo documentos digitais emitidos por plataformas
+oficiais) dos responsáveis legais da empresa/entidade;
+                  b) Registro comercial, no caso de empresa individual;
+              c) Ato constitutivo, estatuto ou contrato social em vigor, devidamente registrado, em se tratando de sociedades
+comerciais e, no caso de sociedade por ações, acompanhado das publicações e do documento de eleição de seus
+administradores;
+                  d ) Em se tratando de microempreendedor individual – MEI: Certificado da Condição de Microempreendedor
+Individual    -       CCMEI, cuja aceitação ficará condicionada à verificação da autenticidade no sítio
+
+                            Termo de Referência 78857749                     SEI 0042.004124/2026-15 / pg. 7
+http://www.portaldoempreendedor.gov.br/
+13.3.         FISCAL:
+              a) Prova de inscrição no Cadastro Nacional de Pessoas Jurídicas ou no Cadastro de Pessoas Físicas, conforme o
+caso;
+               b) Certidão de Regularidade de Débitos com a Fazenda Municipal, admitida comprovação também, por meio de
+“certidão positiva com efeito de negativo”, diante da existência de débito confesso, parcelado e em fase de adimplemento. Caso
+o fornecedor seja considerado isento dos tributos estaduais relacionados ao objeto. O licitante deverá comprovar tal condição
+mediante a apresentação de declaração da Fazenda Estadual do domicílio ou sede do fornecedor, ou outra equivalente, na
+forma da lei (art. 68, III da Lei Federal n. 14.133/2021);
+               c) Certidão de regularidade perante a Fazenda Federal e regularidade relativa à Seguridade Social (art. 68, III da
+Lei Federal n. 14.133/2021 e art. 195, CF/1988);
+                d) Certidão de Regularidade de Débitos com a Fazenda Estadual, admitida comprovação também, por meio de
+“certidão positiva com efeito de negativo”, diante da existência de débito confesso, parcelado e em fase de adimplemento; (art.
+68, III da Lei Federal n. 14.133/2021);
+               e ) Certidão de Regularidade do FGTS, admitida comprovação também, por meio de “certidão positiva com
+efeito de negativo”, diante da existência de débito confesso, parcelado e em fase de adimplemento;
+13.4.         TRABALHISTA:
+              a) Certidão de regularidade perante a Justiça do Trabalho (art. 68, V da Lei Federal n. 14.133/2021).
+13.4.1.        No que se referem às certidões especificadas nos subitens anteriores, para fins de habilitação, também serão
+aceitas certidões "POSITIVAS COM EFEITOS DE NEGATIVAS".
+13.5.         Declarações - Lei 14.133/21:
+                 a) Declaração de que cumpre as exigências de reserva de cargos para pessoa com deficiência, aprendiz e para
+                 reabilitado da Previdência Social.
+                 b) Declaração de cumprimento do disposto no inciso XXXIII do art. 7º da Constituição Federal.
+                 c) Declaração de ciência do termo de referência.
+13.6.         RELATIVOS À QUALIFICAÇÃO ECONÔMICO-FINANCEIRA:
+                 a) Certidão Negativa de Feitos de Falência – Lei n°. 11.101/05 emitida pelo distribuidor da sede do licitante, ,
+                 expedida nos últimos 90 (noventa) dias caso não conste o prazo de validade.
+                 b) Balanço patrimonial, demonstração de resultado de exercício e demais demonstrações contábeis dos 02
+                 (dois) últimos exercícios sociais, ou o Balanço de Abertura, caso a licitante tenha sido constituída em menos
+                 de um ano, devidamente autenticado ou registrado no órgão competente, para que o(a) pregoeiro(a) possa
+                 aferir se esta possui Patrimônio Líquido (licitantes constituídos há mais de um ano) ou Capital Social
+                 (licitantes constituídos há menos de um ano), de 2% (dois por cento) do valor estimado do item/lote que o
+                 licitante estiver participando.
+                 c) Atestados de Capacidade Econômico-Financeira: declarações ou atestados emitidos por órgãos públicos ou
+                 privados atestando a adimplência e a execução satisfatória de contratos similares.
+13.7.         DA QUALIFICAÇÃO TÉCNICA
+13.7.1.       A qualificação técnica será exigida em conformidade com o art. 67 da Lei Federal nº 14.133 de 01 de abril de
+2021.
+                        Art. 67. A documentação relativa à qualificação técnico-profissional e técnico-operacional será restrita a:
+                        [...]
+                        VI - declaração de que o licitante tomou conhecimento de todas as informações e das condições locais para o cumprimento
+                        das obrigações objeto da licitação.
+                        § 1º A exigência de atestados será restrita às parcelas de maior relevância ou valor significativo do objeto da licitação,
+                        assim consideradas as que tenham valor individual igual ou superior a 4% (quatro por cento) do valor total estimado
+                        da contratação.
+                        § 2º Observado o disposto no caput e no § 1º deste artigo, será admitida a exigência de atestados com quantidades
+                        mínimas de até 50% (cinquenta por cento) das parcelas de que trata o referido parágrafo, vedadas limitações de tempo e
+                        de locais específicos relativas aos atestados.
+                        [...]
+                        § 5º Em se tratando de serviços contínuos, o edital poderá exigir certidão ou atestado que demonstre que o licitante tenha
+                        executado serviços similares ao objeto da licitação, em períodos sucessivos ou não, por um prazo mínimo, que não poderá
+                        ser superior a 3 (três) anos.
+13.7.2.        Para fins de aferimento da qualificação técnica, a Contratada, deverá apresentar atestado de capacidade técnica,
+(declaração ou certidão) fornecido(s) por pessoa jurídica de direito público ou privado, comprovando o fornecimento do bem
+pertinente e compatível com o objeto deste instrumento, observando-se para tanto, no que couber, o disposto no art. 67 da Lei
+Federal 14.133/21.
+13.7.3.       Entende-se por pertinente e compatível em quantidade o (s) atestado (s) que em sua individualidade ou soma de
+
+                          Termo de Referência 78857749                    SEI 0042.004124/2026-15 / pg. 8
+atestados contemplem que o contratado prestou/forneceu os serviços condizentes com o objeto desta licitação.
+13.7.4.       O atestado deverá indicar dados da entidade emissora (razão social, CNPJ, endereço, telefone, e-mail, data de
+emissão) e dos signatários do documento (nome, função, telefone, etc.), além da descrição do objeto e quantidade expressa em
+unidade
+14.                    INSTRUMENTO CONTRATUAL
+(Base Legal: art. 95 da Lei nº 14.133/2021).
+
+14.1.         A formalização da contratação se dará através de Nota de empenho e/ou Ordem de Serviço, e ordem de
+execução de serviços, conforme disposto no Art. 95 da Lei 14.133 de 01 de abril de 2021.
+14.2.         Por tratar-se de bens com entrega imediata, não haverá necessidade de elaboração de instrumento
+contratual, conforme disposto no Art. 95 da Lei 14.133/21, inciso I e II.
+                                     Art. 95. O instrumento de contrato é obrigatório, salvo nas seguintes hipóteses, em que a Administração poderá substituí-lo
+                                     por outro instrumento hábil, como carta-contrato, nota de empenho de despesa, autorização de compra ou ordem de
+                                     execução de serviço:
+                                     I - dispensa de licitação em razão de valor;
+                                     II - compras com entrega imediata e integral dos bens adquiridos e dos quais não resultem obrigações futuras,
+                                     inclusive quanto a assistência técnica, independentemente de seu valor.
+                                     § 1º Às hipóteses de substituição do instrumento de contrato, aplica-se, no que couber, o disposto no art. 92 desta Lei.
+14.3.          A recusa por parte do Contratado em receber e ou retirar a nota de empenho, acarretara em sanções, conforme
+previsto no item 19 deste termo de referência.
+15.                    OBRIGAÇÕES DA CONTRATANTE:
+15.1.          Promover o acompanhamento e a fiscalizaçaõ da execuçaõ contratual, conforme Decreto Estadual nº 28.874 de
+25/01/2024, por intermédio dos fiscais designados, anotando em registro próprio as falhas detectadas e comunicando as
+ocorrências de fatos que, a seu critério, exijam a adoçaõ de medidas por parte da CONTRATADA.
+15.2.          Efetuar o pagamento à contratada de acordo com as condições de preços e prazos estabelecidos neste Termo de
+Referência, desde que em conformidade com o exigido;
+15.3.          Aplicar as sanções que couberem às inadimplências do Contratado, depois de garantir a ampla defesa e o
+contraditório;
+15.4.         O Contratante poderá solicitar motivadamente a substituição de quaisquer profissionais, que adote posturas
+inadequadas ao serviço ou incompatível com o exercício das atribuições que lhes foram designadas, devendo a mesma ser
+providenciada pelo contratado no prazo máximo de 24 (vinte e quatro) horas.
+15.5.                  Expedir termo de recebimento atestando a fatura/nota fiscal correspondente ao serviço prestado;
+15.6.           Prestar os esclarecimentos que venham a ser solicitados pela CONTRATADA, relativos à execução do objeto
+da contratação;
+15.7.           Proporcionar todas as facilidades para que a CONTRATADA possa cumprir suas obrigações dentro das normas
+e condições contratuais;
+15.8.         Zelar pelo cumprimento das obrigações das partes, constantes nos documentos que precedem e integram o
+contrato, mesmo as não transcritas no documento hábil para contratação;
+15.9.       Intimar os emitentes das garantias relativamente ao início de processo administrativo para apuração de
+descumprimento de cláusulas contratuais (art. 137, §4º da Lei nº 14.133, de 2021);
+15.10.                 Não demandar a funcionário da Contratada a execução de tarefas fora do escopo do objeto da contratação;
+15.11.        Solicitar, visando à atualização periódica do cadastro, a apresentação pela Contratada de documentos
+comprobatórios de mudança de endereços, telefones, composição societária, endereço dos sócios, contratos sociais e alterações,
+especialmente por ocasião da celebração de aditivos contratuais;
+15.12.        Efetuar o pagamento à contratada de acordo com as condições de preços e prazos estabelecidos neste Termo de
+Referência, desde que em conformidade com o exigido;
+15.13.                 Indicar os locais e horários em que deverão ser executados os serviços;
+15.14.         Comunicar às autoridades irregularidades ocorridas e atos ilícitos cometidos pela CONTRATADA juntamente
+com relatório técnico detalhado elaborado pela fiscalização;
+15.15.        Promover, na forma do art. 117, da Lei 14.133/2021 e suas alterações, o acompanhamento e a fiscalização da
+execução do objeto deste instrumento. Sendo que a existência de fiscalização da CONTRATANTE, de modo algum atenua ou
+exime a responsabilidade da CONTRATADA por qualquer anormalidade ocorrida durante a prestação dos serviços;
+15.16.         Notificar a CONTRATADA, de maneira formal por escrito, com justificativas circunstanciada, sobre
+imperfeições, falhas ou irregularidades constatadas nos serviços efetuados, fixando prazo para que sejam corrigidos;
+15.17.        Permitir o acesso dos empregados da CONTRATADA às suas dependências, para prestação de serviços
+referentes ao objeto deste instrumento, inclusive a eles disponibilizando o acesso ao local necessários à prestação desses
+serviços, quando necessário, observadas as normas de segurança;
+
+
+                                       Termo de Referência 78857749                     SEI 0042.004124/2026-15 / pg. 9
+15.18.         Prestar às informações e os esclarecimentos que venham a ser solicitados pela CONTRATADA;
+15.19.       Vedar a interveniência de terceiros na execução do objeto contratual, salvo autorização formal e prévia pela
+Administração.
+15.20.         Assegurar que os fiscais designados pela Administração tenham acesso irrestrito aos locais e documentos
+relacionados à execução dos serviços, respeitando as normas de segurança vigentes.
+16.            OBRIGAÇÕES DA CONTRATADA:
+16.1.          Além das obrigações resultantes da aplicação da Lei nº. 14.133/2021 e demais normas pertinentes, as normas
+previstas neste instrumento e seus Anexos.
+16.2.          Fornecer os materiais de acordo com as especificações contidas neste Termo de Referência;
+16.3.          Indicar formalmente preposto apto a representá-la junto à contratante, que deverá responder pela fiel execução
+do contrato;
+16.4.          Entregar o objeto dentro do prazo exigido;
+16.5.        Obriga-se a remover, substituir trocar parte ou um bem em sua totalidade que venha apresentar problemas
+contínuos que inviabilize sua utilização, não incidindo custos adicionais a SUGESP, transcorrendo tudo por conta do
+fornecedor;
+16.6.          Arcar com as despesas tributárias, inclusive as taxas, bem como aquelas referentes a seguro, transporte e
+instalação, conforme o caso;
+16.7.         Em caso de extravio do bem antes de sua recepção pelo CONTRATANTE, a CONTRATADA deverá arcar com
+todas as despesas;
+16.8.           Em todo caso de devolução ou extravio do bem, a empresa CONTRATADA será responsável pelo pagamento
+fretes, carretos, seguros e tributos, se ocorrerem;
+16.9.         Notificar a Contratante, através de justificativa circunstanciada formal, da ocorrência de qualquer evento que
+venha causar atrasos ou impedimentos na entrega dos serviços justificando o atraso, o que, em hipótese alguma eximirá a
+Contratada das obrigações assumidas, salvo caso fortuito ou força maior, devidamente caracterizado;
+16.10.        Manter, durante toda a prestação do serviço, em compatibilidade com as obrigações assumidas, todas as
+condições da habilitação e qualificação exigidas na licitação.
+16.11.         Assumir todas as despesas decorrentes de substituição de quaisquer materiais recusados pela Contratante;
+16.12.         Arcar com o ônus decorrente de eventual equívoco no dimensionamento dos quantitativos de sua proposta,
+inclusive quanto aos custos variáveis decorrentes de fatores futuros e incertos, devendo complementá-los, caso o previsto
+inicialmente em sua proposta não seja satisfatório para o atendimento do objeto da contratação, exceto quando ocorrer algum
+dos eventos arrolados no art. 124, inciso II, d, da Lei nº 14.133, de 2021;
+16.13.         Emitir nota(s) fiscal(is) ou instrumento(s) de cobrança equivalente(s) de acordo com a legislação, contendo
+descrição dos serviços, indicação de sua quantidade, preço unitário e valor total;
+16.14.         Providenciar o cadastramento de seu representante legal ou procurador através do link https://sei.sistemas.
+ro.gov.br/sei/controlador_externo.php?acao=usuario_externo_enviar_cadastro&acao_origem=usuario_externo_avisar_
+cadastro&id_orgao_acesso_externo=0 ou outro que venha a substitui-lo, para a prática de atos através do Sistema Eletrônico
+de Informações – SEI;
+16.15.         Manter atualizados os seus dados cadastrais, com a apresentação de documentos comprobatórios de mudança de
+endereços, telefones, composição societária, endereço dos sócios, contratos sociais e alterações;
+16.16.        Responsabilizar-se pelo cumprimento das obrigações trabalhistas, sociais, previdenciárias, tributárias e as
+demais previstas em legislação específica, cuja inadimplência não transfere a responsabilidade ao Contratante.
+16.17.         Responsabilizar-se integralmente pelo objeto contratado, nas quantidades e padrões estabelecidos, vindo a
+responder pelos danos causados diretamente a contratante ou a terceiros, decorrentes de sua culpa ou dolo, nos termos da
+legislação vigente, não excluindo ou reduzindo essa responsabilidade a fiscalização ou acompanhamento pelo órgão
+interessado, conforme determina o art. 120 da Lei nº 14.133/2021;
+17.            DA SUBCONTRATAÇÃO, CESSÃO E/OU TRANSFERÊNCIA
+17.1.          Fica vedada a subcontratação, cessão ou transferência total ou parcial do objeto deste Termo de Referência.
+17.2.          A vedação que trata o subitem 17.1 é uma medida necessária para assegurar a qualidade, a segurança e o
+cumprimento dos requisitos estabelecidos no Projeto de Referência. A execução integral do serviço pela empresa contratada
+garante maior controle sobre o desempenho do trabalho, evitando problemas que poderiam surgir caso houvesse a terceirização
+de parte dos serviços.
+17.3.          Uma das principais razões para a vedação à subcontratação é o controle da qualidade. Quando a empresa
+contratada assume a responsabilidade total pela execução do projeto, ela tem mais condições de garantir que todas as etapas do
+serviço sejam realizadas de acordo com os padrões exigidos. A subcontratação poderia dificultar a supervisão e o controle da
+qualidade das atividades, o que poderia comprometer o resultado final da decoração e iluminação do evento.
+18.            FORMA DE PAGAMENTO
+
+                        Termo de Referência 78857749             SEI 0042.004124/2026-15 / pg. 10
+18.1.         O pagamento será realizado por meio de ordem bancária e depósito em conta bancária informada pela
+Contratada, conforme disposto no Decreto Estadual nº 28.874 de 25/01/2024 e art. 36 da INSTRUÇÃO NORMATIVA N.º
+06/2024/SUGESP-ASTEC, vejamos:
+                       Art. 190 O pagamento decorrente de contratações públicas será feito após a habilitação para pagamento, no prazo
+                       máximo de 15 (quinze) dias úteis. (Grifamos).
+                       § 1º O decurso do prazo previsto para o pagamento, constitui a Administração em mora, devendo automaticamente ser
+                       incluído no valor devido ao contratado os encargos financeiros da mora.
+                       § 2º Em caso de atraso por parte da Administração, caso a soma dos prazos de recebimento ou medição e de pagamento
+                       ultrapasse o prazo regular, aplica-se o § 1º deste artigo.
+                       § 3º O pagamento em atraso de maneira reiterada ou deliberada sujeita o agente público responsável pelo atraso às
+                       penalidades previstas na legislação.
+
+
+                       INSTRUÇÃO NORMATIVA N.º 06/2024/SUGESP-ASTEC
+                       Art. 36. Respeitada a ordem de classificação dos créditos, a Administração observará o prazo de até 15 (quinze) dias para
+                       pagamento da despesa, devendo ser respeitado o prazo máximo de inadimplemento por parte da Administração, previsto no
+                       art. 137, § 2º, IV da Lei Federal n.º 14.133, de 2021 para rematar a liquidação e o pagamento da obrigação, contados da
+                       data da apresentação da nota fiscal ou documento equivalente de cobrança.
+                       Parágrafo único. O pagamento em atraso de maneira reiterada ou deliberada sujeita o agente público responsável pelo
+                       atraso às penalidades previstas na legislação.
+
+
+18.2.         Nesse sentido, vejamos o fluxo estabelecido para pagamento:
+
+                                                             FLUXOGRAMA
+                                          Recebimento da Nota Fiscal;
+                                          Recebimento Provisório;
+                                          Termo de Recebimento Definitivo;
+
+18.3.          Ressalta-se que o prazo de 15 (quinze) dias úteis, conforme previsto no artigo mencionado, começa a
+contar a partir da habilitação para pagamento. Essa habilitação corresponde ao ateste do fiscal do contrato ou do
+responsável técnico, que verifica e confirma que o serviço foi prestado ou o material entregue conforme as condições previstas
+no contrato, ou seja, após a emissão do termo de recebimento definitivo.
+18.4.         Demonstra-se abaixo o fluxo para pagamento referente ao prazo de 15 (quinze) dias úteis:
+
+                               FLUXOGRAMA DO PRAZO DE 15 (QUINZE) DIAS ÚTEIS
+                         Certificação da Despesa no Sistema (SIGEF) e Liquidação;
+                         Análise da despesa para pagamento;
+                         Autorização e execução Definitiva do Pagamento (até 15 dias úteis).
+                              Fonte: Instrução Normativa n.º 06/2024/SUGESP-ASTEC ( 0054621446);
+18.5.     As solicitações de pagamento deverão ser formalizadas e instruídas Conforme disposto no art. 33 da
+INSTRUÇÃO NORMATIVA N.º 06/2024/SUGESP-ASTEC, a qual citamos a seguir:
+                       Art. 33. As solicitações de pagamento deverão ser formalizadas pelo contratado por meio de pedido subscrito pelo seu
+                       representante legal, indicando o número do contrato administrativo e os dados para pagamento, instruído com os seguintes
+                       documentos:
+                       I - nota fiscal, fatura ou documento equivalente que ateste o cumprimento do objeto, indicando o valor e o período da
+                       prestação do serviço ou do fornecimento;
+                       II - certidão de regularidade fiscal perante a Fazenda Nacional, Estadual e Municipal;
+                       III - certidão de regularidade previdenciária e trabalhista;
+                       IV - certidão do Cadastro de Fornecedores Impedidos de Licitar e Contratar com a Administração Pública Estadual de
+                       Rondônia (CAGEFIMP);
+                       V - comprovante de cumprimento de obrigações previdenciárias, nos casos de contratos de obra;
+                       VI - certificação da Nota Fiscal, fatura ou outro documento equivalente.
+                       § 1º Os documentos apresentados deverão ser verificados e atestados pelos responsáveis na fase de liquidação.
+                       § 2º Atestado o cumprimento do objeto do contrato pela fiscalização e a correta instrução do processo, após autorização do
+                       ordenador, os autos deverão ser remetidos ao setor responsável pela liquidação financeira e efetivação do pagamento.
+                       § 3º Em caso de não cumprimento do inciso II, o contratado deverá ser instado a se manifestar sobre a possibilidade de
+                       compensação do crédito com o débito existente, caso em que os autos deverão ser remetidos ao órgão fazendário para as
+                       providências cabíveis, com prévia oitiva da Procuradoria-Geral do Estado em caso de débito inscrito em dívida ativa.
+                       § 4º Em caso de não concordância com a compensação, imediatamente após o pagamento da contraprestação, os autos
+                       deverão ser remetidos à Procuradoria-Geral do Estado para adoção das providências cabíveis para recuperação do crédito
+                       estadual.
+                       § 5º Nos contratos de prestação de serviços contínuos que envolvam dedicação exclusiva (ou predominante) de mão de
+                       obra, caso seja constatada a inobservância do cumprimento do inciso III, a fiscalização do contrato deverá advertir/notificar
+                       a contratada, estabelecendo um prazo máximo para a regularização da situação. Persistindo a irregularidade, os pagamentos
+                       pendentes deverão ser retidos até a efetiva regularização, em conformidade com as diretrizes previstas no art. 26, § 2º,
+                       incisos I a III, do Decreto nº 28.874/2024. § 6º Além dos documentos citados, antes do efetivo pagamento, o setor
+                       competente deverá emitir Checklist contábil nos termos do Anexo VI desta normativa.
+
+                        Termo de Referência 78857749                      SEI 0042.004124/2026-15 / pg. 11
+18.6.        As notas fiscais/faturas deverão ser emitidas em 01 (uma) via e apresentadas à Contratante para certificação,
+devendo conter em seu corpo a descrição do objeto, a indicação do número do contrato e da conta bancária da Contratada.
+18.7.          A(s) Nota(s) Fiscal(is)/Fatura(s) deverá(ão), ainda, estar acompanhada(s), obrigatoriamente, das certidões que
+atestem a regularidade perante as Fazendas Federal, Estadual e Municipal, ao recolhimento do FGTS e do INSS e aos Débitos
+Trabalhistas. Serão aceitos certidões positivas com efeito negativo.
+18.8.         Em caso de atraso de pagamento, motivado exclusivamente pela Administração Contratante, deverá ser
+observado o disposto no Art. 190, § 1º, 2º e 3º do Decreto Estadual nº 28.874 de 25/01/2024.
+18.9.        Do valor devido deverá ser acrescido de atualização monetária, a ser calculada entre a data limite para o
+pagamento e o efetivo adimplemento da parcela, mediante a aplicação da seguinte fórmula:
+
+                   EM = N x VP x I, sendo:
+                   EM = Encargos moratórios;
+                   N = Número de dias entre a data prevista para o pagamento e a do efetivo pagamento;
+                   VP = Valor da Parcela a ser paga
+                   I = Índice de compensação financeira, assim apurado:
+                   I = (TX/100)/365 I = ...............
+                   TX = Percentual atribuído ao Índice Nacional de Preços ao Consumidor Amplo - IPCA
+
+18.10.       Havendo erro ou irregularidade na Nota Fiscal/Fatura ou circunstância que impeça a liquidação da despesa,
+aquela será devolvida à Contratada para as necessárias correções, com as informações que motivam sua rejeição, e o
+pagamento ficará pendente até que se providenciem as medidas saneadoras. Nessa hipótese, o prazo para pagamento iniciar-se-
+á após a regularização da situação ou apresentação de novo documento fiscal não acarretando qualquer ônus para a
+Contratante.
+18.11.        A Administração não pagará, sem que tenha autorização prévia e formalmente, nenhum compromisso que lhe
+venha a ser cobrado diretamente por terceiros, sejam ou não instituições financeiras, à exceção de determinações judiciais,
+devidamente protocoladas no órgão;
+18.12.       Os eventuais encargos financeiros, processuais e outros, decorrentes da inobservância, pela contratada, de prazo
+de pagamento, serão de sua exclusiva responsabilidade.
+18.13.   Deverá ser observada a ordem cronológica para pagamento, conforme estabelecido no INSTRUÇÃO
+NORMATIVA N.º 06/2024/SUGESP-ASTEC, como segue:
+                       Art. 35. As notas fiscais, faturas ou documentos equivalentes de cobrança de créditos serão classificados, por fonte
+                       diferenciada de recursos, subdividida nas seguintes categorias:
+                       I - fornecimento de bens;
+                       II - locações;
+                       III - prestação de serviços;
+                       IV - realização de obras.
+19.           INFRAÇÕES E SANÇÕES ADMINISTRATIVAS
+19.1.         A contratada que, sem justa causa, atrasar ou não cumprir as obrigações assumidas ou infringir preceitos legais,
+aplicar-se-ão as penalidades prescritas no Regulamento Referente à apuração de infrações e aplicação de penalidades
+decorrentes de condutas cometidas por licitantes ou fornecedores da SUGESP durante os processos de aquisição de bens e
+contratação de serviços e obra.
+19.2.         Dentre as penalidades, tem-se:
+                 a) advertência;
+                 b) multa moratória;
+                 c) multa contratual;
+                 d) impedimento de licitar e contratar com o Estado de Rondônia, com o descredenciamento do Cadastro de
+                 Fornecedores da SUGESP, pelo prazo de até 3 (três) anos, devendo ser incluída a penalidade no SICAFI e no
+                 CAGEFIMP - Cadastro de Fornecedores Impedidos de Licitar e Contratar com a Administração Pública
+                 Estadual; e
+                 e) declaração de inidoneidade para licitar ou contratar com a Administração Pública, enquanto perdurarem os
+                 motivos determinantes da punição ou até que seja promovida a reabilitação perante a própria autoridade que
+                 aplicou a penalidade.
+19.3.         Constituem infrações administrativas para os fins deste Contrato, as condutas constantes do art. 155 da Lei
+Federal n°14.133, de 2021, vejamos:
+                 a) dar causa à inexecução parcial do contrato;
+                 b) dar causa à inexecução parcial do contrato que cause grave dano à Administração, ao funcionamento dos
+                 serviços públicos ou ao interesse coletivo;
+                 c) dar causa à inexecução total do contrato;
+                 d) deixar de entregar a documentação exigida para o certame;
+
+
+                        Termo de Referência 78857749                 SEI 0042.004124/2026-15 / pg. 12
+                 e) não manter a proposta, salvo em decorrência de fato superveniente devidamente justificado;
+                 f) não celebrar o contrato ou não entregar a documentação exigida para a contratação, quando convocado
+                 dentro do prazo de validade de sua proposta;
+                 g) ensejar o retardamento da execução ou da entrega do objeto da licitação sem motivo justificado;
+                 h) apresentar declaração ou documentação falsa exigida para o certame ou prestar declaração falsa durante a
+                 licitação ou a execução do contrato;
+                 i) fraudar a licitação ou praticar ato fraudulento na execução do contrato;
+                 j) comportar-se de modo inidôneo ou cometer fraude de qualquer natureza;
+                 k) praticar atos ilícitos com vistas a frustrar os objetivos da licitação;
+                 l) praticar ato lesivo previsto no art. 5º da Lei n. 12.846, de 1º de agosto de 2013.
+19.4.         Na aplicação das sanções serão considerados:
+                 a) a natureza e a gravidade da infração cometida;
+                 b) as peculiaridades do caso concreto;
+                 c) as circunstâncias agravantes ou atenuantes;
+                 d) os danos que dela provierem para a Administração Pública;
+                 e) a implantação ou o aperfeiçoamento de programa de integridade.
+19.5.          Sem prejuízo das sanções cominadas no art. 155, da Lei nº 14.133/2021, pela inexecução total ou parcial do
+contrato, a Administração poderá, garantida a prévia e ampla defesa, aplicar à Contratada multa de até 2 % (dois por cento)
+sobre o valor da parcela inadimplida. O percentual da multa moratória não será inferior a 0,2% (dois décimos por cento) nem
+excederá 10% (dez por cento) sobre o valor do contrato. O seu valor será calculado em percentual sobre o valor da parcela em
+mora, e incidirá por dia de atraso, sob limites proporcionais ao prazo fixado para cumprimento da obrigação assumida.
+19.6.         As sanções aqui previstas poderão ser aplicadas concomitantemente, facultada a defesa prévia do interessado, no
+respectivo processo, no prazo de 05 (cinco) dias úteis;
+19.7.          A sanção denominada “Advertência” só terá lugar se emitida por escrito e quando se tratar de faltas leves, assim
+entendidas como aquelas que não acarretarem prejuízos significativos ao objeto da contratação, cabível somente até a segunda
+aplicação (reincidência) para a mesma infração, caso não se verifique a adequação da conduta por parte da Contratada, após o
+que deverão ser aplicadas sanções de grau mais significativo;
+19.8.       A sanção será obrigatoriamente registrada no Sistema de Cadastramento Unificado de Fornecedores – SICAF,
+bem como em sistemas Estaduais;
+19.9.         Também ficam sujeitas às penalidades de suspensão de licitar e impedimento de contratar com o órgão licitante
+e de declaração de inidoneidade, previstas no subitem anterior, as empresas ou profissionais que, em razão do contrato
+decorrente:
+                 a) Tenham sofrido condenações definitivas por praticarem, por meio dolosos, fraude fiscal no recolhimento
+                 de tributos;
+                 b) Tenham praticado atos ilícitos visando a frustrar os objetivos da licitação;
+                 c) Demonstrem não possuir idoneidade para contratar com a Administração em virtude de atos ilícitos
+                 praticados.
+19.10.         Atender no que pede a Instrução Normativa nº 1/2021/SUPEL/ASJUR, que regula o rito processual
+administrativo.
+20.           DOS CRITÉRIOS DE SUSTENTABILIDADE
+20.1.          Em atendimento ao disposto na Lei nº 14.133/2021, especialmente no art. 11, inciso IV, e art. 25, § 1º, esta
+contratação deverá observar critérios de sustentabilidade ambiental, econômica e social, conforme aplicável à natureza dos
+bens e serviços a serem adquiridos. Nesse sentido, deverão ser observadas as seguintes diretrizes:
+20.1.1.       É de total responsabilidade da empresa a ser contratada o cumprimento das normas ambientais vigentes para a
+contratação do objeto deste Termo de Referência, no que diz respeito à poluição ambiental e destinação de resíduos;
+20.1.2.        Além dos critérios de sustentabilidade eventualmente inseridos na descrição do objeto, devem ser atendidos os
+requisitos do Guia Nacional de Contratações Sustentáveis.
+20.1.3.        A empresa a ser contratada deverá assumir todas as responsabilidades e tomar as medidas cabíveis para a
+correção dos danos que vierem a ser causados, caso ocorra positivo ambiental, em decorrência da execução de suas atividades
+do objeto deste instrumento;
+20.1.4.       Os materiais utilizados devem estar aderentes à Lei nº 12.305, de 2 de agosto de 2010, que institui a Política
+Nacional de Resíduos Sólidos. No que couber, visando a atender ao disposto na legislação aplicável – em destaque às
+Instruções Normativas nº 05/2017/SEGES e nº 01/2019/SGD.
+20.1.5.       A CONTRATADA deverá priorizar, para o fornecimento do objeto, a utilização de bens que sejam no todo ou
+
+                        Termo de Referência 78857749                SEI 0042.004124/2026-15 / pg. 13
+em parte compostos por materiais recicláveis, atóxicos e biodegradáveis.
+20.1.6.      A CONTRATADA deverá observar, no que couber, o critério de sustentabilidade ambiental prevista na
+Instrução Normativa IN SLTI/MP n°1, de 19 de janeiro de 2010, em conformidade com o Decreto Estadual nº 21.264/2016.
+20.1.7.     A empresa a ser contratada deverá cumprir as orientações do Plano de Gestão de Logística Sustentável da
+SUGESP, disponível em: PGLS - SUGESP.
+20.1.8.        É de total responsabilidade da CONTRATADA o cumprimento das normas ambientais vigentes, no que diz
+respeito à poluição ambiental e destinação de resíduos, bem como cumprir em inteiro teor as ações estabelecidas no Plano de
+Gerenciamento de Resíduos Sólidos da Lei n.º 12.305/2010 (SEI n.º 76757357) e com o Decreto Federal n.º 10.936/2022, bem
+como o Plano de Gestão Logística Sustentável (SEI n.º 76605408) e incorporar critérios e práticas de sustentabilidade naquilo
+que lhe couber.
+20.1.9.        A CONTRATADA deverá realizar o gerenciamento integral dos resíduos gerados durante a execução dos
+serviços durante o evento "Natal de Luz 2026", incluindo aqueles provenientes de materiais como ACM - alumínio composto,
+plásticos, vidro, perfis metálicos, lona, parafusos, elementos de fixação e demais insumos substituídos ou removidos,
+atendendo integralmente ao Plano de Gerenciamento de Resíduos Sólidos - PGRS elaborado, as normativas pertinentes e o
+disposto na Política Nacional de Resíduos Sólidos (Lei n.º 12.305/2010).
+20.1.10.       O manejo dos resíduos deverá observar rigorosamente a legislação ambiental vigente, bem como normas
+complementares estaduais e municipais aplicáveis, garantindo a adequada segregação, acondicionamento, transporte e
+destinação final ambientalmente correta.
+20.1.11.       A Contratada é responsável por providenciar transporte adequado dos resíduos até locais de destinação final
+licenciados pelos órgãos ambientais competentes, sendo vedado o descarte em locais irregulares ou não autorizados.
+20.1.12.       Deverá ser apresentada, sempre que solicitado pela fiscalização contratual, a documentação comprobatória da
+destinação final dos resíduos, incluindo manifestos de transporte, certificados de destinação final ou documentos equivalentes
+emitidos por empresas receptoras devidamente habilitadas.
+20.1.13.       Eventuais resíduos classificados como perigosos deverão receber tratamento e destinação específicos, conforme
+legislação aplicável, cabendo à contratada adotar todas as medidas de segurança necessárias para evitar riscos à saúde pública e
+ao meio ambiente.
+20.1.14.       Conformidade com normas de segurança e acessibilidade: Deverá a empresa seguir as normas de segurança e
+acessibilidade aplicáveis ao prestar o serviço.
+                 I-       Amparo Legal e Governança: Conforme o Art. 28 do Decreto Estadual nº 28.874/2024, a contratação
+                 é centralizada para assegurar uniformidade, ganhos de escala e racionalização procedimental via SUPEL;
+                 II -      Planejamento: A medida observa os princípios da eficiência e economicidade (Art. 5º da Lei nº
+                 14.133/2021), motivada pela iminência do vencimento das Atas de Registro de Preços vigentes, visando
+                 evitar a descontinuidade do abastecimento;
+                 III -   Eficiência Administrativa: A contratação configura medida planejada e funcionalmente necessária
+                 para assegurar o regular funcionamento das unidades administrativas e do Palácio Rio Madeira - PRM,
+                 representando uma iniciativa estratégica de boa governança;
+                 IV -    Conformidade Legal: Atendimento a todos os requisitos técnicos detalhados neste Termo de
+                 Referência.
+20.2.         Critérios de sustentabilidade que devem ser adotados para a contratação:
+20.3.          A presente contratação observa os princípios da Agenda Ambiental na Administração Pública – A3P, com o
+objetivo de incorporar critérios de sustentabilidade ambiental na execução do evento “Natal de Luz 2025”, promovendo
+práticas que reduzam impactos negativos ao meio ambiente e incentivem o consumo consciente de bens e serviços.
+20.3.1.       Nesse sentido, deverão ser observadas as seguintes diretrizes de sustentabilidade:
+                 I-       Eficiência energética: Os equipamentos de sonorização, iluminação cênica e painéis de LED
+                 deverão possuir tecnologias de baixo consumo de energia, preferencialmente com certificações de eficiência
+                 energética reconhecidas (ex.: selo Procel, Energy Star ou equivalentes).
+                 II -    Redução de resíduos e logística reversa: fornecedores devem adotar práticas de gerenciamento de
+                 resíduos sólidos, com ênfase na coleta seletiva e na destinação ambientalmente adequada dos materiais
+                 descartados, especialmente plásticos e eletrônicos.
+                 III -   Transporte e instalação conscientes: Priorizar a logística que minimize o consumo de
+                 combustíveis fósseis e poluentes atmosféricos, adotando, se possível, veículos com menor emissão de gases
+                 ou uso compartilhado de transportes para carga e equipe.
+                 IV -     Fornecedores com responsabilidade socioambiental: Será valorizada a contratação de empresas
+                 que comprovem práticas sustentáveis em sua atuação, como programas de redução de carbono, uso racional
+                 da água, políticas internas de sustentabilidade e ações de responsabilidade social.
+20.3.2.        Utilização de materiais sustentáveis: Sempre que possível, deverão ser utilizados materiais recicláveis,
+reutilizáveis ou produzidos com menor impacto ambiental, especialmente nos componentes utilizados na confecção dos
+uniformes, suportes, embalagens e demais insumos empregados na execução dos serviços.
+
+                        Termo de Referência 78857749             SEI 0042.004124/2026-15 / pg. 14
+                 a) Durabilidade e qualidade dos materiais: Os materiais fornecidos deverão possuir qualidade e durabilidade
+                 adequadas, reduzindo a necessidade de substituições frequentes, retrabalhos e descarte prematuro,
+                 contribuindo para a redução da geração de resíduos;
+                 b) Priorizar o uso racional de materiais e insumos, evitando desperdícios e utilizando, sempre que possível,
+                 materiais reciclados, recicláveis ou certificados com menor impacto ambiental;
+                 c) Minimizar a emissão de ruídos, poeira e poluentes durante a execução dos serviços, adotando métodos e
+                 equipamentos que reduzam os impactos ambientais e a perturbação das atividades no entorno da edificação;
+                 d) Adotar medidas de prevenção e mitigação de impactos ambientais indiretos, evitando contaminação do
+                 solo, da água ou de áreas comuns do edifício durante as atividades de manutenção corretiva das fachadas.
+20.3.3.       Sustentabilidade Econômica:
+                 a) Economicidade e vida útil dos produtos: A contratação deverá priorizar produtos e serviços que
+                 apresentem maior durabilidade e eficiência, assegurando melhor relação custo-benefício para a
+                 Administração Pública ao longo do ciclo de vida dos materiais fornecidos.
+                 b) Redução de retrabalho: Os serviços deverão ser executados com padrão adequado de qualidade, visando
+                 minimizar substituições, correções e desperdícios de recursos públicos.
+                 c) Planejamento e fornecimento sob demanda: Sempre que possível, os serviços deverão ser executados
+                 conforme demanda da Administração, evitando estoques excessivos e contratações desnecessárias.
+20.3.4.       Sustentabilidade Social:
+                 a) Conformidade trabalhista e previdenciária: A contratada deverá observar integralmente a legislação
+                 trabalhista, previdenciária e de segurança do trabalho vigente, assegurando condições dignas aos
+                 trabalhadores envolvidos na execução contratual.
+                 b) Incentivo à economia local: Sempre que possível, será incentivada a participação de fornecedores locais e
+                 regionais, fortalecendo a economia local e reduzindo impactos ambientais decorrentes do transporte de
+                 materiais.
+                 c) Inclusão e responsabilidade social: Poderão ser valorizadas empresas que adotem práticas de
+                 responsabilidade social, inclusão produtiva, acessibilidade e promoção da diversidade no ambiente de
+                 trabalho.
+20.3.5.        Declaração de Atendimento aos Critérios de Sustentabilidade: Os licitantes deverão apresentar, junto à
+proposta, a declaração formal em pleno atendimento dos materiais e serviços ofertados seguem aos critérios de sustentabilidade
+estabelecidos neste Termo de Referência, comprometendo-se a observar tais diretrizes durante toda a execução contratual, sob
+pena de aplicação das sanções cabíveis previstas na legislação vigente.
+21.           REQUISITOS DA CONTRATAÇÃO
+21.1.          A empresa contratada deverá fornecer os equipamentos do tipo Nobreaks, em conformidade com as
+especificações técnicas, características, capacidades, quantitativos e demais exigências estabelecidas no item 3 deste Termo de
+Referência, assegurando que os produtos sejam adequados à finalidade a que se destinam.
+21.2.         Os equipamentos deverão ser novos, de primeiro uso, estar em perfeitas condições de funcionamento, sem sinais
+de uso, avarias, danos físicos ou quaisquer defeitos que possam comprometer sua qualidade, desempenho, segurança e vida
+útil, não sendo admitido o fornecimento de produtos recondicionados, usados ou que não atendam aos requisitos técnicos
+exigidos.
+21.3.         Considerando que os Nobreaks serão destinados à proteção e à manutenção do funcionamento dos equipamentos
+e sistemas de monitoramento da Casa Militar, é indispensável que os produtos apresentem desempenho compatível com as
+necessidades operacionais, garantindo estabilidade no fornecimento de energia elétrica, proteção contra oscilações e surtos
+elétricos, bem como autonomia suficiente para assegurar o funcionamento dos equipamentos conectados durante eventuais
+interrupções no abastecimento de energia.
+21.4.          Os equipamentos deverão ser entregues devidamente acondicionados, acompanhados de todos os acessórios
+necessários ao seu pleno funcionamento, bem como dos respectivos manuais de utilização, certificados e demais documentos
+técnicos aplicáveis, além de garantia do fabricante, conforme especificações estabelecidas neste Termo de Referência.
+21.5.         ​A entrega deverá ocorrer dentro do prazo previsto no item 7 deste Termo de Referência, observando
+rigorosamente os quantitativos, as especificações técnicas e o local indicado pela Administração.
+21.6.         Caso sejam identificados equipamentos em desacordo com as especificações exigidas, que apresentem defeitos
+de fabricação, avarias, incompatibilidade técnica ou qualquer outra irregularidade que comprometa seu funcionamento, a
+contratada deverá providenciar a substituição dos produtos, sem qualquer ônus adicional para a Administração, no prazo
+estabelecido pela unidade responsável, sem prejuízo das demais medidas administrativas cabíveis.
+21.7.         A contratada deverá, ainda, responsabilizar-se pela qualidade, integridade e conformidade dos equipamentos
+fornecidos, garantindo que estejam aptos ao uso pretendido e atendam às condições de segurança e desempenho exigidas, de
+modo a evitar prejuízos à continuidade das atividades de monitoramento e segurança institucional da Casa Militar.
+21.8.         Dessa forma, os requisitos estabelecidos visam assegurar a aquisição de equipamentos confiáveis, duráveis e
+tecnicamente adequados, contribuindo para a proteção dos sistemas de monitoramento, a prevenção de falhas decorrentes de
+
+                        Termo de Referência 78857749             SEI 0042.004124/2026-15 / pg. 15
+instabilidades no fornecimento de energia elétrica e a continuidade dos serviços essenciais desempenhados pela Casa Militar.
+22.                    GARANTIA CONTRATUAL
+22.1.        Não haverá exigência de garantia contratual da execução do objeto porque não há elevado risco de dano à
+administração, pois não se enquadra no dispositivo da Lei 14.133/2021, art. 6º inciso XXII, o qual se afirma:
+                                     [...]
+                                     XXII obras, serviços e fornecimentos de grande vulto: aqueles cujo valor estimado supera R$ 200.000.000,00 (duzentos
+                                     milhões de reais)
+22.2.                  Ainda sobre a não exigência de garantia, considerando o teor do art. 96º e art. 98º da Lei 14.133/2021:
+                                     art. 96 - A critério da autoridade competente, em cada caso, poderá ser exigida, mediante previsão no edital, prestação de
+                                     garantia nas contratações de obras, serviços e fornecimentos.
+                                     art. 98. Nas contratações de obras, serviços e fornecimentos, a garantia poderá ser de até 5% (cinco por cento) do valor
+                                     inicial do contrato, autorizada a majoração desse percentual para até 10% (dez por cento), desde que justificada mediante
+                                     análise da complexidade técnica e dos riscos envolvidos;
+23.                    DAS CONDIÇÕES GERAIS
+23.1.           As omissões, dúvidas e casos não previstos neste instrumento, serão resolvidos e decididos aplicando as regras
+contratuais e a Lei Federal nº 14.133/2021 e suas alterações.
+23.2.          A Contratada deverá ter pleno conhecimento das exigências de qualidade dos serviços e materiais a serem
+entregues, estabelecidos neste Termo de Referência, observados os padrões e normas preconizados pelos órgãos competentes
+de controle de qualidade em saúde e afins.
+23.3.           Quaisquer tolerância da Administração Pública quanto à eventuais infrações contratuais não implicará renúncia
+a direitos e não pode ser entendida como aceitação, novação ou precedente.
+23.4.      Cumprir e fazer cumprir, todas as diretrizes, normas, regulamentos impostas por este Termo de Referência e
+seus ANEXOS.
+23.5.         Qualquer documento necessário à participação na presente contratação, se apresentados em língua estrangeira,
+deverão ser autenticados pelos respectivos consulados e traduzidos para o idioma oficial do Brasil por tradutor juramentado.
+23.6.         O CNPJ indicado nos documentos da proposta de preço e da habilitação deverá ser da mesma empresa que
+efetivamente vai fornecer os objetos da presente contratação.
+23.7.         Não serão aceitos “protocolos de entrega” ou “solicitação de documento” em substituição aos documentos
+requeridos no presente Termo de Referência e seus Anexos.
+23.8.       As especificações do objeto são de responsabilidade do demandante, conforme estabelecido no subitem 3.2.
+deste Termo de Referência, cabendo a ele prestar esclarecimentos e fornecer informações aos interessados sempre que
+necessário.
+23.9.        Todas as comunicações relativas ao presente objeto deverão ser solicitadas pelo telefone (69) 9. 9949-1093
+(Whatsapp),     setor GCOM/SUGESP ou através do e-mail: sugespcompras.ro@gmail.com ou diretamente na
+Superintendência Estadual de Gestão dos Gastos Públicos Administrativos - SUGESP das 7h30 às 13h30.
+23.10.         Após a Publicação do Termo de Contrato/Nota de Empenho no Portal Nacional de Contratações Públicas, para
+fins de comunicação oficial, acompanhamento e eventuais esclarecimentos relacionados à execução contratual, disponibilizam-
+se os seguintes canais de contato:
+
+                                Telefone: (69) 3212-9726;
+                                E-mail: sugespcontratos.ro.gov@gmail.com
+
+24.                    DO FORO
+(Base Legal - art. 92 § 1º Lei 14.133/24)
+
+24.1.        As questões suscitadas que não possam ser dirimidas administrativamente serão processadas e julgadas no foro
+da Comarca de Porto Velho/RO, para dirimir os possíveis litígios que decorrerem do presente procedimento licitatório. Com a
+exclusão de qualquer outro, por mais privilegiado que seja, salvo nos casos previstos no art. 102, I, “d”, da Constituição
+Federal.
+25.                    ANEXOS
+25.1.                  SAMS (78884403).
+
+                                                                                                                        Porto Velho, data e hora do sistema.
+
+                                                                  Elaboração Administrativa:
+                                                      RAFAELLA THAINÁ MANZANO FREITAS
+                                                                        Assessora Técnica
+                                                                   GCOM/CAF/SUGESP/RO
+
+                                       Termo de Referência 78857749                  SEI 0042.004124/2026-15 / pg. 16
+                                                     MARIA ADRIANA REIS DE MENEZES
+                                                 Gerente de Compras - GCOM/CAF/SUGESP/RO
+
+                                                       ALEXANDRO MIRANDA PINCER
+                                                     Coordenador de Administração e Finanças
+                                                                CAF/SUGESP/RO
+                         Portaria nº 163 de 21 de maio de 2024, Diário Oficial do Estado de Rondônia nº 94 ( 0048995625)
+
+                  Documento assinado eletronicamente por MARIA ADRIANA REIS DE MENEZES , Gerente, em 19/11/2026, às 09:40,
+                  conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de
+                  2017.
+
+                  Documento assinado eletronicamente por RAFAELLA THAINÁ MANZANO FREITAS , Assessor(a), em 19/11/2026, às
+                  09:40, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5
+                  Abril de 2017.
+
+
+                  Documento assinado eletronicamente por Alexandro Miranda Pincer, Coordenador(a), em 19/11/2026, às 11:17, conforme
+                  horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
+
+
+
+                 A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 78857749 e o
+                 código CRC 2124019D.
+
+
+
+
+Referência: Caso responda este Termo de Referência, indicar expressamente o Processo nº 0042.004124/2026-15                       SEI nº 78857749
+
+
+
+
+                               Termo de Referência 78857749                        SEI 0042.004124/2026-15 / pg. 17
+
