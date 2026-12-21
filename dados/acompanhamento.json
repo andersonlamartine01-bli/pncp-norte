@@ -288,44 +288,12 @@
   "encerramento": "2026-12-18T10:00:00"
  },
  {
-  "controle": "00489828000155-1-000840/2026",
-  "nome": "MINISTERIO DA GESTAO E DA INOVACAO EM SERVICOS PUBLICOS 58/2026",
-  "cnpj": "00489828000155",
-  "ano": 2026,
-  "seq": 840,
-  "encerramento": "2026-12-11T10:00:00"
- },
- {
   "controle": "63761902000160-1-000163/2026",
   "nome": "MUNICIPIO DE CANDEIAS DO JAMARI 030/2026",
   "cnpj": "63761902000160",
   "ano": 2026,
   "seq": 163,
   "encerramento": "2026-12-23T10:00:00"
- },
- {
-  "controle": "04628020000162-1-000071/2026",
-  "nome": "MUNICIPIO DE ANAMA 028/2026",
-  "cnpj": "04628020000162",
-  "ano": 2026,
-  "seq": 71,
-  "encerramento": "2026-12-11T09:59:00"
- },
- {
-  "controle": "04628020000162-1-000070/2026",
-  "nome": "MUNICIPIO DE ANAMA 030/2026",
-  "cnpj": "04628020000162",
-  "ano": 2026,
-  "seq": 70,
-  "encerramento": "2026-12-11T13:59:00"
- },
- {
-  "controle": "04628020000162-1-000069/2026",
-  "nome": "MUNICIPIO DE ANAMA 029/2026",
-  "cnpj": "04628020000162",
-  "ano": 2026,
-  "seq": 69,
-  "encerramento": "2026-12-11T11:59:00"
  },
  {
   "controle": "04092672000125-1-000534/2026",
@@ -629,7 +597,7 @@
   "cnpj": "15126437000305",
   "ano": 2026,
   "seq": 5154,
-  "encerramento": "9999"
+  "encerramento": "2026-12-28T09:00:00"
  },
  {
   "controle": "04332995000149-1-000072/2026",
@@ -702,5 +670,53 @@
   "ano": 2026,
   "seq": 77,
   "encerramento": "9999"
+ },
+ {
+  "controle": "00697295009587-1-000084/2026",
+  "nome": "SECRETARIA DE ESTADO DA SAUDE - SUSAM RDL 090/2026",
+  "cnpj": "00697295009587",
+  "ano": 2026,
+  "seq": 84,
+  "encerramento": "9999"
+ },
+ {
+  "controle": "63762058000192-1-000101/2026",
+  "nome": "MUNICIPIO DE CACAULANDIA 53/2026",
+  "cnpj": "63762058000192",
+  "ano": 2026,
+  "seq": 101,
+  "encerramento": "2027-01-11T09:00:00"
+ },
+ {
+  "controle": "00091652000189-1-000590/2026",
+  "nome": "COMPANHIA DE PESQUISA DE RECURSOS MINERAIS 36/2026",
+  "cnpj": "00091652000189",
+  "ano": 2026,
+  "seq": 590,
+  "encerramento": "9999"
+ },
+ {
+  "controle": "00091652000189-1-000586/2026",
+  "nome": "COMPANHIA DE PESQUISA DE RECURSOS MINERAIS 33/2026",
+  "cnpj": "00091652000189",
+  "ano": 2026,
+  "seq": 586,
+  "encerramento": "9999"
+ },
+ {
+  "controle": "00394452000103-1-001312/2027",
+  "nome": "COMANDO DO EXERCITO 38/2027",
+  "cnpj": "00394452000103",
+  "ano": 2027,
+  "seq": 1312,
+  "encerramento": "2027-01-06T10:45:00"
+ },
+ {
+  "controle": "04628111000106-1-000058/2026",
+  "nome": "MUNICIPIO DE BERURI 031/2026",
+  "cnpj": "04628111000106",
+  "ano": 2026,
+  "seq": 58,
+  "encerramento": "2027-01-04T09:30:00"
  }
 ]

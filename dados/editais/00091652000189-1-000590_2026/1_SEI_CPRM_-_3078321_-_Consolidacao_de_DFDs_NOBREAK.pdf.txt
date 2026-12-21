@@ -1,0 +1,139 @@
+06/11/2026, 16:25                                                                                               SEI/CPRM - 3078321 - Consolidação de DFDs
+
+
+
+
+                                                                                             Consolidação de DFDs
+
+     Informações do Projeto
+
+       Projeto
+       CONDUTORES ELÉTRICOS E EQUIPAMENTOS PARA GERAÇÃO E DISTRI-BUIÇÃO DE ENERGIA - AST-DAF-REPO # 3
+
+       Responsável pela Compra                                                         Modalidade                                                                  Total do Projeto
+       AST-DAF-REPO                                                                    Dispensa de Licitação                                                       R$ 4.500,00
+
+     Solicitação DFD-3268-2026                                                                                                                                                                      Total: R$ 4.500,00
+
+                      Item                                          Descrição                                    Unidade       CATMAT    Quant.   Preço Unitário      Preço Total   PTRES                    Aprovador
+
+
+                                     ESTABILIZADOR TENSÃO, TENSÃO ALIMENTAÇÃO ENTRADA:127/220 V,
+                                     CARACTERÍSTICAS ADICIONAIS:NOBREAK COM PROCESSADOR DIGITAL DE SINAIS,
+        1     ESTABILIZADOR TENSÃO   TENSÃO SAÍDA:110/220 V, CAPACIDADE NOMINAL:3000 VA, BATERIA:SELADA        UN (UNIDADE)     413585     6        R$ 750,00         R$ 4.500,00   174232   Pedro Felipe Santana Rodrigues (Mat.:163082)
+                                     VRLA(REGULADAS POR VÁLVULAS), TIPO ONDA:SENOIDAL PURA E COM CONTROLE
+                                     DIGITAL, VARIAÇÃO FREQUÊNCIA ENTRADA:47 - 63 HZ
+
+
+
+
+     Local de Entrega
+
+      Unidade: REPO                                                                                                           Cidade: PORTO VELHO
+
+
+
+
+                                                                                                             DFDs do projeto
+                                                            A seguir, os DFDs que compõem esta consolidação, apresentados individualmente.
+
+
+
+
+https://sei.sgb.gov.br/sei/controlador.php?acao=documento_imprimir_web&acao_origem=arvore_visualizar&id_documento=3417228&infra_sistema=100000100&infra_unidade_atual=110000336&infra_hash=2491d3…                                          1/4
+06/11/2026, 16:25                                                                          SEI/CPRM - 3078321 - Consolidação de DFDs
+
+
+
+
+                                               Documento de Formalização de Demanda - DFD
+
+       Solicitação DFD-3268-2026                                                                                                                                      Total: R$ 4.500,00
+
+     Área Requisitante: AST-DAF-REPO
+
+     Tipo de Solicitação: Reativa 2026
+
+     Fiscal Requisitante
+
+       Nome: Alisson Augusto Silva De Almeida                        E-mail: alisson.almeida@sgb.gov.br                           Matrícula: 317730
+
+     Fiscal Responsável pelo Recebimento dos Itens
+
+       Nome: Roni Adriano Silva Costa                                E-mail: roni.costa@sgb.gov.br                                Matrícula: 317438
+
+     Justificativa
+
+
+        A solicitação para aquisição de estabilizadores de tensão se alinha com as demandas operacionais da Assistência de Administração e Finanças da Residência de Porto
+        Velho do Serviço Geológico do Brasil (SGB). Esses equipamentos são essenciais para garantir a estabilidade no fornecimento de energia elétrica aos sistemas críticos,
+        protegendo-os de possíveis danos causados por variações de tensão. A utilização de nobreaks com processador digital de sinais e capacidade nominal de 3000 VA
+        assegura a continuidade das operações, evitando interrupções que poderiam comprometer o funcionamento adequado das atividades administrativas e de campo.
+
+        A aquisição deste tipo de equipamento tem uma conexão direta com o objetivo estratégico do SGB de fortalecer o suporte às atividades operacionais, ao proporcionar um
+        ambiente de trabalho mais seguro e eficiente. A presença de estabilizadores de tensão melhora a infraestrutura física da instituição, garantindo que as condições
+        adequadas estejam em vigor para o desenvolvimento das atividades institucionais.
+
+        O interesse público também é atendido ao assegurar a integridade e funcionamento contínuo das operações do SGB, que desempenha um papel crucial na coleta e
+        disseminação de dados geocientíficos para o desenvolvimento sustentável do Brasil. Ao prevenir possíveis falhas nos sistemas devido a problemas elétricos, a instituição
+        reforça sua capacidade de cumprir com sua missão e visão, sem comprometer a qualidade e eficiência dos serviços prestados à sociedade.
+
+
+https://sei.sgb.gov.br/sei/controlador.php?acao=documento_imprimir_web&acao_origem=arvore_visualizar&id_documento=3417228&infra_sistema=100000100&infra_unidade_atual=110000336&infra_hash=2491d3…   2/4
+06/11/2026, 16:25                                                                                                  SEI/CPRM - 3078321 - Consolidação de DFDs
+     Justificativa fora do PCA
+
+        A solicitação para aquisição de estabilizadores de tensão se alinha com as demandas operacionais da Assistência de Administração e Finanças da Residência de Porto
+        Velho do Serviço Geológico do Brasil (SGB)
+
+
+     Itens
+
+                            Item                                          Descrição                                       Unidade       CATMAT      Quant.     Preço Unitário   Preço Total   PTRES    Local de Entrega
+
+
+                                           ESTABILIZADOR TENSÃO, TENSÃO ALIMENTAÇÃO ENTRADA:127/220 V,
+                                           CARACTERÍSTICAS ADICIONAIS:NOBREAK COM PROCESSADOR DIGITAL DE SINAIS,
+        1           ESTABILIZADOR TENSÃO   TENSÃO SAÍDA:110/220 V, CAPACIDADE NOMINAL:3000 VA, BATERIA:SELADA           UN (UNIDADE)    413585        6          R$ 750,00      R$ 4.500,00   174232    PORTO VELHO
+                                           VRLA(REGULADAS POR VÁLVULAS), TIPO ONDA:SENOIDAL PURA E COM CONTROLE
+                                           DIGITAL, VARIAÇÃO FREQUÊNCIA ENTRADA:47 - 63 HZ
+
+
+
+
+                             Documento assinado eletronicamente por ALISSON AUGUSTO SILVA DE ALMEIDA, Assistente de Administração e Finanças, em 24/09/2026 às 14:04, com
+                             fundamento no Decreto nº 10.543, de 13 de novembro de 2020.
+
+
+
+  Código de autenticidade: 8584733169
+  Autenticidade conferida no site https://clickcompras.sgb.gov.br/autenticidade-de-documentos?p200_codigo_autenticidade=8584733169.
+
+
+
+
+                                                      Este documento reúne a consolidação e os DFDs do projeto.
+
+
+                            Documento assinado eletronicamente por CAIO BRENO DE MENESES CARVALHO, Assistente do Departamento de Administração de Material e
+                            Patrimônio, em 25/09/2026, às 10:42, conforme horário oficial de Brasília, com fundamento no art. 6º, § 1º, do Decreto nº 8.539, de 8 de outubro de
+                            2015.
+
+
+
+                            A autenticidade deste documento pode ser conferida no site sei.sgb.gov.br/autenticidade, informando o código verificador 3078321 e o código CRC
+                            372CCC6E.
+
+
+https://sei.sgb.gov.br/sei/controlador.php?acao=documento_imprimir_web&acao_origem=arvore_visualizar&id_documento=3417228&infra_sistema=100000100&infra_unidade_atual=110000336&infra_hash=2491d3…                        3/4
+06/11/2026, 16:25                                                                          SEI/CPRM - 3078321 - Consolidação de DFDs
+
+
+
+   Referência: Processo nº 48086.007511/2026-23                                                     SEI nº 3078321
+
+
+
+
+https://sei.sgb.gov.br/sei/controlador.php?acao=documento_imprimir_web&acao_origem=arvore_visualizar&id_documento=3417228&infra_sistema=100000100&infra_unidade_atual=110000336&infra_hash=2491d3…   4/4
+

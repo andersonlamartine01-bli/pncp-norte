@@ -1,0 +1,148 @@
+06/11/2026, 15:48                                                                                               SEI/CPRM - 3078295 - Consolidação de DFDs
+
+
+
+
+                                                                                            Consolidação de DFDs
+
+     Informações do Projeto
+
+       Projeto
+       INFORMÁTICA - EQUIPAMENTOS, PEÇAS, ACESSÓRIOS E SUPRIMENTOSDE TIC - AST-DAF-REPO # 4
+
+       Responsável pela Compra                                                        Modalidade                                                                Total do Projeto
+       AST-DAF-REPO                                                                   Dispensa de Licitação                                                     R$ 4.196,00
+
+     Solicitação DFD-3282-2026                                                                                                                                                                     Total: R$ 4.196,00
+
+                       Item                                              Descrição                                    Unidade      CATMAT   Quant.   Preço Unitário   Preço Total   PTRES                    Aprovador
+
+
+                                         "MOUSE", TIPO:USB ÓPTICO, MODELO:PADRÃO MICROSOFT,
+        1            "MOUSE"             APLICAÇÃO:MICROCOMPUTADOR, CARACTERÍSTICAS ADICIONAIS:COMPATÍVEL COM       UN (UNIDADE)   229441    20        R$ 104,90      R$ 2.098,00   174232   Pedro Felipe Santana Rodrigues (Mat.:163082)
+                                         MAC G3 E G4
+
+
+                                         "TECLADO MICROCOMPUTADOR", NORMA PADRÃO:ABNT2, QUANTIDADE
+        2    "TECLADO MICROCOMPUTADOR"   TECLAS:107 UN, MATERIAL:PLÁSTICO, CARACTERÍSTICAS ADICIONAIS:COM           UN (UNIDADE)   238191    20        R$ 104,90      R$ 2.098,00   174232   Pedro Felipe Santana Rodrigues (Mat.:163082)
+                                         DISPOSITIVO DE AJUSTE DE INCLINAÇÃO VERTICAL
+
+
+
+
+     Local de Entrega
+
+      Unidade: REPO                                                                                                          Cidade: PORTO VELHO
+
+
+
+
+                                                                                                            DFDs do projeto
+                                                          A seguir, os DFDs que compõem esta consolidação, apresentados individualmente.
+
+
+
+https://sei.sgb.gov.br/sei/controlador.php?acao=documento_imprimir_web&acao_origem=arvore_visualizar&id_documento=3417191&infra_sistema=100000100&infra_unidade_atual=110000336&infra_hash=186f399…                                         1/4
+06/11/2026, 15:48                                                                          SEI/CPRM - 3078295 - Consolidação de DFDs
+
+
+
+
+                                               Documento de Formalização de Demanda - DFD
+
+       Solicitação DFD-3282-2026                                                                                                                                      Total: R$ 4.196,00
+
+     Área Requisitante: AST-DAF-REPO
+
+     Tipo de Solicitação: Reativa 2026
+
+     Fiscal Requisitante
+
+       Nome: Alisson Augusto Silva De Almeida                        E-mail: alisson.almeida@sgb.gov.br                            Matrícula: 317730
+
+     Fiscal Responsável pelo Recebimento dos Itens
+
+       Nome: Roni Adriano Silva Costa                                E-mail: roni.costa@sgb.gov.br                                 Matrícula: 317438
+
+     Justificativa
+
+
+        A solicitação dos itens "Mouse" e "Teclado Microcomputador" atende às necessidades operacionais da Assistência de Administração e Finanças da Residência de Porto
+        Velho, garantindo o funcionamento adequado e contínuo das atividades administrativas, que são fundamentais para o suporte às atividades-fim do SGB. A reposição de
+        periféricos de informática assegura que os colaboradores possam desempenhar suas funções com eficiência e eficácia, contribuindo para a agilidade e precisão dos
+        processos internos.
+
+        Esses equipamentos são essenciais para a infraestrutura tecnológica do SGB, facilitando a gestão de informações e a comunicação interna. Ao dispor de ferramentas de
+        informática em perfeito estado de funcionamento, a Assistência de Administração e Finanças pode oferecer suporte com rapidez e eficiência aos diversos programas e
+        projetos desenvolvidos pelo SGB, potencializando o impacto positivo das suas atividades na sociedade.
+
+        A aquisição desses materiais se alinha ao objetivo estratégico do SGB de garantir o fortalecimento institucional por meio da melhoria de sua infraestrutura material e
+        tecnológica. A atualização e reposição de equipamentos são imperativas para manter a instituição em consonância com as necessidades operacionais modernas e
+        assegurar a continuidade das ações voltadas para a promoção do desenvolvimento sustentável e a qualidade de vida no Brasil, em consonância com a missão do SGB.
+
+
+https://sei.sgb.gov.br/sei/controlador.php?acao=documento_imprimir_web&acao_origem=arvore_visualizar&id_documento=3417191&infra_sistema=100000100&infra_unidade_atual=110000336&infra_hash=186f399…   2/4
+06/11/2026, 15:48                                                                                                  SEI/CPRM - 3078295 - Consolidação de DFDs
+     Justificativa fora do PCA
+
+        A solicitação dos itens "Mouse" e "Teclado Microcomputador" atende às necessidades operacionais da Assistência de Administração e Finanças da Residência de Porto
+        Velho
+
+
+     Itens
+
+                              Item                                              Descrição                                      Unidade      CATMAT     Quant.   Preço Unitário   Preço Total   PTRES    Local de Entrega
+
+
+                                                "MOUSE", TIPO:USB ÓPTICO, MODELO:PADRÃO MICROSOFT,
+        1                   "MOUSE"             APLICAÇÃO:MICROCOMPUTADOR, CARACTERÍSTICAS ADICIONAIS:COMPATÍVEL COM         UN (UNIDADE)    229441     20        R$ 104,90      R$ 2.098,00   174232    PORTO VELHO
+                                                MAC G3 E G4
+
+
+                                                "TECLADO MICROCOMPUTADOR", NORMA PADRÃO:ABNT2, QUANTIDADE
+        2           "TECLADO MICROCOMPUTADOR"   TECLAS:107 UN, MATERIAL:PLÁSTICO, CARACTERÍSTICAS ADICIONAIS:COM             UN (UNIDADE)    238191     20        R$ 104,90      R$ 2.098,00   174232    PORTO VELHO
+                                                DISPOSITIVO DE AJUSTE DE INCLINAÇÃO VERTICAL
+
+
+
+
+                            Documento assinado eletronicamente por ALISSON AUGUSTO SILVA DE ALMEIDA, Assistente de Administração e Finanças, em 24/09/2026 às 16:03, com
+                            fundamento no Decreto nº 10.543, de 13 de novembro de 2020.
+
+
+
+  Código de autenticidade: 5542603003
+  Autenticidade conferida no site https://clickcompras.sgb.gov.br/autenticidade-de-documentos?p200_codigo_autenticidade=5542603003.
+
+
+
+
+                                                    Este documento reúne a consolidação e os DFDs do projeto.
+
+
+                            Documento assinado eletronicamente por CAIO BRENO DE MENESES CARVALHO, Assistente do Departamento de Administração de Material e
+                            Patrimônio, em 25/09/2026, às 10:42, conforme horário oficial de Brasília, com fundamento no art. 6º, § 1º, do Decreto nº 8.539, de 8 de outubro de
+                            2015.
+
+
+
+
+https://sei.sgb.gov.br/sei/controlador.php?acao=documento_imprimir_web&acao_origem=arvore_visualizar&id_documento=3417191&infra_sistema=100000100&infra_unidade_atual=110000336&infra_hash=186f399…                        3/4
+06/11/2026, 15:48                                                                          SEI/CPRM - 3078295 - Consolidação de DFDs
+
+
+
+
+                      A autenticidade deste documento pode ser conferida no site sei.sgb.gov.br/autenticidade, informando o código verificador 3078295 e o código CRC
+                      9E0A3D15.
+
+
+
+
+   Referência: Processo nº 48086.007500/2026-43                                                     SEI nº 3078295
+
+
+
+
+https://sei.sgb.gov.br/sei/controlador.php?acao=documento_imprimir_web&acao_origem=arvore_visualizar&id_documento=3417191&infra_sistema=100000100&infra_unidade_atual=110000336&infra_hash=186f399…   4/4
+
