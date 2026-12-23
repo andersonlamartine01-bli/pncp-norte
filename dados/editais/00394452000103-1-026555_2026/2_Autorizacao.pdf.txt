@@ -1,0 +1,1204 @@
+                                                                                 Classificação: 031.11
+
+
+
+           MINISTÉRIO DA DEFESA                                     PROCESSO NUP
+            EXÉRCITO BRASILEIRO
+ COMISSÃO REGIONAL DE OBRAS DA 12ª REGIÃO
+                                                            64333.005767/2026-93
+                  MILITAR
+COMISSÃO DE OBRAS CORONEL PAULO NUNES LEAL
+
+ ASSUNTO: Abertura de processo licitatório para aquisição de equipamentos permanentes - SWITCH E
+ MONITOR.
+
+ INTERESSADO: Ch CRO, Fiscal Administrativo, Ch SALC, SECINFO, Conformado
+
+Órgão de Origem: Comissão Regional de Obras da
+                                                                           Data da Criação: 21/12/2026
+12ª Região Militar
+Localização Atual do Processo: Seção de
+Aquisições, Licitações e Contratos
+Estado: Minuta
+                                        PEÇAS PROCESSUAIS
+
+1- Termo de Abertura Nº 745-STI/Fisc Adm/CRO/12 (a)
+2- Requisição Nº 783-STI/Fisc Adm/CRO/12
+3- 2026NC508995.pdf
+4- 1-Termo_Referencia_Switch_Monitor_CRO12.pdf
+5- 2 - DFD - Documento de Formalização da demanda.pdf
+6- 3 - Relatório de Pesquisa de Preço.pdf
+7- ETP160017_000039_2026-1.pdf
+8- CATMAT 625697 - SWITCH.pdf
+9- CATMAT 626432 - MONITOR 24 POLEGADAS.pdf
+10- Despacho Nº 1217-STI/Fisc Adm/CRO/12
+11- Despacho Nº 1234-STI/Fisc Adm/CRO/12
+
+Legenda
+(a) Documento de Origem
+(b) Arquivos que não serão impressos por não se tratarem de arquivos de texto ou imagem
+(c) Documento desentranhado
+(d) Documento desmembrado
+    EB: 64333.005767/2026-93                                                                       Classificação: 031.11
+
+
+
+
+                                                 MINISTÉRIO DA DEFESA
+                                                  EXÉRCITO BRASILEIRO
+                                    COMISSÃO REGIONAL DE OBRAS DA 12ª REGIÃO MILITAR
+                                      COMISSÃO DE OBRAS CORONEL PAULO NUNES LEAL
+
+
+
+
+              Termo de Abertura Nº 745-STI/Fisc Adm/CRO/12
+
+                                                                             Manaus, AM, 21 de dezembro de 2026.
+
+
+              Assunto: Abertura de licitação para aquisição de equipamentos permanentes - Computador
+
+
+
+
+                    Abertura de processo licitatório destinado à aquisição de material permanente, visando
+              assegurar a regularidade operacional e evitar a interrupção das atividades administrativas,
+              garantindo assim a total continuidade das operações de infraestrutura tecnológica e o
+              cumprimento das atribuições e missões desta comissão.
+
+
+
+
+                                               SAMUEL BENTES ROCHA - Servidor Civil
+                                                  Chefe da Seção de Informática
+
+
+
+
+                                     Documento assinado eletronicamente, por meio de assinatura simples, pelo(a)
+                                     Servidor Civil Samuel Bentes Rocha, em 21/12/2026, às 09:59 conforme horário oficial
+                                     de Brasília, com fundamento no §3º, art. 4º, do Decreto nº 10.543 de 13/11/2020 da
+                                     Presidência da República.
+
+
+
+                                                                      Código de verificação: fiO1-cK/l-qjGB-ofV8
+
+
+
+
+Termo de Abertura Nº 745-STI/Fisc Adm/CRO/12
+Este documento é peça do processo 64333.005767/2026-93                                                            Pág 1 de 31
+     EB: 64333.005786/2026-10                                                                     Classificação: 031.11
+
+
+
+
+                                                   MINISTÉRIO DA DEFESA
+                                                    EXÉRCITO BRASILEIRO
+                                      COMISSÃO REGIONAL DE OBRAS DA 12ª REGIÃO MILITAR
+                                        COMISSÃO DE OBRAS CORONEL PAULO NUNES LEAL
+
+
+
+
+               Requisição Nº 783-STI/Fisc Adm/CRO/12
+
+                                                                               Manaus, AM, 21 de dezembro de 2026.
+
+
+               Assunto: Abertura de processo licitatório para aquisição de equipamentos permanentes -
+               (Switch/Monitor)
+
+
+               Anexos:
+               1) 2026NC508995.pdf
+
+                     Nos termos contidos no Art. 13° da IG 12-02, solicito-vos providências no sentido de
+               aprovar o empenho de recurso para aquisição de material permanente de informática, para
+               atender as necessidades da seção desta Unidade Gestora conforme abaixo:
+                           SISTEMA:         SIASG          CREDOR:                   -
+                                UG:           160017        MODALIDADE:             Dispensa de licitação
+                               TIPO:        ORDINÁRIO                UG:                  160017
+                                ND:           449052                 PE:                      -
+                           CONTRATO:             -        TERMO ADITIVO:                      -
+                               CNPJ:             -          VALOR TOTAL:               R$ 24.019,63
+
+                                NR                                          VALOR   VALOR
+                                           DESCRIÇÃO     QTD UND                          DESTINO
+                               ITEM                                        UNITÁRIO TOTAL
+                                         Switch 48 Portas
+                                              Gigabit
+                                                                    R$        R$
+                                 1      10/100/1000 MBPS 5 UND                      CRO/12
+                                                                 2.988,83 14.944,15
+                                           + 4 GBIC SFP
+                                           Gerenciável
+                                            Monitor 24                        R$
+                                 2                        12 UND R$ 756,29          CRO/12
+                                            Polegadas                      9.075,48
+
+               Nota de crédito conforme abaixo:
+                            PTRES        FONTE             ND               UGR            PI
+                           232035     100000000          449052            160502     B4DAATSMAOM
+
+
+
+
+Requisição Nº 783-STI/Fisc Adm/CRO/12                   Pág 1 de 2
+Este documento é peça do processo 64333.005767/2026-93                                                          Pág 2 de 31
+     EB: 64333.005786/2026-10                                                                         Classificação: 031.11
+
+
+
+
+                                                SAMUEL BENTES ROCHA - Servidor Civil
+                                                   Chefe da Seção de Informática
+
+
+
+
+                                        Documento assinado eletronicamente, por meio de assinatura simples, pelo(a)
+                                        Servidor Civil Samuel Bentes Rocha, em 21/12/2026, às 11:30 conforme horário oficial
+                                        de Brasília, com fundamento no §3º, art. 4º, do Decreto nº 10.543 de 13/11/2020 da
+                                        Presidência da República.
+
+
+
+                                                                          Código de verificação: 3AAL-2IJy-7m4z-mtlh
+
+
+
+
+Requisição Nº 783-STI/Fisc Adm/CRO/12                        Pág 2 de 2
+Este documento é peça do processo 64333.005767/2026-93                                                               Pág 3 de 31
+         __ SIAFI2026-CONTABIL-DEMONSTRA-CONRAZAO (CONSULTA RAZAO POR C. CONTABIL)_____
+         16/11/26 14:06                                       USUARIO : THALIA
+         DATA EMISSAO      : 16Nov26                          NUMERO : 2026RO008585
+         UG/GESTAO EMITENTE: 160502 / 00001 - DEPARTAMENTO DE ENGENHARIA E CONSTRUCAO-G
+         UG/GESTAO FAVORECIDA: 160017 / 00001   - COMISSAO REGIONAL DE OBRAS/12
+
+         DOCUMENTO WEB         : 2026NC508995
+
+         NUM. TRANSFERENCIA:
+         SISTEMA ORIGEM    : GESTOR
+         TAXA DE CAMBIO    :
+
+         OBSERVACAO
+         219DEFIESP* AQS DE MATERIAL PERMANENTE, EMP CONF MSG SIAFI 2026/3272070, DE 26
+          FEV 26.NC2152. PROIBIDO DETALHAMENTO DE CREDITO. PRAZO PARA EMPENHO: 19/11/20
+         26.
+
+
+
+         L   EVENTO ESF PTRES FONTE       ND     UGR    PI                       V A L O R
+         001 301202                                                              72.962,76
+                    1   232035 1000000000 449052 160502 B4DAATSMAOM
+         002 301203                                                              72.962,76
+                    1   232035 1000000000 449052 160502 B4DAATSMAOM
+         003 301201                                                              72.962,76
+                    1   232035 1000000000 449000 160502
+
+
+
+
+         LANCADO POR : 07365752190 - GUILHERME           UG : 160502   16Nov26     11:31
+         PF1=AJUDA PF3=SAI PF4=ESPELHO PF12=RETORNA
+
+
+
+
+Este documento é peça do processo 64333.005767/2026-93                                     Pág 4 de 31
+                                                       MINISTÉRIO DA DEFESA
+                                                        EXÉRCITO BRASILEIRO
+                                                COMISSÃO REGIONAL DE OBRAS DA 12ª RM
+                                                   (Processo Administrativo nº 64333.005753/2026-70)
+
+                              TERMO DE REFERÊNCIA – CONTRATAÇÃO DIRETA (COMPRAS)
+
+           1. CONDIÇÕES GERAIS DA CONTRATAÇÃO
+           1.1.     Aquisição de material permanente de informática — Switch Gerenciável de 48 Portas Gigabit com 4 portas SFP+
+           e Monitor de Vídeo LED Full HD de 23,8", novos e de primeiro uso, nos termos da tabela abaixo e das especificações
+           técnicas detalhadas no Anexo II, conforme condições e exigências estabelecidas neste instrumento.
+                                                                                                                         VALOR
+                                                                                               UNIDADE
+            ITEM                        ESPECIFICAÇÃO                            CATMAT                   QUANTIDADE   UNITÁRIO
+                                                                                              DE MEDIDA
+                                                                                                                       (estimado)
+
+                   Switch 48 Portas Gigabit 10/100/1000 Mbps + 4 GBIC SFP+,
+              1    gerenciável L2/L3, padrão Rack 19" (1U), conforme             625697        Unidade        5         2.988,83
+                   especificações técnicas do Anexo II.
+
+                   Monitor LED 23,8" Full HD (1920 × 1080), 75 Hz, painel IPS,
+              2    entradas HDMI, VGA e DisplayPort, com hub USB integrado,      626432        Unidade        12        756,29
+                   conforme especificações técnicas do Anexo II.
+
+
+           1.2.     Justificativa de Indicação de Marca/Modelo de Referência: Nos termos do art. 41, inciso I, alínea "d", da Lei nº
+           14.133, de 2021, as marcas e os modelos indicados neste Termo de Referência e no Anexo II servem exclusivamente como
+           parâmetro de referência para facilitar a compreensão do padrão construtivo, de desempenho e de compatibilidade técnica
+           exigidos pela Administração, sendo aceitos produtos de quaisquer fabricantes que comprovem, mediante catálogo técnico,
+           datasheet ou manual oficial do fabricante (art. 42, inciso I), equivalência, similaridade ou qualidade superior.
+           1.3.    O objeto desta contratação não se enquadra como sendo de bem de luxo, conforme Decreto nº 10.818, de 27 de
+           setembro de 2021.
+           1.4.     O prazo de vigência da contratação é de 1 (um) ano, contado da emissão da Nota de Empenho (ou assinatura do
+           instrumento equivalente), na forma do art. 105 da Lei nº 14.133, de 2021.
+           1.5.     O instrumento substitutivo ao contrato (Nota de Empenho, regida pelo Anexo I deste Termo de Referência) oferece
+           maior detalhamento das regras que serão aplicadas em relação à vigência da contratação.
+
+           2. FUNDAMENTAÇÃO E DESCRIÇÃO DA NECESSIDADE DA CONTRATAÇÃO
+           2.1.    A Fundamentação da Contratação e de seus quantitativos encontra-se pormenorizada em tópico específico dos
+           Estudos Técnicos Preliminares, apêndice deste Termo de Referência.
+           2.2.     O objeto da contratação está previsto no Plano de Contratações Anual (PCA) 2026, conforme consta das
+           informações básicas deste Termo de Referência.
+
+           3. DESCRIÇÃO DA SOLUÇÃO COMO UM TODO CONSIDERADO O CICLO DE VIDA DO OBJETO E
+           ESPECIFICAÇÃO DO PRODUTO
+           3.1.     A descrição da solução como um todo encontra-se pormenorizada em tópico específico dos Estudos Técnicos
+           Preliminares, apêndice deste Termo de Referência, compreendendo o fornecimento de Switch Gerenciável de 48 Portas
+
+
+
+
+Este documento é peça do processo 64333.005767/2026-93                                                                              Pág 5 de 31
+           Gigabit + 4 portas SFP+ e Monitor de Vídeo 23,8" Full HD, novos, de primeiro uso e em perfeitas condições de operação,
+           acompanhados de seus respectivos cabos de alimentação, suportes e acessórios originais, conforme especificações
+           técnicas detalhadas no Anexo II deste instrumento.
+
+           4. REQUISITOS DA CONTRATAÇÃO
+
+           Sustentabilidade
+           4.1.     Além dos critérios de sustentabilidade eventualmente inseridos na descrição do objeto, devem ser atendidos os
+           seguintes requisitos, que se baseiam no art. 5º e no art. 144 da Lei nº 14.133, de 2021, bem como no Guia Nacional de
+           Contratações Sustentáveis da Advocacia-Geral da União (AGU):
+           •      a) Conformidade RoHS: Os equipamentos eletrônicos e seus componentes não deverão conter substâncias perigosas em
+                  concentração acima da recomendada na diretiva RoHS (Restriction of Certain Hazardous Substances), tais como mercúrio
+                  (Hg), chumbo (Pb), cromo hexavalente (Cr(VI)), cádmio (Cd), bifenil-polibromados (PBBs) e éteres difenil-polibromados
+                  (PBDEs);
+           •      b) Eficiência Energética: Os equipamentos deverão possuir gerenciamento eficiente de energia elétrica, sendo exigido para
+                  o Item 2 (Monitor) atendimento às certificações ENERGY STAR, EPEAT e TCO Certified (ou equivalentes reconhecidas), e
+                  para o Item 1 (Switch) fonte interna bivolt automática (100–240 Vac, 50/60 Hz) com consumo máximo limitado a 50 W;
+           •      c) Embalagens Sustentáveis: Os bens deverão ser acondicionados em embalagens individuais adequadas, com o menor
+                  volume possível, utilizando preferencialmente materiais recicláveis ou biodegradáveis (papelão ondulado e calços
+                  recicláveis), de forma a garantir a máxima proteção durante o transporte e o armazenamento; e
+           •      d) Logística Reversa: A Contratada deverá observar as disposições da Lei nº 12.305, de 2 de agosto de 2010 (Política
+                  Nacional de Resíduos Sólidos), responsabilizando-se, quando aplicável, pelo recolhimento e destinação ambientalmente
+                  adequada de embalagens e componentes substituídos em garantia (logística reversa).
+
+           Subcontratação
+           4.2.       Não é admitida a subcontratação do objeto contratual.
+
+           Garantia da contratação
+           4.3.     Não haverá exigência da garantia da contratação dos artigos 96 e seguintes da Lei nº 14.133, de 2021, por se
+           tratar de aquisição de entrega única e imediata, sem obrigações futuras complexas além da garantia técnica dos
+           equipamentos.
+
+           5. MODELO DE EXECUÇÃO DO OBJETO
+
+           Condições de Entrega
+           5.1.    O prazo máximo para entrega integral dos equipamentos será de 30 (trinta) dias corridos, contados a partir do
+           recebimento da Nota de Empenho ou Ordem de Fornecimento pela Contratada, em remessa única.
+           5.2.    Os bens deverão ser entregues no seguinte endereço: Comissão Regional de Obras da 12ª Região Militar
+           (CRO/12), Avenida Coronel Teixeira, nº 6155, Bairro Ponta Negra, Manaus/AM, CEP 69037-000, em dias úteis, no horário
+           de expediente da Organização Militar.
+
+           Garantia, manutenção e assistência técnica
+           5.3.     O prazo de garantia contratual dos bens, complementar à garantia legal, será de, no mínimo, 12 (doze) meses,
+           contado a partir do primeiro dia útil subsequente à data do recebimento definitivo do objeto, sem prejuízo de prazos
+           superiores concedidos pelos fabricantes.
+           5.4.     A garantia será prestada com vistas a manter os equipamentos fornecidos em perfeitas condições de uso, sem
+           qualquer ônus ou custo adicional para o Contratante.
+           5.5.     Durante o período de garantia, a Contratada deverá prestar assistência técnica corretiva sem ônus adicional para
+           a Administração, com prazo máximo de atendimento inicial de 48 (quarenta e oito) horas úteis e solução definitiva (reparo
+           ou substituição por equipamento/componente novo de especificação igual ou superior) em até 10 (dez) dias úteis após a
+           abertura do chamado.
+           5.6.       O custo referente ao transporte dos equipamentos cobertos pela garantia será de responsabilidade do Contratado.
+
+
+
+
+Este documento é peça do processo 64333.005767/2026-93                                                                                 Pág 6 de 31
+           5.7.     A garantia legal ou contratual do objeto tem prazo de vigência próprio e desvinculado daquele fixado no contrato,
+           permitindo eventual aplicação de penalidades em caso de descumprimento de alguma de suas condições, mesmo depois
+           de expirada a vigência contratual.
+
+           6. MODELO DE GESTÃO DO CONTRATO
+           6.1.     O contrato (ou instrumento equivalente) deverá ser executado fielmente pelas partes, de acordo com as cláusulas
+           avençadas e as normas da Lei nº 14.133, de 2021, e cada parte responderá pelas consequências de sua inexecução total
+           ou parcial.
+           6.2.      A execução do contrato deverá ser acompanhada e fiscalizada pelo(s) fiscal(is) do contrato, ou pelos respectivos
+           substitutos (Lei nº 14.133, de 2021, art. 117, caput), cabendo ao fiscal técnico acompanhar a entrega, conformidade técnica
+           e emissão de notificações; ao fiscal administrativo acompanhar habilitação, empenho e pagamentos; e ao gestor do contrato
+           coordenar o histórico de execução e encaminhar à liquidação e pagamento, nos termos do Decreto nº 11.246, de 2022.
+
+           7. INFRAÇÕES E SANÇÕES ADMINISTRATIVAS
+           7.1.      Comete infração administrativa, nos termos da Lei nº 14.133, de 2021, o Contratado que der causa à inexecução
+           parcial ou total do contrato, retardar a entrega sem motivo justificado, apresentar documentação falsa, praticar ato
+           fraudulento ou comportar-se de modo inidôneo, sujeitando-se às sanções de advertência, impedimento de licitar e contratar,
+           declaração de inidoneidade e multa moratória (0,5% por dia de atraso até o limite de 20 dias) e compensatória (de 5% a
+           30% do valor da contratação, conforme a gravidade da infração), assegurados o contraditório e a ampla defesa nos termos
+           dos arts. 156 a 163 da Lei nº 14.133, de 2021.
+
+           8. CRITÉRIOS DE MEDIÇÃO E DE PAGAMENTO
+
+           Recebimento
+           8.1.      Os bens serão recebidos provisoriamente, de forma sumária, no ato da entrega, juntamente com a nota fiscal ou
+           instrumento de cobrança equivalente, pelo(a) responsável pelo acompanhamento e fiscalização do contrato, para efeito de
+           posterior verificação de sua conformidade com as especificações constantes no Termo de Referência e na proposta.
+           8.2.     Os bens poderão ser rejeitados, no todo ou em parte, inclusive antes do recebimento provisório, quando em
+           desacordo com as especificações constantes no Termo de Referência e na proposta, devendo ser substituídos ou corrigidos
+           no prazo máximo de 10 (dez) dias úteis, a contar da notificação da contratada, às suas custas, sem prejuízo da aplicação
+           das penalidades cabíveis.
+           8.3.      O recebimento definitivo ocorrerá no prazo de até 10 (dez) dias úteis, a contar do recebimento provisório e da nota
+           fiscal ou instrumento de cobrança equivalente pela Administração, por servidor ou comissão designada pela equipe de
+           Tecnologia da Informação (TI), mediante termo detalhado que comprove o atendimento integral das exigências técnicas,
+           homologação Anatel (para o Item 1) e verificação de funcionamento pleno em bancada.
+           8.4.     As despesas de frete, entrega e quaisquer acessórios necessários ao imediato funcionamento dos bens correrão
+           por conta do Contratado e são condição para o recebimento do objeto.
+
+           Liquidação, Pagamento e Reajuste
+           8.5.      Recebida a Nota Fiscal ou documento de cobrança equivalente, correrá o prazo de até 10 (dez) dias úteis para
+           fins de liquidação (reduzido à metade nas hipóteses do art. 75, inciso II, da Lei nº 14.133/2021), nos termos da IN
+           SEGES/ME nº 77, de 2022, seguido de pagamento via ordem bancária em até 10 (dez) dias úteis após a liquidação.
+           8.6.     Os preços inicialmente contratados são fixos e irreajustáveis no prazo de 1 (um) ano contado da data do orçamento
+           estimado. Após o interregno de 1 (um) ano, os preços serão reajustados pelo Índice de Custos de Tecnologia da Informação
+           (ICTI/IPEA).
+
+           9. FORMA E CRITÉRIOS DE SELEÇÃO DO FORNECEDOR E FORMA DE FORNECIMENTO
+           9.1.     O fornecedor será selecionado por meio da realização de procedimento de CONTRATAÇÃO DIRETA, por
+           DISPENSA DE LICITAÇÃO, sob a forma ELETRÔNICA, com fundamento na hipótese do art. 75, inciso II, da Lei nº 14.133,
+           de 2021, com adoção do critério de julgamento pelo MENOR PREÇO, em fornecimento integral.
+
+
+
+
+Este documento é peça do processo 64333.005767/2026-93                                                                              Pág 7 de 31
+           9.2.      Para fins de habilitação, deverão ser comprovados os requisitos de habilitação jurídica, regularidade fiscal, social
+           e trabalhista (CNPJ, Receita Federal/PGFN, FGTS, CNDT e Fazenda Estadual/Distrital) e qualificação econômico-
+           financeira, dispensada a qualificação técnica nos termos do art. 70, inciso III, da Lei nº 14.133, de 2021.
+
+           10. ESTIMATIVAS DO VALOR DA CONTRATAÇÃO
+           10.1.      O custo estimado total para a aquisição dos itens descritos neste Termo de Referência é de R$ 24.019,59, obtido
+           a partir da pesquisa de preços de mercado nos termos do art. 23 da Lei nº 14.133, de 2021, conforme composição detalhada
+           no mapa comparativo de preços.
+
+           11. ADEQUAÇÃO ORÇAMENTÁRIA
+           11.1.  As despesas decorrentes da presente contratação correrão à conta de recursos específicos consignados no
+           Orçamento Geral da União, cuja indicação da dotação orçamentária fica postergada para o momento da emissão da Nota
+           de Empenho ou assinatura do instrumento equivalente.
+
+           12. DISPOSIÇÕES FINAIS
+           12.1.    As informações contidas neste Termo de Referência não são classificadas como sigilosas.
+
+
+
+                                                                                               Manaus/AM, 21 de dezembro de 2026.
+
+                                             Samuel
+                                                                           Assinado de forma digital
+                                                                           por Samuel Bentes Rocha
+                                                                           DN: cn=Samuel Bentes
+
+
+                                             Bentes
+                                                                           Rocha, o=EB,
+                                                                           ou=CRO/12ªRM,
+                                                                           email=cro12.secinfo@cro1
+                                           __________________________________________________
+
+                                             Rocha
+                                                                           2.eb.mil.br, c=BR
+                                                       SAMUEL BENTESDados:  ROCHA     – SC
+                                                                                    2026.12.21
+                                                   Chefe da Seção de Informática
+                                                                           10:15:33 -04'00'RM
+                                                                                 da CRO/12ª
+
+
+
+
+                                                  DESPACHO DO ORDENADOR DE DESPESAS
+              Concordo com o presente Termo de Referência, aprovo-o na forma do art. 72, inciso VIII, da Lei nº 14.133, de 2021, e autorizo o
+                                                   prosseguimento do processo de contratação.
+
+
+
+
+                                                                              Assinado de forma digital por HERON ALVES DOS
+                                          HERON ALVES DOS                     SANTOS:07805372705
+                                                                              DN: c=BR, o=ICP-Brasil, ou=Autoridade Certificadora de
+
+                                          SANTOS:07805372705
+                                                                              Defesa, ou=03277610000125, ou=Presencial, ou=Certificado
+                                                                              PF A3, cn=HERON ALVES DOS SANTOS:07805372705
+                                          __________________________________________________
+                                                                              Dados: 2026.12.21 10:42:10 -04'00'
+
+
+                                                        HERON ALVES DOS SANTOS – CEL
+                                       Ordenador de Despesas / Chefe da Comissão Regional de Obras da 12ª RM
+
+
+
+
+Este documento é peça do processo 64333.005767/2026-93                                                                                      Pág 8 de 31
+                                                                    ANEXO II
+                                               ESPECIFICAÇÕES TÉCNICAS DETALHADAS
+
+           ITEM 01: Switch 48 Portas Gigabit 10/100/1000 Mbps + 4 GBIC SFP+
+           Unidade de Medida: Unidade
+
+           Conectividade e Desempenho
+           •   Portas de Acesso: 48 portas RJ45 Gigabit Ethernet (10/100/1000 Mbps) com autonegociação.
+           •   Portas de Uplink: 4 portas SFP+ (1 Gbps / 10 Gbps) para fibra óptica.
+           •   Porta de Gerenciamento: 1 porta Console (RJ45).
+           •   Capacidade de Comutação (Backplane): 176 Gbps.
+           •   Taxa de Encaminhamento: 130 Mpps.
+           •   PoE: Não possui suporte a Power over Ethernet.
+
+           Hardware e Construção
+           •   Processador (Chipset): Marvell Alleycat3 — 1 Core, 800 MHz.
+           •   Memória RAM: 512 MB.
+           •   Memória Flash: 256 MB (com suporte a dual boot image).
+           •   Alimentação: Fonte interna bivolt automática (100–240 Vac, 50/60 Hz).
+           •   Consumo Máximo: 50 W.
+           •   Dimensões (L × A × P): 440 × 43,6 × 260 mm (padrão Rack 19" — 1U).
+           •   Peso e Material: 2,88 kg, chassi em aço na cor preta.
+           •   Homologação Anatel: 15525-23-00160.
+
+           Recursos de Rede e Segurança
+           •   Camada e Roteamento: Gerenciamento L2 avançado com funcionalidades L3 (roteamento estático IPv4 e IPv6).
+           •   VLAN: Suporte a até 4.094 VLANs (IEEE 802.1Q).
+           •   Redundância e Agregação: LACP (IEEE 802.3ad) e protocolos STP, RSTP, MSTP e PVST.
+           •   Multicast e QoS: IGMP Snooping, MLD Snooping, PIM e QoS com 8 filas de prioridade.
+           •   Segurança e Gerenciamento: Autenticação IEEE 802.1X, SSH, SNMP (v1/v2c/v3), RMON, Syslog e interface Web/CLI.
+           Marca/Modelo de Referência: Intelbras Gerenciável / S2352G-B 4760112 (MP) ou equivalente.
+
+           ITEM 02: Monitor 23,8" Full HD 75 Hz HDMI VGA DisplayPort
+           Unidade de Medida: Unidade
+
+           Tela e Qualidade de Imagem
+           •   Tamanho e Formato: 23,8" (60,5 cm na diagonal), proporção 16:9, design com microborda em três lados.
+           •   Tipo de Painel: IPS com retroiluminação Edge-lit e tratamento antirreflexo (dureza 3H).
+           •   Resolução Nativa: Full HD (1920 × 1080 pixels), distância entre pixels de 0,28 × 0,28 mm.
+           •   Taxa de Atualização e Resposta: Máxima de 75 Hz e tempo de resposta de 5 ms GtG (com overdrive).
+           •   Brilho, Contraste e Ângulo: 250 nits, contraste estático de 1000:1 e ângulo de visão de 178° (horizontal/vertical).
+           •   Conforto Visual: Tecnologias Flicker-Free e HP Eye Ease (baixa emissão de luz azul com certificação TÜV).
+           •   Recursos Não Inclusos: Não possui alto-falantes nem webcam integrados.
+
+           Conectividade e Portas
+           •   Entradas de Vídeo: 1× HDMI 1.4, 1× DisplayPort 1.2 e 1× VGA (suporte a HDCP via HDMI e DisplayPort).
+           •   Hub USB Integrado: 4× portas USB Type-A SuperSpeed (5 Gbps) e 1× porta USB Type-B (upstream para conexão ao PC).
+
+           Ergonomia, Dimensões e Energia
+           •   Ajustes Ergonômicos: Altura (100 mm), rotação/pivô (±90° para uso na vertical) e inclinação (-5° a +23°).
+           •   Montagem: Padrão VESA 100 × 100 mm e slot para trava de segurança física.
+           •   Dimensões e Peso: 54 × 21,15 × 46,39 cm (L × P × A com base) e peso de 5,6 kg.
+
+
+
+
+Este documento é peça do processo 64333.005767/2026-93                                                                               Pág 9 de 31
+           •   Energia e Consumo: Fonte interna bivolt (100–240 Vac, 50/60 Hz); consumo típico de 16 W, máximo de 54 W e 0,5 W em
+               espera.
+           •   Certificações: ENERGY STAR, EPEAT e TCO Certified.
+           Marca/Modelo de Referência: HP / P24a ou equivalente.
+
+
+
+
+Este documento é peça do processo 64333.005767/2026-93                                                                      Pág 10 de 31
+                                                           MINISTÉRIO DA DEFESA
+                                                           EXÉRCITO BRASILEIRO
+                                             COMISSÃO REGIONAL DE OBRAS DA 12ª REGIÃO MILITAR
+                                                 (Comissão de Obras Coronel Paulo Nunes Leal)
+
+                                                  DOCUMENTO DE FORMALIZAÇÃO DA DEMANDA
+                                                      (Inc I art. 21 da IN SEGES/MP nº 5/2017)
+
+
+          Órgão: Comissão Regional de Obras da 12ª Região Militar
+          Setor Requisitante: Secinfo da Comissão Regional de Obras da 12ª Região Militar
+
+          Responsável pela Demanda: SAMUEL BENTES ROCHA ‐ SC                                               CPF: 758.739.316-15
+
+          E‐mail: cro12.secinfo@gmail.com                                                                  Telefone: (92) 98117‐6634
+
+
+          1. Descrição Sucinta da Contratação
+          Aquisição de switches de rede gerenciáveis e monitores de vídeo LED de 24 polegadas (Full HD), por meio de dispensa
+          de licitação, destinados à modernização e expansão da infraestrutura de Tecnologia da Informação e Comunicações (TIC)
+          da Comissão Regional de Obras da 12ª Região Militar (CRO 12). A contratação visa assegurar a conectividade, a
+          estabilidade do tráfego de dados, a ergonomia e a continuidade operacional das estações de trabalho e serviços
+          administrativos e técnicos da Organização Militar, conforme as condições, quantidades e especificações técnicas
+          estabelecidas.
+          2. Justificativa da necessidade da contratação, considerando o Planejamento Estratégico, se for o caso.
+               A presente contratação fundamenta-se na necessidade de modernização tecnológica, ampliação da conectividade e melhoria
+          da ergonomia operacional da Comissão Regional de Obras da 12ª Região Militar (CRO 12), alinhada aos objetivos estratégicos do
+          Exército Brasileiro de aprimoramento da gestão, transformação digital e excelência no suporte às entregas de obras de infraestrutura.
+          A aquisição de switches de rede e monitores de vídeo de 24 polegadas visa eliminar gargalos de comunicação de dados e
+          deficiências nas estações de trabalho, conforme detalhado abaixo:
+              1.   Ampliação e Estabilidade da Rede Local (Switches Gerenciáveis): A incorporação de switches de rede de alto
+                   desempenho (com portas Gigabit Ethernet e uplinks de alta velocidade) é essencial para suportar o crescente tráfego
+                   interno de arquivos volumosos — como projetos de engenharia, maquetes eletrônicas e rotinas de backup em rede —,
+                   eliminando lentidões, reduzindo latências e assegurando estabilidade na comunicação entre os setores da Comissão.
+              2.   Segmentação, Segurança e Gestão do Tráfego (Recursos de Gerenciamento): A utilização de equipamentos
+                   gerenciáveis permite a segmentação lógica da rede (VLANs), a priorização de tráfego crítico (QoS) e o controle de acesso
+                   às portas, elevando a maturidade em segurança cibernética e garantindo conformidade com as normas de Tecnologia da
+                   Informação da Força.
+              3.   Precisão Visual e Ergonomia Operacional (Monitores de 24 Polegadas Full HD): O fornecimento de monitores LED de
+                   24 polegadas com resolução Full HD (e recursos de ajuste ergonômico e conforto visual) proporciona maior área útil de
+                   trabalho, nitidez na leitura de documentos técnicos e plantas, redução da fadiga ocular e aumento da produtividade das
+                   equipes técnicas e administrativas.
+              4.   Padronização, Confiabilidade e Continuidade Operacional: A aquisição de equipamentos novos, padronizados e
+                   cobertos por garantia oficial do fabricante mitiga riscos de falhas de hardware em componentes obsoletos, facilita a
+                   manutenção pela Seção de Informática e assegura a continuidade ininterrupta dos serviços da Organização Militar.
+          Dessa forma, a contratação justifica-se pela busca da eficiência administrativa e técnica, garantindo que a infraestrutura de TIC da
+          CRO 12 opere com alta disponibilidade, segurança e o desempenho exigido pelas demandas da 12ª Região Militar.
+          3. Quantidade de serviço a ser contratada:
+          A ser definido em Estudo Preliminar da Contratação.
+          4. Previsão de data em que deve ser iniciada a entrega dos materias:
+          Realizado no prazo de até 30 dias.
+
+
+                                   (Documento de Formalização da Demanda ……………………………… Fl 1/2)
+Este documento é peça do processo 64333.005767/2026-93                                                                                 Pág 11 de 31
+          5. Indicação do membro da Equipe de Planejamento da Contratação (EPC) e se necessário o responsável pela
+          fiscalização
+                                        Manaus‐AM, 21 de dezembro de 2026.
+
+
+
+
+                                                Samuel         Assinado de forma digital
+                                                               por Samuel Bentes Rocha
+                                                               DN: cn=Samuel Bentes
+
+
+                                                Bentes
+                                                               Rocha, o=EB,
+                                                               ou=CRO/12ªRM,
+                                                               email=cro12.secinfo@cro
+                                                               12.eb.mil.br, c=BR
+
+                                                RochaBENTES ROCHA – SC
+                                                SAMUEL
+                                                               Dados: 2026.12.21
+                                                               10:16:06 -04'00'
+
+                                                 CH DA SECINFO DA CRO/12
+
+
+
+
+                              (Documento de Formalização da Demanda ……………………………… Fl 2/2)
+Este documento é peça do processo 64333.005767/2026-93                                                       Pág 12 de 31
+                                                                                             MINISTÉRIO DA DEFESA
+                                                                                              EXÉRCITO BRASILEIRO
+                                                                                                 CMA – 2° Gpt E
+                                                                                         COMISSÃO REGIONAL DE OBRAS 12
+
+                                                                     MAPA COMPARATIVO DA PESQUISA DE PREÇOS
+                                                       OBJETO: Aquisição de Material de Consumo de Informática – dispensa de licitação
+
+ (P FXPSULPHQWR DR TXH SUHVFUHYH DR 'HFUHWR Q  GH  GH DEULO GH  H R 'HFUHWR Q  GH  GH PDUoR GH  H WHQGR HP YLVWD R GLVSRVWR QD /HL
+nº 14133 de 2021, na Lei nº 10.520, de 17 de julho de 2002, e na Lei nº 12.462, de 4 de agosto de 2011, esta equipe declara, sob as penas da lei, informa que foi realizado pesquisa de preços conforme a INSTRUÇÃO
+ NORMATIVA Nº 73, de 05 de agosto de 2020, bem como o Acordão 2984/2013 – TCU-Plenário, obtendo o valor estimado para cada item, conforme descrito no quadro abaixo:
+
+                                                                                                                                                   Orçamento de Especialista
+ ITEM                                  ESPECIFICAÇÃO                                      QTD. MAX
+                                                                                                               UPPER SEG                     TRUEDATA                FOURSERV                      MÉDIA TOTAL
+
+   1        Switch 48 Portas Gigabit 10/100/1000 MBPS + 4 GBIC SFP Gerenciável                 5       R$                 2.222,91 R$              3.006,13 R$            3.737,45 R$                                 2.988,83
+                                                                                                                                                  Orçamento de Especialista
+   2                                 Monitor 24 Polegadas                                     12
+                                                                                                                 PICHAU                      RAMSONS               BEMOL                           MÉDIA TOTAL
+                                                                                                       R$                   449,99 R$                   631,47 R$             1.187,40 R$                              756,29
+
+
+                                                                                                                                                                               TOTAL: R$                          24.019,63
+
+
+
+
+ 0HWRGRORJLD XWLOL]DGD
+D $ SUHVHQWH SHVTXLVD GH SUHoRV IRL UHDOL]DGD PHGLDQWH FRQVXOWDV D HPSUHVDV HVSHFLDOL]DGDV HP IRUQHFLPHQWR GH SHoDV H LQVXPRV GH LQIRUPiWLFD
+em lojas físicas e/ou virtuais.
+b. Em todos os itens analisados foram analisado três cotações, sendo escolhido a média aritmética simples dos valores. Foram eliminadas as
+
+
+
+
+Este documento é peça do processo 64333.005767/2026-93                                                                                                                                                        Pág 13 de 31
+                                       DW KDWZd/sK  W^Yh/^  WZK^ K:dK͗ ƋƵŝƐŝĕĆŽ ĚĞ DĂƚĞƌŝĂů ƉĞƌŵĂŶĞƚĞ ĚĞ /ŶĨŽƌŵĄƚŝĐĂ ʹ ĚŝƐƉĞŶƐĂ ĚĞ ůŝĐŝƚĂĕĆŽ
+pesquisas que possuíam descrições incompatíveis.
+
+                                                                 Comissão Regional de Obras 12ªRM, Manaus- AM, 21 de dezembro de 2026.
+
+                                                                                                                                                         ' 0 0' 4 0 -
+                                                                                                                     1 5: 6 1: 0 1 1 2. 2 1. 6 2 0 2 : s o d a D
+                                                                                          ahcoR                                             R B = c , r b.li m. b
+                                                                                                                  e. 2 1 o r c @ o f ni c e s. 2 1 o r c =li a m e
+                                                                                                                 , M Rª 2 1/ O R C = u o , B E = o , a h c o R
+                                                                     BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+                                                                                         s et n e B                          s et n e B l e u m a S = n c : N D
+                                                                                                                               a h c o R s et n e B l e u m a S
+                                                                                      6$08(/ %(17(6 52&+$ ± 6&   r o p l a ti gi d a m r of e d o d a ni s s A
+                                                                                       &KHIH GD 6HomR GH ,QIRUPiWLFD
+                                                                                        leu maS
+
+
+
+
+                                                                                                                                                                            Páginas: 2/3
+
+
+Este documento é peça do processo 64333.005767/2026-93                                                                                                                  Pág 14 de 31
+Este documento é peça do processo 64333.005767/2026-93   Pág 15 de 31
+Este documento é peça do processo 64333.005767/2026-93   Pág 16 de 31
+Este documento é peça do processo 64333.005767/2026-93   Pág 17 de 31
+Este documento é peça do processo 64333.005767/2026-93   Pág 18 de 31
+Este documento é peça do processo 64333.005767/2026-93   Pág 19 de 31
+Este documento é peça do processo 64333.005767/2026-93   Pág 20 de 31
+                                                                                                                                         UASG 160017
+
+
+                                                     COMISSAO REGIONAL DE OBRAS/12
+
+
+                                         Estudo Técnico Preliminar 39/2026
+
+ 1. Informações Básicas
+ [Este documento é sigiloso | Justificativa: correção de valor errado ]
+
+ Número do processo: 64333.005753/2026-70
+
+
+
+
+ 2. Descrição da necessidade
+ O presente Estudo Técnico Preliminar visa justificar a contratação de empresa especializada para o fornecimento de equipamentos de Tecnologia da
+ Informação, compostos por 05 (cinco) switches gerenciáveis e 12 (doze) monitores de vídeo LED, essenciais para atender às crescentes demandas
+ técnicas e operacionais da Comissão Regional de Obras da 12ª Região Militar (CRO 12). A Comissão, responsável pela elaboração, fiscalização e
+ execução de projetos de engenharia de grande porte, enfrenta uma alta demanda de processamento e tráfego de dados que exige infraestrutura de rede
+ estável e estações de visualização adequadas para otimizar o fluxo de trabalho e a análise de projetos técnicos.
+
+ A 12ª Região Militar desempenha um papel crucial na realização de obras de infraestrutura que atendem às necessidades operacionais e logísticas do
+ Exército Brasileiro. A aquisição destes ativos — switches de alta capacidade de comutação para modernização e estabilidade da rede local e monitores
+ Full HD de 23,8" para ergonomia e precisão na leitura de plantas e modelos — visa garantir a continuidade, a agilidade e a qualidade necessárias às
+ entregas de engenharia da Força.
+
+ A contratação ocorrerá por Dispensa de Licitação, dividida em 02 (dois) itens distintos (Item 1: Switch Gerenciável; Item 2: Monitor LED), com valor
+ estimado baseado na média de 3 (três) orçamentos. A especificação detalhada das condições, quantidades e exigências técnicas encontra-se estabelecida
+ neste instrumento e no Anexo III, visando assegurar a eficácia e a qualidade na execução de nossas funções.
+
+
+
+
+ 3. Área requisitante
+                              Área Requisitante                                                             Responsável
+ Seção de TI                                                                 3° Sgt Figueiredo
+
+
+
+
+ 4. Necessidades de Negócio
+ A Comissão Regional de Obras da 12ª Região Militar (CRO 12) demanda infraestrutura tecnológica adequada para elaborar, compatibilizar, armazenar e
+ fiscalizar projetos de engenharia de alta complexidade em plataformas BIM e CAD. O parque tecnológico atual apresenta limitações na capacidade de
+ comutação e estabilidade da rede local, bem como déficit de telas adequadas para visualização simultânea de plantas, planilhas e modelos, fatores que
+ comprometem o tráfego ágil de arquivos pesados, prejudicam a ergonomia dos projetistas e geram gargalos nas entregas técnicas.
+
+ A contratação dos 05 (cinco) switches gerenciáveis e 12 (doze) monitores visa dotar a equipe técnica de recursos de conectividade e visualização
+ compatíveis com as exigências atuais da engenharia pública, assegurando rapidez no compartilhamento de dados em rede, precisão na conferência de
+ projetos, mitigação de falhas de compatibilização e cumprimento dos cronogramas de obras da 12ª Região Militar.
+
+
+
+
+ 5. Necessidades Tecnológicas
+ Para atender à demanda da área de engenharia e modernizar o ambiente operacional da CRO 12, faz-se necessária uma infraestrutura de rede composta
+ por 05 (cinco) switches gerenciáveis de alto desempenho, dotados de portas Gigabit Ethernet e uplinks de alta velocidade (SFP+), indispensáveis para
+ garantir o tráfego fluido, estável e seguro de arquivos pesados de modelagem BIM e CAD entre as estações de trabalho e os servidores locais.
+
+
+
+
+                                                                                                                                                      1 de 7
+
+Este documento é peça do processo 64333.005767/2026-93                                                                                   Pág 21 de 31
+ Além da conectividade da rede, a solução tecnológica exige 12 (doze) monitores de vídeo de alta definição (LED Full HD de 23,8") com ajustes
+ ergonômicos, proporcionando maior área útil de trabalho, nitidez e precisão visual na leitura detalhada de plantas e projetos técnicos, assegurando
+ produtividade, conforto operacional e plena compatibilidade com o parque computacional existente no Exército Brasileiro.
+
+
+
+
+ 6. Demais requisitos necessários e suficientes à escolha da solução de TIC
+ 1. Descrição Geral dos Itens: Os equipamentos deverão ser entregues novos, de primeiro uso, em suas embalagens originais lacradas, acompanhados de
+ todos os cabos, acessórios, suportes e manuais necessários ao seu pleno funcionamento, atendendo às especificações técnicas mínimas abaixo
+ estabelecidas (as marcas e modelos de referência indicados servem exclusivamente como parâmetro de qualidade e desempenho, admitindo-se produtos
+ equivalentes, similares ou de melhor qualidade, nos termos do art. 41, inciso I, alínea "d", da Lei nº 14.133/2021):
+
+         1.1. ITEM 01 – Switch Gerenciável L2+ de 48 Portas Gigabit Ethernet + 4 Portas SFP+ (Quantidade: 05
+         unidades):
+                Arquitetura e Conectividade: Switch de rede gerenciável Camada 2+ (Layer 2+), formato
+                padrão para instalação em rack de 19 polegadas (altura 1U, acompanhado de kit/suportes
+                de fixação), equipado com no mínimo 48 (quarenta e oito) portas RJ45 Gigabit Ethernet (10
+                /100/1000 Mbps) com autonegociação e Auto MDI/MDI-X, além de 4 (quatro) portas de
+                uplink SFP+ de 10 Gbps (10GBASE-X) e 1 (uma) porta de console RJ45/Serial.
+                Capacidade e Desempenho: Capacidade de comutação (switching capacity) mínima de
+                176 Gbps, taxa de encaminhamento de pacotes de no mínimo 130,9 Mpps, tabela de
+                endereços MAC com suporte a no mínimo 16.000 entradas, suporte a Jumbo Frames de
+                até 9 KB e arquitetura store-and-forward.
+                Recursos de Camada 2 e Roteamento Estático (L2+): Suporte a até 4.094 VLANs (IEEE
+                802.1Q, VLAN baseada em porta e protocolo, QinQ), agregação de links (LACP – IEEE
+                802.3ad), protocolos Spanning Tree (STP 802.1D, RSTP 802.1w e MSTP 802.1s), IGMP
+                Snooping (v1/v2/v3), espelhamento de portas (Port Mirroring) e roteamento estático IPv4
+                /IPv6.
+                Segurança e Qualidade de Serviço (QoS): Controle de acesso baseado em porta IEEE
+                802.1X, listas de controle de acesso (ACL), DHCP Snooping, proteção contra tempestades
+                de broadcast/multicast/unicast (Storm Control), 8 filas de prioridade por porta (IEEE 802.1p /
+                DSCP) e controle de banda por porta.
+                Gerenciamento e Alimentação: Gerenciamento via interface Web (HTTP/HTTPS), linha
+                de comando (CLI via SSH/Telnet/Console) e SNMP (v1/v2c/v3). Fonte de alimentação
+                interna bivolt automática (100–240 VAC, 50/60 Hz), acompanhada de cabo de força no
+                padrão brasileiro NBR 14136.
+                Marca/Modelo de Referência: Intelbras S2352G-B (Cód. 4760112) ou equivalente.
+         1.2. ITEM 02 – Monitor de Vídeo LED Widescreen 23,8" Full HD (Quantidade: 12 unidades):
+                Tela e Qualidade de Imagem: Tela plana de 23,8 polegadas (diagonal visível), proporção
+                widescreen 16:9, painel tecnologia IPS com retroiluminação Edge-lit LED e acabamento
+                antirreflexivo (Anti-glare). Resolução nativa Full HD (1920 × 1080 pixels a 60 Hz), taxa de
+                atualização máxima de até 75 Hz, tempo de resposta máximo de 5 ms GtG (com overdrive),
+                brilho mínimo de 250 cd/m² (nits), contraste estático mínimo de 1000:1, ângulos de visão
+                amplos de 178° horizontal e 178° vertical, e cobertura de gama de cores de no mínimo 72%
+                NTSC (99% sRGB).
+                Conectividade e Recursos Visuais: Mínimo de 1 (uma) entrada digital HDMI 1.4 e 1 (uma)
+                entrada analógica VGA (D-Sub), suporte a HDCP, controles OSD (On-Screen Display)
+                físicos de fácil acesso, modo de baixa emissão de luz azul (Low Blue Light) e tecnologia
+                sem cintilação (Flicker-Free) para conforto visual.
+                Ergonomia e Construção: Base removível com ajuste de inclinação (tilt) entre -5° e +23°,
+                suporte para trava de segurança física padrão Kensington e furação traseira compatível
+                com padrão VESA 100 × 100 mm.
+
+
+
+
+                                                                                                                                                       2 de 7
+
+Este documento é peça do processo 64333.005767/2026-93                                                                                     Pág 22 de 31
+                 Alimentação e Acessórios: Fonte de alimentação interna bivolt automática (100–240 VAC,
+                 50/60 Hz), acompanhado de cabo de força no padrão brasileiro NBR 14136 e no mínimo 1
+                 (um) cabo de vídeo HDMI.
+                 Marca/Modelo de Referência: HP P24a G5 (SKU 8D5J5AA#AC4) ou equivalente.
+
+
+
+ 7. Estimativa da demanda - quantidade de bens e serviços
+ Conforme tabela em anexo
+
+
+
+
+ 8. Levantamento de soluções
+ Para atender à demanda de infraestrutura de rede e visualização técnica da área de engenharia da CRO 12, foram analisadas as seguintes alternativas
+ disponíveis no mercado:
+
+         Solução 1 – Locação de Equipamentos (Hardware as a Service / Outsourcing de Rede):
+         Consiste no aluguel mensal de switches e monitores junto a empresa especializada. Embora
+         reduza o desembolso inicial, mostra-se economicamente desvantajosa para o perfil desta
+         contratação (aquisição pontual por Dispensa de Licitação), pois gera despesas contínuas e custo
+         total acumulado superior ao valor de aquisição ao longo da vida útil dos bens, além de submeter
+         a infraestrutura crítica da unidade à dependência de renovações contratuais.
+         Solução 2 – Aquisição de Equipamentos Usados, Recondicionados ou de Baixo Custo
+         (Switches Não Gerenciáveis / Monitores Básicos): Consiste na compra de ativos
+         recondicionados ou de linha doméstica sem recursos de gerenciamento. Essa opção foi
+         descartada por comprometer a segurança da rede corporativa (ausência de VLANs, ACLs e
+         controle de tráfego), apresentar vida útil reduzida, carecer de garantia oficial do fabricante e não
+         atender aos requisitos ergonômicos e técnicos exigidos para projetos de engenharia.
+         Solução 3 – Aquisição de Equipamentos Novos e Corporativos (Solução Escolhida):
+         Consiste na compra definitiva de 05 (cinco) switches gerenciáveis L2+ e 12 (doze) monitores LED
+         Full HD de 23,8", novos e de primeiro uso, com garantia oficial. Essa alternativa garante a melhor
+         relação custo-benefício, incorporação permanente ao patrimônio da União, estabilidade e
+         segurança no tráfego de dados, conforto ergonômico para a equipe técnica e prontidão
+         operacional imediata.
+
+
+
+ 9. Análise comparativa de soluções
+ A tabela abaixo apresenta o comparativo técnico e econômico entre as soluções levantadas no mercado, considerando os critérios de viabilidade, custo
+ total, garantia e risco operacional para a CRO 12:
+
+  Critério de                                                  Solução 2: Equipamentos Usados ou            Solução 3: Aquisição de Equipamentos
+              Solução 1: Locação (HaaS / Outsourcing)
+   Análise                                                                   Básicos                                   Novos (Escolhida)
+ Custo no      Alto no médio/longo prazo (pagamento
+                                                            Baixo investimento inicial, mas com alto     Otimizado (pagamento único, incorporação ao
+ Ciclo de      mensal recorrente sem incorporação do
+                                                            custo de reposição precoce e manutenção.     patrimônio da União e baixo TCO).
+ Vida          bem).
+ Garantia e    Coberta pela locadora apenas enquanto        Inexistente ou muito limitada (sem suporte Oficial de fábrica (garantia integral mínima de
+ Suporte       durar o contrato.                            técnico oficial do fabricante).            12 meses para cada item).
+ Risco       Dependência de renovação contratual para       Alto risco de falhas de hardware, gargalos   Baixo (ativos novos, de nível corporativo, com
+ Operacional manter a rede operando.                        de tráfego e vulnerabilidade de segurança.   alta confiabilidade e prontos para uso).
+ Adequação Inadequada (gera despesa continuada e            Pouco eficiente (alto risco de recebimento   Totalmente adequada (compra pontual em 02
+ à Dispensa exige fiscalização contratual mensal).          de itens fora do padrão técnico exigido).    itens, entrega imediata e recebimento simples).
+
+ Resposta do Modo IA para A tabela abaixo apresenta o comparativo técnico e econômico entre as soluções
+ levantadas no mercado, considerando os critérios de viabilidade, custo total, garantia e risco operacional para a CRO
+
+
+                                                                                                                                                       3 de 7
+
+Este documento é peça do processo 64333.005767/2026-93                                                                                    Pág 23 de 31
+ 12: Critério de Análise Solução 1: Locação (HaaS) Solução 2: Compra de Peças Avulsas Solução 3: Aquisição de
+ Estação Completa (Escolhida) Custo no Ciclo de Vida Alto no médio/longo prazo (pagamento mensal recorrente).
+ Baixo investimento inicial, mas com custo oculto de mão de obra interna. Otimizado (pagamento único, incorporação
+ ao patrimônio e baixo TCO). Garantia e Suporte Coberta pela locadora enquanto durar o contrato. Fragmentada por
+ componente e fornecedor. Unificada (garantia integral de 12 meses sobre o conjunto montado). Risco Operacional
+ Dependência de renovação contratual e disponibilidade de frota. Alto risco de incompatibilidade técnica e ausência de
+ cobertura para montagem. Baixo (equipamento entregue montado, testado e pronto para uso). Adequação à Dispensa
+ Inadequada (gera despesa continuada e exige gestão contratual complexa). Pouco eficiente (exige múltiplos itens e
+ processos de recebimento). Totalmente adequada (item único, entrega imediata e recebimento simples).
+
+ Exportar para as Planilhas
+
+
+
+ 10. Registro de soluções consideradas inviáveis
+ Com base na análise comparativa realizada, consideram-se inviáveis para o atendimento desta demanda as seguintes soluções:
+
+         Locação de Equipamentos (Hardware as a Service): Considerada inviável por gerar obrigação financeira continuada e custo
+         acumulado superior ao valor de aquisição ao longo da vida útil do equipamento, além de não se adequar à contratação pontual via
+         Dispensa de Licitação nem resultar na incorporação do bem ao patrimônio da Administração.
+         Aquisição de Componentes Avulsos para Montagem Interna: Considerada inviável por transferir à Administração os riscos
+         técnicos de compatibilidade, montagem e testes de bancada, além de fragmentar a garantia entre diferentes fornecedores, o que
+         dificulta a responsabilização e atrasa eventuais reparos.
+
+
+
+
+ 11. Análise comparativa de custos (TCO)
+ A análise do Custo Total de Propriedade (TCO) considerou não apenas o desembolso inicial, mas também os custos diretos e indiretos ao longo do ciclo
+ de vida útil estimado de 4 (quatro) anos para os ativos de Tecnologia da Informação, conforme sintetizado abaixo:
+
+         Solução 1 (Locação – HaaS / Outsourcing): Apresenta desembolso inicial reduzido, porém
+         impõe pagamentos mensais contínuos por 48 meses, resultando em custo acumulado superior
+         ao valor de compra dos equipamentos, sem incorporação patrimonial ao término do contrato.
+         Solução 2 (Aquisição de Equipamentos Usados ou Básicos): Embora apresente menor preço
+         inicial, gera custos indiretos elevados com manutenção corretiva frequente, paradas não
+         programadas da rede (indisponibilidade operacional), horas técnicas para resolução de falhas de
+         tráfego e necessidade de substituição precoce antes do término do ciclo de 4 anos.
+         Solução 3 (Aquisição de Equipamentos Novos e Corporativos – Escolhida): Apresenta o
+         menor Custo Total de Propriedade (TCO). O pagamento é único, com valor estimado obtido pela
+         média de 3 (três) orçamentos de mercado (nos termos do art. 23 da Lei nº 14.133/2021), e inclui
+         ativos novos de alto desempenho com garantia oficial mínima de 12 meses, eliminando custos
+         precoces de reposição e incorporando os bens ao patrimônio da União.
+
+
+
+ 12. Descrição da solução de TIC a ser contratada
+ A solução de TIC escolhida consiste na contratação de empresa(s) especializada(s) para o fornecimento, dividido em 02 (dois) itens
+ distintos, de 05 (cinco) switches gerenciáveis L2+ de 48 portas Gigabit + 4 portas SFP+ e 12 (doze) monitores de vídeo LED Full HD de
+ 23,8", destinados a modernizar a infraestrutura de rede e otimizar a visualização técnica nas atividades de elaboração, compatibilização e
+ fiscalização de projetos da Comissão Regional de Obras da 12ª Região Militar (CRO 12).
+ O escopo da contratação abrange o fornecimento de equipamentos novos, de primeiro uso, em suas embalagens originais lacradas e
+ prontos para implantação imediata, contemplando:
+ • Item 01 – Switch Gerenciável L2+ (05 unidades): Equipamento de nível corporativo padrão rack 19" (1U), dotado de 48 portas RJ45
+ Gigabit Ethernet (10/100/1000 Mbps) e 4 portas de uplink SFP+ de 10 Gbps, com capacidade mínima de comutação de 176 Gbps,
+ suporte a VLANs, LACP, QoS, listas de controle de acesso (ACL), gerenciamento web/CLI/SNMP e fonte interna bivolt automática.
+ • Item 02 – Monitor de Vídeo LED 23,8" (12 unidades): Tela plana widescreen IPS Full HD (1920 × 1080 pixels), acabamento
+ antirreflexivo, taxa de atualização de até 75 Hz, brilho mínimo de 250 cd/m², entradas HDMI e VGA, recursos de conforto visual (Low Blue
+
+
+
+
+                                                                                                                                                  4 de 7
+
+Este documento é peça do processo 64333.005767/2026-93                                                                                  Pág 24 de 31
+ Light e Flicker-Free), ajuste de inclinação, furação VESA 100 × 100 mm e cabo HDMI incluso.
+ • Garantia e Entrega: Garantia integral de no mínimo 12 (doze) meses contra defeitos de fabricação e funcionamento, com entrega única
+ na sede da CRO 12, em Manaus/AM, conforme especificações técnicas detalhadas no Anexo III.
+
+
+
+
+ 13. Estimativa de custo total da contratação
+ Valor (R$): 24.019,63
+
+ A estimativa do valor da contratação foi realizada em conformidade com o art. 23 da Lei nº 14.133/2021 e a Instrução Normativa SEGES/ME nº 65
+ /2021, utilizando-se como parâmetro a média aritmética de 3 (três) orçamentos obtidos junto a fornecedores especializados do mercado, considerando o
+ fornecimento dividido em 02 (dois) itens distintos.
+
+                                                                                                                               Valor        Valor Total
+        Item                                           Descrição Resumida                                      Unid. Qtd.     Unitário       Estimado
+                                                                                                                             Médio (R$)        (R$)
+                     Switch Gerenciável L2+ de 48 portas Gigabit Ethernet (10/100/1000 Mbps) + 4 portas
+ 01                                                                                                            Unid. 05     R$ 2.988,83    R$ 14.944,15
+                     SFP+ (10 Gbps), padrão rack 19" (1U), conforme Anexo III.
+                     Monitor de Vídeo LED Widescreen 23,8" Full HD (1920 × 1080), painel IPS
+ 02                                                                                                            Unid. 12     R$ 756,29      R$ 9.075,48
+                     antirreflexivo, entradas HDMI e VGA, conforme Anexo III.
+ TOTAL GERAL
+                                                                                                                                           R$ 24.019,63
+ ESTIMADO
+
+ Resposta do Modo IA para VALOR DOS SWITCH 2.988,83 E MONITOR 756,29
+
+ Exportar para as Planilhas
+
+
+
+
+ O custo total estimado da contratação é de R$ 24.019,63 (vinte e quatro mil, dezenove reais e sessenta e três centavos), compatível com os preços
+ praticados no mercado e dentro do limite legal vigente para contratação direta por Dispensa de Licitação (art. 75, inciso II, da Lei nº 14.133/2021).
+
+
+
+
+ 14. Justificativa técnica da escolha da solução
+ A escolha pela aquisição dos 05 (cinco) switches gerenciáveis L2+ de 48 portas Gigabit + 4 portas SFP+ e dos 12 (doze) monitores de vídeo LED
+ Full HD de 23,8" justifica-se pela necessidade técnica de modernizar a infraestrutura de conectividade e ampliar a capacidade visual das estações de
+ engenharia da CRO 12. O tráfego simultâneo de modelos tridimensionais complexos e arquivos pesados em plataformas BIM e CAD exige alta largura
+ de banda, baixa latência, segmentação lógica de rede (VLANs) e segurança de acesso, recursos presentes apenas em switches corporativos gerenciáveis.
+
+ Complementarmente, a aquisição dos monitores de 23,8" com painel IPS antirreflexivo, resolução Full HD e recursos de conforto visual assegura nitidez
+ na leitura detalhada de plantas e projetos técnicos, reduz a fadiga ocular e permite o trabalho simultâneo em múltiplas telas. O fornecimento de
+ equipamentos novos, de primeiro uso e com garantia mínima de 12 (doze) meses elimina riscos de obsolescência precoce e falhas de rede, conferindo
+ maior estabilidade, produtividade e segurança operacional à CRO 12.
+
+
+
+
+ 15. Justificativa econômica da escolha da solução
+ A escolha pela aquisição dos 05 (cinco) switches gerenciáveis (ao valor unitário médio de R$ 2.988,83 e total de R$ 14.944,15) e dos 12 (doze)
+ monitores de vídeo LED (ao valor unitário médio de R$ 756,29 e total de R$ 9.075,48), perfazendo o valor global estimado de R$ 24.019,63, apresenta-
+ se como a alternativa mais vantajosa e econômica para a Administração, com base nos seguintes fatores:
+
+         Menor Custo Total de Propriedade (TCO): A compra direta por desembolso único elimina
+         pagamentos mensais recorrentes típicos de contratos de locação (HaaS / outsourcing) e
+         incorpora definitivamente os ativos ao patrimônio da 12ª Região Militar ao longo de toda a sua
+         vida útil.
+         Economia de Escala e Otimização Administrativa: A aquisição conjunta das quantidades
+         demandadas (05 switches e 12 monitores) em um único procedimento de Dispensa de Licitação
+
+
+                                                                                                                                                         5 de 7
+
+Este documento é peça do processo 64333.005767/2026-93                                                                                      Pág 25 de 31
+         aproveita o ganho de escala na negociação comercial, dilui os custos logísticos de transporte
+         para Manaus/AM e evita despesas administrativas com múltiplos processos de compra.
+         Redução de Custos Indiretos e de Manutenção: O fornecimento de equipamentos novos, de
+         nível corporativo e com garantia oficial mínima de 12 (doze) meses reduz a incidência de paradas
+         não programadas da rede e substituições precoces, assegurando a melhor relação custo-
+         benefício comprovada pela média de 3 (três) orçamentos de mercado.
+
+
+
+
+ 16. Benefícios a serem alcançados com a contratação
+ Com a aquisição dos 05 (cinco) switches gerenciáveis L2+ e dos 12 (doze) monitores de vídeo LED Full HD de 23,8", a Comissão Regional de Obras
+ da 12ª Região Militar (CRO 12) espera alcançar os seguintes benefícios:
+
+         Aumento da Produtividade e Fluidez na Rede: Eliminação de gargalos na transmissão de
+         dados e redução significativa no tempo de transferência, abertura e salvamento de arquivos
+         pesados em plataformas BIM e CAD nos servidores locais.
+         Maior Qualidade, Precisão e Ergonomia nos Projetos: Ampliação da área útil de trabalho e
+         melhoria na nitidez visual para leitura detalhada de plantas e compatibilização de projetos de
+         engenharia, reduzindo a fadiga visual da equipe técnica e mitigando erros executivos em obras
+         da 12ª Região Militar.
+         Segurança Cibernética e Estabilidade Operacional: Segmentação lógica da rede por meio de
+         VLANs, controle de acesso (ACL/802.1X) e gerenciamento centralizado dos ativos, garantindo
+         alta disponibilidade da infraestrutura e conformidade com as normas de segurança da informação
+         do Exército Brasileiro.
+         Economicidade e Redução de Manutenção Corretiva: Modernização do parque tecnológico
+         com equipamentos novos, corporativos e cobertos por garantia oficial mínima de 12 (doze)
+         meses, diminuindo paradas não programadas e horas técnicas gastas com suporte corretivo
+         interno.
+
+
+
+
+ 17. Providências a serem Adotadas
+ Para a plena implantação e operação das 09 (nove) Estações de Trabalho Gráficas na Comissão Regional de Obras da 12ª Região Militar
+ (CRO 12), deverão ser adotadas as seguintes providências internas:
+
+         Adequação Física e Infraestrutura: Verificação prévia das estações de trabalho (mobiliário, pontos de energia elétrica no padrão
+         NBR 14136 e pontos de rede lógica) nas salas técnicas da CRO 12 antes da entrega dos equipamentos.
+         Recebimento e Conferência Técnica: Designação formal de equipe ou militar responsável pelo recebimento provisório e
+         definitivo, encarregado de conferir a conformidade das especificações técnicas, os testes de funcionamento e a ativação original
+         das licenças Windows 11.
+         Integração à Rede e Patrimônio: Realização do tombamento patrimonial das 10 unidades junto ao setor competente da 12ª
+         Região Militar, seguida da configuração de acesso à rede corporativa e instalação dos softwares de engenharia (BIM/CAD) pela
+         equipe de TI local.
+
+
+
+
+ 18. Declaração de Viabilidade
+ Esta equipe de planejamento declara viável esta contratação.
+
+ 18.1. Justificativa da Viabilidade
+
+ Com base nos elementos técnicos, operacionais e econômicos levantados no presente Estudo Técnico Preliminar, declara-se viável e razoável a
+ contratação de empresa(s) especializada(s) para o fornecimento de 05 (cinco) switches gerenciáveis L2+ de 48 portas Gigabit + 4 portas SFP+ e 12
+ (doze) monitores de vídeo LED Full HD de 23,8", no valor global estimado de R$ 24.019,63 (vinte e quatro mil, dezenove reais e sessenta e três
+
+
+
+                                                                                                                                                6 de 7
+
+Este documento é peça do processo 64333.005767/2026-93                                                                                Pág 26 de 31
+ centavos), por meio de Dispensa de Licitação (art. 75, inciso II, da Lei nº 14.133/2021), para atender às demandas da Comissão Regional de Obras da
+ 12ª Região Militar (CRO 12).
+
+ A solução escolhida mostra-se plenamente exequível no mercado, apresenta o menor Custo Total de Propriedade (TCO) e atende com eficiência à
+ necessidade de modernização da infraestrutura de rede e melhoria das condições de trabalho das equipes de engenharia da Unidade.
+
+
+
+
+ 19. Responsáveis
+ Todas as assinaturas eletrônicas seguem o horário oficial de Brasília e fundamentam-se no §3º do Art. 4º do Decreto nº 10.543, de 13 de novembro de
+ 2020.
+
+
+                                                                           Assinado de forma digital por HERON ALVES DOS
+                                        HERON ALVES DOS                    SANTOS:07805372705
+                                                                           DN: c=BR, o=ICP-Brasil, ou=Autoridade Certificadora de
+
+                                        SANTOS:07805372705
+                                                                           Defesa, ou=03277610000125, ou=Presencial, ou=Certificado
+                                                                           PF A3, cn=HERON ALVES DOS SANTOS:07805372705
+                                                                           Dados: 2026.12.21 10:40:52 -04'00'
+
+                                                        HERON ALVES DOS SANTOS
+                                                                 Autoridade competente
+
+
+
+
+                                                     Samuel                               Assinado de forma digital por
+                                                                                          Samuel Bentes Rocha
+
+                                                     Bentes
+                                                                                          DN: cn=Samuel Bentes Rocha,
+                                                                                          o=EB, ou=CRO/12ªRM,
+                                                                                          email=cro12.secinfo@cro12.eb.mil.
+
+                                                     Rocha
+                                                                                          br, c=BR
+                                                                                          Dados: 2026.12.21 10:17:32 -04'00'
+                                                       SAMUEL BENTES ROCHA
+                                                                 Agente de contratação
+
+
+
+
+                                                                                                                                                   7 de 7
+
+Este documento é peça do processo 64333.005767/2026-93                                                                                   Pág 27 de 31
+Este documento é peça do processo 64333.005767/2026-93   Pág 28 de 31
+Este documento é peça do processo 64333.005767/2026-93   Pág 29 de 31
+    EB: 64333.005767/2026-93                                                                         Classificação: 031.11
+
+
+
+
+                                                MINISTÉRIO DA DEFESA
+                                                 EXÉRCITO BRASILEIRO
+                                   COMISSÃO REGIONAL DE OBRAS DA 12ª REGIÃO MILITAR
+                                     COMISSÃO DE OBRAS CORONEL PAULO NUNES LEAL
+
+
+
+
+              Despacho Nº 1217-STI/Fisc Adm/CRO/12
+
+                                                                               Manaus, AM, 21 de dezembro de 2026.
+
+
+              Assunto: despacho do fiscal administrativo
+
+
+
+
+                     Proceder o empenho do recurso.
+
+                     Encaminha-se para o Ordenador de Despesas para Aprovação.
+
+
+
+
+                                   GUILHERME AUGUSTO PEREIRA DE BRITO ALENCAR - Cap
+                                                 Fiscal Administrativo
+
+
+
+
+                                       Documento assinado eletronicamente, por meio de assinatura simples, pelo(a) Cap
+                                       Guilherme Augusto Pereira de Brito Alencar, em 21/12/2026, às 12:51 conforme
+                                       horário oficial de Brasília, com fundamento no §3º, art. 4º, do Decreto nº 10.543 de
+                                       13/11/2020 da Presidência da República.
+
+
+
+                                                                    Código de verificação: zmR2-ReM6-tI46-cQo9
+
+
+
+
+Despacho Nº 1217-STI/Fisc Adm/CRO/12
+Este documento é peça do processo 64333.005767/2026-93                                                             Pág 30 de 31
+    EB: 64333.005767/2026-93                                                                         Classificação: 031.11
+
+
+
+
+                                                MINISTÉRIO DA DEFESA
+                                                 EXÉRCITO BRASILEIRO
+                                   COMISSÃO REGIONAL DE OBRAS DA 12ª REGIÃO MILITAR
+                                     COMISSÃO DE OBRAS CORONEL PAULO NUNES LEAL
+
+
+
+
+              Despacho Nº 1234-STI/Fisc Adm/CRO/12
+
+                                                                                Manaus, AM, 22 de dezembro de 2026.
+
+
+              Assunto: despacho do ordenador de despesas
+
+
+
+
+                     Autorizo a solicitação.
+
+                     A SALC tome as providências cabíveis de acordo com as normas em vigor.
+
+
+
+
+                                                   HERON ALVES DOS SANTOS - Cel
+                                                      Ordenador de Despesas
+
+
+
+
+                                       Documento assinado eletronicamente, por meio de assinatura simples, pelo(a) Cel
+                                       Heron Alves dos Santos, em 22/12/2026, às 11:59 conforme horário oficial de Brasília,
+                                       com fundamento no §3º, art. 4º, do Decreto nº 10.543 de 13/11/2020 da Presidência
+                                       da República.
+
+
+
+                                                                     Código de verificação: +oMN-JZI/-uHbC-haKX
+
+
+
+
+Despacho Nº 1234-STI/Fisc Adm/CRO/12
+Este documento é peça do processo 64333.005767/2026-93                                                              Pág 31 de 31
+

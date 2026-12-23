@@ -1,0 +1,271 @@
+                                            MINISTÉRIO DA DEFESA
+                                             EXÉRCITO BRASILEIRO
+                                     COMISSÃO REGIONAL DE OBRAS DA 12ª RM
+                                        (Processo Administrativo nº 64333.005753/2026-70)
+
+                   TERMO DE REFERÊNCIA – CONTRATAÇÃO DIRETA (COMPRAS)
+
+1. CONDIÇÕES GERAIS DA CONTRATAÇÃO
+1.1.     Aquisição de material permanente de informática — Switch Gerenciável de 48 Portas Gigabit com 4 portas SFP+
+e Monitor de Vídeo LED Full HD de 23,8", novos e de primeiro uso, nos termos da tabela abaixo e das especificações
+técnicas detalhadas no Anexo II, conforme condições e exigências estabelecidas neste instrumento.
+                                                                                                              VALOR
+                                                                                    UNIDADE
+ ITEM                        ESPECIFICAÇÃO                            CATMAT                   QUANTIDADE   UNITÁRIO
+                                                                                   DE MEDIDA
+                                                                                                            (estimado)
+
+        Switch 48 Portas Gigabit 10/100/1000 Mbps + 4 GBIC SFP+,
+   1    gerenciável L2/L3, padrão Rack 19" (1U), conforme             625697        Unidade        5         2.988,83
+        especificações técnicas do Anexo II.
+
+        Monitor LED 23,8" Full HD (1920 × 1080), 75 Hz, painel IPS,
+   2    entradas HDMI, VGA e DisplayPort, com hub USB integrado,      626432        Unidade        12        756,29
+        conforme especificações técnicas do Anexo II.
+
+
+1.2.     Justificativa de Indicação de Marca/Modelo de Referência: Nos termos do art. 41, inciso I, alínea "d", da Lei nº
+14.133, de 2021, as marcas e os modelos indicados neste Termo de Referência e no Anexo II servem exclusivamente como
+parâmetro de referência para facilitar a compreensão do padrão construtivo, de desempenho e de compatibilidade técnica
+exigidos pela Administração, sendo aceitos produtos de quaisquer fabricantes que comprovem, mediante catálogo técnico,
+datasheet ou manual oficial do fabricante (art. 42, inciso I), equivalência, similaridade ou qualidade superior.
+1.3.    O objeto desta contratação não se enquadra como sendo de bem de luxo, conforme Decreto nº 10.818, de 27 de
+setembro de 2021.
+1.4.     O prazo de vigência da contratação é de 1 (um) ano, contado da emissão da Nota de Empenho (ou assinatura do
+instrumento equivalente), na forma do art. 105 da Lei nº 14.133, de 2021.
+1.5.     O instrumento substitutivo ao contrato (Nota de Empenho, regida pelo Anexo I deste Termo de Referência) oferece
+maior detalhamento das regras que serão aplicadas em relação à vigência da contratação.
+
+2. FUNDAMENTAÇÃO E DESCRIÇÃO DA NECESSIDADE DA CONTRATAÇÃO
+2.1.    A Fundamentação da Contratação e de seus quantitativos encontra-se pormenorizada em tópico específico dos
+Estudos Técnicos Preliminares, apêndice deste Termo de Referência.
+2.2.     O objeto da contratação está previsto no Plano de Contratações Anual (PCA) 2026, conforme consta das
+informações básicas deste Termo de Referência.
+
+3. DESCRIÇÃO DA SOLUÇÃO COMO UM TODO CONSIDERADO O CICLO DE VIDA DO OBJETO E
+ESPECIFICAÇÃO DO PRODUTO
+3.1.     A descrição da solução como um todo encontra-se pormenorizada em tópico específico dos Estudos Técnicos
+Preliminares, apêndice deste Termo de Referência, compreendendo o fornecimento de Switch Gerenciável de 48 Portas
+Gigabit + 4 portas SFP+ e Monitor de Vídeo 23,8" Full HD, novos, de primeiro uso e em perfeitas condições de operação,
+acompanhados de seus respectivos cabos de alimentação, suportes e acessórios originais, conforme especificações
+técnicas detalhadas no Anexo II deste instrumento.
+
+4. REQUISITOS DA CONTRATAÇÃO
+
+Sustentabilidade
+4.1.     Além dos critérios de sustentabilidade eventualmente inseridos na descrição do objeto, devem ser atendidos os
+seguintes requisitos, que se baseiam no art. 5º e no art. 144 da Lei nº 14.133, de 2021, bem como no Guia Nacional de
+Contratações Sustentáveis da Advocacia-Geral da União (AGU):
+•      a) Conformidade RoHS: Os equipamentos eletrônicos e seus componentes não deverão conter substâncias perigosas em
+       concentração acima da recomendada na diretiva RoHS (Restriction of Certain Hazardous Substances), tais como mercúrio
+       (Hg), chumbo (Pb), cromo hexavalente (Cr(VI)), cádmio (Cd), bifenil-polibromados (PBBs) e éteres difenil-polibromados
+       (PBDEs);
+•      b) Eficiência Energética: Os equipamentos deverão possuir gerenciamento eficiente de energia elétrica, sendo exigido para
+       o Item 2 (Monitor) atendimento às certificações ENERGY STAR, EPEAT e TCO Certified (ou equivalentes reconhecidas), e
+       para o Item 1 (Switch) fonte interna bivolt automática (100–240 Vac, 50/60 Hz) com consumo máximo limitado a 50 W;
+•      c) Embalagens Sustentáveis: Os bens deverão ser acondicionados em embalagens individuais adequadas, com o menor
+       volume possível, utilizando preferencialmente materiais recicláveis ou biodegradáveis (papelão ondulado e calços
+       recicláveis), de forma a garantir a máxima proteção durante o transporte e o armazenamento; e
+•      d) Logística Reversa: A Contratada deverá observar as disposições da Lei nº 12.305, de 2 de agosto de 2010 (Política
+       Nacional de Resíduos Sólidos), responsabilizando-se, quando aplicável, pelo recolhimento e destinação ambientalmente
+       adequada de embalagens e componentes substituídos em garantia (logística reversa).
+
+Subcontratação
+4.2.       Não é admitida a subcontratação do objeto contratual.
+
+Garantia da contratação
+4.3.     Não haverá exigência da garantia da contratação dos artigos 96 e seguintes da Lei nº 14.133, de 2021, por se
+tratar de aquisição de entrega única e imediata, sem obrigações futuras complexas além da garantia técnica dos
+equipamentos.
+
+5. MODELO DE EXECUÇÃO DO OBJETO
+
+Condições de Entrega
+5.1.    O prazo máximo para entrega integral dos equipamentos será de 30 (trinta) dias corridos, contados a partir do
+recebimento da Nota de Empenho ou Ordem de Fornecimento pela Contratada, em remessa única.
+5.2.    Os bens deverão ser entregues no seguinte endereço: Comissão Regional de Obras da 12ª Região Militar
+(CRO/12), Avenida Coronel Teixeira, nº 6155, Bairro Ponta Negra, Manaus/AM, CEP 69037-000, em dias úteis, no horário
+de expediente da Organização Militar.
+
+Garantia, manutenção e assistência técnica
+5.3.     O prazo de garantia contratual dos bens, complementar à garantia legal, será de, no mínimo, 12 (doze) meses,
+contado a partir do primeiro dia útil subsequente à data do recebimento definitivo do objeto, sem prejuízo de prazos
+superiores concedidos pelos fabricantes.
+5.4.     A garantia será prestada com vistas a manter os equipamentos fornecidos em perfeitas condições de uso, sem
+qualquer ônus ou custo adicional para o Contratante.
+5.5.     Durante o período de garantia, a Contratada deverá prestar assistência técnica corretiva sem ônus adicional para
+a Administração, com prazo máximo de atendimento inicial de 48 (quarenta e oito) horas úteis e solução definitiva (reparo
+ou substituição por equipamento/componente novo de especificação igual ou superior) em até 10 (dez) dias úteis após a
+abertura do chamado.
+5.6.       O custo referente ao transporte dos equipamentos cobertos pela garantia será de responsabilidade do Contratado.
+5.7.     A garantia legal ou contratual do objeto tem prazo de vigência próprio e desvinculado daquele fixado no contrato,
+permitindo eventual aplicação de penalidades em caso de descumprimento de alguma de suas condições, mesmo depois
+de expirada a vigência contratual.
+
+6. MODELO DE GESTÃO DO CONTRATO
+6.1.     O contrato (ou instrumento equivalente) deverá ser executado fielmente pelas partes, de acordo com as cláusulas
+avençadas e as normas da Lei nº 14.133, de 2021, e cada parte responderá pelas consequências de sua inexecução total
+ou parcial.
+6.2.      A execução do contrato deverá ser acompanhada e fiscalizada pelo(s) fiscal(is) do contrato, ou pelos respectivos
+substitutos (Lei nº 14.133, de 2021, art. 117, caput), cabendo ao fiscal técnico acompanhar a entrega, conformidade técnica
+e emissão de notificações; ao fiscal administrativo acompanhar habilitação, empenho e pagamentos; e ao gestor do contrato
+coordenar o histórico de execução e encaminhar à liquidação e pagamento, nos termos do Decreto nº 11.246, de 2022.
+
+7. INFRAÇÕES E SANÇÕES ADMINISTRATIVAS
+7.1.      Comete infração administrativa, nos termos da Lei nº 14.133, de 2021, o Contratado que der causa à inexecução
+parcial ou total do contrato, retardar a entrega sem motivo justificado, apresentar documentação falsa, praticar ato
+fraudulento ou comportar-se de modo inidôneo, sujeitando-se às sanções de advertência, impedimento de licitar e contratar,
+declaração de inidoneidade e multa moratória (0,5% por dia de atraso até o limite de 20 dias) e compensatória (de 5% a
+30% do valor da contratação, conforme a gravidade da infração), assegurados o contraditório e a ampla defesa nos termos
+dos arts. 156 a 163 da Lei nº 14.133, de 2021.
+
+8. CRITÉRIOS DE MEDIÇÃO E DE PAGAMENTO
+
+Recebimento
+8.1.      Os bens serão recebidos provisoriamente, de forma sumária, no ato da entrega, juntamente com a nota fiscal ou
+instrumento de cobrança equivalente, pelo(a) responsável pelo acompanhamento e fiscalização do contrato, para efeito de
+posterior verificação de sua conformidade com as especificações constantes no Termo de Referência e na proposta.
+8.2.     Os bens poderão ser rejeitados, no todo ou em parte, inclusive antes do recebimento provisório, quando em
+desacordo com as especificações constantes no Termo de Referência e na proposta, devendo ser substituídos ou corrigidos
+no prazo máximo de 10 (dez) dias úteis, a contar da notificação da contratada, às suas custas, sem prejuízo da aplicação
+das penalidades cabíveis.
+8.3.      O recebimento definitivo ocorrerá no prazo de até 10 (dez) dias úteis, a contar do recebimento provisório e da nota
+fiscal ou instrumento de cobrança equivalente pela Administração, por servidor ou comissão designada pela equipe de
+Tecnologia da Informação (TI), mediante termo detalhado que comprove o atendimento integral das exigências técnicas,
+homologação Anatel (para o Item 1) e verificação de funcionamento pleno em bancada.
+8.4.     As despesas de frete, entrega e quaisquer acessórios necessários ao imediato funcionamento dos bens correrão
+por conta do Contratado e são condição para o recebimento do objeto.
+
+Liquidação, Pagamento e Reajuste
+8.5.      Recebida a Nota Fiscal ou documento de cobrança equivalente, correrá o prazo de até 10 (dez) dias úteis para
+fins de liquidação (reduzido à metade nas hipóteses do art. 75, inciso II, da Lei nº 14.133/2021), nos termos da IN
+SEGES/ME nº 77, de 2022, seguido de pagamento via ordem bancária em até 10 (dez) dias úteis após a liquidação.
+8.6.     Os preços inicialmente contratados são fixos e irreajustáveis no prazo de 1 (um) ano contado da data do orçamento
+estimado. Após o interregno de 1 (um) ano, os preços serão reajustados pelo Índice de Custos de Tecnologia da Informação
+(ICTI/IPEA).
+
+9. FORMA E CRITÉRIOS DE SELEÇÃO DO FORNECEDOR E FORMA DE FORNECIMENTO
+9.1.     O fornecedor será selecionado por meio da realização de procedimento de CONTRATAÇÃO DIRETA, por
+DISPENSA DE LICITAÇÃO, sob a forma ELETRÔNICA, com fundamento na hipótese do art. 75, inciso II, da Lei nº 14.133,
+de 2021, com adoção do critério de julgamento pelo MENOR PREÇO, em fornecimento integral.
+9.2.      Para fins de habilitação, deverão ser comprovados os requisitos de habilitação jurídica, regularidade fiscal, social
+e trabalhista (CNPJ, Receita Federal/PGFN, FGTS, CNDT e Fazenda Estadual/Distrital) e qualificação econômico-
+financeira, dispensada a qualificação técnica nos termos do art. 70, inciso III, da Lei nº 14.133, de 2021.
+
+10. ESTIMATIVAS DO VALOR DA CONTRATAÇÃO
+10.1.      O custo estimado total para a aquisição dos itens descritos neste Termo de Referência é de R$ 24.019,59, obtido
+a partir da pesquisa de preços de mercado nos termos do art. 23 da Lei nº 14.133, de 2021, conforme composição detalhada
+no mapa comparativo de preços.
+
+11. ADEQUAÇÃO ORÇAMENTÁRIA
+11.1.  As despesas decorrentes da presente contratação correrão à conta de recursos específicos consignados no
+Orçamento Geral da União, cuja indicação da dotação orçamentária fica postergada para o momento da emissão da Nota
+de Empenho ou assinatura do instrumento equivalente.
+
+12. DISPOSIÇÕES FINAIS
+12.1.    As informações contidas neste Termo de Referência não são classificadas como sigilosas.
+
+
+
+                                                                                    Manaus/AM, 21 de dezembro de 2026.
+
+                                  Samuel
+                                                                Assinado de forma digital
+                                                                por Samuel Bentes Rocha
+                                                                DN: cn=Samuel Bentes
+
+
+                                  Bentes
+                                                                Rocha, o=EB,
+                                                                ou=CRO/12ªRM,
+                                                                email=cro12.secinfo@cro1
+                                __________________________________________________
+
+                                  Rocha
+                                                                2.eb.mil.br, c=BR
+                                            SAMUEL BENTESDados:  ROCHA     – SC
+                                                                         2026.12.21
+                                        Chefe da Seção de Informática
+                                                                10:15:33 -04'00'RM
+                                                                      da CRO/12ª
+
+
+
+
+                                       DESPACHO DO ORDENADOR DE DESPESAS
+   Concordo com o presente Termo de Referência, aprovo-o na forma do art. 72, inciso VIII, da Lei nº 14.133, de 2021, e autorizo o
+                                        prosseguimento do processo de contratação.
+
+
+
+
+                                                                   Assinado de forma digital por HERON ALVES DOS
+                               HERON ALVES DOS                     SANTOS:07805372705
+                                                                   DN: c=BR, o=ICP-Brasil, ou=Autoridade Certificadora de
+
+                               SANTOS:07805372705
+                                                                   Defesa, ou=03277610000125, ou=Presencial, ou=Certificado
+                                                                   PF A3, cn=HERON ALVES DOS SANTOS:07805372705
+                               __________________________________________________
+                                                                   Dados: 2026.12.21 10:42:10 -04'00'
+
+
+                                             HERON ALVES DOS SANTOS – CEL
+                            Ordenador de Despesas / Chefe da Comissão Regional de Obras da 12ª RM
+                                                         ANEXO II
+                                    ESPECIFICAÇÕES TÉCNICAS DETALHADAS
+
+ITEM 01: Switch 48 Portas Gigabit 10/100/1000 Mbps + 4 GBIC SFP+
+Unidade de Medida: Unidade
+
+Conectividade e Desempenho
+•   Portas de Acesso: 48 portas RJ45 Gigabit Ethernet (10/100/1000 Mbps) com autonegociação.
+•   Portas de Uplink: 4 portas SFP+ (1 Gbps / 10 Gbps) para fibra óptica.
+•   Porta de Gerenciamento: 1 porta Console (RJ45).
+•   Capacidade de Comutação (Backplane): 176 Gbps.
+•   Taxa de Encaminhamento: 130 Mpps.
+•   PoE: Não possui suporte a Power over Ethernet.
+
+Hardware e Construção
+•   Processador (Chipset): Marvell Alleycat3 — 1 Core, 800 MHz.
+•   Memória RAM: 512 MB.
+•   Memória Flash: 256 MB (com suporte a dual boot image).
+•   Alimentação: Fonte interna bivolt automática (100–240 Vac, 50/60 Hz).
+•   Consumo Máximo: 50 W.
+•   Dimensões (L × A × P): 440 × 43,6 × 260 mm (padrão Rack 19" — 1U).
+•   Peso e Material: 2,88 kg, chassi em aço na cor preta.
+•   Homologação Anatel: 15525-23-00160.
+
+Recursos de Rede e Segurança
+•   Camada e Roteamento: Gerenciamento L2 avançado com funcionalidades L3 (roteamento estático IPv4 e IPv6).
+•   VLAN: Suporte a até 4.094 VLANs (IEEE 802.1Q).
+•   Redundância e Agregação: LACP (IEEE 802.3ad) e protocolos STP, RSTP, MSTP e PVST.
+•   Multicast e QoS: IGMP Snooping, MLD Snooping, PIM e QoS com 8 filas de prioridade.
+•   Segurança e Gerenciamento: Autenticação IEEE 802.1X, SSH, SNMP (v1/v2c/v3), RMON, Syslog e interface Web/CLI.
+Marca/Modelo de Referência: Intelbras Gerenciável / S2352G-B 4760112 (MP) ou equivalente.
+
+ITEM 02: Monitor 23,8" Full HD 75 Hz HDMI VGA DisplayPort
+Unidade de Medida: Unidade
+
+Tela e Qualidade de Imagem
+•   Tamanho e Formato: 23,8" (60,5 cm na diagonal), proporção 16:9, design com microborda em três lados.
+•   Tipo de Painel: IPS com retroiluminação Edge-lit e tratamento antirreflexo (dureza 3H).
+•   Resolução Nativa: Full HD (1920 × 1080 pixels), distância entre pixels de 0,28 × 0,28 mm.
+•   Taxa de Atualização e Resposta: Máxima de 75 Hz e tempo de resposta de 5 ms GtG (com overdrive).
+•   Brilho, Contraste e Ângulo: 250 nits, contraste estático de 1000:1 e ângulo de visão de 178° (horizontal/vertical).
+•   Conforto Visual: Tecnologias Flicker-Free e HP Eye Ease (baixa emissão de luz azul com certificação TÜV).
+•   Recursos Não Inclusos: Não possui alto-falantes nem webcam integrados.
+
+Conectividade e Portas
+•   Entradas de Vídeo: 1× HDMI 1.4, 1× DisplayPort 1.2 e 1× VGA (suporte a HDCP via HDMI e DisplayPort).
+•   Hub USB Integrado: 4× portas USB Type-A SuperSpeed (5 Gbps) e 1× porta USB Type-B (upstream para conexão ao PC).
+
+Ergonomia, Dimensões e Energia
+•   Ajustes Ergonômicos: Altura (100 mm), rotação/pivô (±90° para uso na vertical) e inclinação (-5° a +23°).
+•   Montagem: Padrão VESA 100 × 100 mm e slot para trava de segurança física.
+•   Dimensões e Peso: 54 × 21,15 × 46,39 cm (L × P × A com base) e peso de 5,6 kg.
+•   Energia e Consumo: Fonte interna bivolt (100–240 Vac, 50/60 Hz); consumo típico de 16 W, máximo de 54 W e 0,5 W em
+    espera.
+•   Certificações: ENERGY STAR, EPEAT e TCO Certified.
+Marca/Modelo de Referência: HP / P24a ou equivalente.
+

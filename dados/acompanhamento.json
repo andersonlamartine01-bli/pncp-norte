@@ -726,5 +726,29 @@
   "ano": 2026,
   "seq": 10,
   "encerramento": "9999"
+ },
+ {
+  "controle": "00394452000103-1-026555/2026",
+  "nome": "COMANDO DO EXERCITO 75/2026",
+  "cnpj": "00394452000103",
+  "ano": 2026,
+  "seq": 26555,
+  "encerramento": "2026-12-28T08:30:00"
+ },
+ {
+  "controle": "06168092000108-1-000197/2026",
+  "nome": "FUNDACAO HOSPITAL ADRIANO JORGE DLE 108/2026",
+  "cnpj": "06168092000108",
+  "ano": 2026,
+  "seq": 197,
+  "encerramento": "2026-12-29T00:59:59"
+ },
+ {
+  "controle": "00091652000189-1-000689/2026",
+  "nome": "COMPANHIA DE PESQUISA DE RECURSOS MINERAIS 49/2026",
+  "cnpj": "00091652000189",
+  "ano": 2026,
+  "seq": 689,
+  "encerramento": "9999"
  }
 ]
