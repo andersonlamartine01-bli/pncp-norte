@@ -1,0 +1,519 @@
+===== RESPOSTA ESCLARECIMENTO 2 DO EDITAL - PE N° 059-2026 P. 966-2026-SEMED LIDERANÇA.pdf =====
+                         PREFEITURA DO MUNICÍPIO DE CORUMBIARA
+                 SECRETARIA MUN. DE EDUCAÇÃO, CULTURA E DESPORTO - SEMED
+
+                                RESPOSTA AO PEDIDO DE ESCLARECIMENTO Nº 02
+                                         PREGÃO ELETRÔNICO Nº 059/2026
+                                PROCESSO ADMINISTRATIVO Nº 966/2026/SEMED
+
+Requerente: LIDERANÇA LIMPEZA E CONSERV. LTDA. - CNPJ nº 00.482.840/0001-38
+Recebimento: 22/12/2026, às 14h58min e às 15h01min, pela plataforma Licitanet
+Sessão pública: 05/01/2027, às 09h00min (horário de Brasília/DF), na plataforma Licitanet
+
+1 - INTRODUÇÃO
+
+1.1 Trata-se de pedido de esclarecimento apresentado pela empresa LIDERANÇA LIMPEZA E
+CONSERVAÇÃO LTDA., inscrita no CNPJ nº 00.482.840/0001-38, referente ao Pregão Eletrônico nº
+059/2026, que tem por objeto a CONTRATAÇÃO DE EMPRESA ESPECIALIZADA EM TRANSPORTE DE
+PASSAGEIROS PARA PRESTAÇÃO DE SERVIÇOS CONTÍNUOS DE TRANSPORTE ESCOLAR NO MUNICÍPIO
+DE CORUMBIARA/RO, mediante fornecimento de veículos do tipo ônibus, incluindo abastecimento,
+limpeza, manutenção preventiva e corretiva, disponibilização de motoristas devidamente habilitados e
+monitores em toda a frota contratada, para execução dos serviços por quilômetro efetivamente
+percorrido (km/mês), destinados ao atendimento dos alunos residentes na zona rural matriculados nas
+redes municipal e estadual de ensino, organizados em 9 (nove) trajetos e dividido em 03 (três) lotes,
+durante 210 (duzentos e dez) dias letivos.
+
+1.2 O pedido foi registrado duas vezes na plataforma Licitanet, em 22/12/2026, às 14h58min e às
+15h01min, com conteúdo idêntico, razão pela qual ambos os registros são respondidos por esta única
+resposta. O pedido reúne 20 (vinte) questionamentos sobre retenção em conta vinculada, forma de
+pagamento, empresa que executa atualmente o serviço, início do contrato, benefícios e encargos dos
+empregados, convenção coletiva de trabalho, intervalo intrajornada, preposto, garantia de proposta,
+repactuação, vistoria, veículos, ISS, recesso, auxílio-creche e jornada de trabalho.
+
+
+2 - DA ADMISSIBILIDADE E DA TEMPESTIVIDADE
+
+2.1 O art. 164 da Lei nº 14.133/2021 assim dispõe:
+
+                             Art. 164. Qualquer pessoa é parte legítima para impugnar edital de licitação por
+                             irregularidade na aplicação desta Lei ou para solicitar esclarecimento sobre os seus
+                             termos, devendo protocolar o pedido até 3 (três) dias úteis antes da data de abertura do
+                             certame.
+                             Parágrafo único. A resposta à impugnação ou ao pedido de esclarecimento será divulgada
+         Coordenadoria de Compras, Licitações e Contratos - CCLC - Processo Administrativo nº 966/2026/SEMED
+Pregão Eletrônico nº 059/2026                               1                                              23/12/2026
+
+ID: 574705 e CRC: D0347902
+                         PREFEITURA DO MUNICÍPIO DE CORUMBIARA
+                 SECRETARIA MUN. DE EDUCAÇÃO, CULTURA E DESPORTO - SEMED
+
+                             em sítio eletrônico oficial no prazo de até 3 (três) dias úteis, limitado ao último dia útil
+                             anterior à data da abertura do certame.
+2.2 No mesmo sentido, os itens 5.5 e 5.6 do Edital estabelecem:
+
+                             5.5. Os pedidos de esclarecimentos referentes a este processo licitatório deverão ser
+                             enviados ao Pregoeiro, até 3 dias úteis anteriores à data designada para abertura da
+                             sessão pública, exclusivamente por e-mail cpl@corumbiara.ro.gov.br.
+                             5.6. O Pregoeiro responderá aos pedidos de esclarecimentos, podendo requisitar subsídios
+                             formais aos responsáveis pela elaboração do Termo de Referência.
+2.3 Com a sessão pública marcada para 05/01/2027 e considerado o feriado de 1º/01/2027, o prazo para
+pedidos de esclarecimento se encerra em 30/12/2026. O pedido, recebido em 22/12/2026, é tempestivo.
+Embora o item 5.5 do Edital indique o e-mail da CPL, o pedido foi registrado na própria plataforma
+Licitanet, em que se processa o certame, o que assegura a sua publicidade e o seu registro, razão pela qual
+dele se conhece, em homenagem ao formalismo moderado e ao direito de qualquer interessado de
+solicitar esclarecimentos (art. 164 da Lei nº 14.133/2021). Assim, RECONHECE-SE A TEMPESTIVIDADE do
+pedido e dele se conhece.
+
+2.4 Todos os questionamentos encontram resposta no Edital, no Termo de Referência, no Estudo Técnico
+Preliminar e nos modelos anexos, razão pela qual são respondidos diretamente pelo Pregoeiro, com base
+nesses documentos, sem necessidade de requisitar subsídios à Secretaria Municipal de Educação, Cultura
+e Desporto - SEMED (item 5.6 do Edital). Quanto à previsão de início das aulas, reproduz-se a informação
+prestada pela SEMED na Resposta ao Pedido de Esclarecimento nº 01, já publicada.
+
+
+3 - CONSIDERAÇÃO PRELIMINAR SOBRE O OBJETO
+
+3.1 Vários questionamentos tratam a contratação como de serviços com dedicação exclusiva de mão de
+obra, com postos de trabalho, escalas, conta vinculada e repactuação por convenção coletiva, o que não
+corresponde a este certame. O objeto é a prestação de serviços de transporte escolar, com fornecimento
+de ônibus, motorista e monitor, executada sob o regime de quilômetro rodado, com remuneração por
+preço unitário por quilômetro de cada trajeto e pagamento pela quilometragem efetivamente percorrida
+e comprovada (item 13.1.2 do Edital e itens 6.1.2 e 9.1 do Termo de Referência).
+
+3.2 O motorista e o monitor são componentes do custo do quilômetro, ao lado do combustível, da
+manutenção, da depreciação do veículo, dos seguros e dos tributos, e são compostos pela licitante no
+Quadro 3 (Custo com Pessoal) da Planilha de Composição de Custos e Formação de Preços do Anexo II-A
+do Edital, que segue a estrutura do Caderno Técnico do Transporte Escolar Rural da SUPEL/RO. Nos termos
+         Coordenadoria de Compras, Licitações e Contratos - CCLC - Processo Administrativo nº 966/2026/SEMED
+Pregão Eletrônico nº 059/2026                               2                                              23/12/2026
+
+ID: 574705 e CRC: D0347902
+                         PREFEITURA DO MUNICÍPIO DE CORUMBIARA
+                 SECRETARIA MUN. DE EDUCAÇÃO, CULTURA E DESPORTO - SEMED
+
+das instruções 2, 3 e 6 desse Anexo, a licitante informa os seus próprios custos, e os valores do Caderno
+Técnico são apenas referência de método.
+
+
+4 - DAS RESPOSTAS AOS QUESTIONAMENTOS
+
+4.1 - QUESTIONAMENTO 01: CONTA VINCULADA OU FATO GERADOR
+
+        “Haverá retenção por conta vinculada ou por fato gerador?”
+
+Resposta: Não. O Edital não prevê conta vinculada nem pagamento por fato gerador. O pagamento é
+mensal, pela quilometragem efetivamente percorrida e comprovada por relatório de execução,
+observadas apenas as retenções tributárias cabíveis (itens 13.1.2, 15.2 e 15.17 do Edital e itens 6.1.2 e 9.1
+do Termo de Referência).
+
+4.2 - QUESTIONAMENTO 02: FORMA DE PAGAMENTO
+
+        “O pagamento será por posto fixo mensal ou por horas efetivamente trabalhadas?”
+
+Resposta: Nenhuma das duas formas. Não há postos de trabalho nem pagamento por horas. O preço é
+ofertado por quilômetro rodado (R$/km) de cada trajeto, e o pagamento corresponde à quilometragem
+efetivamente percorrida no mês, multiplicada pelo preço por km contratado (item 13.1.2 do Edital e itens
+6.1.2 e 9.1 do Termo de Referência).
+
+4.3 - QUESTIONAMENTO 03: EMPRESA QUE EXECUTA ATUALMENTE O SERVIÇO
+
+        “Existe alguma empresa executante atualmente? Se sim, qual a empresa e o motivo da sua
+        saída?”
+
+Resposta: Sim. Conforme o Termo de Referência, o serviço de transporte escolar “encontra-se atualmente
+em execução, por termo aditivo em caráter excepcional, tornando necessária e urgente a instauração
+deste novo procedimento licitatório para garantir a continuidade ininterrupta do atendimento e evitar
+prejuízos ao calendário letivo”. É esse o motivo da presente licitação.
+
+A identificação da empresa executante não interfere na elaboração das propostas, que devem ser
+formuladas com os custos próprios de cada licitante (item 6.4.1 do Edital). De todo modo, os dados da
+contratação vigente, inclusive a empresa contratada e os pagamentos efetuados, são públicos e podem
+ser consultados no Portal da Transparência do Município, no seguinte endereço:
+        https://transparencia.corumbiara.ro.gov.br/novo/EXECUTIVO/despesas/pagamento/2026/9442/3/16
+
+
+         Coordenadoria de Compras, Licitações e Contratos - CCLC - Processo Administrativo nº 966/2026/SEMED
+Pregão Eletrônico nº 059/2026                               3                                              23/12/2026
+
+ID: 574705 e CRC: D0347902
+                         PREFEITURA DO MUNICÍPIO DE CORUMBIARA
+                 SECRETARIA MUN. DE EDUCAÇÃO, CULTURA E DESPORTO - SEMED
+
+4.4 - QUESTIONAMENTO 04: PREVISÃO DE INÍCIO DO CONTRATO
+
+        “Qual a data de previsão do início do contrato?”
+
+Resposta: A vigência do contrato é de 12 (doze) meses, contados da data de sua assinatura (item 12.5 do
+Edital). A execução dos serviços terá início na data fixada na Ordem de Serviço emitida pela SEMED, após a
+assinatura do contrato, a apresentação e a aceitação da garantia contratual e a aprovação da frota na
+vistoria técnica inicial, à qual a contratada deverá apresentar toda a frota no prazo de 10 (dez) dias úteis
+contados da assinatura (item 13.2 do Edital e item 5.9.1 do Termo de Referência).
+
+Conforme informado pela SEMED na Resposta ao Pedido de Esclarecimento nº 01, a previsão de início das
+aulas do ano letivo de 2027 é o dia 15 de fevereiro de 2027, ficando a emissão da Ordem de Serviço
+condicionada ao cumprimento das etapas acima.
+
+4.5 - QUESTIONAMENTO 05: RENÚNCIA AO VALE-TRANSPORTE
+
+        “Se o colaborador optar por renunciar ao uso do vale-transporte, o valor correspondente que
+        não for utilizado será descontado do faturamento da empresa?”
+
+Resposta: Não. O faturamento não é feito por empregado nem por item de custo, mas exclusivamente
+pela quilometragem efetivamente percorrida, multiplicada pelo preço por km contratado (item 13.1.2 do
+Edital). O preço por km já inclui todos os custos da prestação dos serviços, entre eles os do motorista e do
+monitor e os encargos trabalhistas e previdenciários (item 6.4.1 do Edital e itens 5.2 e 6.2.1 do Termo de
+Referência), e o auxílio-transporte é apenas uma das linhas de custo que a licitante compõe no Grupo D
+(Benefícios e outros) do Quadro 3 do Anexo II-A, conforme a sua realidade. Não há, portanto, desconto no
+faturamento em razão da renúncia do empregado ao benefício.
+
+4.6 - QUESTIONAMENTO 06: PLANO DE SAÚDE
+
+        “O Plano de saúde será obrigatório cotar? Caso seja, devemos seguir o determinado em
+        Convenção coletiva de trabalho?”
+
+Resposta: O Edital e o Termo de Referência não exigem plano de saúde como item próprio. A licitante
+deve cotar os benefícios a que estiver obrigada pela legislação e pela convenção ou acordo coletivo de
+trabalho aplicável aos seus empregados (motorista e monitor), vigente na data de entrega das propostas,
+nos termos do item 9.16 do Edital e dos itens 5.2 e 6.2.4 do Termo de Referência. Assim, se a convenção ou
+o acordo coletivo da categoria previr o plano de saúde, a licitante deverá cotá-lo, utilizando a linha “Outros
+
+         Coordenadoria de Compras, Licitações e Contratos - CCLC - Processo Administrativo nº 966/2026/SEMED
+Pregão Eletrônico nº 059/2026                               4                                              23/12/2026
+
+ID: 574705 e CRC: D0347902
+                         PREFEITURA DO MUNICÍPIO DE CORUMBIARA
+                 SECRETARIA MUN. DE EDUCAÇÃO, CULTURA E DESPORTO - SEMED
+
+adicionais previstos na convenção coletiva” ou o Grupo D (Benefícios e outros) do Quadro 3 do Anexo II-A.
+
+4.7 - QUESTIONAMENTOS 07 E 08: INTERVALO INTRAJORNADA
+
+        Questionamento 07:
+        “Para os postos de trabalho previstos na contratação, o intervalo intrajornada será usufruído ou
+        indenizado? Caso seja usufruído, será obrigatório fazer a cobertura dos postos com outro
+        empregado?”
+
+        Questionamento 08:
+        “Quanto tempo será o intervalo intrajornada para refeição de 1 horas, 30 minutos ou cabe ao
+        licitante definir?”
+
+Resposta: Não há postos de trabalho nesta contratação. O serviço é executado por trajeto, nos horários de
+cada trajeto e nos dias letivos, com chegada à última escola até as 12h55 e saída para o retorno a partir das
+17h00 (item 6.1.6 do Termo de Referência), cabendo à contratada fornecer motorista e monitor para cada
+veículo (item 6.2.9 do Termo de Referência).
+
+A jornada, o intervalo intrajornada e a sua forma de concessão são definidos pela licitante, como
+empregadora, observadas a legislação trabalhista e a convenção ou o acordo coletivo aplicável (item 9.16
+do Edital), não havendo exigência de cobertura de posto por outro empregado, desde que cada trajeto
+seja integralmente cumprido, nos horários estabelecidos, com motorista e monitor no veículo. Os
+encargos trabalhistas são de responsabilidade da contratada (item 6.2.4 do Termo de Referência), a quem
+a Matriz de Riscos (ID 464067) também atribui o risco de descumprimento trabalhista, e os custos
+decorrentes da jornada adotada integram o preço por km (item 6.4.1 do Edital e item 5.2 do Termo de
+Referência).
+
+4.8 - QUESTIONAMENTO 09: PREPOSTO
+
+        “É exigido preposto fixo nas dependências do contratante?”
+
+Resposta: Não nas dependências da Administração. A contratada deverá designar e manter, durante toda
+a vigência contratual, preposto com presença no Município de Corumbiara/RO nos dias e horários de
+execução dos serviços, com poderes para representá-la perante a Administração, receber notificações,
+tomar decisões operacionais e responder pelas obrigações contratuais (item 14.2.15 do Edital e itens
+7.1.10 e 7.1.11 do Termo de Referência).
+
+
+         Coordenadoria de Compras, Licitações e Contratos - CCLC - Processo Administrativo nº 966/2026/SEMED
+Pregão Eletrônico nº 059/2026                               5                                              23/12/2026
+
+ID: 574705 e CRC: D0347902
+                         PREFEITURA DO MUNICÍPIO DE CORUMBIARA
+                 SECRETARIA MUN. DE EDUCAÇÃO, CULTURA E DESPORTO - SEMED
+
+4.9 - QUESTIONAMENTO 10: GARANTIA DE PROPOSTA
+
+        “Há previsão de garantia de proposta? Qual valor ou percentual?”
+
+Resposta: Não. O Edital não exige garantia de proposta (art. 58 da Lei nº 14.133/2021). É exigida apenas a
+garantia de execução de 1% (um por cento) do valor contratual, prestada pela licitante vencedora após a
+homologação, em uma das modalidades do art. 96, § 1º, da Lei nº 14.133/2021, na forma do item 12.7 do
+Edital, do item 5.13 do Termo de Referência e das respostas aos Questionamentos 01 e 02 da Resposta ao
+Pedido de Esclarecimento nº 01.
+
+4.10 - QUESTIONAMENTO 11: PERCENTUAIS DE ENCARGOS SOCIAIS
+
+        “Os percentuais dos encargos sociais trazidos pelo edital/CCT poderão ser alterados, de acordo
+        com a realidade do licitante?”
+
+Resposta: Sim. Os percentuais de encargos sociais e os demais parâmetros do Caderno Técnico da
+SUPEL/RO constantes do Anexo II-A são apenas referência de método. A licitante deve informar os seus
+próprios custos e pode ajustar esses percentuais à sua realidade, inclusive ao seu regime tributário, desde
+que justificados (instruções 2, 3 e 6 do Anexo II-A do Edital).
+
+4.11 - QUESTIONAMENTOS 12 E 13: CONVENÇÃO COLETIVA DE TRABALHO
+
+        Questionamento 12:
+        “Qual Convenção Coletiva foi utilizada como base para formação do valor estimado? Favor
+        informar número de registro no M.T.E e o sindicato da categoria. A empresa é obrigada a adotar
+        essa CCT como referência?”
+
+        Questionamento 13:
+        “Considerando que a Administração realizou a estimativa de preços com base em determinada
+        Convenção Coletiva de Trabalho (CCT), posteriormente atualizada, questiona-se: para fins de
+        elaboração da proposta, deverá ser utilizada a CCT vigente na data da licitação ou aquela
+        originalmente adotada pelo órgão na composição do orçamento estimativo?”
+
+Resposta: O valor estimado não foi formado a partir de convenção coletiva de trabalho. Os preços
+máximos por quilômetro de cada trajeto foram calculados com base nos valores de referência da tabela de
+custos do Transporte Escolar Rural, constante do Caderno Técnico da SUPEL/RO e atualizada pela Portaria
+SEDUC/RO nº 1.022/2026, ponderando os quilômetros pavimentados e não pavimentados de cada trajeto
+
+
+         Coordenadoria de Compras, Licitações e Contratos - CCLC - Processo Administrativo nº 966/2026/SEMED
+Pregão Eletrônico nº 059/2026                               6                                              23/12/2026
+
+ID: 574705 e CRC: D0347902
+                         PREFEITURA DO MUNICÍPIO DE CORUMBIARA
+                 SECRETARIA MUN. DE EDUCAÇÃO, CULTURA E DESPORTO - SEMED
+
+(itens 9.2 e 9.3 do Termo de Referência). Não há, portanto, convenção coletiva adotada pela
+Administração como referência, nem obrigação de a licitante adotar convenção indicada pelo órgão.
+
+A licitante deverá elaborar a sua proposta com base na convenção ou no acordo coletivo de trabalho
+aplicável aos seus empregados, vigente na data de entrega das propostas (item 9.16 do Edital),
+informando no Quadro 3 do Anexo II-A o sindicato responsável, a categoria profissional e a data-base da
+categoria.
+
+4.12 - QUESTIONAMENTO 14: REPACTUAÇÃO
+
+        “A repactuação será concedida a partir do registro da nova CCT?”
+
+Resposta: Não. O mecanismo de atualização de preços previsto no Edital é o reajuste do valor do
+quilômetro rodado, após 12 (doze) meses contados da data-base do orçamento estimado, pela variação
+da tabela de custos do Transporte Escolar Rural publicada pela SEDUC/RO ou, na sua ausência, pelo IPCA
+(itens 12.6 a 12.6.2 do Edital). O registro de nova convenção coletiva não dá ensejo, por si só, à
+repactuação. Fica ressalvado o direito ao restabelecimento do equilíbrio econômico-financeiro, nas
+hipóteses legais e mediante demonstração técnica do desequilíbrio (item 12.6.3 do Edital).
+
+4.13 - QUESTIONAMENTO 15: VISTORIA
+
+        “A vistoria será obrigatória ou facultativa?”
+
+Resposta: A visita prévia aos trajetos é facultativa. As interessadas podem agendá-la com a SEMED pelo
+telefone/WhatsApp (69) 3343-2192 ou pelo e-mail semed@corumbiara.ro.gov.br, até o 2º (segundo) dia
+útil anterior à abertura da sessão pública, e ela não constitui requisito de habilitação nem exige declaração
+ou atestado de vistoria (itens 1.6.2 e 1.6.3 do Edital).
+
+É obrigatória, por outro lado, a vistoria técnica inicial da frota, após a assinatura do contrato, à qual a
+contratada deverá apresentar todos os veículos no prazo de 10 (dez) dias úteis, vedado o início da
+operação de veículo não aprovado (item 13.2 do Edital e item 5.9.1 do Termo de Referência).
+
+4.14 - QUESTIONAMENTO 16: FORNECIMENTO DE VEÍCULOS
+
+        “Será necessário o fornecimento de algum veículo? Se sim, qual o modelo?”
+
+Resposta: Sim. O objeto consiste justamente no transporte escolar mediante fornecimento de ônibus,
+com o tipo de veículo indicado para cada trajeto no item 1.5 do Edital (ORE 2 ou ORE 3, padronizados pela
+
+
+         Coordenadoria de Compras, Licitações e Contratos - CCLC - Processo Administrativo nº 966/2026/SEMED
+Pregão Eletrônico nº 059/2026                               7                                              23/12/2026
+
+ID: 574705 e CRC: D0347902
+                         PREFEITURA DO MUNICÍPIO DE CORUMBIARA
+                 SECRETARIA MUN. DE EDUCAÇÃO, CULTURA E DESPORTO - SEMED
+
+Portaria SEDUC/RO nº 1.022/2026). Não é exigida marca ou modelo específico, mas o veículo deve
+atender à capacidade mínima do tipo indicado, aos arts. 136 a 139 do Código de Trânsito Brasileiro e às
+Resoluções do CONTRAN, aos equipamentos do item 6.5 do Termo de Referência e ao limite de 17
+(dezessete) anos de fabricação (itens 5.5 e 5.9 do Termo de Referência). A frota pode ser própria, alugada,
+arrendada ou disponibilizada por outro instrumento idôneo (item 13.2.1 do Edital).
+
+4.15 - QUESTIONAMENTO 17: ISS
+
+        “Qual o ISS do (s) município (s)?”
+
+Resposta: Os serviços são prestados no Município de Corumbiara/RO, onde haverá a retenção do ISSQN,
+com alíquota de 5% (cinco por cento) sobre o valor dos serviços, nos termos da Lei Complementar
+Municipal nº 068/2017 (item 15.17 do Edital).
+
+4.16 - QUESTIONAMENTO 18: RECESSO
+
+        “Haverá recesso? Se sim, como ficará os serviços nesse período? Haverá faturamento do
+        período?”
+
+Resposta: Os serviços são prestados somente nos dias letivos previstos no Calendário Escolar, incluídos
+eventuais sábados letivos e dias de reposição de aulas, estimados em 210 (duzentos e dez) dias letivos
+(item 13.3 do Edital e item 6.1.3 do Termo de Referência). Nos períodos sem atividade letiva, como férias e
+recesso escolar, não há execução dos serviços e, consequentemente, não há faturamento, uma vez que o
+pagamento se dá exclusivamente por quilômetro efetivamente percorrido (item 13.3 do Edital).
+
+4.17 - QUESTIONAMENTO 19: AUXÍLIO-CRECHE
+
+        “Tendo em vista que a IN SEGES/MGI nº 147/2026 trata do Auxílio-Creche e estabelece diretrizes
+        que podem repercutir diretamente na composição dos custos da contratação, solicitamos os
+        devidos esclarecimentos quanto aos pontos a seguir: a) A Administração considerou a aplicação
+        da IN SEGES/MGI nº 147/2026 na composição do orçamento estimativo? b) Qual foi o percentual
+        de incidência adotado para o benefício (20% ou outro índice estatístico)? c) O custo deverá ser
+        previsto na planilha de formação de preços como provisão fixa mensal ou somente mediante
+        reembolso por fato gerador? d) Caso a Convenção Coletiva da categoria já contemple auxílio-
+        creche em valor inferior ao limite previsto na IN, deverá a licitante prever apenas o valor
+        convencional ou complementar até o teto normativo da IN? e) A Administração disponibilizará
+
+         Coordenadoria de Compras, Licitações e Contratos - CCLC - Processo Administrativo nº 966/2026/SEMED
+Pregão Eletrônico nº 059/2026                               8                                              23/12/2026
+
+ID: 574705 e CRC: D0347902
+                         PREFEITURA DO MUNICÍPIO DE CORUMBIARA
+                 SECRETARIA MUN. DE EDUCAÇÃO, CULTURA E DESPORTO - SEMED
+
+        memória de cálculo ou orientação específica quanto à composição deste custo, visando garantir
+        isonomia e padronização das propostas? f) A empresa licitante deverá, obrigatoriamente, prever
+        e cotar o Auxílio-Creche na planilha de custos e formação de preços?”
+
+Resposta: O orçamento estimado não foi composto por planilha de custos de mão de obra, mas pelos
+valores de referência do quilômetro rodado do Caderno Técnico da SUPEL/RO, atualizados pela Portaria
+SEDUC/RO nº 1.022/2026 (itens 9.2 e 9.3 do Termo de Referência), cuja planilha de custo com pessoal não
+contém a rubrica de auxílio-creche. Não houve, portanto, adoção de percentual de incidência para esse
+benefício (alíneas “a” e “b”).
+
+O Edital, o Termo de Referência e o Estudo Técnico Preliminar não exigem a cotação de auxílio-creche
+como item próprio, nem fixam forma, percentual ou teto para esse custo. Cabe à licitante, como
+empregadora, cotar os benefícios a que estiver obrigada pela legislação e pela convenção ou acordo
+coletivo de trabalho aplicável aos seus empregados, vigente na data de entrega das propostas, na forma
+que entender adequada, utilizando a linha “Outros adicionais previstos na convenção coletiva” ou o Grupo
+D (Benefícios e outros) do Quadro 3 do Anexo II-A (itens 6.4.1 e 9.16 do Edital), não sendo disponibilizada
+memória de cálculo específica (alíneas “c” a “f”). A isonomia entre as propostas é assegurada pela regra
+comum de que cada licitante compõe os seus próprios custos, todos integrados ao preço por km.
+
+4.18 - QUESTIONAMENTO 20: JORNADA DE TRABALHO
+
+        “Considerando a redução da jornada de trabalho prevista na Emenda Constitucional nº
+        141/2026, solicitamos esclarecer quais jornadas e divisores mensais deverão ser adotados nas
+        propostas para os postos de 44 horas semanais e em escala 12x36, caso a CCT aplicável ainda
+        não esteja atualizada. Solicitamos informar, ainda, se o valor estimado pela Administração
+        contempla os custos adicionais decorrentes dessa redução, inclusive eventual adequação das
+        escalas e reforço de pessoal, e se tais custos deverão integrar a proposta inicial. Caso a
+        orientação seja não incluir esses custos na proposta, solicitamos que a Administração esclareça
+        expressamente como e a partir de quando será assegurada a correspondente recomposição do
+        equilíbrio econômico-financeiro durante a execução contratual, de modo a permitir a
+        elaboração das propostas sob critérios uniformes e compatíveis com as obrigações da
+        contratação.”
+
+Resposta: Não há postos de 44 (quarenta e quatro) horas semanais nem escala 12x36 nesta contratação.
+
+         Coordenadoria de Compras, Licitações e Contratos - CCLC - Processo Administrativo nº 966/2026/SEMED
+Pregão Eletrônico nº 059/2026                               9                                              23/12/2026
+
+ID: 574705 e CRC: D0347902
+                         PREFEITURA DO MUNICÍPIO DE CORUMBIARA
+                 SECRETARIA MUN. DE EDUCAÇÃO, CULTURA E DESPORTO - SEMED
+
+O custo do motorista e do monitor é composto no Quadro 3 do Anexo II-A pelo piso salarial mensal da
+categoria, acrescido dos encargos e benefícios, e convertido em custo por quilômetro, sem divisor de
+horas, uma vez que o serviço é executado por trajeto, nos horários e dias letivos estabelecidos (itens 6.1.3
+e 6.1.6 do Termo de Referência). Também não há quantitativo de empregados fixado pela Administração
+além de um motorista e um monitor por veículo (item 6.2.9 do Termo de Referência).
+
+O valor estimado foi formado com os valores de referência do Caderno Técnico da SUPEL/RO, atualizados
+pela Portaria SEDUC/RO nº 1.022/2026 (item 9.2 do Termo de Referência), sem consideração de alteração
+específica de jornada. A licitante deverá elaborar a sua proposta conforme a legislação e a convenção ou o
+acordo coletivo de trabalho vigentes na data de entrega das propostas (item 9.16 do Edital), incluindo no
+preço por km todos os custos daí decorrentes (item 6.4.1 do Edital). Após a apresentação da proposta,
+eventual fato superveniente com repercussão comprovada nos custos poderá ser objeto de pedido de
+restabelecimento do equilíbrio econômico-financeiro, a qualquer tempo durante a vigência contratual,
+desde que demonstrado tecnicamente o desequilíbrio, não sendo admitido pedido para custos que
+devessem ter sido previstos na proposta original (item 12.6.3 do Edital e item 5.2 do Termo de Referência).
+
+
+5 - DA CONCLUSÃO
+
+5.1 Diante do exposto, conhece-se do pedido de esclarecimento apresentado pela empresa LIDERANÇA
+LIMPEZA E CONSERVAÇÃO LTDA., em seus dois registros de idêntico conteúdo, e prestam-se os
+esclarecimentos acima, com base no Edital, no Termo de Referência, no Estudo Técnico Preliminar e nos
+seus anexos.
+
+5.2 Os esclarecimentos prestados não alteram o Edital nem o Termo de Referência e não afetam a
+formulação das propostas, razão pela qual não há necessidade de republicação nem de reabertura do
+prazo de que trata o art. 55, § 1º, da Lei nº 14.133/2021. As respostas vinculam a Administração e todas as
+licitantes.
+
+
+6 - DO DESPACHO
+
+6.1 Publique-se esta resposta no sítio eletrônico oficial do Município, no Portal Nacional de Contratações
+Públicas (PNCP) e na plataforma Licitanet, nos termos do art. 164, parágrafo único, da Lei nº 14.133/2021,
+registrando-a nos dois pedidos e dando-se ciência à requerente pela própria plataforma.
+
+
+
+         Coordenadoria de Compras, Licitações e Contratos - CCLC - Processo Administrativo nº 966/2026/SEMED
+Pregão Eletrônico nº 059/2026                               10                                             23/12/2026
+
+ID: 574705 e CRC: D0347902
+                         PREFEITURA DO MUNICÍPIO DE CORUMBIARA
+                 SECRETARIA MUN. DE EDUCAÇÃO, CULTURA E DESPORTO - SEMED
+
+6.2 Fica mantida a sessão pública na data e no horário previstos no Edital: 05/01/2027, às 09h00min
+(horário de Brasília/DF).
+
+                                                                     Corumbiara/RO, 23 de dezembro de 2026.
+
+
+
+                                      LINDON JONHNS BARBOSA RIBEIRO
+                                             Agente de Contratação
+
+
+
+
+         Coordenadoria de Compras, Licitações e Contratos - CCLC - Processo Administrativo nº 966/2026/SEMED
+Pregão Eletrônico nº 059/2026                               11                                             23/12/2026
+
+ID: 574705 e CRC: D0347902
+                Municipío de Corumbiara
+                63.762.041/0001-35
+                Av. Olavo Pires, 2129 - Centro
+                www.corumbiara.ro.gov.br
+
+                                      FICHA CADASTRAL DO DOCUMENTO ELETRÔNICO
+
+Tipo do Documento                                                         Identificação/Número                          Data
+Resposta ao Pedido de Esclarecimento                                      02                                            23/12/2026
+
+ ID:           574705                                                                                    Processo         Documento
+
+ CRC:          D0347902
+ Processo:     1-966/2026
+ Usuário:      Lindon Jonhns Barbosa Ribeiro
+ Criação:      23/12/2026 12:07:18       Finalização: 23/12/2026 12:16:16
+
+MD5:           6A5D46907C40F3CB32EFC0FC51A4A272
+SHA256:        2936943BA4DDF02130BBA4EB7B6FDAB9102D22006EF15C3172FD7A7BEBF36EC1
+
+Súmula/Objeto:
+Resposta do Esclarecimento nº 02 do Pregão Eletrônico nº 059/2026, apresentado pela empresa LIDERANÇA LIMPEZA E
+CONSERVAÇÃO LTDA (CNPJ nº 00.482.840/0001-38) pela plataforma Licitanet em 22/12/2026, às 14h58min, e
+reapresentado com conteúdo idêntico às 15h01min. O pedido reúne 20 questionamentos sobre terceirização de mão de
+obra (conta vinculada, convenção coletiva, encargos, jornada e repactuação), sem relação com o objeto do certame. É
+tempestivo, por ter sido apresentado até 30/12/2026 (art.
+                                                             INTERESSADOS
+SECRETARIA MUNICIPAL DE EDUCAÇÃO -SEMED                                        CORUMBIARA                  RO       23/12/2026 12:07:18
+
+                                                                   ASSUNTOS
+SERVIÇOS DE TRANSPORTE ESCOLAR                                                                                      23/12/2026 12:07:18
+
+                                                     ASSINATURAS ELETRÔNICAS
+
+                Lindon Jonhns Barbosa Ribeiro                         Agente De Contratação                         23/12/2026 12:16:20
+
+
+Assinado na forma do Decreto Municipal nº 55/2022.
+
+A autenticidade deste documento pode ser conferida através do QRCode acima ou ainda através do site transparencia.corumbiara.ro.gov.br
+informando o ID 574705 e o CRC D0347902.
+
+
+
+
+DigProc - Gestão Integrada de Documentos e Processos Eletrônicos                                                               Página 1.
+

@@ -160,14 +160,6 @@
   "encerramento": "2026-12-23T08:30:00"
  },
  {
-  "controle": "26461699000180-1-000433/2026",
-  "nome": "COMPANHIA NACIONAL DE ABASTECIMENTO 16/2026",
-  "cnpj": "26461699000180",
-  "ano": 2026,
-  "seq": 433,
-  "encerramento": "2026-12-14T09:00:00"
- },
- {
   "controle": "04378626000197-1-000125/2026",
   "nome": "FUNDACAO UNIVERSIDADE DO AMAZONAS 149/2026",
   "cnpj": "04378626000197",
@@ -224,14 +216,6 @@
   "encerramento": "2026-12-22T11:00:00"
  },
  {
-  "controle": "63606479000124-1-000685/2026",
-  "nome": "ESTADO DO ACRE 0039.007059.00053/2026-50/2026",
-  "cnpj": "63606479000124",
-  "ano": 2026,
-  "seq": 685,
-  "encerramento": "2026-12-14T02:00:00"
- },
- {
   "controle": "14794749000162-1-000002/2026",
   "nome": "CONSELHO DE ARQUITETURA E URBANISMO DO ACRE 2/2026",
   "cnpj": "14794749000162",
@@ -261,7 +245,7 @@
   "cnpj": "84306455000120",
   "ano": 2026,
   "seq": 9,
-  "encerramento": "2026-12-14T08:00:00"
+  "encerramento": "2027-01-08T08:00:00"
  },
  {
   "controle": "63786990000155-1-000061/2026",
@@ -733,7 +717,7 @@
   "cnpj": "00394452000103",
   "ano": 2026,
   "seq": 26555,
-  "encerramento": "2026-12-28T08:30:00"
+  "encerramento": "2026-12-29T09:20:00"
  },
  {
   "controle": "06168092000108-1-000197/2026",
@@ -750,5 +734,45 @@
   "ano": 2026,
   "seq": 689,
   "encerramento": "9999"
+ },
+ {
+  "controle": "84008440000185-1-000006/2027",
+  "nome": "TRIBUNAL DE CONTAS DO ESTADO DE RORAIMA 9/2027",
+  "cnpj": "84008440000185",
+  "ano": 2027,
+  "seq": 6,
+  "encerramento": "2027-01-07T10:00:00"
+ },
+ {
+  "controle": "00394502000144-1-018600/2026",
+  "nome": "COMANDO DA MARINHA 68/2026",
+  "cnpj": "00394502000144",
+  "ano": 2026,
+  "seq": 18600,
+  "encerramento": "2026-12-29T12:00:00"
+ },
+ {
+  "controle": "00394502000144-1-018613/2026",
+  "nome": "COMANDO DA MARINHA 75/2026",
+  "cnpj": "00394502000144",
+  "ano": 2026,
+  "seq": 18613,
+  "encerramento": "2026-12-29T12:00:00"
+ },
+ {
+  "controle": "04071106000137-1-000001/2027",
+  "nome": "FUNDACAO UNIVERSIDADE FEDERAL DO ACRE 9/2027",
+  "cnpj": "04071106000137",
+  "ano": 2027,
+  "seq": 1,
+  "encerramento": "2027-01-11T10:00:00"
+ },
+ {
+  "controle": "00394502000144-1-018620/2026",
+  "nome": "COMANDO DA MARINHA 77/2026",
+  "cnpj": "00394502000144",
+  "ano": 2026,
+  "seq": 18620,
+  "encerramento": "2026-12-30T12:00:00"
  }
 ]

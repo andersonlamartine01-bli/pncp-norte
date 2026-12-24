@@ -1,0 +1,142 @@
+                                   CAPITANIA FLUVIAL DE PORTO VELHO
+                                     Processo nº 63335.001105/2026-61
+
+                          JUSTIFICATIVA DA CONTRATAÇÃO DIRETA
+         Doc. 02 – Dispensa Eletrônica nº 65/2026 – art. 75, II, da Lei nº 14.133, de 2021
+
+1. OBJETO E VALOR
+1.1. Aquisição de equipamentos de segurança eletrônica (circuito fechado de TV, alarme e
+controle de acesso por biometria) para a Capitania Fluvial de Porto Velho, com instalação,
+incluídos os materiais necessários à instalação, a configuração e o treinamento, em grupo
+único de 10 (dez) itens, com valor estimado de R$ 51.283,83 (cinquenta e um mil, duzentos
+e oitenta e três reais e oitenta e três centavos), conforme pesquisa de preços (doc. 03).
+
+2. DISPENSA DO ESTUDO TÉCNICO PRELIMINAR
+2.1. Fica dispensada a elaboração do Estudo Técnico Preliminar com fundamento no art. 14,
+inciso I, da Instrução Normativa SEGES/ME nº 58, de 2022, por se tratar de contratação
+enquadrada no art. 75, inciso II, da Lei nº 14.133, de 2021. A necessidade, as quantidades e
+a solução estão descritas no DFD (doc. 01) e no Termo de Referência (doc. 04).
+
+3. ANÁLISE DE RISCOS
+Risco                              Prob.      Impacto       Tratamento
+Equipamentos                       Baixa        Alto        Grupo único com um só fornecedor responsável pela
+incompatíveis entre si                                      integração; catálogo exigido na proposta.
+Atraso na entrega ou na           Média        Médio        Prazo de 30 dias, aviso prévio de 5 dias, multa moratória e
+instalação                                                  prorrogação só justificada.
+Proposta inexequível              Média        Médio        Diligência quando o preço for inferior a 50% do estimado;
+                                                            exigência de catálogo e de declaração de vistoria ou de
+                                                            conhecimento do local.
+Empresa sem experiência           Média         Alto        Atestado de capacidade técnica (art. 67, II), vistoria
+em instalação                                               facultativa e equipe com NR-10 e NR-35 comprovados
+                                                            antes do início.
+Sessão deserta por causa           Baixa        Alto        Quantidades mínimas de até 50%, soma de atestados
+do atestado                                                 admitida; se deserta, republicação imediata.
+Acidente durante a                 Baixa        Alto        Treinamento NR-10 e NR-35, ASO e EPI comprovados ao
+instalação                                                  fiscal; paralisação do serviço inseguro.
+Licitação deserta ou               Baixa        Alto        Republicação imediata ou contratação direta com
+fracassada                                                  fornecedor que tenha cotado, mantidas as condições (art.
+                                                            75, III).
+Defeito após a instalação          Baixa       Médio        Garantia mínima de 12 meses com reparo em 10 dias úteis
+                                                            e equipamento provisório.
+Vazamento de dados                 Baixa        Alto        Obrigação de sigilo e de cumprimento da LGPD; senhas
+(digitais, imagens, senhas)                                 definidas pela CFPV.
+Perda do crédito no fim do        Média         Alto        Divulgação imediata do aviso e empenho logo após a
+exercício                                                   homologação.
+
+
+
+4. ENQUADRAMENTO E NÃO FRACIONAMENTO
+4.1. O valor estimado é inferior ao limite do art. 75, inciso II, da Lei nº 14.133, de 2021,
+atualizado pelo Decreto nº 12.807, de 2025 (R$ 65.492,11).
+4.2. Para aferir o limite, foi considerado o somatório do que a UASG 788340 despendeu no
+exercício com objetos do mesmo ramo de atividade (art. 75, § 1º, da Lei nº 14.133, de 2021,
+e art. 4º, § 2º, da IN SEGES/ME nº 67, de 2021). Não houve, em 2026, outra contratação
+direta de equipamentos de segurança eletrônica pela CFPV.
+
+                                                                                                               Página 1 | 3
+Capitania Fluvial de Porto Velho – Dispensa Eletrônica nº 65/2026 – Processo nº 63335.001105/2026-61
+4.3. O disco rígido, os switches, o cabo e os conectores (itens 4 e 5 e parte do item 10)
+integram o sistema de CFTV e não constituem compra autônoma de material de informática,
+razão pela qual não se somam a eventuais aquisições desse outro ramo.
+
+5. GRUPO ÚNICO
+5.1. Os itens são adjudicados em grupo único porque compõem um só sistema de
+segurança: câmeras, discos e switches funcionam integrados ao gravador; teclado e sirenes
+dependem da central; e todos exigem instalação e configuração conjuntas. Dividir o objeto
+entre vários fornecedores traria risco de incompatibilidade, dividiria a responsabilidade pela
+instalação e pela garantia e aumentaria o custo de gestão, sem ganho de competição, pois
+os itens são vendidos pelo mesmo ramo de mercado (art. 40, § 3º, e art. 47, § 1º, da Lei nº
+14.133, de 2021; Súmula TCU nº 247). Para evitar sobrepreço em itens isolados, nenhum
+preço unitário da proposta poderá superar o estimado.
+
+6. PARTICIPAÇÃO EXCLUSIVA DE ME/EPP
+6.1. A participação é exclusiva de microempresas e empresas de pequeno porte, pois o
+valor do grupo é inferior a R$ 80.000,00 (art. 48, inciso I, da Lei Complementar nº 123, de
+2006). A pesquisa mostrou haver ao menos três fornecedores ME/EPP do ramo, o que
+afasta as exceções do art. 49 da mesma Lei; e há contratações semelhantes recentes com
+participação exclusiva de ME/EPP homologadas, como a Dispensa nº 34/2026 da Agência
+da CP em Tramandaí e a Dispensa nº 45/2026 da PRF em Roraima (pesquisa de preços,
+subitem 6.3).
+
+7. HABILITAÇÃO
+7.1. Com fundamento no art. 70, inciso III, da Lei nº 14.133, de 2021, por se tratar de
+contratação de valor inferior ao limite do art. 75, II, com entrega em até 30 dias, fica
+dispensada a qualificação econômico-financeira. Exigem-se a habilitação jurídica, a
+regularidade fiscal federal (RFB/PGFN), a regularidade com o FGTS, a certidão negativa de
+débitos trabalhistas e a qualificação técnica.
+7.2. A qualificação técnica é exigida porque o objeto inclui a instalação e a integração de
+sistemas de segurança da OM. Uma instalação mal feita deixa pontos sem imagem ou sem
+controle de acesso, e o prazo curto de entrega não permite refazer o serviço. Por isso, o
+fornecedor deve comprovar, por atestado, que já instalou sistema de CFTV com câmeras IP
+e NVR e sistema de controle de acesso biométrico (art. 67, inciso II).
+7.3. As exigências se limitam às parcelas de maior relevância, ambas com valor acima de
+4% do total (art. 67, § 1º), e as quantidades mínimas não passam de 50% do objeto (art. 67,
+§ 2º): 11 câmeras IP e 3 pontos de acesso, admitida a soma de atestados. Esse nível é
+compatível com empresas de pequeno porte do ramo.
+7.4. É assegurada a vistoria facultativa do local, substituível por declaração do responsável
+técnico (art. 63, §§ 2º e 3º), e a equipe de instalação deverá comprovar treinamento na NR-
+10 e na NR-35 antes do início dos serviços.
+
+8. RAZÃO DA ESCOLHA DO FORNECEDOR E JUSTIFICATIVA DO PREÇO
+8.1. O fornecedor será escolhido em disputa aberta na dispensa eletrônica, pelo menor
+preço global do grupo, o que assegura a proposta mais vantajosa (art. 72, incisos VI e VII,
+da Lei nº 14.133, de 2021). O preço está justificado pela pesquisa de preços (doc. 03), feita
+na forma da IN SEGES/ME nº 65, de 2021.
+
+                                                                                                       Página 2 | 3
+Capitania Fluvial de Porto Velho – Dispensa Eletrônica nº 65/2026 – Processo nº 63335.001105/2026-61
+9. DISPONIBILIDADE ORÇAMENTÁRIA
+9.1. A despesa correrá à conta da seguinte dotação orçamentária: UG 788340, PTRES
+251072, Fonte 3050000077, Natureza de Despesa 4.4.90.52 (Equipamentos e Material
+Permanente) e PI L475DVG01SO.
+
+Porto Velho/RO, na data da assinatura.
+
+
+
+
+                               _______________________________________
+                                   RHAMON MARCHON QUINTANILHA
+                                                 2ºSG-MR
+                                      Requisitante – Divisão de Apoio
+
+AUTORIZAÇÃO
+Autorizo a contratação direta por dispensa eletrônica, com fundamento no art. 75, inciso II,
+da Lei nº 14.133, de 2021, no valor estimado de R$ 51.283,83, e a divulgação do aviso no
+Portal Nacional de Contratações Públicas (art. 72, inciso VIII, e parágrafo único).
+
+Porto Velho/RO, na data da assinatura.
+
+
+
+                               _______________________________________
+                                  ALESSANDRO FREITAS DOS SANTOS
+                                           Capitão de Fragata
+                                         Ordenador de Despesas
+
+
+
+
+                                                                                                       Página 3 | 3
+Capitania Fluvial de Porto Velho – Dispensa Eletrônica nº 65/2026 – Processo nº 63335.001105/2026-61
+
