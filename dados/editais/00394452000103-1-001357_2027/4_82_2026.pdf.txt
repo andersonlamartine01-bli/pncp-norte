@@ -1,0 +1,1263 @@
+                                                                                                         UASG 160020
+
+
+                                           HOSPITAL MILITAR DE ÁREA DE MANAUS
+
+
+                                  Estudo Técnico Preliminar 82/2026
+
+1. Informações Básicas
+Número do processo: 64581.022124/2026-82
+
+
+
+
+2. Descrição da necessidade
+Aquisição de material permanente médico-hospitalar para atender ao PAASSEx 2027 deram fracassados no Pregão
+Eletrônico 151/2026.
+
+2.1. Identificação e Caracterização do Problema
+
+O Hospital Militar de Área de Manaus (HMAM) é a Organização Militar de Saúde responsável pela assistência médico-
+hospitalar aos militares da ativa, da reserva remunerada, reformados, pensionistas e seus dependentes no âmbito da
+Amazônia Ocidental, além de apoiar a higidez do efetivo do Comando Militar da Amazônia.
+
+A necessidade que fundamenta esta contratação decorre da necessidade de modernizar e ampliar recursos
+assistenciais específicos nas áreas de avaliação cardiológica funcional, videocirurgia, endoscopia digestiva, apoio à
+alimentação hospitalar, reabilitação/fisioterapia e diagnóstico ginecológico. A demanda consolidada compreende:
+conjunto de esteira ergométrica hospitalar para teste de esforço; torre completa de videocirurgia Full HD;
+videogastroscópios e videocolonoscópio adultos Full HD compatíveis com a plataforma EP-6000 existente; carro
+térmico para transporte de dietas; gerador de ondas de choque radial; e kit de captura e geração de laudos para
+colposcópio.
+
+A ausência, insuficiência ou necessidade de atualização desses recursos pode limitar a capacidade de atendimento
+interno, aumentar o tempo de espera por exames e procedimentos, gerar dependência de serviços externos e
+comprometer a eficiência dos fluxos assistenciais. No caso dos equipamentos de imagem e vídeo, a compatibilidade
+com a infraestrutura existente também é relevante para evitar substituições desnecessárias de sistemas ainda
+utilizáveis.
+
+A contratação busca, portanto, dotar os setores requisitantes de equipamentos adequados às necessidades clínicas e
+operacionais identificadas, observadas as especificações técnicas do planejamento, a segurança do paciente, a
+continuidade do serviço e a economicidade para a Administração.
+
+2.2. Perspectiva dos Atores Interessados
+
+A persistência do problema afeta diretamente três grupos principais de atores, com impactos distintos:
+
+       Usuários do Sistema de Saúde do Exército (Família Militar): Enfrentam aumento no tempo de espera para
+       realização de procedimentos cirúrgicos, ambulatoriais e exames especializados; necessidade de autorização
+       prévia e deslocamentos para atendimento na rede complementar; e exposição aos riscos inerentes à
+       indisponibilidade momentânea de leitos e equipamentos de suporte vital durante atendimentos emergenciais.
+
+       Profissionais de Saúde e Equipe Multidisciplinar (Médicos, Enfermeiros, Fisioterapeutas e Odontólogos): Têm
+       suas rotinas assistenciais limitadas pela indisponibilidade de ferramentas diagnósticas de alta precisão e
+       recursos terapêuticos modernos; sujeitam-se à sobrecarga decorrente de paradas operacionais imprevistas; e
+       demandam infraestrutura segura e ergonômica para o manejo clínico adequado dos pacientes.
+
+       Administração Militar (Direção do HMAM e 12ª Região Militar): Sofre com o encarecimento constante do custo
+       assistencial pela necessidade de encaminhamento contínuo de procedimentos para Organizações Civis de
+
+
+                                                                                                                1 de 21
+      Saúde (OCS) e Profissionais de Saúde Autônomos (PSA), gerando evasão de recursos orçamentários do
+      Fundo de Saúde do Exército (FUSEx); além de enfrentar dificuldades no gerenciamento de contratos de
+      manutenção preditiva e corretiva de itens tecnologicamente defasados.
+
+2.3. Interesse Público a ser Atendido
+
+O atendimento à presente demanda fundamenta-se no princípio da continuidade dos serviços públicos e no dever
+institucional de assegurar a integridade e a prontidão operativa das Forças Armadas, conforme preceituam os arts. 5º
+e 11 da Lei nº 14.133/2021.
+
+O interesse público manifesta-se na garantia de um atendimento médico-hospitalar seguro, resolutivo, célere e
+qualificado, capaz de suprir as demandas sanitárias da Guarnição Militar e mitigar a dependência do envio de
+pacientes para a rede conveniada privada externa, fortalecendo a infraestrutura de saúde pública militar na região
+estratégica da Amazônia Ocidental.
+
+2.4. Resultados e Benefícios Esperados da Contratação
+
+A resolução do problema mediante a disponibilização dos equipamentos e mobiliários propostos visa alcançar os
+seguintes benefícios diretos:
+
+      Maximização da Autonomia Assistencial: Recuperação e ampliação da capacidade da OMS de absorver
+      procedimentos de média e alta complexidade internamente, reduzindo substancialmente a emissão de guias de
+      encaminhamento para OCS/PSA e preservando o erário;
+
+      Celeridade e Precisão Diagnóstica: Agilização na emissão de laudos e início de tratamentos por meio de
+      tecnologias de alta definição e recursos modernos de imagem e monitoramento;
+
+      Segurança do Paciente e Biossegurança: Redução dos índices de eventos adversos e interrupções durante
+      cirurgias e internações críticas, mediante o emprego de equipamentos com certificação regulatória ativa e
+      monitoramento eletrônico confiável;
+
+      Economicidade e Eficiência Logística: Substituição de manutenções corretivas emergenciais e antieconômicas
+      por bens cobertos por garantia técnica dos bens, a cargo da contratada e com suporte pós-venda assegurado,
+      otimizando os custos totais do ciclo de vida dos bens sob as particularidades logísticas regionais.
+
+2.5. Alinhamento ao Planejamento Institucional e Instrumentos de Governança
+
+A pretensão contratual encontra amparo no planejamento institucional e decorre formalmente da consolidação das
+necessidades manifestadas por meio do Documento de Formalização da Demanda (DFD nº 182/2026),
+encontrando-se alinhada aos seguintes instrumentos de gestão:
+
+   1. Plano de Atividades do Sistema de Saúde do Exército (PAASSEX 2027): Inserção no cronograma anual de
+      reequipamento e manutenção de capacidades assistenciais da Diretoria de Saúde (D Sau) e 12ª Região Militar
+      com as demandas solicitadas em 2026, contemplando as finalidades de manter capacidade, ampliar
+      capacidade e obter capacidade, conforme classificação constante da Planilha de Necessidades de Materiais e
+      Equipamentos anexa a este ETP;
+
+   2. Plano de Contratações Anual (PCA): Conformidade com o planejamento orçamentário anual das aquisições
+      de materiais permanentes e equipamentos médico-hospitalares da Unidade Gestora 160020;
+
+   3. Plano de Logística Sustentável (PLS-HMAM): Vinculação aos Objetivos Estratégicos Organizacionais (OEO-
+      01, OEO-06, OEO-07 e OEO-08), com foco na modernização tecnológica, produtividade hospitalar, redução de
+      despesas com encaminhamentos externos e seleção baseada na durabilidade e eficiência energética dos
+      materiais.
+
+
+
+3. Área requisitante
+                     Área Requisitante                                           Responsável
+
+
+
+                                                                                                               2 de 21
+Divisão de Medicina                                        TC ANDRÉ LUIZ
+
+
+
+
+4. Descrição dos Requisitos da Contratação
+4.1. Utilização do Catálogo Eletrônico de Padronização (PNCP / SIASG)
+
+    1. Os bens que compõem o plano de necessidades foram identificados e descritos prioritariamente com base no
+         Catálogo Eletrônico de Materiais (CATMAT) do Sistema Integrado de Administração de Serviços Gerais (SIASG
+         /Compras.gov.br), integrado ao Portal Nacional de Contratações Públicas (PNCP), em observância ao art. 19,
+         inciso II, e art. 40, § 1º, inciso II, da Lei nº 14.133/2021.
+
+    2. Em virtude da alta especificidade técnica dos equipamentos médico-hospitalares de ponta, as especificações
+         complementares detalhadas na fase preparatória representam o detalhamento técnico e funcional estritamente
+         indispensável à preservação da segurança do paciente e da precisão diagnóstica, sem extrapolar o padrão
+         fático de mercado.
+
+4.2. Padrões Mínimos de Qualidade e Vedação a Artigos de Luxo
+
+    1. Atendimento a Requisitos Mínimos: O critério de seleção da proposta mais vantajosa adotará o julgamento por
+         Menor Preço, sendo a garantia da qualidade assegurada pela fixação de padrões mínimos de desempenho,
+         durabilidade, rastreabilidade metrológica e conformidade sanitária.
+
+    2. Inaplicabilidade do Critério Técnica e Preço: Por se tratarem de bens permanentes e equipamentos cujos
+         padrões de desempenho e qualidade são passíveis de definição objetiva pelo mercado especializado, a
+         Administração conclui pela suficiência dos requisitos mínimos descritos, mostrando-se desnecessária a
+         utilização do critério de julgamento por técnica e preço (art. 36 da Lei nº 14.133/2021).
+
+    3. Vedação a Bens de Luxo: Em estrito cumprimento ao art. 20 da Lei nº 14.133/2021 e ao Decreto nº 10.818
+         /2021, declara-se que nenhum dos itens pretendidos caracteriza-se como bem de luxo. Os
+         equipamentos possuem especificações adstritas à utilidade hospitalar, robustez estrutural, biossegurança e
+         adequação ergonômica, afastando-se qualquer atributo de opulência, ostentação ou sofisticação desprovida de
+         finalidade médico-assistencial estrita.
+
+4.3. Requisitos de Governança Interna, Segurança da Informação e LGPD
+
+    1. Segurança da Informação e Proteção de Dados Pessoais: os equipamentos e softwares que realizem captura,
+         armazenamento, processamento ou emissão de imagens, vídeos, exames e relatórios de pacientes deverão
+         observar a Lei nº 13.709/2018 (LGPD), com controles de acesso compatíveis com a natureza dos dados
+         tratados, autenticação de usuários quando disponível, proteção contra acesso não autorizado e mecanismos de
+         cópia, exportação ou armazenamento seguro das informações.
+
+    2. Sistemas de captura e geração de relatórios: os sistemas vinculados à videocirurgia, endoscopia e colposcopia
+         deverão permitir a identificação adequada do paciente e do profissional responsável, preservando a
+         integridade, rastreabilidade e confidencialidade dos registros, conforme os recursos previstos nas
+         especificações técnicas e as rotinas institucionais do HMAM.
+
+    3. Interoperabilidade: quando tecnicamente aplicável, deverão ser aceitos formatos de arquivo e interfaces
+         amplamente utilizados no segmento, sem impor padrões incompatíveis com a finalidade ou com a categoria do
+         equipamento.
+
+4.4. Requisitos Técnicos, Metrológicos, Legais e Regulatórios (Exigências Externas)
+
+    1. Condição de Primeiro Uso: Todos os bens deverão ser de primeiro uso, comprovadamente novos, com garantia
+         técnica prestada pela contratada, sendo categoricamente vedada a entrega de materiais remanufaturados,
+         usados em feiras/mostruários ou submetidos a recondicionamento.
+
+
+
+
+    2.
+                                                                                                               3 de 21
+   2. Regularidade Sanitária (ANVISA): Todos os itens enquadrados no conceito de produtos para a saúde
+     /dispositivos médicos deverão possuir Registro, Cadastro ou Notificação vigente perante a ANVISA no
+     momento da abertura da licitação e da entrega, conforme a Lei nº 6.360/1976 e a RDC ANVISA nº 751/2022.
+
+
+   3. Segurança Elétrica e Metrologia: os equipamentos sujeitos à avaliação compulsória da conformidade deverão
+     possuir certificação vigente no âmbito do SBAC/INMETRO, de acordo com a regulamentação aplicável à
+     respectiva categoria. Quando aplicáveis ao equipamento, deverão ser observadas as normas da série ABNT
+     NBR IEC 60601. Os instrumentos sujeitos ao controle metrológico legal deverão possuir aprovação, verificação
+     ou certificação exigida pelo INMETRO/IPEM para sua categoria.
+
+   4. Alimentação Elétrica e Conexão: Tensão operacional em 127V, 220V ou preferencialmente bivolt automático
+     (100–240 VCA, 50/60 Hz), acompanhados de cabos e plugues no padrão brasileiro regulamentar (NBR 14136).
+
+   5. Vasos de Pressão e Esterilização: Equipamentos com câmara sob pressão a vapor deverão atender aos
+     requisitos da Norma Regulamentadora nº 13 (NR-13) do Ministério do Trabalho e Emprego e aos padrões de
+     biossegurança e validação térmica da RDC ANVISA nº 15/2012.
+
+4.5. Excepcionalidade quanto à Indicação de Marcas de Referência
+
+   1. Em observância ao princípio da isonomia e ao art. 41, inciso I, da Lei nº 14.133/2021, a regra da contratação é
+     a vedação à indicação de marcas.
+
+   2. Fica expressamente assegurada a aceitação de quaisquer produtos de marcas diversas que comprovem
+     desempenho equivalente, similar ou de qualidade superior ao referencial citado, sendo nula qualquer exigência
+     de exclusividade comercial ou recusa de propostas similares.
+
+4.6. Homologação de Amostras, Prova de Conceito e Validação Técnica
+
+   1. Inviabilidade de Amostras Físicas Prévias: Considerando a alta densidade tecnológica, dimensões e custos
+     logísticos desproporcionais para envio de grandes equipamentos (como torres de videocirurgia) para a
+     Guarnição de Manaus, a Administração dispensa a exigência de amostras físicas prévias ou realização de
+     Prova de Conceito (PoC) no certame, para resguardar a ampla competitividade (art. 41, II, da Lei nº 14.133
+     /2021).
+
+   2. Comprovação por Aferição Documental Rigorosa: A aderência das propostas às especificações técnicas dar-se-
+     á, para o licitante provisoriamente classificado em primeiro lugar, mediante a apresentação obrigatória de:
+
+           Catálogos técnicos oficiais do fabricante em língua portuguesa;
+
+           Manuais de operação do produto;
+
+           Comprovante de registro/cadastro emitido pela ANVISA;
+
+           Certificados de conformidade do INMETRO emitidos por Organismos de Certificação de Produtos (OCP)
+           acreditados;
+
+           Parecer técnico conclusivo emitido pelas comissões/clínicas do HMAM atestando o cumprimento literal
+           de todos os itens do Termo de Referência antes da adjudicação.
+
+4.7. Carta de Solidariedade do Fabricante
+
+   1. Regra de Não Exigência: Não será exigida a apresentação de Carta de Solidariedade emitida pelo fabricante
+     como condição de habilitação ou de participação dos fornecedores/distribuidores, haja vista tratar-se de
+     exigência restritiva à competitividade do certame, inexistindo na presente demanda justificativa fática
+     excepcional que autorize a medida (art. 41, IV, da Lei nº 14.133/2021).
+
+   2. A responsabilidade contratual, a assistência técnica e a cobertura integral de garantia recaem plenamente
+     sobre o fornecedor contratado, que assume os riscos do fornecimento perante a Administração.
+
+
+
+
+                                                                                                                   4 de 21
+4.8. Vistoria Prévia e Conhecimento das Instalações
+
+   1. Caráter Facultativo da Vistoria Técnica: Considerando que determinados itens de grande porte ou alta
+      complexidade física demandam pontos específicos de ancoragem, dimensões de portas/elevadores, rede
+      elétrica estabilizada ou drenagem hidráulica, será franqueada aos licitantes a realização de vistoria técnica
+      prévia nas dependências do HMAM (art. 67, § 2º, da Lei nº 14.133/2021).
+
+   2. Substituição por Declaração Formal: A vistoria é mera faculdade do licitante. A empresa que optar por não
+      realizar a visita técnica deverá apresentar Declaração Formal de Pleno Conhecimento das Condições e dos
+      Locais de Instalação, não podendo alegar, no momento da entrega ou montagem, desconhecimento da
+      infraestrutura predial do hospital para pleitear acréscimos de custos, dilações de prazo ou rescisão contratual.
+
+4.9. Vedação à Subcontratação
+
+Tendo em vista que o objeto constitui aquisição de bens permanentes materiais por meio de fornecimento e
+instalação direta, e considerando a necessidade de vinculação direta da responsabilidade técnica, metrológica e de
+garantia das marcas ofertadas, fica vedada a subcontratação do objeto, admitindo-se apenas a contratação de
+transportadoras comerciais para o frete dos bens até a Guarnição de Manaus e de rede técnica autorizada do próprio
+fabricante para os serviços acessórios de assistência técnica (art. 122 da Lei nº 14.133/2021).
+
+4.10. Critérios de Sustentabilidade Ambiental
+
+Em conformidade com o Guia Nacional de Contratações Sustentáveis da AGU:
+
+   1. Embalagens e Resíduos: Embalagens primárias e secundárias preferencialmente confeccionadas em material
+      reciclável (papelão kraft, EPS reciclável ou madeiras certificadas), isentas de substâncias destruidoras da
+      camada de ozônio (Decreto nº 2.783/1998 e Resolução CONAMA nº 267/2000);
+
+   2. Eficiência e Durabilidade: Máxima eficiência energética comprovada em conformidade com o Programa
+      Nacional de Conservação de Energia Elétrica (PROCEL), com durabilidade projetada para ambiente de uso
+      hospitalar contínuo;
+
+   3. Logística Reversa: Responsabilidade da contratada pelo recolhimento de baterias, pilhas industriais e lâmpadas
+      especiais descartadas durante o período de garantia contratual, nos termos do art. 33 da Lei nº 12.305/2010
+      (Política Nacional de Resíduos Sólidos).
+
+4.11. Garantia Técnica, Manutenção e Assistência Técnica
+
+   1. Prazo da Garantia Técnica: todos os itens terão garantia técnica pelo prazo de 12 (doze) meses, contado a
+      partir do recebimento definitivo. Não será exigido prazo superior a 12 (doze) meses. A contratada responderá
+      integralmente pela garantia, abrangendo o diagnóstico de falhas, os reparos corretivos, a substituição de peças
+      e componentes defeituosos, a mão de obra e os demais custos necessários ao restabelecimento do bem, sem
+      ônus adicional para a Administração;
+
+   2. Local e Prazos de Assistência Técnica:
+
+            A contratada deverá disponibilizar canal de atendimento para abertura e acompanhamento de chamados
+            e assegurar, quando o diagnóstico remoto não for suficiente, o deslocamento de técnico habilitado às
+            instalações do HMAM, sem exigência de que a licitante possua sede, filial ou unidade previamente
+            instalada em Manaus. O atendimento deverá observar os prazos e níveis de criticidade definidos no
+            Termo de Referência, conforme o art. 40, § 4º, da Lei nº 14.133/2021;
+
+            Tempo máximo de resposta de até 48 (quarenta e oito) horas a contar da abertura do chamado formal
+            para equipamentos críticos de suporte vital. Para fins da contratação, considera-se resposta o primeiro
+            atendimento técnico qualificado, com registro do diagnóstico inicial e das providências adotadas, não se
+            confundindo com a solução definitiva do defeito. O Termo de Referência identificará os equipamentos
+            críticos e estabelecerá, de forma proporcional à natureza de cada item, os prazos de atendimento,
+            diagnóstico, reparo e, quando tecnicamente cabível, substituição temporária ou definitiva do bem.
+
+
+
+
+                                                                                                                 5 de 21
+4.12. Condições de Disponibilização
+
+   1. Local e Prazo de Entrega: Entrega em remessa única ou parcelada (conforme emitido nas Notas de Empenho
+      decorrentes da Ata de Registro de Preços), no Almoxarifado Central do H Mil A Manaus (Rua Professor Ernani
+      Simão, nº 1421 – Bairro: Cachoeirinha CEP: 69065-060), com frete, carga e descarga sob inteira
+      responsabilidade do fornecedor.
+
+
+
+
+5. Levantamento de Mercado
+5.1. Fontes de Prospecção e Métodos Empregados
+
+A pesquisa mercadológica não se limitou à estimativa de preços, adotando fontes diversificadas e auditáveis:
+
+   1. Sistemas Oficiais de Governo: Consulta a contratações similares e atas ativas no Portal Nacional de
+      Contratações Públicas (PNCP) e Painel de Preços, priorizando parâmetros de Organizações Militares de Saúde
+      (OMS) das Forças Armadas e Hospitais Universitários Federais;
+
+   2. Literatura Especializada e Fabricantes: Mapeamento de soluções registradas perante a ANVISA e com
+      certificação compulsória do INMETRO, analisando manuais de conformidade técnica e catálogos de
+      fornecedores especializados;
+
+   3. Sondagem Direta de Mercado: Consulta a empresas do ramo para verificar prazos logísticos, modelos
+      concorrentes e práticas comerciais usuais.
+
+
+
+5.2. Salvaguardas de Integridade e Controles Internos
+
+As comunicações, consultas e respostas obtidas durante a pesquisa de mercado deverão ser identificadas e juntadas
+aos autos, preservando-se a rastreabilidade das fontes consultadas e dos agentes responsáveis.
+
+5.3. Análise Comparativa das Alternativas e Avaliação do Ciclo de Vida
+
+Confrontaram-se os modelos de fornecimento viáveis sob o aspecto de custos diretos, custos indiretos e ciclo de vida:
+
+
+
+                                                      Inviabilidades Técnicas
+                    Alternativa     Vantagens
+                                                       e Desvantagens para a            Conclusão
+                     Cogitada       Potenciais
+                                                                OMS
+                                                As consultas realizadas
+                                                indicaram                     baixa
+                                                disponibilidade                  de
+                                                soluções              de    locação
+                                                capazes de abranger, de
+                                                forma              integrada,     a
+                                                diversidade dos bens
+                               Redução       do d e m a n d a d o s ,
+                               desembolso       especialmente mobiliários
+                               financeiro       clínicos,             instrumentais, Descartada,      por
+                   Locação     inicial;         equipamentos                     de m a n i f e s t a
+                   Operacional transferência da r e a b i l i t a ç ã o           e antieconomicidade
+                   ou Leasing manutenção        equipamentos                         a       médio/longo
+                               preventiva       especializados.                Além  prazo.
+                               /corretiva     à disso,              a     aquisição
+                               locadora.        proporciona incorporação
+
+
+                                                                                                                 6 de 21
+                                                  patrimonial  e    maior
+                                                  autonomia na utilização
+                                                  dos bens, mostrando-se
+                                                  mais adequada ao caráter
+                                                  permanente           da
+                                                  necessidade.
+                                                 Cria reserva de mercado
+                              Disponibilização compulsória; vincula o Descartada, pelo
+                              do equipamento hospital         a     insumos r i s c o      de
+                  Comodato
+                              s e m              proprietários de custo sobrepreço futuro
+                  Vinculado a
+                              investimento       abusivo;       risco    de e       perda  de
+                  Insumos
+                              financeiro inicial desabastecimento           autonomia
+                              na máquina.        assistencial por quebra de institucional.
+                                                 cadeia de distribuição.
+                              Incorporação
+                              patrimonial
+                              definitiva; vida
+                              útil      técnica
+                              superior a 10
+                              anos          sob                            Solução
+                  Aquisição                      Necessidade de aporte de
+                              regime         de                            Escolhida,    por
+                  Definitiva                     crédito orçamentário para
+                              manutenção;                                  proporcionar    o
+                  de     Bens                    o empenho inicial; exige
+                              cobertura                                    menor custo total
+                  Novos                          controle patrimonial e
+                              integral       de                            de propriedade e
+                  (Solução                       plano de manutenção pós-
+                              garantia inicial;                            maior proteção ao
+                  Adotada)                       garantia.
+                              liberdade                                    erário.
+                              institucional
+                              para      adquirir
+                              insumos
+                              universais     de
+                              mercado aberto.
+
+5.4. Interoperabilidade, Padronização e Aproveitamento de Infraestrutura
+
+   1. Aproveitamento do Parque Tecnológico Existente (Art. 43 da Lei nº 14.133/2021): Para equipamentos de alta
+     densidade diagnóstica — como os vídeogastroscópios e vídeocolonoscópios —, o levantamento priorizou a
+     retrocompatibilidade com as centrais processadoras funcionais já instaladas no HMAM (plataforma modelo EP-
+     6000), prevenindo o descarte prematuro e antieconômico de bens públicos operantes.
+
+   2. Adoção de Mercado Aberto para Consumíveis: Afastaram-se especificações de aparelhos (como geradores de
+     ozônio) dependentes de ponteiras ou refis exclusivos, priorizando interfaces universais e consumíveis
+     autoclaváveis, resguardando a economia de escala nas compras futuras de material de consumo.
+
+
+
+5.5. Mitigação dos Riscos de Infraestrutura e Logística Regional (Manaus)
+
+   1. Vulnerabilidade da Rede Elétrica Local: Diante da histórica instabilidade do fornecimento de energia na região,
+     descartou-se o uso de alimentação monofásica direta para aparelhos de alta precisão digital (torres cirúrgicas e
+     processadoras), exigindo-se a integração de nobreaks de grau hospitalar com blindagem galvânica para
+     preservar as placas e circuitos eletrônicos.
+
+   2. Canal de Assistência e Logística de Peças: A experiência assistencial da OM comprovou o prejuízo e a
+     inoperância causados por paralisações prolongadas de grandes equipamentos quando dependentes de
+     cadeias de suporte isoladas no Centro-Sul do país. Em resposta, o mercado foi balizado para assegurar a
+     obrigatoriedade de cobertura de assistência técnica capaz de atender aos bens instalados no HMAM, inclusive
+     mediante deslocamento de técnico habilitado, com logística adequada para fornecimento de peças e realização
+     de reparos.
+
+
+                                                                                                                7 de 21
+    3. Condição de Fornecimento: entrega no destino, com todos os custos de transporte, frete, seguro, carga,
+      descarga e demais despesas necessários à disponibilização dos bens no HMAM incluídos no preço
+      contratado.
+
+5.6. Revisão e Flexibilização de Requisitos Restritivos
+
+Em cumprimento ao art. 9º, § 2º, da IN SEGES/ME nº 58/2022, o levantamento de mercado orientou o saneamento de
+exigências que poderiam restringir indevidamente a competitividade:
+
+      Exclusão de Calibração com Laudo RBC no Ato da Entrega: Substituída pela entrega comissionada, montagem
+      e teste de funcionamento pelo fornecedor, reservando calibrações formais para contratos específicos de
+      engenharia clínica;
+
+      Afastamento de Garantia Indefinida de Peças por 5 Anos Pós-Descontinuação: Eliminou-se obrigação que
+      sobrecarregava distribuidores locais sem respaldo contratual razoável;
+
+      Caráter Referencial de Modelos: Consignou-se que marcas citadas no planejamento inicial servem unicamente
+      como parâmetro de qualidade, garantindo a ampla disputa entre soluções similares ou superiores.
+
+
+
+6. Descrição da solução como um todo
+A descrição da solução como um todo contempla a integração de todos os elementos — bens permanentes, insumos
+acessórios, serviços acoplados e infraestrutura interna — necessários para resolver, de forma definitiva e sistêmica, o
+esgotamento tecnológico e operacional do parque assistencial do Hospital Militar de Área de Manaus (HMAM).
+
+A solução proposta não se limita à mera entrega isolada de itens patrimoniais, mas estrutura uma Solução Integrada
+de Reequipamento Médico-Hospitalar, Odontológico e Assistencial, concebida para dotar a Organização Militar de
+Saúde (OMS) de autossuficiência técnica e segurança clínica.
+
+
+
+6.1. Elementos Integrantes da Solução que Serão Objeto de Contratação Externa
+
+A contratação compreende os seguintes bens, com seus acessórios, softwares, componentes e serviços necessários
+ao pleno funcionamento, conforme especificações do instrumento convocatório:
+
+      a) conjunto de esteira ergométrica hospitalar com sistema computadorizado para teste de esforço;
+
+      b) torre de videocirurgia Full HD completa, de uso multidisciplinar;
+
+      c) videogastroscópios adultos eletrônicos Full HD, compatíveis com o sistema FujiFilm EP-6000 existente;
+
+      d) videocolonoscópio adulto eletrônico Full HD, compatível com o sistema FujiFilm EP-6000 existente;
+
+      e) carro térmico para transporte de dietas, com compartimentos independentes para conservação quente e fria;
+
+      f) gerador de ondas de choque radial, com compressor, aplicadores e acessórios previstos na especificação;
+
+      g) kit de captura e geração de relatórios para colposcópio, incluindo software, câmera, monitor, computador ou
+      notebook e periféricos especificados.
+
+Integram o fornecimento os acessórios indispensáveis, licenças de software, cabos, componentes, instalação,
+montagem, configuração, testes de funcionamento, treinamento operacional quando previsto no Termo de Referência,
+garantia e assistência técnica, conforme exigências específicas de cada item.
+
+
+
+
+                                                                                                                  8 de 21
+6.2. Elementos Integrantes da Solução que Não Serão Objeto de Contratação (Infraestrutura Própria)
+
+Registra-se que a solução demanda contrapartidas estruturais e administrativas que não serão contratadas neste
+certame, por já estarem incorporadas à estrutura física e ao quadro de pessoal do HMAM:
+
+      Espaço Físico e Adequações de Engenharia Predial: Salas de exames, leitos de UTI, salas cirúrgicas,
+      consultórios e boxes do SPAM já construídos e ativos, demandando unicamente adequações rotineiras de
+      leiaute executadas pela equipe orgânica de infraestrutura da OM;
+
+      Rede de Gases Medicinais e Fluídos: Pontos de oxigênio, ar comprimido medicinal e vácuo clínico já
+      distribuídos nas paredes e réguas hospitalares dos setores assistenciais;
+
+      Equipe Multiprofissional Orgânica: Corpo de médicos militares, enfermeiros, cirurgiões-dentistas, fisioterapeutas
+      e técnicos de enfermagem habilitados e lotados nas respectivas divisões para imediata operação dos
+      equipamentos;
+
+      Gerenciamento de Resíduos: Estrutura própria orientada pelo Plano de Gerenciamento de Resíduos de
+      Serviços de Saúde (PGRSS) e contratos corporativos vigentes para destinação final de resíduos biológicos e
+      químicos.
+
+6.3. Interdependência com Contratações Futuras do Ciclo de Vida
+
+Para resguardar a integridade e a perenidade da solução ao longo de sua vida útil (estimada em até 10 anos), o
+planejamento setorial do hospital prevê as seguintes contratações autônomas subsequentes, a serem formalizadas
+em processos próprios:
+
+      Contrato Corporativo de Engenharia Clínica: Prestação de serviços contínuos de calibração metrológica
+      periódica rastreável à RBC, testes de segurança elétrica e manutenções preventivas programadas para todo o
+      parque instalado após o encerramento da garantia técnica de 12 meses;
+
+      Aquisição Periódica de Consumíveis de Mercado Aberto: Aquisição, por meio de certames ordinários de
+      material de consumo, de insumos genéricos (papel térmico, eletrodos descartáveis, soluções desinfetantes e
+      gel condutor), beneficiando-se da escolha prévia de equipamentos não atrelados a insumos proprietários.
+
+6.4. Justificativa da Adoção do Sistema de Registro de Preços (SRP)
+
+Embora os quantitativos máximos tenham sido estimados e estejam registrados na planilha do PAASSEX 2027, a
+adoção do Sistema de Registro de Preços mostra-se conveniente em razão da possibilidade de contratações e
+entregas parceladas durante a vigência da ata, de acordo com as necessidades assistenciais e com a efetiva
+descentralização dos recursos orçamentários. A existência da ata não obrigará a Administração a contratar a
+totalidade dos quantitativos registrados, observadas as condições estabelecidas no edital e no Decreto nº 11.462
+/2023.
+
+6.5. Vedação à Participação em Consórcio
+
+Fica vedada a participação de empresas reunidas em consórcio, considerando que o objeto consiste na aquisição de
+equipamentos médico-hospitalares, cujos itens possuem especificações padronizadas no mercado e podem ser
+fornecidos integralmente por empresas de forma individual (em razão da adjudicação por item avulso), não sendo
+identificada necessidade técnica de conjugação de capacidades operacionais ou econômico-financeiras para o
+atendimento das exigências da contratação.
+
+A vedação não implica restrição indevida à competitividade, uma vez que existe ampla malha de distribuidores e
+fabricantes no mercado nacional perfeitamente aptos a disputar e fornecer os itens individualmente. Dessa forma, a
+medida preserva a celeridade procedimental, a isonomia e a seleção da proposta mais vantajosa para a
+Administração, prevenindo complexidades desnecessárias na fiscalização e na gestão da responsabilidade contratual.
+
+6.6. Do Instrumento Contratual e das Hipóteses de Substituição (Art. 95 da Lei nº 14.133/2021)
+
+
+
+
+                                                                                                                  9 de 21
+A formalização das aquisições decorrentes da presente licitação observará a regra geral da obrigatoriedade do
+instrumento de contrato e as hipóteses estritas de sua substituição, em obediência ao art. 95 da Lei nº 14.133/2021,
+sob as seguintes premissas operacionais:
+
+1. Obrigatoriedade do Termo de Contrato (Itens acima do limite de dispensa): Para os itens cujo valor total da
+contratação supere o limite de dispensa estabelecido no art. 75, inciso II, da Lei nº 14.133/2021, será obrigatória a
+celebração formal de Termo de Contrato. A adoção de instrumento substitutivo baseada na entrega imediata (art. 95,
+inciso II) encontra-se materialmente e juridicamente vedada para estes bens. Tal vedação decorre da natureza da
+solução especificada neste Estudo Técnico (item 4.11), a qual impõe a execução de obrigações futuras inafastáveis à
+contratada, consubstanciadas na prestação de garantia técnica dos bens pelo prazo de 12 (doze) meses e no suporte
+de assistência técnica durante esse período, exigindo acompanhamento e fiscalização das obrigações assumidas
+pela contratada.
+
+2. Adoção de Instrumento Substitutivo (Itens de pequeno valor): Para os itens cujo valor global da contratação se
+enquadre no limite legal de contratação de pequeno valor (art. 75, inciso II, da Lei nº 14.133/2021), o Termo de
+Contrato será substituído pela Nota de Empenho de Despesa, com amparo direto no art. 95, inciso I, da referida Lei.
+Nesses casos, em prol da celeridade e da racionalidade administrativa, a própria Nota de Empenho,
+independentemente de termo específico, estabelecerá o vínculo jurídico entre a Administração Militar e o fornecedor,
+possuindo força executiva em conjunto com o Edital e o Termo de Referência (art. 95, § 1º).
+
+
+
+7. Estimativa das Quantidades a serem Contratadas
+A estimativa dos quantitativos da presente contratação foi calculada com base na capacidade física instalada, no
+número de postos de trabalho ativos e nas metas assistenciais aprovadas no PAASSEX 2027.
+
+Critério de Adjudicação e Autonomia dos Itens: Registra-se expressamente que não haverá agrupamento de itens
+para fins de julgamento ou adjudicação por lote ou grupo. Cada um dos itens previstos constitui item avulso e
+autônomo, sendo a disputa, o julgamento e a adjudicação realizados individualmente. A estruturação a seguir reflete
+unicamente as metodologias de cálculo utilizadas pelas seções técnicas para dimensionar as quantidades físicas
+necessárias:
+
+7.1. Economia de Escala e Ampla Competitividade
+
+   1. Atração de Mercado por Demanda Consolidada: O levantamento conjunto das demandas setoriais no
+      planejamento anual (PAASSEX 2027) gera volume atrativo para fornecedores de bens de uso
+      recorrente, favorecendo melhores condições de preço e amortizando os custos logísticos de frete para a praça
+      de Manaus.
+
+   2. Garantia da Competitividade pela Adjudicação por Item Avulso: A opção pela adjudicação por item individual
+      impede que empresas sejam obrigadas a cotar linhas de fornecimento heterogêneas, assegurando a
+      participação direta de fabricantes específicos e pequenas distribuidoras em seus respectivos nichos de
+      mercado.
+
+7.2. Relação Consolidada dos Quantitativos Demandados
+
+A demanda consolidada para este Estudo Técnico Preliminar é composta por sete itens, conforme tabela abaixo. Os
+quantitativos e valores deverão ser reproduzidos no Termo de Referência e no edital, após conferência da pesquisa
+de preços e dos códigos CATMAT.
+
+
+                  DESCRIÇÃO                                                   VALOR          VALOR
+    ITEM                               CATMAT     UNIDADE    QUANTIDADE
+                   RESUMIDA                                                  UNITÁRIO        TOTAL
+
+
+               Conjunto de esteira
+              ergométrica hospitalar
+
+      1                                615400     Conjunto         1        R$ 85.052,80   R$ 85.052,80
+
+
+                                                                                                               10 de 21
+                  com sistema
+             computadorizado para
+                teste de esforço
+
+
+              Torre de videocirurgia
+      2        Full HD completa –      456723      UND            1       R$ 566.121,01 R$ 566.121,01
+                  multidisciplinar
+
+
+               Videogastroscópio
+              adulto eletrônico Full
+      3       HD, compatível com       633271      UND            2       R$ 243.000,00 R$ 486.000,00
+              FujiFilm EG-720R/EP-
+                       6000
+
+
+               Videocolonoscópio
+              adulto eletrônico Full
+      4       HD, compatível com       633252      UND            1       R$ 142.915,00 R$ 142.915,00
+              FujiFilm EC-720R/L e
+                     EP-6000
+
+
+               Carro térmico para
+      5                                401819      UND            1        R$ 10.352,00   R$ 10.352,00
+               transporte de dietas
+
+
+              Gerador de ondas de
+      6                                434370      UND            1       R$ 352.500,00 R$ 352.500,00
+                 choque radial
+
+
+                Kit de captura e
+      7       geração de relatórios    381267      UND            1        R$ 16.500,00   R$ 16.500,00
+                para colposcópio
+
+
+
+O valor global resultante da soma dos valores totais dos sete itens é de R$ 1.659.440,81 (um milhão, seiscentos e
+cinquenta e nove mil, quatrocentos e quarenta reais e oitenta e um centavos).
+
+
+
+8. Estimativa do Valor da Contratação
+A estimativa de valor em nível de ETP destina-se a apoiar a análise de viabilidade econômico-financeira da solução,
+avaliar a compatibilidade do objeto com a disponibilidade de recursos e subsidiar o pronunciamento conclusivo da
+Administração Militar.
+
+8.1. Natureza Paramétrica e Finalidade da Estimativa no ETP
+
+   1. Caráter Preliminar para Análise de Viabilidade: Registra-se que a presente estimativa orçamentária não se
+      confunde com o preço de referência definitivo que constará do Edital de licitação. O propósito deste
+      levantamento é viabilizar a comparação das alternativas e avaliar a adequação das despesas aos tetos de
+      planejamento do Comando do Exército.
+
+   2. Refinamento Obrigatório na Fase do Termo de Referência: Por ocasião da elaboração do Termo de Referência
+      (TR), será realizada a pesquisa de preços definitiva e exata, em rigorosa conformidade com o art. 23 da Lei nº
+      14.133/2021 e com a Instrução Normativa SEGES/ME nº 65/2021, utilizando fontes diversificadas de compras
+      públicas homologadas no Portal Nacional de Contratações Públicas (PNCP), Painel de Preços e tabelas de
+      referência, expurgando valores inconsistentes ou inexequíveis.
+
+
+
+
+                                                                                                              11 de 21
+8.2. Metodologia de Formação do Orçamento Preliminar
+
+O cálculo estimativo inicial foi estruturado pela equipe de planejamento com base nos custos médios referenciais
+levantados junto ao mercado especializado e contratações hospitalares congêneres considerando as especificações e
+os quantitativos consolidados na Planilha de Necessidades de Materiais e Equipamentos – PAASSEX 2027 – HMAM,
+permitindo uma visão fidedigna do investimento financeiro necessário para a implantação integral da solução. Os
+valores unitários máximos aceitáveis e os respectivos valores totais deverão corresponder aos resultados
+consolidados da pesquisa de preços e serão detalhados no Termo de Referência e em seus anexos.
+
+8.3. Custo Global Estimado da Solução
+
+Com base na pesquisa de mercado e na Planilha de Necessidades de Materiais e Equipamentos – PAASSEX 2027 –
+HMAM, Anexo I deste ETP, o valor global estimado para o fornecimento dos itens avulsos corresponde a: R$
+1.659.440,81 (um milhão, seiscentos e cinquenta e nove mil, quatrocentos e quarenta reais e oitenta e um centavos).
+
+O montante estimado abrange as demandas integradas de reequipamento para os seguintes eixos assistenciais do
+HMAM:
+
+      Centro Cirúrgico e Cirurgia Geral: Torres completas de videocirurgia e aparelhos de monitorização
+      intraoperatória de nervos.
+
+8.4. Custos Indiretos e Avaliação do Ciclo de Vida Útil
+
+Em observância ao art. 11, inciso IV, da Lei nº 14.133/2021 e às boas práticas recomendadas pelo TCU, a viabilidade
+econômica do investimento ponderou não apenas o preço de compra imediato, mas os custos indiretos associados ao
+ciclo de vida útil estimado dos bens (superior a 8 a 10 anos sob manutenção preventiva):
+
+      Mitigação de Gastos com Logística e Frete: O fornecimento sob entrega no destino, com todos os custos de
+      transporte, frete, seguro, carga, descarga e demais despesas necessários à disponibilização dos bens no
+      HMAM incluídos no preço contratado,transfere para a fornecedora o risco financeiro integral do frete
+      rodofluoradial e aéreo até Manaus, prevenindo custos adicionais à administração militar;
+
+      Economia Operacional e Eficiência Energética: Bens dotados de circuitos eletrônicos modernos e motores de
+      alta eficiência energética, operando com iluminação LED fria e componentes que reduzem despesas com
+      energia elétrica e dissipação de calor;
+
+      Eliminação de Custos Ocultos de Consumíveis: A especificação técnica de equipamentos abertos previne a
+      dependência de kits, sensores e insumos exclusivos/proprietários de alto custo, assegurando economicidade
+      nas futuras compras hospitalares ordinárias;
+
+      Garantia Técnica dos Bens – 12 Meses: a cobertura de peças, componentes, mão de obra e reparos corretivos
+      durante os 12 (doze) meses de garantia reduz a necessidade de despesas da Administração com falhas
+      prematuras dos bens adquiridos.
+
+
+
+9. Justificativa para o Parcelamento ou não da Solução
+A equipe de planejamento avaliou a divisibilidade do objeto, concluindo pela obrigatoriedade e plena viabilidade
+técnica e econômica do PARCELAMENTO DO OBJETO EM ITENS INDIVIDUAIS.
+
+9.1. Fundamentação Técnica da Divisibilidade e Heterogeneidade do Mercado
+
+   1. Natureza Heterogênea dos Bens Demandados: A demanda consolidada no PAASSEX 2027 abrange itens de
+      fornecimento pertencentes a nichos industriais e comerciais inteiramente distintos, compreendendo
+      equipamentos eletromédicos de alta densidade (vídeo-cirurgia, ventilação mecânica), e nobreaks de grau
+      médico.
+   2. Prevenção à Concentração de Mercado e Direcionamento Indireto: A reunião de itens de naturezas tão
+      diversas em lotes ou grupos obrigaria a participação exclusiva de empresas intermediárias ou conglomerados
+
+
+
+                                                                                                             12 de 21
+       genéricos, excluindo os fabricantes diretos e distribuidores especializados de cada segmento. A adjudicação
+       estritamente individual por item assegura que cada fornecedor dispute apenas a fração correspondente à sua
+       capacidade fabril ou de distribuição, fomentando o universo de competidores e evitando sobretaxas de
+       intermediação.
+    3. Autonomia Funcional dos Bens: Cada equipamento, aparelho ou mobiliário licitado possui utilidade e
+       funcionamento operacional independentes. A entrega ou eventual atraso de um determinado item não impede
+       nem inviabiliza a entrada em operação imediata dos demais itens nos seus respectivos setores assistenciais.
+
+9.2. Vantajosidade Econômica e Preservação da Economia de Escala
+
+    1. Aplicação da Súmula nº 247 do TCU: O parcelamento atende à diretriz consolidada de que a divisão em
+       parcelas deve ser realizada com vistas ao melhor aproveitamento dos recursos disponíveis no mercado e à
+       ampliação da disputa, sem perda de economia de escala.
+    2. Proporcionalidade da Qualificação Técnica: A adjudicação por item individual permite que as exigências de
+       habilitação técnica e econômico-financeira sejam calibradas e exigidas de forma estritamente proporcional ao
+       valor e à complexidade de cada item avulso, não onerando pequenos fornecedores locais e regionais com
+       exigências financeiras globais desmedidas.
+
+9.3. Avaliação da Gestão Fiscalizatória e Mitigação de Riscos
+
+A Administração avaliou o reflexo administrativo do parcelamento e concluiu que o aumento pontual no número de
+fornecedores contratados:
+
+      - Não descaracteriza a solução assistencial integrada do hospital;
+      - É plenamente absorvido pela estrutura da Seção de Aquisições, Licitações e Contratos (SALC) e pelas
+      Comissões de Recebimento de Material das Divisões de Medicina e Almox;
+      -Mitiga o risco de desabastecimento global, uma vez que o eventual inadimplemento ou rescisão de uma
+      empresa em relação a um item específico não contamina nem interrompe o fornecimento dos demais itens do
+      certame.
+
+Dessa forma, resta tecnicamente justificada e juridicamente motivada a adoção do parcelamento integral da solução
+em itens avulsos, afastando-se a formação de grupos ou lotes de adjudicação global.
+
+
+
+9.4. Da Aplicação do Tratamento Diferenciado para ME/EPP (LC nº 123/2006 e Decreto nº 8.538/2015)
+
+Considerando a natureza jurídica de contratação de fornecimento de bens (art. 6º, inciso XIII, da Lei nº 14.133/2021) e
+o dever de observância ao tratamento favorecido instituído pela Lei Complementar nº 123/2006, regulamentado pelo
+Decreto nº 8.538/2015, a Administração baliza a aplicação dos benefícios às ME/EPP sob as seguintes premissas
+técnico-operacionais, item a item:
+
+1. Itens com Valor Global Estimado de até R$ 80.000,00 (Cota Exclusiva): Para os itens cujo valor global estimado
+não ultrapasse o limite de R$ 80.000,00 (oitenta mil reais), será aplicada a participação exclusiva para ME/EPP, em
+estrito cumprimento ao art. 48, inciso I, da LC nº 123/2006 e art. 6º do Decreto nº 8.538/2015. A exclusividade restará
+afastada unicamente para os itens em que a pesquisa de mercado (fase de Termo de Referência) atestar a
+inexistência de um mínimo de 3 (três) fornecedores competitivos enquadrados como ME/EPP, com fundamento no
+art. 10, inciso I, do Decreto nº 8.538/2015.
+
+2. Itens Indivisíveis ou de Quantitativo Unitário: Para os equipamentos cuja demanda seja de 01 (uma) unidade fática
+(ex.: Torre de Video-cirurgia), resta material e matematicamente inviabilizada a aplicação de cota reservada de 25%,
+dada a indivisibilidade natural do objeto para fins de fornecimento.
+
+3. Justificativa para Não Aplicação da Cota Reservada de 25% (Itens Divisíveis acima de R$ 80.000,00):
+
+Nos itens com valor global estimado superior a R$ 80.000,00, a Administração afasta a aplicação da cota reservada
+de até 25% e veda o fracionamento artificial dos quantitativos, com fundamento no art. 10, inciso II, do Decreto nº
+8.538/2015. A divisão do quantitativo de um mesmo equipamento em cotas distintas (principal e reservada) importará
+em grave prejuízo ao conjunto da solução assistencial e perda de vantajosidade para a Organização Militar, pelos
+seguintes motivos fáticos:
+
+
+                                                                                                                 13 de 21
+      Quebra de Interoperabilidade e Risco Clínico: A adjudicação fracionada do mesmo equipamento (ex.:
+      ventiladores pulmonares ou monitores de UTI) para empresas distintas geraria o suprimento de aparelhos de
+      marcas, softwares e padrões de calibração divergentes operando simultaneamente no mesmo setor crítico,
+      elevando o risco de eventos adversos na operação pela equipe de saúde;
+
+      Despadronização Logística de Consumíveis: A coexistência de marcas diferentes para o mesmo equipamento
+      obrigaria a Administração a realizar licitações futuras em dobro para aquisição de acessórios específicos e
+      sensores de cada fabricante, violando o princípio da racionalização administrativa e onerando os recursos do
+      Fundo de Saúde do Exército (FUSEx);
+
+      Complexidade de Garantia em Região Isolada: O fracionamento de um mesmo item exigiria o acionamento e a
+      gestão paralela de duas redes de assistência técnica autorizadas distintas na praça de Manaus/AM para
+      solucionar defeitos idênticos no mesmo setor, sobrecarregando a gestão contratual e elevando o risco de
+      inoperabilidade das clínicas.
+
+Por conseguinte, a manutenção da integridade quantitativa de cada item é medida indispensável para preservar a
+padronização tecnológica do parque instalado. Ressalta-se que o afastamento do fracionamento em cotas não
+restringe a competitividade nem suprime os benefícios da Lei Complementar nº 123/2006, permanecendo plenamente
+assegurados às ME/EPP os direitos de preferência no desempate ficto e de regularização fiscal tardia durante a
+disputa pela totalidade de cada item.
+
+
+
+10. Contratações Correlatas e/ou Interdependentes
+Da análise de compatibilidade entre a presente aquisição e as demais contratações corporativas — planejadas, em
+andamento ou vigentes — no âmbito do Hospital Militar de Área de Manaus (HMAM).
+
+10.1. Análise de Interdependência Prévia (Condições de Instalação e Funcionamento)
+
+   1. Autonomia Funcional Imediata e Ausência de Obras Prévias Complexas: A implementação da solução
+      independe da deflagração prévia ou concomitante de obras civis de engenharia de grande porte ou de
+      contratações autônomas de instalação, haja vista que os bens serão alocados em enfermarias, consultórios,
+      salas cirúrgicas e leitos de UTI já ativos e em pleno funcionamento no HMAM.
+
+   2. Obrigações Acessórias Integradas ao Fornecimento: Conforme delimitado na descrição da solução, os serviços
+      necessários à entrega física em Manaus, desembalagem, montagem mecânica, testes operacionais de partida
+      e conexões básicas às réguas prediais integram o encargo direto das empresas fornecedoras em cada item,
+      não constituindo contratação interdependente autônoma.
+
+10.2. Mapeamento das Contratações Interdependentes (Suporte Operacional Contínuo)
+
+O sucesso assistencial e a operabilidade contínua dos equipamentos após a entrega dependem da integração e
+sinergia com os seguintes contratos vigentes mantidos pela Organização Militar de Saúde:
+
+                       Objeto          Relação Direta de
+                                                                 Mecanismo de Garantia e
+                     Contratual       Dependência com os
+                                                                     Compatibilidade
+                  Interdependente       Bens Adquiridos
+                                 Adequação ambiental ao
+                                                            Vigência      de       contrato
+                                 descarte de efluentes da
+                                                            especializado   para     coleta,
+                                 CME (Autoclaves de
+                  Gestão       e                            tratamento              térmico
+                                 barreira - Item 8),
+                  Descarte   de                             /autoclavagem e destinação final
+                                 resíduos
+                  Resíduos   de                             de Resíduos de Serviços de
+                                 perfurocortantes, campos
+                  Saúde (PGRSS)                             Saúde (Grupos A, B e E), em
+                                 de     videocirurgia     e
+                                                            consonância com o PGRSS da
+                                 baterias       industriais
+                                                            OM.
+                                 exauridas.
+
+
+
+                                                                                                            14 de 21
+                                   Proteção da integridade Existência de contratos de
+                  Manutenção       de circuitos de alta manutenção predial corretiva /
+                  Predial        e sensibilidade (Tomógrafo preventiva da infraestrutura do
+                  Estabilidade     Odontológico, Torres de HMAM,          assegurando       a
+                  Elétrica         Vídeo                  e adequação e a estabilidade da
+                                   Eletroencefalograma)     infraestrutura elétrica destinada
+                                   contra surtos de tensão aos equipamentos de maior
+                                   da rede regional.        sensibilidade.
+
+10.3. Análise de Contratações Correlatas e Complementares (Ciclo de Vida)
+
+   1. Contrato Futuro de Engenharia Clínica (Manutenção Especializada Pós-Garantia):
+
+           A presente aquisição contempla garantia técnica dos bens pelo prazo uniforme de 12 (doze) meses,
+           contado do recebimento definitivo, sob responsabilidade da contratada. Após o encerramento desse
+           período, as necessidades de manutenção preventiva e corretiva, calibração metrológica e testes de
+           segurança elétrica serão atendidas por contrato de Engenharia Clínica vigente ou por outra solução
+           administrativa regularmente instituída pelo HMAM, conforme o escopo aplicável e as necessidades do
+           parque instalado.
+
+   2. Atas de Registro de Preços para Insumos e Consumíveis Abertos:
+
+           A prospecção de mercado assegurou a escolha de equipamentos que operam com consumíveis e
+           acessórios padronizados de mercado aberto (linhas de infusão, papel térmico, cânulas, peróxidos e gel
+           condutor);
+
+           Esses itens de uso rotineiro serão supridos por meio do planejamento anual ordinário de material de
+           consumo hospitalar do hospital, evitando a necessidade de aditivos ou contratações casuísticas
+           restritivas.
+
+
+
+11. Alinhamento entre a Contratação e o Planejamento
+A presente contratação demonstra alinhamento pleno, rastreável e harmônico com os instrumentos de governança,
+planejamento orçamentário e diretrizes estratégicas da Força Terrestre
+
+11.1. Previsão e Rastreabilidade no Plano de Contratações Anual (PCA 2027)
+
+A demanda foi tempestivamente planejada, formalizada e incluída no Plano de Contratações Anual (PCA 2027) do
+Hospital Militar de Área de Manaus (UASG 160020), encontrando-se devidamente autuada e publicada no Portal
+Nacional de Contratações Públicas (PNCP), sob os seguintes registros oficiais:
+
+     Identificador do PCA no PNCP: 00394452000103-0-000126/2027
+
+     Data de Publicação Oficial no PNCP: 05/05/2026
+
+     Unidade Gestora / Local: UASG 160020 - HMAM / Manaus-AM
+
+     Identificador do Item no PCA: Item 44
+
+     Identificador da Futura Contratação vinculada: 160020-76/2027
+
+     Documento de Formalização da Demanda de Origem: DFD nº 182/2026
+
+O cumprimento do Decreto nº 10.947/2022 atesta que a aquisição não constitui medida casuística ou reativa, mas
+ação institucional planejada com precedência orçamentária, assegurando a conformidade material exigida pelos
+órgãos de controle externo.
+
+
+
+
+                                                                                                          15 de 21
+11.2. Alinhamento ao Planejamento Operativo de Saúde do Exército (PAASSEX e PESSauEx 2027)
+
+A aquisição dos itens está inserida na sistemática do Comando do Exército, guardando vinculação vertical e técnica
+com:
+
+   1. Planejamento Anual das Atividades do Sistema de Saúde do Exército (PAASSEX 2027): demanda consolidada
+      no Anexo I – Planilha de Necessidades de Materiais e Equipamentos – PAASSEX 2027 – HMAM, distribuída
+      entre as finalidades de manter capacidade, ampliar capacidade e obter capacidade, conforme as necessidades
+      dos setores assistenciais do HMAM;
+
+   2. Plano Estratégico do Sistema de Saúde do Exército (PESSauEx 2027): Cumprimento das metas de
+      reequipamento tecnológico das Organizações Militares de Saúde (OMS), visando garantir a autossuficiência do
+      atendimento em níveis secundário e terciário e a pronta resposta médico-operacional do Comando Militar da
+      Amazônia (CMA).
+
+11.3. Alinhamento ao Plano de Logística Sustentável (PLS-HMAM)
+
+A contratação incorpora os Objetivos Estratégicos Organizacionais (OEO) fixados no Plano de Logística Sustentável
+do HMAM, viabilizando as iniciativas institucionais abaixo discriminadas:
+
+
+          OEO              Fator Crítico de Sucesso                            Iniciativas
+
+
+                                                      • Iniciativa 9.1: Adequar as Clínicas e Serviços às normas
+                                                      sanitárias vigentes.
+
+OEO-01. Aprimorar e
+                       Integração com outras • Iniciativa 9.2: Instituir programas de melhoria contínua da
+otimizar
+                       OMS;           recursos assistência.
+continuadamente      a
+                       orçamentários; pessoal e • Iniciativa 9.12: Adequar setores hospitalares para prestar
+assistência de saúde à
+                       equipamentos modernos. assistência de nível terciário (leitos de UTI e Centro Cirúrgico).
+Família Militar
+
+                                                      • Iniciativa 9.14: Otimizar a substituição e modernização do
+                                                      parque instalado.
+
+
+
+OEO-06. Otimizar a Gestão de ciclo de vida; • Iniciativa 9.4: Modernização de equipamentos diagnósticos e
+aquisição e o controle de padronização       de suporte informatizado aberto
+insumos e equipamentos interfaces;     recursos • Iniciativa 9.6: Padronização de rotinas assistenciais e
+hospitalares;             financeiros.          mitigação de insumos proprietários de custo abusivo.
+
+
+                                                     • Iniciativa 9.6: Implementação de Procedimentos
+                         Capacidade operacional Operacionais Padrão (POP) e Instruções de Trabalho com
+OEO-07. Incrementar a
+                         instalada; suficiência de ferramentas de imagem de alta definição.
+produtividade hospitalar
+                         instrumentais             e
+(CDM);                                               • Iniciativa 9.12: Aumento do volume de procedimentos
+                         infraestrutura cirúrgica.
+                                                     cirúrgicos videolaparoscópicos e resolutividade ambulatorial.
+
+                        Autonomia de exames • Iniciativa 9.1: Redução drástica na emissão de guias de
+OEO-08. Reduzir o custo
+                        complexos;                  encaminhamento privado para exames de tomografia cone
+dos encaminhamentos
+                        disponibilidade de leitos e beam, endoscopia/colonoscopia e artroscopias, mediante
+para OCS/PSA
+                        tomografia na OM.           realização orgânica no hospital militar.
+
+
+
+
+                                                                                                             16 de 21
+11.4. Condicionamento da Execução Orçamentária
+
+Em observância às regras orçamentárias federais e à disciplina financeira da administração militar, a execução da ata
+decorrente da licitação e a emissão das respectivas Notas de Empenho (NE) ficarão estritamente condicionadas à
+efetiva descentralização e disponibilidade dos créditos orçamentários aprovados para o exercício de 2027 pela
+Diretoria de Saúde (D Sau) e 12ª Região Militar, assegurando o cumprimento do art. 16 da Lei Complementar nº 101
+/2000.
+
+
+
+
+12. Resultados Pretendidos
+A definição dos resultados pretendidos estabelece os benefícios diretos esperados com a contratação, constituindo os
+parâmetros e metas de desempenho institucional que serão confrontados no relatório final de encerramento da
+contratação.
+
+A implementação da solução tem como meta a geração de impactos positivos mensuráveis nas seguintes dimensões
+da gestão pública:
+
+12.1. Dimensão da Eficácia Assistencial e Resolução de Gargalos
+
+   1. Ampliação da capacidade diagnóstica e cirúrgica: a disponibilização da esteira ergométrica, da torre de
+      videocirurgia Full HD e dos equipamentos de endoscopia deverá fortalecer a realização interna de exames e
+      procedimentos, conforme a demanda clínica e a capacidade operacional do HMAM.
+
+   2. Atualização da capacidade de diagnóstico ginecológico: o kit de captura e geração de relatórios para
+      colposcópio deverá apoiar o registro, a documentação e a emissão de relatórios dos exames, com observância
+      dos controles de acesso e da proteção de dados dos pacientes.
+
+   3. Apoio à assistência nutricional e à reabilitação: o carro térmico deverá contribuir para a manutenção das
+      condições de temperatura das dietas durante o transporte interno; o gerador de ondas de choque radial deverá
+      ampliar os recursos terapêuticos disponíveis ao setor requisitante, conforme indicação profissional.Apoio à
+      assistência nutricional e à reabilitação: o carro térmico deverá contribuir para a manutenção das condições de
+      temperatura das dietas durante o transporte interno; o gerador de ondas de choque radial deverá ampliar os
+      recursos terapêuticos disponíveis ao setor requisitante, conforme indicação profissional.
+
+12.2. Dimensão da Eficiência e Melhor Aproveitamento dos Recursos Materiais e Humanos
+
+   1. Aumento da Fluidez e Produtividade Cirúrgica;
+   2. Sustentabilidade Operacional e Energética: Equipamentos dotados de motores de alta eficiência e iluminação
+      fria por LED proporcionam redução de consumo elétrico predial, alinhando-se aos compromissos do Plano de
+      Logística Sustentável do hospital militar.
+
+12.3. Dimensão da Economicidade e Redução do Custo Assistencial Global
+
+   1. Contenção da Evasão Orçamentária para a Rede Privada (OCS/PSA): Ao internalizar exames de imagem e
+      intervenções de alta densidade diagnóstica, a OMS mitiga a dependência de encaminhamentos externos para
+      Organizações Civis de Saúde (OCS) e Profissionais de Saúde Autônomos (PSA), gerando economia
+      orçamentária direta sobre os recursos do FUSEx e Fundo de Saúde do Exército.
+   2. Racionalização de Gastos com Manutenção Corretiva: a substituição de equipamentos com vida útil exaurida e
+      a cobertura de garantia técnica pelo prazo de 12 (doze) meses reduzem os riscos de despesas com falhas
+      prematuras e consertos corretivos durante o período inicial de operação dos bens.
+
+12.4. Matriz de Parâmetros e Indicadores de Avaliação da Contratação
+
+Os resultados serão avaliados após o recebimento, instalação e entrada em operação dos equipamentos,
+considerando, entre outros, os seguintes parâmetros:
+
+
+
+
+                                                                                                               17 de 21
+     Disponibilidade operacional: equipamentos entregues, instalados e funcionando conforme as especificações e
+     os testes de aceitação.
+
+
+     Capacidade diagnóstica: utilização da esteira ergométrica, torre de videocirurgia, videogastroscópios,
+     videocolonoscópio e kit de colposcopia nos exames e procedimentos previstos.
+
+     Compatibilidade tecnológica: funcionamento dos equipamentos de endoscopia com a processadora FujiFilm EP-
+     6000 existente, conforme requisitos técnicos.
+
+     Apoio logístico-assistencial: manutenção das condições de temperatura previstas para o carro térmico e
+     disponibilidade do gerador de ondas de choque radial para uso clínico.
+
+     Confiabilidade: registro de ocorrências, chamados de garantia e tempo de indisponibilidade durante o período
+     de garantia.
+
+     Eficiência assistencial: acompanhamento, pelos setores requisitantes, da evolução da capacidade de
+     atendimento e da eventual redução de encaminhamentos externos relacionados aos serviços contemplados.
+
+
+
+
+13. Providências a serem Adotadas
+A Administração Militar mapeou as medidas preparatórias que deverão ser previamente executadas e concluídas
+antes do início da entrega dos bens e execução dos contratos, garantindo a imediata operabilidade da solução e
+mitigando o risco de ociosidade patrimonial:
+
+13.1. Adequações de Infraestrutura Elétrica, Hidráulica e Tecnológica
+
+   1. Quadro Elétrico e Cargas Dedicadas: A Seção de de Obras do HMAM deverá inspecionar e revisar os
+     disjuntores e cabeamentos dos quadros de distribuição de energia do Centro Cirúrgico, assegurando linhas
+     dedicadas e dimensionadas para absorver a potência das novas torres cirúrgicas.
+
+13.2. Adequações de Espaço Físico, Leiaute e Climatização
+
+   1. Desobstrução e Liberação de Áreas Assistenciais: As chefias das clínicas e setores requisitantes (SPAM, UTI,
+     Odontologia, Fisioterapia e Centro Cirúrgico) deverão providenciar a destinação, baixa patrimonial ou
+     remanejamento de móveis e equipamentos antigos que serão substituídos, liberando as áreas físicas para a
+     entrega dos novos bens.
+
+   2. Climatização de Salas Técnicas: Manutenção e aferição dos condicionadores de ar nas salas, garantindo faixas
+     contínuas de temperatura e umidade recomendadas pelos manuais dos fabricantes para a preservação de
+     placas eletrônicas sensíveis.
+
+13.3. Gestão e Fiscalização Contratual (Capacitação e Designação)
+
+   1. Designação Formal Prévia: Nos moldes do art. 7º e art. 117 da Lei nº 14.133/2021, o Ordenador de Despesas
+     (OD) designará formalmente, mediante Portaria interna, os Gestores e as Comissões de Fiscalização Técnica e
+     Administrativa setoriais, compostas por oficiais médicos, diretamente vinculados às áreas usuárias.
+
+   2. Alinhamento e Nivelamento Técnico pela FISC ADM: A Fiscalização Administrativa (Fisc Adm) realizará reunião
+     técnica de nivelamento com os agentes designados, orientando-os quanto:
+
+           Ao rito formal de Recebimento Provisório (conferência física de manuais, integridade de caixas,
+           acessórios de entrada e registros ANVISA/INMETRO);
+
+
+                                                                                                            18 de 21
+                Ao prazo de testes e emissão do Termo de Recebimento Definitivo (TRD);
+
+                Aos mecanismos de registro e abertura de chamados formais de garantia e assistência técnica pós-
+                venda.
+
+13.4. Rotinas de Patrimônio e Logística de Recepção
+
+     1. Recepção e Guarda Temporária: O Almoxarifado do HMAM deverá organizar doca desobstruída para descarga
+        de caminhões e área transitória de conferência protegida de intempéries climáticas.
+
+     2. Tombamento e Carga Patrimonial: Articulação com a Fiscalização Admininstrativa para que a gravação do
+        número de registro patrimonial (plaqueta/código de barras) e a transferência da carga para os chefes de seção
+        ocorram imediatamente após o recebimento definitivo, assegurando o controle contínuo dos bens da União.
+
+
+
+14. Possíveis Impactos Ambientais
+A equipe de planejamento avaliou os impactos ambientais potenciais decorrentes do fornecimento, uso e descarte
+dos itens que compõem a solução, considerando todas as etapas do seu ciclo de vida útil.
+
+A contratação equilibra as três dimensões da sustentabilidade — econômica, social e ambiental —, adotando
+requisitos técnicos suficientes para mitigar danos aos recursos naturais sem criar exigências impertinentes ou
+desproporcionais que onerem desmedidamente o erário ou restrinjam a competitividade na Guarnição de Manaus.
+
+14.1. Matriz de Impactos Ambientais e Ações Mitigadoras por Ciclo de Vida
+
+1. Transporte, entrega e embalagem: geração de resíduos de papelão, plástico, madeira e materiais de proteção.
+Medidas: priorizar embalagens recicláveis, reduzir materiais desnecessários e exigir destinação ambientalmente
+adequada dos resíduos de embalagem.
+
+2. Operação e eficiência energética: consumo de energia elétrica pelos equipamentos eletromédicos, sistemas de
+vídeo, computador e monitor. Medidas: observar as especificações de eficiência energética, desligar equipamentos
+quando não utilizados e seguir as orientações dos fabricantes.
+
+3. Operação e conservação de alimentos: o carro térmico deverá manter os compartimentos nas faixas de
+temperatura especificadas, com uso racional de energia e higienização conforme as normas sanitárias aplicáveis.
+
+4. Manutenção e descarte: geração eventual de resíduos eletroeletrônicos, cabos, componentes, baterias e
+acessórios substituídos. Medidas: exigir destinação ambientalmente adequada, observando a Política Nacional de
+Resíduos Sólidos e a logística reversa aplicável.
+
+5. Descarte final e fim de vida útil: bens permanentes inservíveis deverão seguir os procedimentos de desfazimento,
+alienação ou reciclagem previstos na regulamentação patrimonial da Administração Pública e do Exército Brasileiro.
+
+14.2. Integração ao Plano de Gerenciamento de Resíduos (PGRSS-HMAM)
+
+O Hospital Militar de Área de Manaus dispõe de Comissão de Gestão Ambiental formalmente instituída e Plano de
+Gerenciamento de Resíduos de Serviços de Saúde (PGRSS) atualizado periodicamente, além de manter contratos
+corporativos vigentes para coleta, transporte, esterilização térmica e disposição final ambientalmente adequada dos
+resíduos hospitalares dos Grupos A (biológicos), B (químicos) e E (perfurocortantes).
+
+A entrada em operação dos novos equipamentos não alterará a classificação dos resíduos já gerados na
+organização, sendo os consumíveis descartáveis (campos, mangueiras e seringas) integralmente absorvidos pelo
+fluxo sanitário ordinário já contratado e fiscalizado pela OMS.
+
+
+
+15. Declaração de Viabilidade
+Esta equipe de planejamento declara viável esta contratação.
+
+
+
+                                                                                                               19 de 21
+15.1. Justificativa da Viabilidade
+
+Após a análise dos elementos apresentados neste Estudo Técnico Preliminar, a equipe de planejamento declara
+viável a contratação pretendida, considerando que a solução proposta se mostra adequada ao atendimento da
+necessidade identificada pela Administração, estando alinhada ao interesse público e aos objetivos institucionais.
+
+A viabilidade da contratação fundamenta-se na avaliação da necessidade administrativa, dos requisitos técnicos
+estabelecidos, das alternativas disponíveis no mercado e dos aspectos relacionados à adequação e à economicidade
+da solução pretendida.
+
+Verifica-se que a contratação proposta apresenta condições técnicas e administrativas para atender à demanda
+identificada, contribuindo para a continuidade e a eficiência das atividades institucionais, bem como para o adequado
+desempenho das atribuições do Hospital Militar de Área de Manaus (HMAM).
+
+Dessa forma, considerando os elementos e as informações consolidados neste Estudo Técnico Preliminar, esta
+equipe de planejamento manifesta-se favoravelmente à continuidade do processo de contratação, declarando sua
+viabilidade, observadas as disposições legais e regulamentares aplicáveis.
+
+
+
+16. Responsáveis
+Todas as assinaturas eletrônicas seguem o horário oficial de Brasília e fundamentam-se no §3º do Art. 4º do Decreto nº 10.543, de 13 de novembro de
+2020.
+
+
+
+
+                                               MAIANA SILVA DE SOUZA MACHADO
+                                                         Membro da Equipe de Planejamento
+
+                                                   Assinou eletronicamente em 15/12/2026 às 12:29:05.
+
+
+
+
+                                              MICKAEL SAVIO OLIVEIRA BALDUINO
+                                                         Membro da Equipe de Planejamento
+
+                                                   Assinou eletronicamente em 15/12/2026 às 22:36:37.
+
+
+
+
+                                              BARBARA LUIZA CAVALCANTE LOPES
+                                                         Membro da Equipe de Planejamento
+
+                                                   Assinou eletronicamente em 15/12/2026 às 12:37:16.
+
+
+
+
+                                                                                                                                               20 de 21
+21 de 21
+
