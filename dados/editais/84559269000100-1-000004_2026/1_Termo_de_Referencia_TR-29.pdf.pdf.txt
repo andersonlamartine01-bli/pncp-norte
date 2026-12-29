@@ -1,0 +1,424 @@
+                                                                    ESTADO DE RONDÔNIA
+                                                                     PODER LEGISLATIVO
+                                                              PALÁCIO VEREADOR MANOEL RIBEIRO
+                                                              CÂMARA MUNICIPAL DE CORUMBIARA
+                                                               Termo de Referência n.º 029/2026
+
+     1. Fundamentação Legal
+
+                    A contratação do objeto deste Termo de Referência será realizada por meio de
+     procedimento licitatório, na forma de Dispensa de Licitação, pelo critério Menor Preço por Item, e
+     observará os preceitos de direito público, além dos dispositivos legais pertinentes, notadamente às normas
+     e procedimentos administrativos da Lei n.º 14.133/2021, bem como às condições estabelecidas neste
+     Termo de Referência, em conformidade com a autorização contida no Processo n.º 084/2026.
+
+     2. Do Objeto e Objetivos (Art. 6º, XXIII, alínea "a"; Art. 18, III; e Art. 40, § 1º, I da Lei Federal n.º
+     14.133/2021)
+
+                               2.1 - Do objeto
+
+                    Constitui objeto deste Termo de Referência a aquisição de materiais permanentes para a
+     Câmara Municipal de Corumbiara, compreendendo 1 (um) computador Workstation e 2 (dois) nobreaks
+     senoidais puros de 2.000 VA, conforme as características e especificações estabelecidas neste
+     documento.
+
+                               2.2 Dos Objetivos
+
+                      O objetivo da contratação é modernizar a infraestrutura de tecnologia da informação da
+     Câmara Municipal de Corumbiara, mediante a substituição do servidor antigo por um computador com
+     maior capacidade de processamento e armazenamento de dados.
+                      A aquisição dos nobreaks visa proteger os equipamentos de rede contra oscilações e
+     interrupções de energia elétrica, especialmente o switch responsável pela distribuição de internet ao setor
+     legislativo, localizado no pavimento inferior da Câmara.
+                      A aquisição busca garantir maior segurança das informações, disponibilidade dos serviços
+     tecnológicos e continuidade das atividades administrativas e legislativas.
+
+                               2.3 Especificações Técnicas do Objeto
+
+        Item       Especificação                                                                                     Unid   Qtde
+                  COMPUTADOR WORKSTATION.
+
+                             Processador — Intel Core i7-14700K ou equivalente ou superior, com
+                             gráficos integrados.
+                             Placa-mãe — LGA1700, DDR5, mínimo de 6 portas SATA 6 Gb/s e 2
+                             slots M.2 NVMe PCIe 4.0.
+                             Memória RAM — 32 GB.
+                             Placa de vídeo — NVIDIA RTX A1000, 8 GB GDDR6, ou equivalente ou
+                             superior.
+           1                                                                                                         UND     01
+                             Armazenamento — 2 SSDs M.2 NVMe PCIe 4.0 de 1 TB cada, com
+                             suporte a RAID 1.
+                             Refrigeração — Water cooler de 360 mm.
+                             Fonte — 750 W, PFC ativo, certificação 80 PLUS Gold ou superior.
+                             Gabinete — Compatível com a placa-mãe, water cooler de 360 mm e
+                             expansão de armazenamento.
+                             Sistema operacional — Windows Server 2025 Standard, 64 bit.
+
+                  Garantia: mínimo de 12 (doze) meses.
+           2      NOBREAK SENOIDAL DE ONDA PURA 2.000 VA                                                             UND     02
+
+
+
+                             Potência nominal mínima de 2.000 VA / 1.400 W;
+Termo de Referência - TR 29 de 17/12/2026, assinado na forma da Resolução nº 007/2020 (ID: 51744 e CRC: 8FF8777E).                 Pág: 1/7
+                             Onda senoidal pura, inclusive em modo bateria;
+                             Entrada bivolt/trivolt automática;
+                             Saída nominal de 115 V;
+                             Mínimo de 6 tomadas de saída no padrão brasileiro;
+                             Duas baterias internas seladas;
+                             Proteção contra sobrecarga, curto-circuito, sobretemperatura, subtensão
+                             e sobretensão;
+
+                  Garantia: mínimo de 12 (doze) meses.
+
+     3. Da garantia do objeto (Art. 40, § 1º, III a Lei Federal nº. 14.133/2021)
+
+                     A garantia abrangerá as obrigações previstas na Lei Federal n.º 8.078, de 11 de setembro
+     de 1990 (Código de Defesa do Consumidor), no que couber, e nas demais normas aplicáveis.
+                     A fornecedora será responsável por reparar, substituir ou repor, sem custo adicional para a
+     Câmara Municipal, os equipamentos entregues com defeito, danificados ou em desacordo com as
+     especificações deste Termo de Referência.
+     Identificada alguma irregularidade, a Administração comunicará formalmente a fornecedora, que deverá
+     sanar o vício no prazo máximo de 30 (trinta) dias, observadas as disposições legais aplicáveis.
+                     O computador Workstation e os nobreaks senoidais puros de 2.000 VA deverão possuir
+     garantia mínima de 12 (doze) meses, contados do recebimento definitivo dos respectivos equipamentos.
+                     A garantia deverá abranger peças, componentes, mão de obra e eventuais despesas de
+     transporte necessárias ao atendimento, sem ônus adicional para a Câmara Municipal de Corumbiara.
+     Poderão ser oferecidos prazos superiores de garantia, sem custo adicional para a Administração.
+                     Em caso de substituição, o equipamento deverá possuir especificações técnicas iguais ou
+     superiores às exigidas, mediante aprovação prévia da Administração e sem custo adicional.
+
+     4. Justificativa e Necessidade da Aquisição (Art. 18, I da Lei Federal nº 14.133/2021)
+
+                               4.1 Justificativa
+
+                      A aquisição de 1 (um) computador Workstation e 2 (dois) nobreaks senoidais puros de
+     2.000 VA visa modernizar a infraestrutura de tecnologia da informação da Câmara Municipal de
+     Corumbiara.
+                      O servidor atualmente utilizado pela Câmara possui mais de 10 (dez) anos de uso e já não
+     recebe atualizações, comprometendo a segurança das informações, o desempenho e a confiabilidade dos
+     serviços institucionais.
+                      A Workstation proporcionará maior capacidade de processamento e armazenamento de
+     dados. Os nobreaks contribuirão para a proteção elétrica dos equipamentos de rede, especialmente do
+     switch responsável pela distribuição de internet ao setor legislativo.
+
+                               4.2 Da Necessidade da Aquisição
+
+                      A aquisição é necessária para substituir o servidor antigo, proporcionar maior segurança ao
+     armazenamento e compartilhamento de arquivos institucionais e melhorar a continuidade dos serviços
+     administrativos e legislativos.
+                      Os nobreaks serão destinados à proteção dos equipamentos de rede, permitindo seu
+     funcionamento temporário durante interrupções no fornecimento de energia elétrica.
+                      A contratação está planejada para ocorrer por dispensa de licitação, nos termos do art.
+     75, inciso II, da Lei Federal n.º 14.133/2021, considerando o valor preliminar estimado de R$ 40.949,99
+     (quarenta mil, novecentos e quarenta e nove reais e noventa e nove centavos).
+     O enquadramento fica condicionado à confirmação dos preços conforme as especificações do DFD e à
+     verificação dos demais requisitos legais aplicáveis.
+
+     5. Justificativa da Quantidade Estimada
+
+                     A estimativa das quantidades considera a necessidade de modernizar a infraestrutura
+     tecnológica da Câmara Municipal de Corumbiara, prevendo a aquisição de 1 (um) computador Workstation
+     e 2 (dois) nobreaks senoidais puros de 2.000 VA.
+                     A quantidade de 1 (um) computador Workstation destina-se à substituição do servidor
+     antigo, que possui mais de 10 (dez) anos de uso, atendendo às necessidades de processamento,
+
+Termo de Referência - TR 29 de 17/12/2026, assinado na forma da Resolução nº 007/2020 (ID: 51744 e CRC: 8FF8777E).   Pág: 2/7
+     armazenamento e compartilhamento de dados institucionais.
+                    Os 2 (dois) nobreaks serão destinados à proteção elétrica dos equipamentos de rede,
+     especialmente do switch responsável pela distribuição de internet ao setor legislativo, contribuindo para a
+     continuidade temporária dos serviços durante interrupções de energia elétrica.
+                    Assim, as quantidades foram definidas conforme descrito no Item 2.3 deste Termo de
+     Referência.
+
+     6. Do Estudo Técnico
+
+                               Consta nos autos Estudo Técnico Preliminar - ETP 32 de 16/12/2026 (ID 51717).
+
+     7. Da Classificação do Item (Art. 6º, XIII da Lei Federal nº 14.133/21)
+
+                     Os itens que integram o objeto deste Termo de Referência são classificados como bens
+     comuns, uma vez que seus padrões de desempenho e qualidade podem ser objetivamente definidos
+     neste documento por meio de especificações usuais de mercado, conforme o art. 6º, inciso XIII, da Lei
+     Federal n.º 14.133/2021.
+
+     8. Dotação Orçamentária (Art. 6º, XXIII, Alínea "J" da Lei Federal nº 14.133/21)
+
+                    A programação orçamentária para cobertura das despesas decorrentes do presente Termo
+     de Referência correrá por conta da dotação consignada no Orçamento da Câmara Municipal para o
+     exercício de 2026 na Fonte de Recurso: 1 - Recursos do Exercício Corrente, Órgão responsável -
+     Câmara Municipal, Função: 01 - Legislativa, Subfunção: 031 - Ação Legislativa, Programa
+     - 0001 - Legislativo Democrático, Projeto/Atividade - 2001 - Manutenção e Apoio aos Serviços
+     Administrativos da Câmara Municipal, Elemento de Despesa: 4.4.90.52.00 - Equipamentos e Material
+     Permanente.
+
+     9. Da Entrega e do Prazo (Arts. 6º, X; 40, §1º, II; 95 da Lei Federal nº 14.133/2021)
+
+                               9.1 - Da Entrega
+
+                   O computador Workstation e os 2 (dois) nobreaks senoidais puros de 2.000 VA deverão ser
+     entregues na Avenida Itália C. Franco, n.º 2018, Bairro Centro, Corumbiara – RO, no horário das 7h às
+     13h, mediante agendamento prévio.
+                   O computador Workstation deverá ser entregue devidamente montado, testado e em pleno
+     funcionamento, com o Windows Server 2025 Standard instalado e ativado. Todos os equipamentos
+     deverão acompanhar os cabos e acessórios necessários ao funcionamento.
+
+                               9.2 - Do Prazo
+
+                   O prazo para entrega dos bens será de até 60 (sessenta) dias corridos, contados da
+     emissão da nota de empenho.
+                   O fornecimento será realizado em parcela única.
+
+
+     10. Do Recebimento e Certificação dos Materiais (Art. 140, II da Lei Federal nº 14.133/2021)
+
+                   Os bens deste Termo de Referência serão recebidos por comissão designada para esse
+     fim, observadas as disposições do art. 140, inciso II, alíneas “a” e “b”, da Lei Federal n.º 14.133/2021. A
+     fornecedora deverá entregá-los no prazo estabelecido neste documento.
+                   O recebimento ocorrerá da seguinte forma
+
+               Provisório — no ato da entrega, para posterior verificação da conformidade dos equipamentos com
+               as especificações deste Termo de Referência, a ser realizada em até 5 (cinco) dias;
+               Definitivo — após a conferência da qualidade, quantidade e funcionamento dos equipamentos,
+               mediante termo detalhado de recebimento, em até 5 (cinco) dias após a conclusão da verificação.
+
+                     A conferência deverá contemplar as especificações técnicas do computador Workstation, a
+     instalação e ativação do Windows Server 2025 Standard, bem como a potência, a forma de onda senoidal
+     pura e as demais características dos nobreaks de 2.000 VA.
+Termo de Referência - TR 29 de 17/12/2026, assinado na forma da Resolução nº 007/2020 (ID: 51744 e CRC: 8FF8777E).   Pág: 3/7
+                    Caso sejam constatadas divergências ou desconformidades, a comissão comunicará
+     formalmente à fornecedora os motivos da recusa e solicitará a substituição dos bens, sem ônus para a
+     Administração, no prazo máximo de 5 (cinco) dias úteis, contados da notificação.
+                    Se a substituição não ocorrer no prazo indicado, será dada ciência ao gestor responsável
+     para as providências cabíveis e, se for o caso, instauração de processo administrativo para apuração de
+     responsabilidade e aplicação das sanções previstas neste Termo de Referência e na Lei Federal n.º
+     14.133/2021.
+
+     11. Das Condições de Pagamento (Art. 141, inciso I, da Lei Federal n.º 14.133/2021.
+
+                     O pagamento será efetuado em parcela única, no prazo de até 30 (trinta) dias, após o
+     recebimento definitivo dos bens e a apresentação da respectiva nota fiscal, devidamente conferida e
+     atestada pela comissão designada. Será observada a ordem cronológica de pagamento, conforme a fonte
+     de recursos e a categoria de fornecimento de bens.
+                     Se houver erro ou irregularidade na nota fiscal, o documento será devolvido à fornecedora
+     para correção, e o prazo para pagamento será contado a partir da reapresentação da nota fiscal corrigida e
+     devidamente atestada.
+                     Serão realizadas as retenções tributárias legalmente cabíveis, conforme a legislação
+     aplicável, especialmente o Decreto Municipal n.º 108, de 6 de setembro de 2023, e a Instrução Normativa
+     RFB n.º 1.234/2012, no que couber, e suas alterações posteriores. Quando houver retenção de Imposto de
+     Renda Retido na Fonte (IRRF), a nota fiscal deverá apresentar o destaque correspondente. Fornecedores
+     optantes pelo Simples Nacional, inclusive Microempreendedores Individuais (MEI), deverão apresentar a
+     documentação comprobatória de seu enquadramento para a aplicação da dispensa de retenção, quando
+     legalmente cabível.
+                     Para fins de pagamento, deverão ser apresentadas as certidões de regularidade fiscal e
+     trabalhista exigíveis, incluindo as relativas à Receita Federal, às Fazendas Estadual e Municipal, ao FGTS
+     e aos débitos trabalhistas, quando aplicável.
+                     Considerar-se-á como data do pagamento a data de emissão da respectiva ordem
+     bancária.
+
+     12. Da Estimativa da Despesa
+
+                    O valor estimado da contratação é de R$ 40.949,99 (quarenta mil, novecentos e
+     quarenta e nove reais e noventa e nove centavos), conforme demonstrado no item 8 - Estimativa do
+     Valor da Contratação, do Estudo Técnico Preliminar - ETP 32 de 16/12/2026 (ID 51717).
+
+     13. Da Referência de Preços
+
+                   O orçamento estimado foi obtido através de Cotação Prévia em empresa especializada no
+     fornecimento do material/equipamento.
+
+     14. Planilha Estimada de Custos
+
+                    Os custos totais aproximados são os apresentados no Item 7 do Estudo Técnico Preliminar
+     - ETP 32 de 16/12/2026 (ID 51717) deste processo, não sendo necessária a apresentação de planilha para
+     maiores detalhes.
+
+     15. Da Proposta de Preços
+
+                   As propostas deverão ser apresentadas de forma clara e objetiva, em conformidade com
+     este Termo de Referência, e conter todos os elementos que influenciem o valor final da aquisição, incluindo
+
+               Os preços unitários e totais de cada item, bem como o valor global da proposta;
+               A descrição dos bens ofertados, com indicação de marca e modelo, quando houver, e informações
+               suficientes para verificar o atendimento às especificações técnicas exigidas;
+               Todos os custos envolvidos no fornecimento, incluindo tributos, frete e demais despesas necessárias
+               à entrega dos equipamentos na Câmara Municipal de Corumbiara.
+
+                  A proposta poderá ser acompanhada de folder, prospecto, catálogo ou ficha técnica dos
+     equipamentos ofertados para comprovação do atendimento às especificações técnicas deste Termo de
+     Referência.
+
+Termo de Referência - TR 29 de 17/12/2026, assinado na forma da Resolução nº 007/2020 (ID: 51744 e CRC: 8FF8777E).   Pág: 4/7
+                  A apresentação da proposta implica o compromisso do proponente de fornecer os
+     equipamentos em conformidade com as condições e especificações estabelecidas neste Termo de
+     Referência.
+
+     16. Do Critério de Julgamento
+
+                    O critério de julgamento adotado será o Menor Preço por Item, observadas as exigências
+     contidas neste Termo de Referência e seu Anexos quanto às especificações do objeto.
+
+     17. Subcontratação Cessão e/ou Transferência
+
+                               É vedada a subcontratação, cessão e/ou transferência total ou parcial do objeto deste
+     termo.
+
+     18. Dos Critérios de Sustentabilidade
+
+                       A Câmara Municipal de Corumbiara apoia a adoção de práticas de sustentabilidade
+     ambiental nas contratações públicas. A aquisição do computador e dos nobreaks deverá considerar a
+     eficiência energética, a durabilidade e a qualidade dos equipamentos, contribuindo para a redução do
+     consumo de energia elétrica e da geração de resíduos.
+                       Deverão ser observadas, quando aplicáveis, as práticas de destinação ambientalmente
+     adequada das embalagens, dos equipamentos eletrônicos e das baterias dos nobreaks ao final de sua vida
+     útil, inclusive por meio de sistemas de logística reversa, conforme a legislação vigente.
+
+     19. Das Penalidade e Sanções Administrativas (Arts. 25 e 156 da Lei Federal nº 14.133/2021)
+
+                     O fornecedor que praticar infrações administrativas previstas no art. 155 da Lei Federal n.º
+     14.133/2021, como deixar de entregar o computador ou os nobreaks, atrasar injustificadamente o
+     fornecimento, não manter a proposta sem motivo justificado, apresentar documentação ou declaração
+     falsa, fraudar ou comportar-se de modo inidôneo, estará sujeito às sanções previstas no art. 156 da mesma
+     Lei, assegurados o contraditório e a ampla defesa.
+     Conforme a natureza e a gravidade da infração, poderão ser aplicadas as seguintes sanções.
+
+               Advertência, nos casos de inexecução parcial do contrato que não justifiquem penalidade mais
+               grave;
+               Multa de 0,5% (cinco décimos por cento) a 10% (dez por cento) sobre o valor do contrato,
+               observadas a gravidade da infração e as condições estabelecidas no instrumento da contratação;
+               Impedimento de licitar e contratar no âmbito da Administração Pública direta e indireta do
+               Município de Corumbiara, pelo prazo máximo de 3 (três) anos, nas hipóteses previstas em lei;
+               Declaração de inidoneidade para licitar ou contratar com a Administração Pública direta e indireta
+               de todos os entes federativos, pelo prazo mínimo de 3 (três) anos e máximo de 6 (seis) anos, nas
+               hipóteses previstas em lei.
+
+                    Na aplicação das sanções, serão consideradas a natureza e a gravidade da infração, as
+     peculiaridades do caso concreto, as circunstâncias agravantes ou atenuantes, os danos causados à
+     Administração e os demais critérios previstos no art. 156, § 1º, da Lei Federal n.º 14.133/2021.
+                    A multa poderá ser aplicada cumulativamente com as demais sanções, conforme a
+     legislação vigente, e descontada dos valores eventualmente devidos ao fornecedor ou cobrada pelos
+     meios legais cabíveis.
+                    A aplicação de sanção não afasta a obrigação de reparar integralmente os danos causados
+     à Administração Pública, nem impede a apuração de responsabilidades nas esferas civil e criminal, quando
+     cabível.
+
+     20. Da Habilitação
+
+                      A habilitação dos fornecedores será realizada de acordo com os arts. 62 e seguintes e o art.
+     72, inciso V, da Lei Federal n.º 14.133/2021.
+                      Considerando que o objeto consiste na aquisição de 1 (um) computador e 2 (dois)
+     nobreaks, classificados como bens comuns, as exigências documentais serão proporcionais e limitadas ao
+     necessário para comprovar a habilitação jurídica e a regularidade fiscal, social e trabalhista do fornecedor
+     selecionado, observadas as disposições legais aplicáveis.
+
+Termo de Referência - TR 29 de 17/12/2026, assinado na forma da Resolução nº 007/2020 (ID: 51744 e CRC: 8FF8777E).   Pág: 5/7
+                    A comprovação da regularidade fiscal e trabalhista compreenderá, conforme aplicável, a
+     inscrição no CNPJ, a regularidade perante as Fazendas Federal, Estadual e Municipal, o FGTS e a Justiça
+     do Trabalho, bem como as demais comprovações legalmente exigíveis.
+                    A documentação poderá ser verificada por meio de consultas aos sistemas oficiais,
+     observadas as hipóteses legais de dispensa total ou parcial de documentos de habilitação.
+
+     21. Das Obrigações
+
+                               21.1 Da Contratada
+
+                               Além das obrigações previstas em lei, o fornecedor selecionado na Dispensa de Licitação
+     deverá:
+
+     a. Entregar 1 (um) computador e 2 (dois) nobreaks, em conformidade com as especificações técnicas e
+     quantidades deste Termo de Referência e da proposta apresentada, dentro do prazo estabelecido;
+     b. Fornecer os equipamentos novos, de primeiro uso, em perfeitas condições de funcionamento,
+     acompanhados dos respectivos acessórios e manuais;
+     c. Garantir que os nobreaks fornecidos possuam saída de onda senoidal pura, conforme as especificações
+     deste Termo de Referência, não sendo admitidos modelos com onda senoidal aproximada, simulada ou
+     semissenoidal;
+     d. Substituir, no prazo máximo de 5 (cinco) dias úteis, os equipamentos que apresentarem defeitos, danos
+     ou divergências em relação às especificações, sem custo adicional para a Administração;
+     e. Responsabilizar-se pela qualidade dos equipamentos fornecidos, cabendo à Administração rejeitar
+     aqueles que não estiverem em conformidade com este Termo de Referência;
+     f. Comunicar por escrito à Câmara Municipal, com antecedência mínima de 48 (quarenta e oito) horas, os
+     motivos que possam impedir o cumprimento do prazo de entrega;
+     g. Fornecer os equipamentos pelos preços, nas condições e nos prazos estabelecidos na proposta;
+     h. Arcar com as despesas diretas e indiretas necessárias ao fornecimento, incluindo frete, tributos e demais
+     encargos, sem ônus adicional para a Administração;
+     i. Responsabilizar-se pelos danos que causar à Administração ou a terceiros em decorrência do
+     fornecimento dos equipamentos;
+     j. Prestar à Câmara Municipal as informações necessárias sobre os equipamentos fornecidos e comunicar
+     eventuais dificuldades relacionadas à entrega;
+     k. Cumprir as condições de garantia dos equipamentos, conforme estabelecido neste Termo de Referência.
+
+                               21.2 Do Órgão Requerente
+
+     São obrigações do órgão requerente:
+
+     a. Acompanhar e receber os equipamentos, verificando sua conformidade com as especificações técnicas
+     e quantidades deste Termo de Referência;
+     b. Rejeitar, no todo ou em parte, os equipamentos que não atenderem às especificações estabelecidas;
+     c. Verificar, no recebimento, o atendimento às características técnicas exigidas para o computador e os
+     nobreaks, inclusive a comprovação de saída de onda senoidal pura dos nobreaks;
+     d. Atestar o recebimento definitivo dos equipamentos em conformidade com este Termo de Referência;
+     e. Comunicar formalmente à contratada eventuais irregularidades ou desconformidades constatadas no
+     fornecimento;
+     f. Efetuar o pagamento ao fornecedor de acordo com os preços, prazos e condições estabelecidos neste
+     Termo de Referência.
+
+     22. Da Justificativa da Contratação Direta por Dispensa de Licitação
+
+                     A contratação será realizada por Dispensa de Licitação, com fundamento no art. 75, inciso
+     II, da Lei Federal n.º 14.133/2021, por se tratar de aquisição cujo valor estimado é inferior ao limite legal
+     vigente para compras.
+                     O valor estimado da aquisição de 1 (um) computador e 2 (dois) nobreaks, com base na
+     média dos preços da pesquisa de mercado, é de R$ 40.949,99 (quarenta mil, novecentos e quarenta e
+     nove reais e noventa e nove centavos), inferior ao limite de R$ 65.492,11 (sessenta e cinco mil,
+     quatrocentos e noventa e dois reais e onze centavos), atualizado para o exercício de 2026 pelo Decreto
+     Federal n.º 12.807/2025.
+                     Para fins de aferição do limite legal, será observado o somatório das despesas realizadas
+     pela unidade gestora no exercício financeiro com objetos de mesma natureza, conforme o § 1º do art. 75
+     da Lei Federal n.º 14.133/2021, de modo a evitar o fracionamento indevido de despesas.
+Termo de Referência - TR 29 de 17/12/2026, assinado na forma da Resolução nº 007/2020 (ID: 51744 e CRC: 8FF8777E).   Pág: 6/7
+     23. Dos Casos Omissos
+
+                      As omissões, dúvidas e casos não previstos no presente Termo de Referência, serão
+     dirimidos aplicando-se as regras da Lei Federal nº 14.133/2021, bem como os demais ordenamentos
+     jurídicos correlatos, levando-se sempre em consideração os princípios que regem a Administração Pública.
+
+     24. Do Foro
+
+                      As partes elegem o foro da Comarca de Cerejeiras/RO, com expressa renúncia de qualquer
+     outro, para dirimir os possíveis litígios que decorram do presente procedimento.
+
+     25. Anexos
+
+                               - Documento de Formalização da Demanda - DFD 32 de 16/12/2026 (ID 51691):
+                               - Cotação Prévia de 16/12/2026 (ID 51705);
+                               - Estudo Técnico Preliminar - ETP 32 de 16/12/2026 (ID 51717).
+
+                                                                                                                     Corumbiara - RO, data e hora do sistema.
+
+
+                        Elaborado por:                                              Conferido por:                           Ordenador de Despesas:
+                 ABNER PAULO DE SOUZA                                              RONEI DA SILVA                          SOLON PEREIRA DE SOUZA
+                Agente de Contração/Pregoeiro                                       Diretor Geral                                  Presidente
+                        Matrícula 993                                              Matricula 13811-2                            Matricula 1008-2
+
+
+
+
+             Câmara Municipal de Corumbiara. Av. Itália C. Franco, n 2018, Centro, Corumbiara RO. CEP: 76.995-000. Tel.: (69) 3343-2367.
+                                 Documento assinado eletronicamente por Solon Pereira de Souza, Vereador Presidente, em
+                                 17/12/2026 às 11:25, horário de Corumbiara/RO, com fulcro no art. 18 da Resolução nº 007 de
+                                 15/12/2020.
+                                 Documento assinado eletronicamente por Ronei da Silva, DIRETOR GERAL, em 17/12/2026 às
+                                 11:26, horário de Corumbiara/RO, com fulcro no art. 18 da Resolução nº 007 de 15/12/2020.
+
+
+                  A autenticidade deste documento pode ser conferida no site eproc.corumbiara.ro.leg.br:5659, informando o
+                  ID 51744 e o código verificador 8FF8777E.
+
+     Referência: Processo nº 1-84/2026.                                                                                                      Docto ID: 51744 v1
+
+
+
+
+Termo de Referência - TR 29 de 17/12/2026, assinado na forma da Resolução nº 007/2020 (ID: 51744 e CRC: 8FF8777E).                                                Pág: 7/7
+

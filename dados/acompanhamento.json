@@ -637,7 +637,7 @@
   "cnpj": "84008440000185",
   "ano": 2027,
   "seq": 6,
-  "encerramento": "2027-01-07T10:00:00"
+  "encerramento": "2027-01-11T10:00:00"
  },
  {
   "controle": "00394502000144-1-018600/2026",
@@ -694,5 +694,37 @@
   "ano": 2026,
   "seq": 143,
   "encerramento": "2027-01-08T13:00:00"
+ },
+ {
+  "controle": "00697295006057-1-000068/2026",
+  "nome": "SECRETARIA DE ESTADO DA SAUDE - SUSAM RDL 070/2026",
+  "cnpj": "00697295006057",
+  "ano": 2026,
+  "seq": 68,
+  "encerramento": "9999"
+ },
+ {
+  "controle": "01072076000195-1-000127/2026",
+  "nome": "DEFENSORIA PUBLICA DO ESTADO DE RONDONIA 36/2026",
+  "cnpj": "01072076000195",
+  "ano": 2026,
+  "seq": 127,
+  "encerramento": "2027-01-15T09:00:00"
+ },
+ {
+  "controle": "84559269000100-1-000004/2026",
+  "nome": "CAMARA MUNICIPAL DE CORUMBIARA 5/2026",
+  "cnpj": "84559269000100",
+  "ano": 2026,
+  "seq": 4,
+  "encerramento": "9999"
+ },
+ {
+  "controle": "04394805000118-1-000247/2026",
+  "nome": "MUNICIPIO DE ROLIM DE MOURA 98/2026",
+  "cnpj": "04394805000118",
+  "ano": 2026,
+  "seq": 247,
+  "encerramento": "2027-01-18T09:00:00"
  }
 ]

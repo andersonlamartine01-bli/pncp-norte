@@ -1,0 +1,114 @@
+===== Errata-do_Termo_de_Referencia (4).pdf =====
+                               PREFEITURA MUNICIPAL DE RIO CRESPO
+                                             Estado de Rondônia
+                                      Lei de Criação N.º 376 -13/02/92
+                                 Secretaria Municipal de Saúde e Saneamento
+                             Rua Ermelindo Milani,1293 Setor 04 CEP 76.863.000
+
+                                ERRATA AO TERMO DE REFERÊNCIA
+          PREGÃO ELETRÔNICO Nº 025/2026
+          PROCESSO ADMINISTRATIVO Nº 1096/2026
+          A Prefeitura Municipal de Rio Crespo/RO, por intermédio da Secretaria Municipal de
+          Saúde, torna pública a presente ERRATA ao Termo de Referência (ID 208725),
+          integrante do Anexo I do Edital do Pregão Eletrônico nº 025/2026, cujo objeto consiste
+          na aquisição de materiais permanentes e equipamentos destinados ao fortalecimento da
+          infraestrutura física, tecnológica, laboratorial e de apoio do HPP – Hospital de Pequeno
+          Porte Elias de Oliveira Lima (CNES 7177739).
+          A presente errata tem por finalidade corrigir erro material identificado na transposição
+          dos valores unitários e totais estimados dos itens 08 e 09, adequando-os aos valores
+          efetivamente apurados na pesquisa de preços constante nos autos do processo
+          administrativo.
+          1. DA RETIFICAÇÃO
+          No tópico 2 – DESCRIÇÃO DETALHADA DOS ITENS, do Termo de Referência:
+
+
+          ONDE SE LÊ:
+           Item Descrição                          Qtd. Valor unitário       Valor total
+           08      Impressora laser                01     R$ 4.909,80        R$ 4.909,80
+           09      Impressora multifuncional laser 01     R$ 2.806,33        R$ 2.806,33
+
+
+          LEIA-SE:
+           Item Descrição                          Qtd. Valor unitário       Valor total
+           08      Impressora laser                01     R$ 2.806,33        R$ 2.806,33
+           09      Impressora multifuncional laser 01     R$ 4.909,80        R$ 4.909,80
+
+
+          2. DA JUSTIFICATIVA
+          A retificação decorre exclusivamente de erro material na inversão dos valores estimados
+          dos referidos itens, conforme constatado mediante conferência dos relatórios individuais
+          de pesquisa de preços e do Resultado da Cotação nº 00331/2026 (ID 205698).
+
+
+
+
+ID: 216225 e CRC: 98AD5792
+                               PREFEITURA MUNICIPAL DE RIO CRESPO
+                                             Estado de Rondônia
+                                      Lei de Criação N.º 376 -13/02/92
+                                 Secretaria Municipal de Saúde e Saneamento
+                             Rua Ermelindo Milani,1293 Setor 04 CEP 76.863.000
+
+          Ressalta-se que os valores cadastrados na plataforma LICITANET encontram-se
+          corretos e em conformidade com a pesquisa de preços realizada, não sendo necessária
+          sua alteração.
+
+
+          3. DAS DISPOSIÇÕES FINAIS
+          A presente retificação não implica alteração do objeto, das especificações técnicas, dos
+          quantitativos ou do valor global estimado da contratação, que permanece em R$
+          71.113,01 (setenta e um mil, cento e treze reais e um centavo).
+          Permanecem inalteradas as demais disposições do Termo de Referência.
+          A presente errata passa a integrar o Termo de Referência e o instrumento convocatório
+          para todos os efeitos legais.
+                                                         Rio Crespo/RO, 28 de dezembro de 2026.
+
+
+
+
+ID: 216225 e CRC: 98AD5792
+                 Município de Rio Crespo
+                 63.761.977/0001-41
+                 Av. Joaquim Pedro Sobrinho
+                 www.riocrespo.ro.gov.br
+
+                                      FICHA CADASTRAL DO DOCUMENTO ELETRÔNICO
+
+Tipo do Documento                                                        Identificação/Número                          Data
+Errata                                                                   do Termo de Referência                        28/12/2026
+
+ ID:           216225                                                                                   Processo         Documento
+
+ CRC:          98AD5792
+ Processo:     1-1096/2026
+ Usuário:      AMANDA GABRIELLY SOUZA RETAMERO LIMA
+ Criação:      28/12/2026 12:58:08       Finalização: 28/12/2026 13:00:04
+
+MD5:           0E16944B8D03F1372A37E4DEF9037744
+SHA256:        2B56868B7E5DA2C46471CAA70783368BE982A8AB4C583C1123E566BEFD6E1424
+
+Súmula/Objeto:
+Termo de Referência
+
+
+                                                             INTERESSADOS
+ADELAIDE DOS SANTOS                                                                                                28/12/2026 12:58:08
+
+                                                                   ASSUNTOS
+AQUISIÇÃO DE MATERIAIS LABORATORIAIS                                                                               28/12/2026 12:58:08
+
+                                                     ASSINATURAS ELETRÔNICAS
+
+                ADELAIDE DOS SANTOS                                   SECRETARIA DE SAUDE DE SANEAMENTO            28/12/2026 13:30:00
+
+
+Assinado na forma do Lei Municipal nº 941/2021.
+
+A autenticidade deste documento pode ser conferida através do QRCode acima ou ainda através do site transparencia.riocrespo.ro.gov.br
+informando o ID 216225 e o CRC 98AD5792.
+
+
+
+
+DigProc - Gestão Integrada de Documentos e Processos Eletrônicos                                                              Página 1.
+
