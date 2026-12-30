@@ -1,0 +1,206 @@
+                                              SERVIÇO PÚBLICO FEDERAL
+                                               MINISTÉRIO DA EDUCAÇÃO
+                              SECRETARIA DE EDUCAÇÃO PROFISSIONAL E TECNOLÓGICA
+                            INSTITUTO FEDERAL DE EDUCAÇÃO, CIÊNCIA E TECNOLOGIA DO
+                                                       AMAZONAS
+                                               CAMPUS MANAUS CENTRO
+                                DEPARTAMENTO DE ADMINISTRAÇÃO E PLANEJAMENTO
+                                   E-mail: compras@ifam.edu.br / atas.srp.cmc@ifam.edu.br
+                                                   Fone: (92) 3621-6790
+                                  CNPJ: 10.792.928/0005-33 Responsável: ISRAEL DE SOUSA SARMENTO Matrícula: 1794572
+                                          Telefone: (68) 99972-0485 Departamento: Coordenação de Compras e Serviços
+
+Equipe de Atuação em Cotação:
+
+Nome                                                   Matrícula                    Departamento                                                                   Telefone
+
+Israel de Souza Sarmento                               1794572                      Coordenação de Compras e Serviços                                              (92) 3621-6790
+
+
+
+
+Relatório de Cotação: AQUISIÇÃO DE NOBREAK PARA O DATA CENTER DO CMC
+
+                                                Pesquisa realizada entre 30/07/2026 12:24:18 e 06/08/2026 11:22:45
+
+                                              Relatório gerado no dia 06/08/2026 11:28:49        (IP: 2804:3868:f2ea:4200:5958:be10:ea71:a58f)
+
+
+
+
+Em conformidade com a Instrução Normativa Nº 65 de 07 de Julho de 2021 (Lei nº 14.133).
+
+
+
+Método Matemático Aplicado: Média Aritmética dos preços obtidos - Preço calculado com base na média aritmética de todos os preços selecionados pelo
+usuário para aquele determinado Item.
+Conforme Instrução Normativa Nº 65 de 07 de Julho de 2021 (Lei nº 14.133), no Artigo 3º, "A pesquisa de preços será materializada em documento que conterá: INC V-Método matemático aplicado para a
+definição do valor estimado."
+
+
+
+Item 1: Nobreak de 15 Kva
+
+
+       PREÇOS /                  QUANTIDADE                         PREÇO                       PERCENTUAL                     PREÇO EST.                 % VALOR                  TOTAL
+    PROPOSTAS                                                    ESTIMADO                                                     CALCULADO                    GLOBAL
+          2/2                           2                      R$ 30.700,00 (un)                         -                      R$ 30.700,00                  100%              R$ 61.400,00
+
+     Preço Compras                                                                                                                                               Data
+                                Órgão Público                                                                                           Identificação                                     Preço
+     Governamentais                                                                                                                                              Licitação
+
+     1                          CONSORCIO INTERMUNICIPAL BRASIL CENTRAL/GO / 54438 - CONSORCIO                                          18443577000133-          12/05/2026       R$ 27.400,00
+                                INTERFEDERATIVO AUTARQUICO BRASIL CENTRAL (CIABC/GO)                                                    1-000004/2026
+
+     2                          FUNDACAO DE HEMATOLOGIA E HEMOTERAPIA DA BAHIA / 19700 -                                                34306340000167-          12/05/2026       R$ 34.000,00
+                                FUNDAÇÃO DE HEMATOLOGIA E HEMOTERAPIA DA BAHIA                                                          1-000027/2026
+
+     Valor Unitário                                                                                                                                                               R$ 30.700,00
+                                                                          Mediana dos Preços Obtidos: R$ 30.700,00                        Média dos Preços Obtidos: R$ 30.700,00
+
+
+
+
+                                                                                                                                                   Valor Global:                  R$ 61.400,00
+
+
+
+
+            Relatório gerado no dia 06/08/2026 11:28:49 (IP: 2804:3868:f2ea:4200:5958:be10:ea71:a58f)
+            Código Validação: LwUxX7PCRQQclBvPbBa6v0qsxoJwcJ3Tgs0ZxVh%2bvJoqHU8nPtm6WA%3d%3d
+            http://www.bancodeprecos.com.br/CertificadoAutenticidade?token=LwUxX7PCRQQclBvPbBa6v0qsxoJwcJ3Tgs0ZxVh%252bvJoqHU8nPtm6WA%253d%253d                                    1/5
+                                                                                   2.0
+Valor do item em relação ao total                                                        Quantidade de
+                                                                                         Quantidade de preços
+                                                                                                       preços por
+                                                                                                              por item
+                                                                                                                  item
+
+  1) Nobreak de 15...                                                              1.5
+
+
+                                                                                   1.0
+                                        100%
+                                                                                   0.5
+
+
+                                                                                   0.0
+                                                                                                                         Item 1
+
+
+
+
+             Relatório gerado no dia 06/08/2026 11:28:49 (IP: 2804:3868:f2ea:4200:5958:be10:ea71:a58f)
+             Código Validação: LwUxX7PCRQQclBvPbBa6v0qsxoJwcJ3Tgs0ZxVh%2bvJoqHU8nPtm6WA%3d%3d
+             http://www.bancodeprecos.com.br/CertificadoAutenticidade?token=LwUxX7PCRQQclBvPbBa6v0qsxoJwcJ3Tgs0ZxVh%252bvJoqHU8nPtm6WA%253d%253d   2/5
+                                                                        Detalhamento dos Itens
+
+Item 1: Nobreak de 15 Kva
+
+   Preço Estimado: R$ 30.700,00 (un)                  Percentual: -     Preço Estimado Calculado: R$ 30.700,00                Média dos Preços Obtidos: R$ 30.700,00
+
+
+JUSTIFICATIVA (MENOS DE 3 PREÇOS): Produto é MUITO ESPECÍFICO para a especificação do objeto que informei.
+Conforme Instrução Normativa Nº 65 de 07 de Julho de 2021 (Lei nº 14.133), no Artigo 6 º § 5º, "Excepcionalmente, será admitida a determinação de preço estimado com base em menos
+de três preços, desde que devidamente justificada nos autos pelo gestor responsável e aprovado pela autoridade competente."
+
+
+
+Quantidade                                              Descrição                                                                  Observação
+
+2 Unidades                                              Nobreak de 15 Kva
+
+
+             Preço (Compras Governamentais) 1: Mediana das Propostas Finais                                                                                              R$ 27.400,00
+             Inc. I Art. 5º da IN 65 de 07 de Julho de 2021 (Lei nº 14.133)
+
+             Filtros Utilizados: Periodo: 07/02/2026 à 06/08/2026; Palavra Chave: Nobreak mínimo de 15 Kva; Apenas Materiais; Operador: IgualQtdFornecedor:
+                 Órgão: CONSORCIO INTERMUNICIPAL BRASIL CENTRAL/GO / 54438 - CONSORCIO                                                   Data: 12/05/2026 08:55
+                           INTERFEDERATIVO AUTARQUICO BRASIL CENTRAL (CIABC/GO)                                                  Modalidade: Pregão - Eletrônico
+                 Objeto: CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA O FORNECIMENTO DE                                               Critério de Menor preço
+                           UMA PLATAFORMA INTEGRADA DE SEGURANÇA DIGITAL E                                                       Julgamento:
+                           CONECTIVIDADE MUNICIPAL, ESTRUTURADA SOB ARQUITETURA
+                                                                                                                                         SRP: SIM
+                           TECNOLÓGICA MODERNA, COM FUNCIONALIDADES DE COLETA,
+                                                                                                                                Identificação: 18443577000133-1-
+                           CORRELAÇÃO, ANÁLISE, VISUALIZAÇÃO INTELIGENTE DE INFORMAÇÕES
+                                                                                                                                                 000004/2026
+                           ESTRATÉGICAS, INTEROPERÁVEIS E SUSTENTÁVEIS VOLTADA À
+                           SEGURANÇA PÚBLICA E CONECTIVIDADE DIGITAL                                                               Lote/Item: 1/20
+
+             Descrição: NOBREAK 10KVA - NOBREAK 10KVA                                                                                     Ata: N/A
+
+                  Fonte: https://pncp.gov.br/app/editais/18443577000133/2026/4                                                 Homologação: 01/06/2026 00:00
+                                                                                                                                 Quantidade: 10
+                                                                                                                                     Unidade: Unidade
+                                                                                                                                           UF: GO
+
+               CNPJ                      Razão Social do Fornecedor                                                                                        Valor da Proposta Final
+
+               24.997.327/0001-48       G QU4TRO SOLUCOES INTELIGENTES LTDA                                                                                            R$ 27.400,00
+               *VENCEDOR*
+               Endereço:                                                       Telefone:                                                   Email:
+               RUA C139, 412                                                   (62) 9633-1100                                              financeiro@grupoqu4tro.com.br
+
+
+
+
+             Preço (Compras Governamentais) 2: Mediana das Propostas Finais                                                                                              R$ 34.000,00
+             Inc. I Art. 5º da IN 65 de 07 de Julho de 2021 (Lei nº 14.133)
+
+             Filtros Utilizados: Periodo: 07/02/2026 à 06/08/2026; Palavra Chave: Nobreak mínimo de 15 Kva; Apenas Materiais; Operador: IgualQtdFornecedor:
+
+
+
+
+             Relatório gerado no dia 06/08/2026 11:28:49 (IP: 2804:3868:f2ea:4200:5958:be10:ea71:a58f)
+             Código Validação: LwUxX7PCRQQclBvPbBa6v0qsxoJwcJ3Tgs0ZxVh%2bvJoqHU8nPtm6WA%3d%3d
+             http://www.bancodeprecos.com.br/CertificadoAutenticidade?token=LwUxX7PCRQQclBvPbBa6v0qsxoJwcJ3Tgs0ZxVh%252bvJoqHU8nPtm6WA%253d%253d                     3/5
+   Órgão: FUNDACAO DE HEMATOLOGIA E HEMOTERAPIA DA BAHIA / 19700 -                                             Data: 12/05/2026 08:45
+             FUNDAÇÃO DE HEMATOLOGIA E HEMOTERAPIA DA BAHIA                                             Modalidade: Pregão - Eletrônico
+  Objeto: Aquisição de bens comuns                                                                        Critério de Menor preço
+Descrição: NOBREAK, com potencia nominal minima de 10 KVA, bifasico 220V. - NOBREAK,                    Julgamento:
+             com potencia nominal minima de 10 KVA, bifasico 220V.                                              SRP: NÃO
+      Fonte: https://pncp.gov.br/app/editais/34306340000167/2026/27                                    Identificação: 34306340000167-1-
+                                                                                                                      000027/2026
+                                                                                                          Lote/Item: 1/1723057
+                                                                                                                Ata: N/A
+                                                                                                       Homologação: 29/05/2026 00:00
+                                                                                                        Quantidade: 2
+                                                                                                            Unidade: Un
+                                                                                                                 UF: BA
+
+ CNPJ                     Razão Social do Fornecedor                                                                              Valor da Proposta Final
+
+ 32.986.160/0001-48      VIZZEN COMERCIO E SERVICO EM EQUIPAMENTOS ELETRONICOS LTDA                                                         R$ 34.000,00
+ *VENCEDOR*
+ Estado:                  Cidade:                              Endereço:                                         Telefone:
+ RS                       Caxias do Sul                        AV ROSSETTI, 325                                  (54) 3027-1713
+
+
+
+
+Relatório gerado no dia 06/08/2026 11:28:49 (IP: 2804:3868:f2ea:4200:5958:be10:ea71:a58f)
+Código Validação: LwUxX7PCRQQclBvPbBa6v0qsxoJwcJ3Tgs0ZxVh%2bvJoqHU8nPtm6WA%3d%3d
+http://www.bancodeprecos.com.br/CertificadoAutenticidade?token=LwUxX7PCRQQclBvPbBa6v0qsxoJwcJ3Tgs0ZxVh%252bvJoqHU8nPtm6WA%253d%253d        4/5
+        Extrato de fontes utilizadas neste relatório
+
+  ATENÇÃO - O Banco de Preços é uma solução tecnológica que atende aos parâmetros de pesquisa dispostos em Leis vigentes, Instruções
+  Normativas, Acórdãos, Regulamentos, Decretos e Portarias. Sendo assim, por reunir diversas fontes governamentais, complementares e sites
+  de domínio amplo, o sistema não é considerado uma fonte e, sim, um meio para que as pesquisas sejam realizadas de forma segura, ágil e
+  eficaz.
+
+
+Fontes utilizadas nesta cotação:
+
+1 - Portal Nacional de Contratações Públicas                                                                                             Data: 06/08/2026 11:22:16
+https://pncp.gov.br/app/                                                                                                                      Acessar a fonte aqui
+
+
+
+
+            Relatório gerado no dia 06/08/2026 11:28:49 (IP: 2804:3868:f2ea:4200:5958:be10:ea71:a58f)
+            Código Validação: LwUxX7PCRQQclBvPbBa6v0qsxoJwcJ3Tgs0ZxVh%2bvJoqHU8nPtm6WA%3d%3d
+            http://www.bancodeprecos.com.br/CertificadoAutenticidade?token=LwUxX7PCRQQclBvPbBa6v0qsxoJwcJ3Tgs0ZxVh%252bvJoqHU8nPtm6WA%253d%253d    5/5
+

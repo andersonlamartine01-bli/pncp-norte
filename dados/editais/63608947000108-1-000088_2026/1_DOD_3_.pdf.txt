@@ -1,0 +1,145 @@
+29/12/2026, 09:59                                                  SEI/AC - 0023077323 - Documento de Formalização de Demanda
+
+
+
+
+                                                                    ESTADO DO ACRE
+                                                  SECRETARIA DE ESTADO DE JUSTIÇA E SEGURANÇA PÚBLICA
+
+                                         RUA BENJAMIN CONSTANT, 1015, - Bairro CENTRO, Rio Branco/AC, CEP 69900-064
+
+  DOCUMENTO DE FORMALIZAÇÃO DA DEMANDA (DFD) Nº 43/2026/SEJUSP - NUCPIR
+
+   Processo nº 0819.017669.00015/2026-95
+
+
+                  Órgão: Secretaria de Estado de Justiça e Segurança Pública do Acre — SEJUSP/AC.
+                  Processo SEI: 0819.017669.00015/2026-95.
+                  Base legal: Lei nº 14.133/2021, art. 12, VII, e art. 72, I; Decreto Estadual nº 11.363, de 22 de novembro de 2023.
+                  Data: 30 de setembro de 2026.
+   1.             IDENTIFICAÇÃO DA UNIDADE DEMANDANTE
+
+                      Unidade demandante                     Diretoria de Modernização, Tecnologia da Informação e Comunicação — DIRMTIC
+
+                      Área técnica responsável               DIVIGTI / DIRMTIC — responsável pela sustentação do Centro de Processamento de Dados (CPD)
+
+                      Local de utilização                    Centro de Processamento de Dados — CPD da SEJUSP/AC, Rio Branco/AC
+
+   2.             DESCRIÇÃO SUCINTA DO OBJETO
+                 Aquisição de 32 (trinta e duas) baterias seladas recarregáveis, tipo chumbo-ácido regulada por válvula (VRLA/AGM), 12 V e 18 Ah (admitida capacidade
+   nominal mínima de 17 Ah), novas e sem uso anterior, para substituição do banco de baterias internas dos nobreaks do CPD da SEJUSP/AC.
+                  Os equipamentos a serem atendidos são nobreaks de tecnologia online dupla conversão, potência de 10 kVA, com tensão nominal de barramento CC de 192 V,
+   com recurso de substituição de baterias sem desligamento (hot swap), identificados pelos patrimônios n.º 732724 e nº 732725. Conforme o contrato de aquisição dos
+   equipamentos, cada nobreak opera com 16 baterias internas de 12 VCC / 17 ou 18 Ah (192 VCC).
+
+        Item    Descrição                                                                                                                                   Unidade       Qtde.
+
+                Bateria selada VRLA/AGM 12 V / 18 Ah (mínimo 17 Ah), compatível com nobreak online 10 kVA de barramento 192 V, com dimensões
+          1     e terminais compatíveis com o compartimento interno e as conexões existentes, vida útil de projeto mínima de 5 anos em regime de            Unidade        32
+                flutuação
+
+                  As especificações técnicas detalhadas (capacidade, dimensões, tipo de terminal, garantia e demais requisitos) serão definidas no Termo de Referência.
+   3.             JUSTIFICATIVA DA NECESSIDADE
+                   Os nobreaks do CPD garantem energia contínua e estabilizada aos servidores, ativos de rede e armazenamento que sustentam os sistemas corporativos e
+   operacionais da SEJUSP/AC. Na falta de energia da concessionária, a autonomia depende exclusivamente do banco de baterias.
+                   Os nobreaks vêm apresentando falhas associadas ao esgotamento das baterias, que perderam capacidade de carga. Nessa condição, qualquer oscilação ou
+   interrupção da rede elétrica pode provocar o desligamento abrupto dos equipamentos do CPD.
+                  O desligamento abrupto expõe a Secretaria a indisponibilidade de sistemas, corrompimento de dados e danos aos equipamentos de TIC, com impacto direto na
+   continuidade dos serviços de segurança pública apoiados pelo CPD.
+                   A substituição das baterias é a solução de menor custo para restabelecer a autonomia, pois preserva os nobreaks existentes, que seguem funcionais, e evita a
+   aquisição de equipamentos novos.
+                  A demanda atende aos princípios do planejamento, da eficiência e da economicidade (art. 5º da Lei nº 14.133/2021).
+   4.             QUANTITATIVO E MEMÓRIA DE CÁLCULO
+                  O quantitativo de 32 baterias corresponde à troca integral do banco de 2 (dois) nobreaks de 10 kVA.
+
+        Parâmetro                                                                                                                 Valor
+        Tensão de barramento CC por nobreak                                                                                       192 V
+        Tensão nominal por bateria                                                                                                12 V
+        Baterias em série por nobreak (192 V ÷ 12 V)                                                                              16
+        Nobreaks atendidos                                                                                                        2
+        Total                                                                                                                     32 baterias
+
+                  A troca é integral porque baterias novas não devem ser associadas em série com baterias desgastadas, sob pena de desbalanceamento e redução da vida útil do
+   conjunto.
+   5.             FORMA DE CONTRATAÇÃO SUGERIDA
+                  Sugere-se a contratação direta por dispensa de licitação em razão do valor, com fundamento no art. 75, II, da Lei nº 14.133/2021, cujo limite para compras em
+   2026 é de R$ 65.492,11, conforme o Decreto Federal nº 12.807, de 29 de dezembro de 2025, observado o Decreto Estadual nº 11.363/2023.
+                  Para aferição do limite, deverá ser considerado o somatório das despesas realizadas no exercício pela mesma unidade gestora com objetos de mesma natureza,
+   nos termos do art. 75, § 1º, da Lei nº 14.133/2021.
+                   Sugere-se a substituição do instrumento de contrato pela Nota de Empenho, com fundamento no art. 95, I, da Lei nº 14.133/2021, aplicável às dispensas em razão
+   do valor. As condições de entrega, recebimento e garantia constarão do Termo de Referência, aplicando-se no que couber o art. 92 da mesma Lei (art. 95, § 1º).
+   6.             ESTIMATIVA PRELIMINAR DE VALOR
+                   O valor estimado será apurado na fase de planejamento, mediante pesquisa de preços nos termos do art. 23 da Lei nº 14.133/2021, e consignado no Termo de
+   Referência. Consulta preliminar ao mercado indica preço unitário entre R$ 340,00 e R$ 370,00, o que resulta em valor global da ordem de R$ 11.000,00 a R$ 12.000,00, sem
+   frete, bem abaixo do limite de dispensa indicado no item 5.1.
+   7.             FONTE DE RECURSO E CLASSIFICAÇÃO DA DESPESA
+
+        Fonte de recurso                          Fundo Nacional de Segurança Pública — FNSP (Fonte 700)
+
+
+https://app.sei.ac.gov.br/sei/controlador.php?acao=procedimento_trabalhar&acao_origem=protocolo_pesquisa_rapida&id_protocolo=25128775&i…                                            1/2
+29/12/2026, 09:59                                                     SEI/AC - 0023077323 - Documento de Formalização de Demanda
+         Natureza da despesa                          3.3.90.30 — Material de Consumo
+         Dotação orçamentária                         A ser indicada pela Diretoria de Planejamento Estratégico — DIPLAE
+
+                    A DIPLAE deverá confirmar a compatibilidade do objeto com o plano de aplicação dos recursos do FNSP antes da autorização da despesa.
+   8.               PLANO DE CONTRATAÇÕES ANUAL, PRIORIDADE E PRAZO
+
+         Previsão no PCA 2026                         Não prevista como item autônomo. Vinculada ao item nº 128 e nº 362 do PCA 2026 (aquisição de nobreaks).
+         Grau de prioridade                           Alta — risco à continuidade dos serviços de TIC do CPD
+         Data pretendida para entrega                 Até 30 (trinta) dias após a emissão da Nota de Empenho
+
+                    A aquisição de baterias não consta como item autônomo do Plano de Contratações Anual de 2026, que contempla a aquisição de nobreaks completos (item nº 128
+   e nº 362). A presente demanda, contudo, atende à mesma necessidade ali planejada, qual seja, a garantia de fornecimento contínuo de energia aos equipamentos do CPD, por meio
+   de solução de menor custo.
+                   As baterias são componentes consumíveis dos nobreaks, com vida útil limitada. A falha verificada nos equipamentos decorre do esgotamento do banco de
+   baterias, e não de defeito nos nobreaks, que permanecem funcionais. A substituição apenas das baterias restabelece a autonomia dos equipamentos por fração do custo de
+   aquisição de nobreaks novos, em atenção aos princípios da economicidade e da eficiência (art. 5º da Lei nº 14.133/2021).
+                  A necessidade tornou-se premente em razão das falhas recentes, que expõem o CPD a desligamentos abruptos, circunstância não dimensionada à época da
+   elaboração do PCA.
+                   Diante do exposto, solicita-se à unidade responsável pelo planejamento das contratações a inclusão ou adequação da presente demanda no PCA 2026, nos termos
+   da Lei nº 14.133/2021 e do Decreto Estadual nº 11.363/2023. Registra-se que a aquisição poderá reduzir ou postergar a necessidade de substituição integral dos nobreaks prevista
+   no plano.
+   9.               RESPONSÁVEIS
+
+                                  Função                           Nome                                            Cargo                              Matrícula
+                       Responsável técnico pela         Kevin Albuquerque de                                                                          9521399-
+                                                                                       Chefe da DIVIGTI
+                       demanda                          Oliveira                                                                                      4
+                                                        Daniel Alexandre da Rocha                                                                     9650687-
+                       Elaborador                                                      Chefe do NUCPIR
+                                                        Gomes                                                                                         4
+                       Autoridade que aprova a                                         Diretor de Modernização, Tecnologia da Informação e            9381252-
+                                                        Paulo Felipe da Silva Leitão
+                       demanda                                                         Comunicação — DIRMTIC                                          1
+
+
+                                                                          Rio Branco/AC, 30 de setembro de 2026.
+
+                                                                                      (Assinatura Eletrônica)
+                                                                          DANIEL ALEXANDRE DA ROCHA GOMES
+                                                                     Chefe do Núcleo de Coordenação de Projetos e Inovações em
+                                                                                   Radiocomunicação - NUCPIR
+                                                                                       Matricula: 9650687-4
+                                                                      PORTARIA SEJUSP Nº 334, DE 18 DE JULHO DE 2024
+
+
+
+                   Documento assinado eletronicamente por DANIEL ALEXANDRE DA ROCHA GOMES, Chefe de Núcleo, em 30/09/2026, às 13:15, conforme horário oficial do Acre,
+                   com fundamento no art. 11, § 3º, da Instrução Normativa Conjunta SGA/CGE nº 001, de 22 de fevereiro de 2018.
+
+
+
+                   A autenticidade deste documento pode ser conferida no site http://www.sei.ac.gov.br/autenticidade, informando o código verificador 0023077323 e o código CRC
+                   50C96064.
+
+
+
+
+  Referência: Processo nº 0819.017669.00015/2026-95                                                                                                                 SEI nº 0023077323
+
+
+
+
+https://app.sei.ac.gov.br/sei/controlador.php?acao=procedimento_trabalhar&acao_origem=protocolo_pesquisa_rapida&id_protocolo=25128775&i…                                              2/2
+

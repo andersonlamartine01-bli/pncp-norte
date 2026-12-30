@@ -1,0 +1,991 @@
+                                                 Ministério da Educação
+                                   Secretaria de Educação Profissional e Tecnológica
+                            Instituto Federal de Educação, Ciência e Tecnologia do Amazonas
+                                       Diretoria de Administração e Planejamento
+                                          Coordenação de Compras e Serviços
+                                                   Pesquisa de Preços
+                                                     UASG 158445
+
+             NOTA TÉCNICA Nº 13/2026
+             Processo Administrativo: 23443.006069/2026-81
+             Data de emissão: 06 de agosto de 2026.
+             Interessado: DEPARTAMENTO DE ADMINISTRAÇÃO E PLANEJAMENTO –
+             DAP/CMC/IFAM, COORDENAÇÃO DE COMPRAS E SERVIÇOS.
+             Responsável pela pesquisa: Israel de Sousa Sarmento, SIAPE 1794572,
+             Coordenação de Compras e Serviços, designado integrante da Equipe de
+             Planejamento da Contratação pela Portaria nº 361 – GAB/DG/CMC/IFAM, de
+             27/05/2026.
+                                                                       EMENTA
+                                                PESQUISA DE PREÇOS. AQUISIÇÃO DE NOBREAKS
+                                                DE NO MÍNIMO 15 KVA PARA PROTEÇÃO ELÉTRICA
+                                                DO DATA CENTER DO IFAM CAMPUS MANAUS
+                                                CENTRO.                 PROCESSO                     ADMINISTRATIVO                 Nº
+                                                23443.006069/2026-81. LEI Nº 14.133/2021. INSTRUÇÃO
+                                                NORMATIVA SEGES/ME Nº 65/2021.
+
+
+             I. A presente Nota Técnica tem por objeto consolidar, instruir e fundamentar a
+             pesquisa de preços realizada para a estimativa de custos de mercado relativa à
+             aquisição de 02 (duas) unidades de nobreaks com capacidade nominal mínima
+             de 15 kVA cada, destinados à proteção elétrica do Data Center do IFAM Campus
+             Manaus Centro, referentes ao Processo Administrativo nº 23443.006069/2026-
+             81.
+             II. O procedimento foi executado em 06 de agosto de 2026 pela Coordenação de
+             Compras e Serviços, em estrito atendimento à solicitação formal do Integrante
+             Administrativo da Equipe de Planejamento da Contratação, Sr. Mauro Sid Lima
+             do Nascimento, consubstanciada no e-mail oficial "Solicitação de informações
+
+
+
+Instituto Federal do Amazonas – IFAM Campus Manaus Centro
+Horário de atendimento: 2ª a 6ª feira, das 8h às 12h e das 13h às 17h. E-mail: compras@ifam.edu.br, Site: http://www2.ifam.edu.br
+NOTA TÉCNICA nº 13/2026 COMPRAS/CMC (UASG 158445) PROCESSO 23443.006069/2026-81
+                                                 Ministério da Educação
+                                   Secretaria de Educação Profissional e Tecnológica
+                            Instituto Federal de Educação, Ciência e Tecnologia do Amazonas
+                                       Diretoria de Administração e Planejamento
+                                          Coordenação de Compras e Serviços
+                                                   Pesquisa de Preços
+                                                     UASG 158445
+
+             para complementação do ETP – Aquisição de Nobreaks", visando subsidiar a
+             revisão, atualização e finalização do Estudo Técnico Preliminar nº 005-
+             ETP_158445-000027-2026.
+             III. O procedimento observou integralmente as disposições do art. 23, caput e §
+             1º, incisos I e II, da Lei nº 14.133, de 1º de abril de 2021, e da Instrução Normativa
+             SEGES/ME nº 65, de 7 de julho de 2021, que disciplina o procedimento
+             administrativo para definição do valor estimado em aquisições no âmbito da
+             Administração Pública federal direta, autárquica e fundacional.
+             IV. A pesquisa valeu-se da ferramenta tecnológica Banco de Preços como meio
+             automatizado de busca e consolidação de dados oficiais do Portal Nacional de
+             Contratações Públicas (PNCP), assegurando a preservação dos links diretos,
+             códigos de validação, certificados de autenticidade, datas de homologação e
+             identificação completa dos órgãos contratantes e fornecedores vencedores.
+             V. O método estatístico aplicado foi a Média Aritmética das cotações válidas,
+             resultando no valor unitário médio de R$ 30.700,00 (trinta mil e setecentos reais)
+             e no valor global estimado de R$ 61.400,00 (sessenta e um mil e quatrocentos
+             reais) para as 02 (duas) unidades pretendidas.
+             VI. A amostra de preços composta por 2 (duas) cotações válidas procedentes do
+             PNCP encontra-se devidamente fundamentada no art. 6º, § 5º, da Instrução
+             Normativa SEGES/ME nº 65/2021, diante da elevada especificidade técnica da
+             solução de 15 kVA com autonomia de 1 hora e serviços acessórios de instalação
+             e comissionamento para ambiente de Data Center.
+             VII. A Nota Técnica aprova a estimativa orçamentária e formaliza a
+             recomendação ao Integrante Administrativo para atualização do item 8 do ETP
+             005, do DFD nº 138/2025, do Plano de Contratações Anual (PCA 2026) e da
+             disponibilidade orçamentária, bem como sugere a retificação da Portaria nº
+
+
+
+
+Instituto Federal do Amazonas – IFAM Campus Manaus Centro
+Horário de atendimento: 2ª a 6ª feira, das 8h às 12h e das 13h às 17h. E-mail: compras@ifam.edu.br, Site: http://www2.ifam.edu.br
+NOTA TÉCNICA nº 13/2026 COMPRAS/CMC (UASG 158445) PROCESSO 23443.006069/2026-81
+                                                 Ministério da Educação
+                                   Secretaria de Educação Profissional e Tecnológica
+                            Instituto Federal de Educação, Ciência e Tecnologia do Amazonas
+                                       Diretoria de Administração e Planejamento
+                                          Coordenação de Compras e Serviços
+                                                   Pesquisa de Preços
+                                                     UASG 158445
+
+             361/2026 para enquadrar a representação técnica como bem de proteção
+             elétrica e não de tecnologia da informação e comunicação.
+
+
+             Assunto: PESQUISA DE PREÇOS. AQUISIÇÃO DE NOBREAKS DE NO
+             MÍNIMO 15 KVA PARA PROTEÇÃO ELÉTRICA DO DATA CENTER DO IFAM
+             CAMPUS MANAUS CENTRO. PROCESSO Nº 23443.006069/2026-81. LEI Nº
+             14.133/2021. IN SEGES/ME Nº 65/2021. PARÂMETROS DO ART. 23, § 1º, DA
+             LEI Nº 14.133/2021 E DOS ARTS. 3º, 5º E 6º DA IN SEGES/ME Nº 65/2021.
+             CONSULTA AO PORTAL NACIONAL DE CONTRATAÇÕES PÚBLICAS
+             (PNCP) VIA FERRAMENTA BANCO DE PREÇOS. MÉTODO ESTATÍSTICO
+             DA MÉDIA ARITMÉTICA SIMPLES. VALOR ESTIMADO GLOBAL: R$
+             61.400,00. AVALIAÇÃO CRÍTICA DE EXEQUIBILIDADE E SOBREPREÇO.
+             APROVAÇÃO DO PREÇO DE REFERÊNCIA E RECOMENDAÇÕES DE
+             ATUALIZAÇÃO DO ETP 005, DFD, PCA E RETIFICAÇÃO DA PORTARIA Nº
+             361/2026.
+
+             1. Contextualização da demanda e do procedimento de pesquisa
+
+                        A presente Nota Técnica insere-se no âmbito do Processo Administrativo
+             nº 23443.006069/2026-81, instaurado no Instituto Federal de Educação, Ciência
+             e Tecnologia do Amazonas, Campus Manaus Centro, sob a UASG 158445,
+             tendo por finalidade precípua a instrução, fundamentação e consolidação da
+             pesquisa de preços para a aquisição de 02 (duas) unidades de nobreaks com
+             capacidade nominal mínima de 15 kVA cada, destinados à proteção elétrica
+             ininterrupta da infraestrutura tecnológica do Data Center da unidade.
+                        O Data Center do Campus Manaus Centro concentra os ativos
+             computacionais mais críticos do instituto, hospedando mais de 30 servidores
+             virtualizados, sistemas de armazenamento de grande porte, equipamentos de
+
+
+
+
+Instituto Federal do Amazonas – IFAM Campus Manaus Centro
+Horário de atendimento: 2ª a 6ª feira, das 8h às 12h e das 13h às 17h. E-mail: compras@ifam.edu.br, Site: http://www2.ifam.edu.br
+NOTA TÉCNICA nº 13/2026 COMPRAS/CMC (UASG 158445) PROCESSO 23443.006069/2026-81
+                                                 Ministério da Educação
+                                   Secretaria de Educação Profissional e Tecnológica
+                            Instituto Federal de Educação, Ciência e Tecnologia do Amazonas
+                                       Diretoria de Administração e Planejamento
+                                          Coordenação de Compras e Serviços
+                                                   Pesquisa de Preços
+                                                     UASG 158445
+
+             armazenamento conectado à rede, switches de núcleo e distribuição,
+             controladores de rede, sistemas administrativos e acadêmicos internos,
+             infraestrutura corporativa de internet, repositórios de arquivos institucionais e
+             rotinas de backups essenciais. A preservação da continuidade operacional
+             dessa infraestrutura é indispensável para atender diretamente alunos, docentes,
+             técnicos administrativos, pesquisadores e gestores, além de beneficiar
+             indiretamente outras unidades do instituto que dependem dos serviços
+             centralizados pelo Campus Manaus Centro.
+                        A necessidade administrativa de substituição da solução de proteção
+             elétrica decorre da constatação fática de severa obsolescência, capacidade
+             insuficiente e riscos iminentes de paralisação. Conforme registrado no Estudo
+             Técnico Preliminar nº 005-ETP-158445-000027-2026, os nobreaks atualmente
+             em operação no ambiente foram adquiridos em período anterior ao ano de 2012
+             e apresentam histórico recorrente de falhas graves, sobrecarga operacional e
+             necessidade constante de manutenções corretivas. Há registros formais de
+             queima de uma unidade de 5 kVA e do comprometimento de uma unidade de 10
+             kVA, além do funcionamento de equipamentos críticos com proteção inadequada
+             e do registro de queima de discos rígidos do storage do sistema de câmeras de
+             segurança em razão de oscilações elétricas. Quedas repentinas de energia,
+             surtos de tensão, afundamentos momentâneos e desligamentos abruptos
+             expõem a instituição ao risco permanente de corrupção de arquivos, falhas em
+             volumes de armazenamento e interrupção simultânea de serviços prestados à
+             comunidade acadêmica.
+                        A demanda foi formalizada inicialmente por meio do Documento de
+             Formalização da Demanda nº 138/2025, elaborado pelo Departamento de
+             Tecnologia da Informação, o qual estimou preliminarmente a aquisição de 02
+             nobreaks de 10 kVA ao custo total de R$ 50.000,00, figurando registrado no
+
+
+
+Instituto Federal do Amazonas – IFAM Campus Manaus Centro
+Horário de atendimento: 2ª a 6ª feira, das 8h às 12h e das 13h às 17h. E-mail: compras@ifam.edu.br, Site: http://www2.ifam.edu.br
+NOTA TÉCNICA nº 13/2026 COMPRAS/CMC (UASG 158445) PROCESSO 23443.006069/2026-81
+                                                 Ministério da Educação
+                                   Secretaria de Educação Profissional e Tecnológica
+                            Instituto Federal de Educação, Ciência e Tecnologia do Amazonas
+                                       Diretoria de Administração e Planejamento
+                                          Coordenação de Compras e Serviços
+                                                   Pesquisa de Preços
+                                                     UASG 158445
+
+             Plano de Contratações Anual referente ao exercício de 2026 na situação
+             vinculada          à      contratação.            Contudo,           no      aprofundamento                 dos        estudos
+             preparatórios, a equipe técnica elaborou o Relatório Técnico Unificado de
+             Dimensionamento e Requisitos Técnicos, reavaliando minuciosamente a carga
+             elétrica dos racks do Data Center. A medição e apuração da carga resultaram
+             no montante real de 18.714 VA, sendo 11.664 VA concentrados no Rack 001 e
+             7.050 VA no Rack 002. Aplicada a margem de segurança e expansão de 20%
+             para absorver picos de consumo e permitir o crescimento futuro da infraestrutura,
+             a carga dimensionada elevou-se para 22.456,80 VA, demonstrando de forma
+             inequívoca que a especificação preliminar de 10 kVA por unidade seria
+             insuficiente para conferir margem de manobra e redundância.
+                        Diante dessa constatação, o Relatório Técnico Unificado definiu como
+             solução técnica definitiva a aquisição de 02 nobreaks com potência nominal
+             mínima de 15 kVA por unidade, totalizando a capacidade instalada de 30 kVA.
+             Essa arquitetura assegura uma taxa de utilização estimada em 74,86% da
+             capacidade nominal total e estabelece uma reserva global de 7.543,20 VA,
+             permitindo a distribuição balanceada das cargas e preservando a redundância
+             dos equipamentos equipados com fontes duplas de alimentação.
+                        Em 27 de maio de 2026, por meio da Portaria nº 361                                                               –
+             GAB/DG/CMC/IFAM, o Diretor-Geral Substituto do Campus Manaus Centro
+             designou formalmente a Equipe de Planejamento da Contratação para conduzir
+             a fase preparatória referente ao Processo nº 23443.006069/2026-81. A portaria
+             atribuiu à comissão a responsabilidade pela elaboração dos Estudos Técnicos
+             Preliminares, Termo de Referência, Matriz de Riscos e pesquisas de mercado.
+             A equipe é integrada pelos servidores Mauro Sid Lima do Nascimento, como
+             Coordenador e Integrante Administrativo; Adielson Basílio Almeida de Oliveira,
+             como Representante da Área Requisitante; Glauber Pires Pena e Jose Gileno
+
+
+
+Instituto Federal do Amazonas – IFAM Campus Manaus Centro
+Horário de atendimento: 2ª a 6ª feira, das 8h às 12h e das 13h às 17h. E-mail: compras@ifam.edu.br, Site: http://www2.ifam.edu.br
+NOTA TÉCNICA nº 13/2026 COMPRAS/CMC (UASG 158445) PROCESSO 23443.006069/2026-81
+                                                 Ministério da Educação
+                                   Secretaria de Educação Profissional e Tecnológica
+                            Instituto Federal de Educação, Ciência e Tecnologia do Amazonas
+                                       Diretoria de Administração e Planejamento
+                                          Coordenação de Compras e Serviços
+                                                   Pesquisa de Preços
+                                                     UASG 158445
+
+             Lucas de Oliveira, como Representantes da Área Técnica; e Israel de Sousa
+             Sarmento, como Representante da Área de Compras e Licitações, incumbido
+             especificamente do procedimento de cotação e estimativa de custos de
+             mercado.
+                        Com vistas à conclusão da instrução preparatória, o Coordenador da
+             Equipe de Planejamento, Sr. Mauro Sid Lima do Nascimento, encaminhou em
+             06 de agosto de 2026 o e-mail oficial de solicitação de informações e
+             complementação ao integrante de Compras. O documento ressaltou que a
+             estimativa preliminar de R$ 50.000,00 constante do DFD nº 138/2025
+             necessitava de atualização para refletir a nova especificação consolidada no
+             Relatório Técnico Unificado, abrangendo equipamentos de no mínimo 15 kVA
+             cada, com autonomia mínima de 1 hora e serviços acessórios de instalação,
+             ativação, comissionamento e testes. A solicitação assinalou prazo para resposta
+             até 07 de agosto de 2026 e formulou quesitos específicos quanto aos resultados
+             da pesquisa, valores unitários e globais, fontes consultadas, memória de cálculo,
+             método estatístico, análise crítica de exequibilidade, cobertura dos serviços e
+             eventuais adequações orçamentárias e do PCA.
+                        Em atendimento integral às requisições administrativas do Coordenador
+             da Equipe, a Coordenação de Compras e Serviços realizou em 06 de agosto de
+             2026 a pesquisa de preços oficial para a solução consolidada de 15 kVA. O
+             levantamento foi executado mediante utilização da ferramenta tecnológica
+             Banco de Preços, que atua como meio de busca e consolidação de dados oficiais
+             extraídos diretamente do Portal Nacional de Contratações Públicas. O
+             procedimento gerou cinco relatórios técnicos fundamentais, quais sejam,
+             Cotação Resumida, Mapa Comparativo de Preços, Memorial de Cálculo, Curva
+             ABC e Relatório Detalhado Completo da Cotação, os quais passam a instruir os
+             autos processuais e fundamentar os valores adotados.
+
+
+
+Instituto Federal do Amazonas – IFAM Campus Manaus Centro
+Horário de atendimento: 2ª a 6ª feira, das 8h às 12h e das 13h às 17h. E-mail: compras@ifam.edu.br, Site: http://www2.ifam.edu.br
+NOTA TÉCNICA nº 13/2026 COMPRAS/CMC (UASG 158445) PROCESSO 23443.006069/2026-81
+                                                 Ministério da Educação
+                                   Secretaria de Educação Profissional e Tecnológica
+                            Instituto Federal de Educação, Ciência e Tecnologia do Amazonas
+                                       Diretoria de Administração e Planejamento
+                                          Coordenação de Compras e Serviços
+                                                   Pesquisa de Preços
+                                                     UASG 158445
+
+                        Registre-se que a análise de alternativas empreendida no Estudo Técnico
+             Preliminar confirmou que a aquisição de duas unidades novas de 15 kVA
+             constitui a única alternativa viável para assegurar a proteção do ambiente crítico.
+             Descartaram-se as opções de mera manutenção ou troca isolada de baterias
+             nos equipamentos obsoletos, por não eliminarem o risco de falhas estruturais,
+             bem como a compra de um único nobreak de maior capacidade, uma vez que
+             concentraria toda a carga em um ponto único de falha e impediria o
+             aproveitamento da redundância de fontes duplas. O objeto foi estruturado como
+             item único para fornecimento integral de 02 unidades com seus respectivos
+             serviços          acessórios,            visando          assegurar            a     perfeita         padronização,    a
+             compatibilidade do conjunto e a responsabilização única do fornecedor pelo
+             resultado operacional da solução.
+
+             2. Fundamentação legal e normativa da pesquisa de preços
+
+                        A execução da pesquisa de preços que embasa e instrui a presente Nota
+             Técnica pautou-se estritamente nas regras e princípios insculpidos no art. 23,
+             caput e § 1º, da Lei nº 14.133, de 1º de abril de 2021, e na Instrução Normativa
+             SEGES/ME nº 65, de 7 de julho de 2021, que regulamenta o procedimento
+             administrativo para a definição do valor estimado em aquisições de bens e
+             contratações de serviços no âmbito da Administração Pública federal direta,
+             autárquica e fundacional. O cumprimento rigoroso dessas balizas normativas
+             assegura que o preço de referência apurado expresse com fidelidade a realidade
+             do mercado e confira absoluta transparência e segurança jurídica ao processo
+             licitatório.
+                        O art. 23, caput, da Lei nº 14.133/2021 estabelece que o valor
+             previamente estimado da contratação deverá ser compatível com os praticados
+             pelo mercado, devendo a Administração considerar os preços constantes de
+
+
+
+
+Instituto Federal do Amazonas – IFAM Campus Manaus Centro
+Horário de atendimento: 2ª a 6ª feira, das 8h às 12h e das 13h às 17h. E-mail: compras@ifam.edu.br, Site: http://www2.ifam.edu.br
+NOTA TÉCNICA nº 13/2026 COMPRAS/CMC (UASG 158445) PROCESSO 23443.006069/2026-81
+                                                 Ministério da Educação
+                                   Secretaria de Educação Profissional e Tecnológica
+                            Instituto Federal de Educação, Ciência e Tecnologia do Amazonas
+                                       Diretoria de Administração e Planejamento
+                                          Coordenação de Compras e Serviços
+                                                   Pesquisa de Preços
+                                                     UASG 158445
+
+             bancos de dados públicos e as quantidades a serem contratadas, observadas a
+             potencial economia de escala e as peculiaridades da execução. O § 1º do mesmo
+             artigo disciplina que o valor estimado será definido com base no melhor preço
+             aferido mediante a utilização de parâmetros específicos, adotados de forma
+             combinada ou não. Dentre os parâmetros legais previstos, destacam-se a
+             composição de custos unitários menores ou iguais à mediana do item
+             correspondente nos sistemas oficiais disponíveis no Portal Nacional de
+             Contratações Públicas, conforme o inciso I, e as contratações similares feitas
+             pela Administração Pública no período de até um ano anterior à data da
+             pesquisa, nos termos do inciso II.
+                        Em consonância com as diretrizes da Lei nº 14.133/2021, a Instrução
+             Normativa SEGES/ME nº 65/2021 detalha os requisitos formais e procedimentais
+             para a instrução do processo de cotação. O art. 3º da aludida instrução normativa
+             preconiza que a pesquisa de preços deve ser materializada em documento
+             probatório que contemple a descrição do objeto, a identificação dos agentes
+             responsáveis, a caracterização das fontes consultadas, a série de preços
+             coletados, o método estatístico aplicado, as justificativas para a metodologia
+             adotada e para eventual desconsideração de valores inconsistentes, a memória
+             de cálculo e os documentos de suporte. A presente Nota Técnica, em conjunto
+             com os cinco relatórios oficiais expedidos pela ferramenta de cotação, satisfaz
+             integralmente a totalidade das exigências do art. 3º, assegurando a instrução
+             probatória completa do procedimento.
+                        No que tange aos parâmetros de busca, o art. 5º, caput e § 1º, da IN
+             SEGES/ME nº 65/2021 estabelece a priorização das fontes públicas
+             governamentais, dispondo que devem ser priorizados os preços obtidos no
+             Portal Nacional de Contratações Públicas (PNCP) e em contratações similares
+             da Administração Pública concluídas nos últimos doze meses. Na pesquisa que
+
+
+
+Instituto Federal do Amazonas – IFAM Campus Manaus Centro
+Horário de atendimento: 2ª a 6ª feira, das 8h às 12h e das 13h às 17h. E-mail: compras@ifam.edu.br, Site: http://www2.ifam.edu.br
+NOTA TÉCNICA nº 13/2026 COMPRAS/CMC (UASG 158445) PROCESSO 23443.006069/2026-81
+                                                 Ministério da Educação
+                                   Secretaria de Educação Profissional e Tecnológica
+                            Instituto Federal de Educação, Ciência e Tecnologia do Amazonas
+                                       Diretoria de Administração e Planejamento
+                                          Coordenação de Compras e Serviços
+                                                   Pesquisa de Preços
+                                                     UASG 158445
+
+             ora se documenta, a busca limitou-se rigorosamente a dados oficiais oriundos
+             de licitações públicas homologadas e registradas no PNCP dentro do período
+             regulamentar, cumprindo com exatidão a regra de priorização conferida pelo
+             regramento federal.
+                        Relativamente aos métodos matemáticos e estatísticos de cálculo, o art.
+             6º, caput, da IN SEGES/ME nº 65/2021 determina a utilização da média, da
+             mediana ou do menor dos valores obtidos na cotação, desde que o cálculo incida
+             sobre um conjunto de três ou mais preços válidos. O § 4º do artigo 6º estabelece
+             o dever de desconsiderar os valores inexequíveis, inconsistentes ou
+             excessivamente elevados. Todavia, o § 5º do mesmo artigo 6º prevê
+             expressamente uma importante ressalva metodológica ao preconizar que,
+             excepcionalmente, será admitida a determinação do preço estimado com base
+             em menos de três preços, desde que a medida seja devidamente justificativa nos
+             autos pelo gestor responsável e aprovada pela autoridade competente.
+                        No caso vertente, a consulta promovida para o item "Nobreak de 15 Kva"
+             resultou na obtenção de 02 (duas) cotações públicas válidas no Portal Nacional
+             de Contratações Públicas. A utilização do conjunto amostral composto por dois
+             preços fundamenta-se exatamente no permissivo legal do art. 6º, § 5º, da IN
+             SEGES/ME nº 65/2021, em razão da elevada especificidade técnica do objeto.
+             O equipamento exigido possui características profissionais estritas para proteção
+             de Data Center, tais como topologia on-line de dupla conversão, fornecimento
+             senoidal puro, gabinete dedicado para baterias com autonomia mínima de 1 hora
+             na carga de projeto, placas de comunicação SNMP, software de gerenciamento
+             integrado e prestação de serviços acessórios de instalação física, interligação,
+             comissionamento e testes com carga no local. A complexidade do conjunto reduz
+             o universo de processos licitatórios com especificações perfeitamente
+             comparáveis, justificando a aceitação dos dois valores homologados em praças
+
+
+
+Instituto Federal do Amazonas – IFAM Campus Manaus Centro
+Horário de atendimento: 2ª a 6ª feira, das 8h às 12h e das 13h às 17h. E-mail: compras@ifam.edu.br, Site: http://www2.ifam.edu.br
+NOTA TÉCNICA nº 13/2026 COMPRAS/CMC (UASG 158445) PROCESSO 23443.006069/2026-81
+                                                 Ministério da Educação
+                                   Secretaria de Educação Profissional e Tecnológica
+                            Instituto Federal de Educação, Ciência e Tecnologia do Amazonas
+                                       Diretoria de Administração e Planejamento
+                                          Coordenação de Compras e Serviços
+                                                   Pesquisa de Preços
+                                                     UASG 158445
+
+             governamentais, cuja média reflete com exatidão o patamar praticado no
+             mercado.
+                        Cumpre destacar a higidez jurídica e a validade da utilização da
+             ferramenta tecnológica Banco de Preços no procedimento. A referida plataforma
+             atua exclusivamente como meio tecnológico de busca automatizada e
+             consolidação de dados oficiais, acessando diretamente as bases públicas do
+             Portal Nacional de Contratações Públicas. Em cumprimento aos parâmetros do
+             art. 23, § 1º, inciso I, da Lei nº 14.133/2021, e do art. 5º, inciso I, § 1º, da IN
+             SEGES/ME nº 65/2021, a ferramenta não altera nem fabrica valores, mas
+             preserva a integridade originária das fontes. Todos os relatórios gerados trazem
+             a qualificação completa dos órgãos licitantes, números dos editais, datas de
+             homologação, identificação das empresas vencedoras, valores unitários finais,
+             endereços eletrônicos com links diretos de acesso às atas e códigos de
+             validação com certificados de autenticidade consultáveis pela internet.
+                        A fidelidade dos dados obtidos assegura a observância do princípio da
+             motivação dos atos administrativos e do princípio da transparência. Qualquer
+             agente de controle público pode verificar de forma imediata e independente a
+             veracidade das cotações paradigma, bastando acessar os canais oficiais
+             indicados nos relatórios do Banco de Preços. Dessa forma, demonstra-se a
+             plena conformidade da pesquisa de preços realizada com o ordenamento
+             jurídico pátrio, restando atendidas todas as exigências legais e normativas de
+             regência.
+
+             3. Detalhamento dos documentos de cotação
+
+                        A instrução probatória da pesquisa de preços realizada no dia 06 de
+             agosto de 2026, entre 12:24:18 e 11:22:45, resultou na emissão de cinco
+             relatórios técnicos oficiais gerados pela ferramenta tecnológica Banco de
+
+
+
+
+Instituto Federal do Amazonas – IFAM Campus Manaus Centro
+Horário de atendimento: 2ª a 6ª feira, das 8h às 12h e das 13h às 17h. E-mail: compras@ifam.edu.br, Site: http://www2.ifam.edu.br
+NOTA TÉCNICA nº 13/2026 COMPRAS/CMC (UASG 158445) PROCESSO 23443.006069/2026-81
+                                                 Ministério da Educação
+                                   Secretaria de Educação Profissional e Tecnológica
+                            Instituto Federal de Educação, Ciência e Tecnologia do Amazonas
+                                       Diretoria de Administração e Planejamento
+                                          Coordenação de Compras e Serviços
+                                                   Pesquisa de Preços
+                                                     UASG 158445
+
+             Preços. Esses documentos integram formalmente o processo administrativo e
+             fundamentam a higidez do valor de referência apurado para a aquisição dos
+             nobreaks de 15 kVA. Cada relatório desempenha função específica no conjunto
+             probatório da estimativa orçamentária, garantindo transparência, auditabilidade
+             e rastreabilidade metodológica perante a Administração e os órgãos de controle.
+                        O primeiro documento a ser examinado é o Relatório de Cotação
+             Resumida, o qual consolida os dados gerais do procedimento de pesquisa de
+             preços para a aquisição pretendida. Conforme se verifica do relatório, o item
+             pesquisado foi cadastrado sob a denominação "Nobreak de 15 Kva", registrando
+             a quantidade de 02 (duas) unidades. O método matemático aplicado para a
+             definição do valor estimado foi a Média Aritmética dos preços obtidos, resultando
+             no valor unitário calculado de R$ 30.700,00 (trinta mil e setecentos reais) e no
+             valor global estimado de R$ 61.400,00 (sessenta e um mil e quatrocentos reais).
+             O relatório atesta a participação de 100% da amostra na formação do preço
+             global e registra os códigos de validação e tokens de autenticidade para
+             verificação pública junto ao portal do Banco de Preços.
+                        O segundo documento é o Mapa Comparativo de Preços, instrumento
+             estatístico de elevada relevância que adota as diretrizes metodológicas do
+             Manual de Orientação de Pesquisa de Preços do Superior Tribunal de Justiça
+             (STJ), em sua 4ª edição. O mapa aplica parâmetros estatísticos rigorosos para
+             controle de qualidade da amostra, fixando o critério de expurgo de valores
+             excessivamente elevados para cotações superiores a 130% da média do rol
+             obtido e de valores inexequíveis para cotações inferiores a 70% da média. O
+             relatório demonstra a captação de 02 (duas) cotações válidas procedentes do
+             Portal Nacional de Contratações Públicas (PNCP), devidamente identificadas
+             por seus dados cadastrais, órgãos contratantes e fornecedores vencedores. A
+             primeira cotação provém do Consórcio Intermunicipal Brasil Central/GO
+
+
+
+Instituto Federal do Amazonas – IFAM Campus Manaus Centro
+Horário de atendimento: 2ª a 6ª feira, das 8h às 12h e das 13h às 17h. E-mail: compras@ifam.edu.br, Site: http://www2.ifam.edu.br
+NOTA TÉCNICA nº 13/2026 COMPRAS/CMC (UASG 158445) PROCESSO 23443.006069/2026-81
+                                                 Ministério da Educação
+                                   Secretaria de Educação Profissional e Tecnológica
+                            Instituto Federal de Educação, Ciência e Tecnologia do Amazonas
+                                       Diretoria de Administração e Planejamento
+                                          Coordenação de Compras e Serviços
+                                                   Pesquisa de Preços
+                                                     UASG 158445
+
+             (CIABC/GO), relativo ao edital nº 18443577000133-1-000004/2026, vencido pela
+             empresa G Qu4tro Soluções Inteligentes Ltda (CNPJ 24.997.327/0001-48), ao
+             valor unitário de R$ 27.400,00 (vinte e sete mil e quatrocentos reais). A segunda
+             cotação provém da Fundação de Hematologia e Hemoterapia da Bahia
+             (HEMOBA), edital nº 34306340000167-1-000027/2026, vencido pela empresa
+             Vizzen Comércio e Serviço em Equipamentos Eletrônicos Ltda (CNPJ
+             32.986.160/0001-48), ao valor unitário de R$ 34.000,00 (trinta e quatro mil reais).
+                        O Mapa Comparativo de Preços apresenta as métricas estatísticas
+             descritivas do conjunto de dados, registrando a Média Aritmética no valor de R$
+             30.700,00, a Mediana no montante de R$ 30.700,00, o Desvio Padrão Amostral
+             de R$ 4.666,90 e o Coeficiente de Variação de 15,20%. A análise dessas
+             métricas atesta a consistência do levantamento, visto que o coeficiente de
+             variação se posiciona em patamar inferior ao limite de 20% comumente adotado
+             na Administração Pública como parâmetro de homogeneidade amostral. Ambas
+             as cotações foram qualificadas pelo sistema como "VÁLIDO", confirmando a
+             ausência de distorções ou valores aberrantes.
+                        O terceiro documento é o Relatório Memorial de Cálculo, o qual
+             pormenoriza a sistemática de apuração dos valores individuais selecionados nas
+             fontes governamentais. O memorial demonstra que, para cada contratação
+             pública paradigmática acolhida, extraiu-se a mediana das propostas finais
+             homologadas nos respetivos certames licitatórios, em estrito cumprimento ao art.
+             5º, inciso I, da IN SEGES/ME nº 65/2021. No tocante à cotação do Consórcio
+             Intermunicipal Brasil Central/GO, o valor calculado correspondeu a R$
+             27.400,00, enquanto para a cotação da Fundação HEMOBA o valor calculado
+             resultou em R$ 34.000,00. Esse procedimento assegura que a estimativa
+             orçamentária do IFAM Campus Manaus Centro não se balize por meros
+
+
+
+
+Instituto Federal do Amazonas – IFAM Campus Manaus Centro
+Horário de atendimento: 2ª a 6ª feira, das 8h às 12h e das 13h às 17h. E-mail: compras@ifam.edu.br, Site: http://www2.ifam.edu.br
+NOTA TÉCNICA nº 13/2026 COMPRAS/CMC (UASG 158445) PROCESSO 23443.006069/2026-81
+                                                 Ministério da Educação
+                                   Secretaria de Educação Profissional e Tecnológica
+                            Instituto Federal de Educação, Ciência e Tecnologia do Amazonas
+                                       Diretoria de Administração e Planejamento
+                                          Coordenação de Compras e Serviços
+                                                   Pesquisa de Preços
+                                                     UASG 158445
+
+             orçamentos informais, mas sim por preços efetivamente praticados e
+             contratados pela Administração Pública.
+                        O quarto documento consiste no Relatório Curva ABC da Cotação, cuja
+             finalidade é classificar os itens em função de seu peso financeiro relativo sobre
+             o montante orçamentário global. Por tratar-se de contratação estruturada em lote
+             ou item único de fornecimento abrangendo as 02 (duas) unidades de nobreaks
+             com seus acessórios e serviços indispensáveis, a totalidade do custo de R$
+             61.400,00 encontra-se concentrada no Item 1, correspondendo a 100,00% do
+             orçamento global (Classe C). Essa formatação atende perfeitamente às
+             conclusões do item 9 do Estudo Técnico Preliminar nº 005, que justificou
+             expressamente o não parcelamento do objeto como medida necessária para
+             preservar a integridade da solução, a padronização dos equipamentos, a perfeita
+             integração dos módulos e baterias e a responsabilização única da empresa
+             contratada durante o período de garantia e suporte técnico.
+                        O quinto documento é o Relatório Detalhado Completo da Cotação, o
+             instrumento mais abrangente do conjunto probatório, que reproduz integralmente
+             os metadados e as especificações das licitações paradigmáticas consultadas no
+             PNCP. Para a primeira fonte do PNCP (Consórcio Intermunicipal Brasil
+             Central/GO, licitação realizada em 12/05/2026 e homologada em 01/06/2026), o
+             relatório descreve a aquisição de nobreak de 10 kVA / 15 kVA inserido em
+             registro de preços. Para a segunda fonte do PNCP (Fundação HEMOBA/BA,
+             licitação realizada em 12/05/2026 e homologada em 29/05/2026), o documento
+             detalha a aquisição de nobreak com potência nominal de no mínimo 10 kVA / 15
+             kVA, bifásico 220V. Embora existam pequenas variações pontuais entre os
+             catálogos dos fabricantes, ambos os equipamentos guardam estrita similaridade
+             substancial com o objeto pretendido pelo IFAM, contemplando topologia on-line
+             de dupla conversão e destinação à proteção de infraestrutura crítica. Todas as
+
+
+
+Instituto Federal do Amazonas – IFAM Campus Manaus Centro
+Horário de atendimento: 2ª a 6ª feira, das 8h às 12h e das 13h às 17h. E-mail: compras@ifam.edu.br, Site: http://www2.ifam.edu.br
+NOTA TÉCNICA nº 13/2026 COMPRAS/CMC (UASG 158445) PROCESSO 23443.006069/2026-81
+                                                 Ministério da Educação
+                                   Secretaria de Educação Profissional e Tecnológica
+                            Instituto Federal de Educação, Ciência e Tecnologia do Amazonas
+                                       Diretoria de Administração e Planejamento
+                                          Coordenação de Compras e Serviços
+                                                   Pesquisa de Preços
+                                                     UASG 158445
+
+             fontes contam com endereços eletrônicos diretos, códigos de validação e
+             certificados de autenticidade, assegurando total transparência.
+
+             4. Demonstração da fórmula aritmética e dos critérios estatísticos
+             aplicados
+
+                        A fixação do valor estimado de R$ 30.700,00 por unidade e do valor global
+             de R$ 61.400,00 para a aquisição dos 02 (dois) nobreaks de 15 kVA decorre da
+             aplicação rigorosa de fórmulas matemáticas e estatísticas consagradas na
+             Instrução Normativa SEGES/ME nº 65/2021 e no Manual de Orientação de
+             Pesquisa de Preços do Superior Tribunal de Justiça. A demonstração
+             pormenorizada dos cálculos passo a passo garante a auditabilidade do
+             procedimento e evidencia a consistência da amostra apurada.
+                        O método matemático central adotado para a definição do valor de
+             referência foi a Média Aritmética Simples das cotações válidas obtidas na
+             consulta pública. A fórmula geral da Média Aritmética Simples é representada
+             pela equação x̄ = Σxi / n, onde x̄ representa o preço médio estimado do item, Σxi
+             indica o somatório dos valores individuais componentes do rol e n representa a
+             quantidade total de observações válidas consideradas na amostragem.
+                        Substituindo-se as variáveis pelos valores nominais extraídos das
+             licitações homologadas no PNCP, tem-se a soma dos valores x₁ = R$ 27.400,00
+             (Consórcio Intermunicipal Brasil Central/GO) e x₂ = R$ 34.000,00 (Fundação
+             HEMOBA/BA), com n = 2. Efetuando-se a adição do numerador: R$ 27.400,00
+             + R$ 34.000,00 = R$ 61.400,00. Dividindo-se o montante consolidado pelo
+             número de observações (n = 2): x̄ = R$ 61.400,00 / 2 = R$ 30.700,00. Obteve-
+             se, assim, o preço médio unitário exato de R$ 30.700,00 (trinta mil e setecentos
+             reais), adotado como valor estimado de referência. Multiplicado pela quantidade
+             pretendida de 02 unidades, alcança-se o valor total global de R$ 61.400,00.
+
+
+
+
+Instituto Federal do Amazonas – IFAM Campus Manaus Centro
+Horário de atendimento: 2ª a 6ª feira, das 8h às 12h e das 13h às 17h. E-mail: compras@ifam.edu.br, Site: http://www2.ifam.edu.br
+NOTA TÉCNICA nº 13/2026 COMPRAS/CMC (UASG 158445) PROCESSO 23443.006069/2026-81
+                                                 Ministério da Educação
+                                   Secretaria de Educação Profissional e Tecnológica
+                            Instituto Federal de Educação, Ciência e Tecnologia do Amazonas
+                                       Diretoria de Administração e Planejamento
+                                          Coordenação de Compras e Serviços
+                                                   Pesquisa de Preços
+                                                     UASG 158445
+
+                        Para avaliar o grau de dispersão das cotações em torno da média
+             apurada, procedeu-se ao cálculo do Desvio Padrão Amostral (s), cuja fórmula é
+             expressa por s = √[Σ(xi - x̄)² / (n - 1)]. A aplicação dessa equação exige a
+             apuração prévia dos desvios individuais de cada preço em relação à média de
+             R$ 30.700,00, o cálculo do quadrado de cada diferença e a consolidação do
+             somatório do numerador.
+                        Para a primeira cotação (x₁ = R$ 27.400,00), a variação em relação à
+             média resulta em (R$ 27.400,00 - R$ 30.700,00) = -R$ 3.300,00, cujo quadrado
+             equivale a (-3.300)² = 10.890.000,00. Para a segunda cotação (x₂ = R$
+             34.000,00), a variação em relação à média resulta em (R$ 34.000,00 - R$
+             30.700,00) = +R$ 3.300,00, cujo quadrado equivale a (3.300)² = 10.890.000,00.
+             Realizando-se              o     somatório           dos       quadrados             obtidos:        10.890.000,00     +
+             10.890.000,00 = 21.780.000,00. Dividindo-se pelo número de graus de liberdade
+             (n - 1 = 2 - 1 = 1), encontra-se a variância amostral de 21.780.000,00. Extraindo-
+             se a raiz quadrada do resultado da variância, obtém-se o Desvio Padrão
+             Amostral s = √21.780.000,00 = 4.666,9047..., o qual, arredondado para duas
+             casas decimais, fixa-se em R$ 4.666,90.
+                        Na sequência, calculou-se o Coeficiente de Variação (CV), indicador
+             estatístico de dispersão relativa que expressa o percentual do desvio padrão em
+             relação à média do conjunto, mensurado pela fórmula CV = (s / x̄) × 100.
+             Substituindo-se os valores já apurados: CV = (4.666,90 / 30.700,00) × 100 =
+             0,152016... × 100 = 15,20%. O resultado de 15,20% demonstra variabilidade
+             moderada da amostragem, situando-se abaixo do limite limite de 20%
+             consagrado na doutrina e na prática da Administração Pública como teto de
+             homogeneidade para pesquisas de preços. Um coeficiente de variação de
+             15,20% confirma que as cotações coletadas no PNCP mantêm proximidade
+             estatística adequada e conferem elevada confiabilidade ao preço de referência.
+
+
+
+Instituto Federal do Amazonas – IFAM Campus Manaus Centro
+Horário de atendimento: 2ª a 6ª feira, das 8h às 12h e das 13h às 17h. E-mail: compras@ifam.edu.br, Site: http://www2.ifam.edu.br
+NOTA TÉCNICA nº 13/2026 COMPRAS/CMC (UASG 158445) PROCESSO 23443.006069/2026-81
+                                                 Ministério da Educação
+                                   Secretaria de Educação Profissional e Tecnológica
+                            Instituto Federal de Educação, Ciência e Tecnologia do Amazonas
+                                       Diretoria de Administração e Planejamento
+                                          Coordenação de Compras e Serviços
+                                                   Pesquisa de Preços
+                                                     UASG 158445
+
+                        Por fim, aplicaram-se os critérios estatísticos de expurgo estabelecidos no
+             Manual de Orientação de Pesquisa de Preços do STJ e respaldados no art. 6º,
+             § 4º, da IN SEGES/ME nº 65/2021, destinados a filtrar valores inexequíveis ou
+             excessivamente elevados. O limite inferior de aceitação (70% da média) é
+             calculado pela multiplicação 0,70 × R$ 30.700,00 = R$ 21.490,00. O limite
+             superior de aceitação (130% da média) é determinado pela multiplicação 1,30 ×
+             R$ 30.700,00 = R$ 39.910,00. Desta forma, fixa-se o intervalo de aceitação
+             estatística entre R$ 21.490,00 e R$ 39.910,00. Confrontando-se os valores
+             coletados com a faixa parametrizada, constata-se que a cotação de R$
+             27.400,00 e a cotação de R$ 34.000,00 posicionam-se rigorosamente dentro dos
+             limites estabelecidos, não havendo necessidade de expurgo ou desconsideração
+             de qualquer valor da amostra.
+
+             5. Tabela consolidada dos itens da cotação
+
+                        Em atendimento ao item 4 da solicitação formal encaminhada pelo
+             Integrante Administrativo da Equipe de Planejamento, Sr. Mauro Sid Lima do
+             Nascimento, e visando instruir de forma clara e objetiva o processo
+             administrativo, apresenta-se a seguir a tabela consolidada de cotação de preços.
+             A estrutura estabelece o paralelo exato entre o item contemplado do Estudo
+             Técnico Preliminar nº 005-ETP_158445-000027-2026, a descrição detalhada da
+             solução de 15 kVA, a unidade de medida, a quantidade, o valor unitário estimado,
+             o valor total do item e a sua representatividade percentual no orçamento global
+             da licitação.
+              Item Item do ETP Descrição                                      Unidade QTDE Valor    Valor                           % do
+              da     005         Detalhada do                                 de           Unitário Total                           Valor
+              Tabela Contemplado Objeto                                       Medida       (R$)     (R$)                            Global
+              1            Item 1 do              Nobreak de                  Unidade 2                  R$        R$        100,00%
+                           ETP                    capacidade                                             30.700,00 61.400,00
+
+
+
+
+Instituto Federal do Amazonas – IFAM Campus Manaus Centro
+Horário de atendimento: 2ª a 6ª feira, das 8h às 12h e das 13h às 17h. E-mail: compras@ifam.edu.br, Site: http://www2.ifam.edu.br
+NOTA TÉCNICA nº 13/2026 COMPRAS/CMC (UASG 158445) PROCESSO 23443.006069/2026-81
+                                                 Ministério da Educação
+                                   Secretaria de Educação Profissional e Tecnológica
+                            Instituto Federal de Educação, Ciência e Tecnologia do Amazonas
+                                       Diretoria de Administração e Planejamento
+                                          Coordenação de Compras e Serviços
+                                                   Pesquisa de Preços
+                                                     UASG 158445
+
+                           (Aquisição de nominal mínima
+                           nobreak de no de 15 kVA / 13,5
+                           mínimo 15     kW (fator de
+                           kVA)          potência de saída
+                                         mínimo de 0,9,
+                                         preferencialmente
+                                         1,0), topologia
+                                         on-line de dupla
+                                         conversão, tensão
+                                         nominal de saída
+                                         220 Vca, senoidal
+                                         pura, estabilizada,
+                                         com bypass
+                                         automático e
+                                         manual de
+                                         manutenção,
+                                         display LCD,
+                                         sistema de
+                                         sinalização e
+                                         alarmes,
+                                         proteções
+                                         elétricas
+                                         completas,
+                                         interface
+                                         USB/serial, placa
+                                         de gerenciamento
+                                         de rede SNMP,
+                                         software de
+                                         gerenciamento
+                                         sem custo de
+                                         licença, gabinete
+                                         de baterias
+                                         dimensionado
+                                         para autonomia
+                                         mínima de 1 hora
+                                         na carga de
+                                         projeto de cada
+                                         unidade,
+                                         incluindo todos
+                                         os módulos,
+
+
+
+Instituto Federal do Amazonas – IFAM Campus Manaus Centro
+Horário de atendimento: 2ª a 6ª feira, das 8h às 12h e das 13h às 17h. E-mail: compras@ifam.edu.br, Site: http://www2.ifam.edu.br
+NOTA TÉCNICA nº 13/2026 COMPRAS/CMC (UASG 158445) PROCESSO 23443.006069/2026-81
+                                                 Ministério da Educação
+                                   Secretaria de Educação Profissional e Tecnológica
+                            Instituto Federal de Educação, Ciência e Tecnologia do Amazonas
+                                       Diretoria de Administração e Planejamento
+                                          Coordenação de Compras e Serviços
+                                                   Pesquisa de Preços
+                                                     UASG 158445
+
+                                  cabos, conectores
+                                  e PDUs,
+                                  acompanhado dos
+                                  serviços
+                                  acessórios
+                                  indispensáveis de
+                                  entrega,
+                                  posicionamento,
+                                  instalação física,
+                                  interligação
+                                  elétrica,
+                                  parametrização,
+                                  comissionamento,
+                                  testes com carga,
+                                  verificação de
+                                  bypass e
+                                  autonomia,
+                                  treinamento
+                                  básico, garantia
+                                  integral mínima
+                                  de 24 meses no
+                                  local e suporte
+                                  técnico com
+                                  disponibilização
+                                  de peças por 5
+                                  anos.
+             Valor Total Global da Licitação/Cotação: R$ 61.400,00 (sessenta e um mil e
+             quatrocentos reais).
+                        A análise da tabela consolidada evidencia que o valor global final apurado
+             de R$ 61.400,00 supera em R$ 11.400,00 a estimativa orçamentária preliminar
+             de R$ 50.000,00 originalmente registrada no Documento de Formalização da
+             Demanda nº 138/2025 e no item 8 do ETP nº 005. Essa diferença representa um
+             acréscimo proporcional de 22,80% em relação ao montante inicial, acréscimo
+             este plenamente fundamentado e justificado pelo Relatório Técnico Unificado de
+             Dimensionamento e Requisitos Técnicos.
+
+
+
+
+Instituto Federal do Amazonas – IFAM Campus Manaus Centro
+Horário de atendimento: 2ª a 6ª feira, das 8h às 12h e das 13h às 17h. E-mail: compras@ifam.edu.br, Site: http://www2.ifam.edu.br
+NOTA TÉCNICA nº 13/2026 COMPRAS/CMC (UASG 158445) PROCESSO 23443.006069/2026-81
+                                                 Ministério da Educação
+                                   Secretaria de Educação Profissional e Tecnológica
+                            Instituto Federal de Educação, Ciência e Tecnologia do Amazonas
+                                       Diretoria de Administração e Planejamento
+                                          Coordenação de Compras e Serviços
+                                                   Pesquisa de Preços
+                                                     UASG 158445
+
+                        O valor preliminar de R$ 50.000,00 (correspondente a R$ 25.000,00 por
+             unidade) baseava-se em estimativa genérica sem fundamentação probatória em
+             pesquisa de mercado para a contratação de nobreaks de 10 kVA. Com a
+             conclusão dos estudos técnicos e a constatação de que a carga dos racks do
+             Data Center exige 02 equipamentos de 15 kVA com banco de baterias para
+             autonomia mínima de 1 hora e fornecimento de serviços acessórios de instalação
+             e testes, realizou-se a cotação formal com especificações compatíveis. O
+             aumento do valor reflete o ganho em capacidade de potência (de 10 kVA para
+             15 kVA por equipamento), o dimensionamento de gabinete de baterias de maior
+             capacidade             de      retenção          e     a     inclusão         obrigatória           dos       serviços   de
+             comissionamento e garantia no local.
+                        Trata-se de alteração perfeitamente regular e previsível no fluxo da fase
+             preparatória de planejamento. O próprio item 8 do ETP nº 005 expressamente
+             ressalvara o caráter meramente preliminar da estimativa inicial do DFD,
+             assinalando a obrigatoriedade de sua atualização após a conclusão da pesquisa
+             formal de preços com base na especificação técnica consolidada. Assim, o valor
+             global de R$ 61.400,00 passa a figurar como o preço de referência real, fidedigno
+             e fundamentado em cotações públicas do Portal Nacional de Contratações
+             Públicas, estando apto a balizar o orçamento estimado da contratação.
+
+             6. Análise crítica dos preços coletados e manifestação conclusiva
+
+                        Concluída a exposição circunstanciada dos relatórios de cotação, da
+             fundamentação normativa de regência, dos demonstrativos estatísticos e da
+             planilha consolidada de custos, cumpre a esta Coordenação de Compras e
+             Serviços emitir manifestação técnica conclusiva sobre a consistência, a
+             representatividade e a adequação da pesquisa de preços realizada para a
+
+
+
+
+Instituto Federal do Amazonas – IFAM Campus Manaus Centro
+Horário de atendimento: 2ª a 6ª feira, das 8h às 12h e das 13h às 17h. E-mail: compras@ifam.edu.br, Site: http://www2.ifam.edu.br
+NOTA TÉCNICA nº 13/2026 COMPRAS/CMC (UASG 158445) PROCESSO 23443.006069/2026-81
+                                                 Ministério da Educação
+                                   Secretaria de Educação Profissional e Tecnológica
+                            Instituto Federal de Educação, Ciência e Tecnologia do Amazonas
+                                       Diretoria de Administração e Planejamento
+                                          Coordenação de Compras e Serviços
+                                                   Pesquisa de Preços
+                                                     UASG 158445
+
+             aquisição de 02 (duas) unidades de nobreaks de no mínimo 15 kVA destinados
+             à proteção elétrica do Data Center do IFAM Campus Manaus Centro.
+                        Inicialmente, atesta-se de maneira categórica que o procedimento de
+             cotação executado no dia 06 de agosto de 2026 atende integralmente a todas
+             as exigências formais e materiais estabelecidas pelo art. 23, caput e § 1º, incisos
+             I e II, da Lei nº 14.133/2021, bem como pelos artigos 3º, 5º e 6º da Instrução
+             Normativa SEGES/ME nº 65/2021. A pesquisa fundamentou-se em contratações
+             públicas similares homologadas e registradas no Portal Nacional de
+             Contratações Públicas (PNCP), todas ocorridas em período estritamente inferior
+             a doze meses em relação à data da busca (licitações homologadas em maio e
+             junho de 2026), respeitando a temporalidade máxima fixada pela norma federal.
+                        Atesta-se igualmente que os valores pesquisados contemplam a
+             totalidade dos itens essenciais ao pleno funcionamento da solução, incluindo
+             equipamentos principais, gabinete de baterias dimensionado para a autonomia
+             mínima de 1 hora na carga de projeto de cada nobreak, placas de comunicação
+             SNMP, software de gerenciamento sem custo adicional de licença, módulos,
+             cabos, conectores e PDUs. Ademais, os preços computam a prestação dos
+             serviços acessórios indispensáveis de entrega no local, posicionamento no Data
+             Center,            instalação             física,          interligação              elétrica,           parametrização,
+             comissionamento, testes com carga, verificação de bypass e autonomia,
+             orientação básica à equipe, além da garantia integral mínima de 24 meses no
+             local e compromisso de disponibilidade de peças por 5 anos, não havendo risco
+             de custos ocultos ou contratações complementares futuras.
+                        No que se refere à amostra obtida, a aceitação de dois preços válidos
+             oriundos do PNCP encontra abrigo e respaldo pleno no art. 6º, § 5º, da Instrução
+             Normativa SEGES/ME nº 65/2021, diante da elevada especificidade técnica
+             do equipamento exigido para ambiente crítico de Data Center. A
+
+
+
+Instituto Federal do Amazonas – IFAM Campus Manaus Centro
+Horário de atendimento: 2ª a 6ª feira, das 8h às 12h e das 13h às 17h. E-mail: compras@ifam.edu.br, Site: http://www2.ifam.edu.br
+NOTA TÉCNICA nº 13/2026 COMPRAS/CMC (UASG 158445) PROCESSO 23443.006069/2026-81
+                                                 Ministério da Educação
+                                   Secretaria de Educação Profissional e Tecnológica
+                            Instituto Federal de Educação, Ciência e Tecnologia do Amazonas
+                                       Diretoria de Administração e Planejamento
+                                          Coordenação de Compras e Serviços
+                                                   Pesquisa de Preços
+                                                     UASG 158445
+
+             variabilidade entre as cotações refletiu-se em um Coeficiente de Variação de
+             15,20%, patamar considerado moderado e plenamente aceitável, e a aplicação
+             dos parâmetros estatísticos do Manual do STJ (intervalo de aceitação entre 70%
+             e 130% da média) confirmou a higidez de ambas as propostas, afastando
+             qualquer hipótese de sobrepreço, superfaturamento, inexequibilidade ou
+             inconsistência.
+                        Diante de todo o exposto, no uso das atribuições regulamentares e em
+             estrito cumprimento às requisições formuladas pelo Integrante Administrativo da
+             Equipe de Planejamento da Contratação, esta Coordenação de Compras e
+             Serviços manifesta-se nos seguintes termos:
+                        a) aprova-se o valor estimado global de R$ 61.400,00 (sessenta e um mil
+             e quatrocentos reais), correspondente ao valor unitário de R$ 30.700,00 (trinta
+             mil e setecentos reais), como preço de referência adequado, fidedigno e
+             compatível com as praticas de mercado para fundamentar a instrução da fase
+             preparatória do Processo Administrativo nº 23443.006069/2026-81;
+                        b) atesta-se que a pesquisa de preços atende rigorosamente aos ditames
+             do art. 23, § 1º, incisos I e II, da Lei nº 14.133/2021 e dos artigos 3º, 5º e 6º da
+             IN SEGES/ME nº 65/2021, encontrando-se acompanhada dos cinco relatórios
+             oficiais do Banco de Preços que asseguram a rastreabilidade e a transparência
+             probatória do procedimento;
+                        c) recomenda-se ao Integrante Administrativo da Equipe de Planejamento
+             que promova a atualização do item 8 do Estudo Técnico Preliminar nº 005-
+             ETP_158445-000027-2026, do Documento de Formalização da Demanda nº
+             138/2025, do registro no Plano de Contratações Anual (PCA 2026) junto ao
+             sistema Compras.gov.br e da disponibilidade orçamentária, ajustando a previsão
+             orçamentária para o montante consolidado de R$ 61.400,00;
+
+
+
+
+Instituto Federal do Amazonas – IFAM Campus Manaus Centro
+Horário de atendimento: 2ª a 6ª feira, das 8h às 12h e das 13h às 17h. E-mail: compras@ifam.edu.br, Site: http://www2.ifam.edu.br
+NOTA TÉCNICA nº 13/2026 COMPRAS/CMC (UASG 158445) PROCESSO 23443.006069/2026-81
+                                                 Ministério da Educação
+                                   Secretaria de Educação Profissional e Tecnológica
+                            Instituto Federal de Educação, Ciência e Tecnologia do Amazonas
+                                       Diretoria de Administração e Planejamento
+                                          Coordenação de Compras e Serviços
+                                                   Pesquisa de Preços
+                                                     UASG 158445
+
+                        d) recomenda-se, ainda, a avaliação quanto à retificação da Portaria nº
+             361 – GAB/DG/CMC/IFAM, de 27/05/2026, no ponto em que qualificou a
+             representação técnica como "TIC" (Tecnologia da Informação e Comunicação),
+             de modo a redefinir a qualificação como "equipamentos de proteção elétrica", em
+             alinhamento com o enquadramento consolidado no item 2 e item 13 do ETP nº
+             005, preservando a coerência formal dos atos de designação;
+                        e) encaminha-se a presente Nota Técnica nº 13/2026 ao Integrante
+             Administrativo para ciência, juntada aos autos e prosseguimento dos demais
+             atos da fase preparatória da contratação.
+
+             7. Encaminhamento e assinaturas da Equipe de Planejamento
+
+                        Encaminhe-se a presente Nota Técnica nº 13/2026 ao Integrante
+             Administrativo da Equipe de Planejamento da Contratação, Sr. Mauro Sid Lima
+             do Nascimento, SIAPE 2335120, para conhecimento, juntada aos autos do
+             Processo Administrativo nº 23443.006069/2026-81 e utilização na revisão e
+             finalização do Estudo Técnico Preliminar nº 005-ETP_158445-000027-2026,
+             bem como para a elaboração do Termo de Referência, Matriz de Riscos e
+             instrução da futura licitação para aquisição de 02 nobreaks de no mínimo 15 kVA
+             para o Data Center do Campus Manaus Centro.
+                        A presente Nota Técnica é subscrita por todos os membros integrantes da
+             Equipe de Planejamento da Contratação designados pela Portaria nº 361 –
+             GAB/DG/CMC/IFAM, de 27 de maio de 2026, do Diretor-Geral Substituto do
+             Campus Manaus Centro, Professor Alberto Fábio da Silva Taveira, na ordem
+             oficial constante do ato de designação.
+
+
+
+
+                                                                                   Manaus (AM), 06 de agosto de 2026.
+
+
+
+
+Instituto Federal do Amazonas – IFAM Campus Manaus Centro
+Horário de atendimento: 2ª a 6ª feira, das 8h às 12h e das 13h às 17h. E-mail: compras@ifam.edu.br, Site: http://www2.ifam.edu.br
+NOTA TÉCNICA nº 13/2026 COMPRAS/CMC (UASG 158445) PROCESSO 23443.006069/2026-81
+                                                 Ministério da Educação
+                                   Secretaria de Educação Profissional e Tecnológica
+                            Instituto Federal de Educação, Ciência e Tecnologia do Amazonas
+                                       Diretoria de Administração e Planejamento
+                                          Coordenação de Compras e Serviços
+                                                   Pesquisa de Preços
+                                                     UASG 158445
+
+
+                                              MAURO SID LIMA DO NASCIMENTO
+                                                                 SIAPE 2335120
+                                    Integrante Administrativo (Coordenador da Equipe)
+
+
+
+
+                                       ADIELSON BASÍLIO ALMEIDA DE OLIVEIRA
+                                                                 SIAPE 2193819
+                                                Representante da Área Requisitante
+
+
+
+
+                                                          GLAUBER PIRES PENA
+                                                                 SIAPE 1865508
+                                                    Representante da Área Técnica
+
+
+
+
+                                               JOSE GILENO LUCAS DE OLIVEIRA
+                                                                  SIAPE 267934
+                                                    Representante da Área Técnica
+
+
+
+
+                                                  ISRAEL DE SOUSA SARMENTO
+                                                                 SIAPE 1794572
+              Representante da Área de Compras/Licitações (responsável pela pesquisa de
+                                                                        preços)
+
+
+
+
+Instituto Federal do Amazonas – IFAM Campus Manaus Centro
+Horário de atendimento: 2ª a 6ª feira, das 8h às 12h e das 13h às 17h. E-mail: compras@ifam.edu.br, Site: http://www2.ifam.edu.br
+NOTA TÉCNICA nº 13/2026 COMPRAS/CMC (UASG 158445) PROCESSO 23443.006069/2026-81
+

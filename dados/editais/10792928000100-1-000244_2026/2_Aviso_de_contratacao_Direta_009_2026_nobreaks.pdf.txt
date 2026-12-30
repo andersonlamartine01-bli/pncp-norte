@@ -1,0 +1,2730 @@
+                                                                                                                                       UASG 158445
+
+
+                                                          INST.F,ED.,CIENC.E TEC.DO AM/C.MANAUS CENTRO
+
+
+                                                                    Aviso de Contratação 9/2026
+
+  Informações Básicas
+   Número do
+                                 UASG                                                              Editado por               Atualizado em
+   artefato
+                                 158445-INST.F,ED.,CIENC.E TEC.DO AM/C.MANAUS                      JOAO DAMASCENO            29/12/2026 13:57 (v
+   9/2026
+                                 CENTRO                                                            MUSTAFA                   0.12)
+   Status
+   CONCLUIDO
+
+  Outras informações
+
+   Categoria                                                                              Número da Contratação     Processo Administrativo
+   II - compra, inclusive por encomenda/Bens permanentes                                  3/2026                    23443.006069/2026-81
+
+
+
+  1. .
+
+
+                AVISO DE CONTRATAÇÃO DIRETA
+                                                                                     009/2026
+
+  CONTRATANTE (158445)
+
+  OBJETO
+  Aquisição de 02 nobreaks novos de potência nominal mínima de 15 kVA cada, com bancos de
+  baterias, acessórios, transporte, entrega e garantia dos produtos. Sem instalação ou comissionamento
+
+
+
+  VALOR TOTAL DA CONTRATAÇÃO
+  R$ 61.4000,00
+
+
+  DATA DA SESSÃO PÚBLICA
+  De 05/01/2027
+
+
+  HORÁRIO DA FASE DE LANCES
+
+Câmara Nacional de Modelos de Licitações e Contratos da Consultoria-Geral da União
+Modelo de Aviso de Contratação Direta – Lei nº 14.133, de 2021
+Aprovado pela Secretaria de Gestão e Inovação                                                                                                      1 de 13
+Identidade visual pela Secretaria de Gestão e Inovação
+Versão: MAR/2026
+  Das 08h até 14h
+
+
+  CRITÉRIO DE JULGAMENTO:
+  Menor preço global
+
+
+  TRATAMENTO FAVORECIDO ME/EPP/EQUIPARADAS
+  SIM
+
+
+
+  MARGEM DE PREFERÊNCIA PARA ALGUM ITEM
+  NÃO
+
+
+                                       INSTITUTO FEDERAL DO AMAZONAS- IFAM- CAMPUS MANAUS CENTRO
+
+                                                                AVISO DE CONTRATAÇÃO DIRETA Nº 009/2026
+
+                                                                     NÚMERO DA CONTRATAÇÃO Nº 003/2026
+
+                                                               (Processo Administrativo n° 23443.006069/2026-81)
+
+  Torna-se público que o(a) INSTITUTO FEDERAL DO AMAZONAS- IFAM- CAMPUS MANAUS CENTRO, por meio do
+  DEPARTAMENTO DE ADMINISTRAÇÃO E PLANEJAMENTO- COORDENAÇÃO DE COMPRAS E SERVIÇOS,
+  sediado(a) Av. Sete de Setembro, 1975- CENTRO- MANAUS-AM CEP: 69.020.120, realizará Dispensa Eletrônica,
+  com critério de julgamento menor preço, na hipótese do art. 75, inciso II, nos termos da Lei nº 14.133, de 1º de abril
+  de 2021, na IN SEGES/ME nº 67/2021, na IN SEGES/ME nº 81/2022, na IN SEGES nº 58/2022, na IN SEGES/ME nº
+  65/2021, no Decreto nº 10.947/2022, no Decreto nº 11.246/2022, na legislação de sustentabilidade aplicável e nas
+  demais normas federais pertinentes., e demais normas aplicáveis.
+
+  1. DO OBJETO
+  1.1 O objeto do presente procedimento é a escolha da proposta mais vantajosa para a contratação, por dispensa de
+  licitação, de aquisição de 02 (duas) unidades de nobreaks novos, de potência nominal mínima de 15 kVA por unidade,
+  destinados à proteção elétrica do Data Center do IFAM – Campus Manaus Centro, incluindo banco de baterias,
+  módulos, cabos, conectores, PDUs, interfaces de comunicação, software de gerenciamento, entrega, posicionamento,
+  instalação, interligação, parametrização, ativação, comissionamento, testes, garantia, assistência técnica e suporte,
+  conforme condições, quantidades e exigências estabelecidas neste Aviso de Contratação Direta e seus anexos.
+
+  1.1.1 Havendo mais de um item, faculta-se ao fornecedor a participação em quantos forem de seu interesse.
+
+  1.2 O critério de julgamento adotado será o menor preço, observadas as exigências contidas neste Aviso de
+  Contratação Direta e seus Anexos quanto às especificações do objeto.
+
+
+
+  2. DO REGISTRO DE PREÇOS
+  2.1 Não se aplica
+
+
+
+Câmara Nacional de Modelos de Licitações e Contratos da Consultoria-Geral da União
+Modelo de Aviso de Contratação Direta – Lei nº 14.133, de 2021
+Aprovado pela Secretaria de Gestão e Inovação                                                                      2 de 13
+Identidade visual pela Secretaria de Gestão e Inovação
+Versão: MAR/2026
+  3. DA PARTICIPAÇÃO NA DISPENSA ELETRÔNICA
+  ​​​​3.1 A participação na presente dispensa eletrônica ocorrerá por meio do Sistema de Dispensa Eletrônica, ferramenta
+  informatizada integrante do Sistema de Compras do Governo Federal – Compras.gov.br, disponível no Portal de
+  Compras do Governo Federal, no endereço eletrônico www.gov.br/compras.
+
+  3.1.1 O procedimento será divulgado no Compras.gov.br e no Portal Nacional de Contratações Públicas - PNCP, e
+  encaminhado automaticamente aos fornecedores registrados no Sistema de Cadastramento Unificado de
+  Fornecedores - Sicaf, por mensagem eletrônica, na correspondente linha de fornecimento que pretende atender.
+
+  3.1.2 O Compras.gov.br poderá ser acessado pela web ou pelo aplicativo Compras.gov.br.
+
+  3.1.3 O fornecedor é o responsável por qualquer transação efetuada diretamente ou por seu representante no
+  Sistema de Dispensa Eletrônica, não cabendo ao provedor do Sistema ou ao órgão entidade promotor do
+  procedimento a responsabilidade por eventuais danos decorrentes de uso indevido da senha, ainda que por terceiros
+  não autorizados.
+
+  3.2 Para o item 01, a participação é exclusiva a microempresas e empresas de pequeno[A1] porte, nos termos do art.
+  49, inciso IV, c/c o art. 48, inciso I, da Lei Complementar nº 123, de 14 de dezembro de 2006.
+
+  3.2.1 A obtenção do benefício a que se refere o item anterior fica limitada às microempresas e às empresas de
+  pequeno porte que, no ano-calendário de realização do procedimento, ainda não tenham celebrado contratos com a
+  Administração Pública cujos valores somados extrapolem a receita bruta máxima admitida para fins de
+  enquadramento como empresa de pequeno porte.
+
+  3.2.2 Será concedido tratamento favorecido para as microempresas e empresas de pequeno[A2] porte, para as
+  sociedades cooperativas mencionadas no art. 16 da Lei nº 14.133, de 2021, para o agricultor familiar, o produtor rural
+  pessoa física e para o microempreendedor individual - MEI, nos limites previstos da Lei Complementar nº 123, de
+  2006, e do Decreto n.º 8.538, de 6 de outubro de 2015.
+
+  3.3 Não poderão participar desta dispensa de licitação:
+
+  3.3.1 aquele que não atenda às condições deste Aviso de Contratação Direta e seu(s) anexo(s);
+
+  3.3.2 sociedade que desempenhe atividade incompatível com o objeto da dispensa;
+
+  3.3.3 empresas estrangeiras que não tenham representação legal no Brasil com poderes expressos para receber
+  citação e responder administrativa ou judicialmente;
+
+  3.3.4 autor do anteprojeto, do projeto básico ou do projeto executivo, pessoa física ou jurídica, quando a contratação
+  versar sobre obra, serviços ou fornecimento de bens a ele relacionados;
+
+  3.3.5 empresa, isoladamente ou em consórcio, responsável pela elaboração do projeto básico ou do projeto
+  executivo, ou empresa da qual o autor do projeto seja dirigente, gerente, controlador, acionista ou detentor de mais de
+  5% (cinco por cento) do capital com direito a voto, responsável técnico ou subcontratado, quando a contratação
+  versar sobre obra, serviços ou fornecimento de bens a ela necessários;
+
+  3.3.6 pessoa física ou jurídica que se encontre, ao tempo da contratação, impossibilitada de contratar em decorrência
+  de sanção que lhe foi imposta;
+
+  3.3.7 aquele que mantenha vínculo de natureza técnica, comercial, econômica, financeira, trabalhista ou civil com
+  dirigente do órgão ou entidade contratante ou com agente público que desempenhe função na dispensa de licitação
+  ou atue na fiscalização ou na gestão do contrato, ou que deles seja cônjuge, companheiro ou parente em linha reta,
+  colateral ou por afinidade, até o terceiro grau;
+
+  3.3.8 empresas controladoras, controladas ou coligadas, nos termos da Lei nº 6.404, de 15 de dezembro de 1976,
+  concorrendo entre si;
+
+
+
+
+Câmara Nacional de Modelos de Licitações e Contratos da Consultoria-Geral da União
+Modelo de Aviso de Contratação Direta – Lei nº 14.133, de 2021
+Aprovado pela Secretaria de Gestão e Inovação                                                                       3 de 13
+Identidade visual pela Secretaria de Gestão e Inovação
+Versão: MAR/2026
+  3.3.9 pessoa física ou jurídica que, nos 5 (cinco) anos anteriores à divulgação do aviso, tenha sido condenada
+  judicialmente, com trânsito em julgado, por exploração de trabalho infantil, por submissão de trabalhadores a
+  condições análogas às de escravo ou por contratação de adolescentes nos casos vedados pela legislação trabalhista;
+
+  3.3.11 Organização da Sociedade Civil de Interesse Público - OSCIP, atuando nessa condição, Conforme e
+  ntendimento firmado pelo Acórdão nº 746/2014 – TCU – Plenário, relativamente à participação dessas organizações
+  quando atuantes na condição de OSCIP..
+
+  3.3.12 pessoas físicas, pois é necessário inscrição no CNPJ, conforme subitem 9.4.3 do TR.
+
+  3.4 Não poderá participar, direta ou indiretamente, da dispensa eletrônica ou da execução do contrato agente público
+  do órgão ou entidade contratante, devendo ser observadas as situações que possam configurar conflito de interesses
+  no exercício ou após o exercício do cargo ou emprego, nos termos da legislação que disciplina a matéria, conforme §
+  1º do art. 9º da Lei n.º 14.133, de 2021.
+
+  3.5 O impedimento de que trata o item 3.3.6 aplica-se também ao fornecedor que atue em substituição a outra
+  pessoa, física ou jurídica, com o intuito de burlar a efetividade da sanção a ela aplicada, inclusive a sua controladora,
+  controlada ou coligada, desde que devidamente comprovado o ilícito ou a utilização fraudulenta da personalidade
+  jurídica do fornecedor.
+
+  3.6 A critério da Administração e exclusivamente a seu serviço, o autor dos projetos e a empresa a que se referem os
+  itens 3.3.4 e 3.3.5 poderão participar no apoio das atividades de planejamento da contratação, de execução da
+  dispensa ou de gestão do contrato, desde que sob supervisão exclusiva de agentes públicos do órgão ou entidade.
+
+  3.7 Equiparam-se aos autores do projeto as empresas integrantes do mesmo grupo econômico.
+
+  3.8 O disposto nos itens 3.3.4 e 3.3.5 não impede a dispensa ou a contratação de serviço que inclua como encargo
+  do contratado a elaboração do projeto básico e do projeto executivo, nas contratações integradas, e do projeto
+  executivo, nos demais regimes de execução.
+
+  3.9 Em dispensas e contratações realizadas no âmbito de projetos e programas parcialmente financiados por agência
+  oficial de cooperação estrangeira ou por organismo financeiro internacional com recursos do financiamento ou da
+  contrapartida nacional, não poderá participar pessoa física ou jurídica que integre o rol de pessoas sancionadas por
+  essas entidades ou que seja declarada inidônea nos termos da Lei nº 14.133, de 2021.
+
+  3.10 A vedação de que trata o item 3.4, estende-se a terceiro que auxilie a condução da contratação na qualidade de
+  integrante de equipe de apoio, profissional especializado ou funcionário ou representante de empresa que preste
+  assessoria técnica.
+
+
+
+  4. DO INGRESSO NA DISPENSA ELETRÔNICA E DO CADASTRAMENTO DA
+  PROPOSTA INICIAL
+  4.1. O ingresso do fornecedor na disputa da dispensa eletrônica ocorrerá com o cadastramento de sua proposta
+  inicial, na forma deste item.
+
+  4.2. O fornecedor interessado, após a divulgação do Aviso de Contratação Direta, encaminhará, exclusivamente por
+  meio do Sistema de Dispensa Eletrônica, a proposta com a descrição do objeto ofertado, a marca do produto, quando
+  for o caso, e o preço ou o desconto, até a data e o horário estabelecidos para abertura do procedimento.
+
+  4.2.1. O fornecedor NÃO poderá oferecer proposta em quantitativo inferior ao máximo previsto para contratação.
+
+  4.2.2. Não será admitida a previsão de preços diferentes em razão de local de entrega ou de acondicionamento,
+  tamanho de lote ou qualquer outro motivo.
+
+  4.3. Todas as especificações do objeto contidas na proposta, em especial o preço ou o desconto ofertado, vinculam a
+  Contratada.
+
+
+
+Câmara Nacional de Modelos de Licitações e Contratos da Consultoria-Geral da União
+Modelo de Aviso de Contratação Direta – Lei nº 14.133, de 2021
+Aprovado pela Secretaria de Gestão e Inovação                                                                         4 de 13
+Identidade visual pela Secretaria de Gestão e Inovação
+Versão: MAR/2026
+  4.4. Nos valores propostos estarão inclusos todos os custos operacionais, encargos previdenciários, trabalhistas,
+  tributários, comerciais e quaisquer outros que incidam direta ou indiretamente na execução do objeto.
+
+  4.4.1. A proposta deverá conter declaração de que compreende a integralidade dos custos para atendimento dos
+  direitos trabalhistas assegurados na Constituição Federal, nas leis trabalhistas, nas normas infralegais, nas
+  convenções coletivas de trabalho e nos termos de ajustamento de conduta vigentes na data de entrega das propostas.
+
+  4.4.2. Os preços ofertados, tanto na proposta inicial, quanto na etapa de lances, serão de exclusiva responsabilidade
+  do fornecedor, não lhe assistindo o direito de pleitear qualquer alteração, sob alegação de erro, omissão ou qualquer
+  outro pretexto.
+
+  4.5. Se o regime tributário da empresa implicar o recolhimento de tributos em percentuais variáveis, a cotação
+  adequada será aquela correspondente à média dos efetivos recolhimentos da empresa nos últimos doze meses.
+
+  4.6. Independentemente do percentual do tributo que constar da planilha, no pagamento serão retidos na fonte os
+  percentuais estabelecidos pela legislação vigente.
+
+  4.7. A apresentação das propostas implica obrigatoriedade do cumprimento das disposições nelas contidas, em
+  conformidade com o que dispõe o Termo de Referência, assumindo o proponente o compromisso de executar os
+  serviços nos seus termos, bem como de fornecer os materiais, equipamentos, ferramentas e utensílios necessários,
+  em quantidades e qualidades adequadas à perfeita execução contratual, promovendo, quando requerido, sua
+  substituição.
+
+  4.8. O prazo de validade da proposta não será inferior a 60 (Sessenta) dias, a contar da data de sua apresentação.
+
+  4.9. No cadastramento da proposta inicial, o fornecedor deverá, também, assinalar Termo de Aceitação, em campo
+  próprio do sistema eletrônico, relativo às seguintes declarações:
+
+  4.9.1. que inexistem fatos impeditivos para sua habilitação no certame, ciente da obrigatoriedade de declarar
+  ocorrências posteriores;
+
+  4.9.2. que está ciente e concorda com as condições contidas no Aviso de Contratação Direta e seus anexos;
+
+  4.9.3. que se responsabiliza pelas transações que forem efetuadas no sistema, assumindo-as como firmes e
+  verdadeiras;
+
+  4.9.4. que cumpre as exigências de reserva de cargos para pessoa com deficiência e para reabilitado da Previdência
+  Social, previstas em lei e em outras normas específicas;
+
+  4.9.5. que não emprega menor de 18 anos em trabalho noturno, perigoso ou insalubre e não emprega menor de 16
+  anos, salvo menor, a partir de 14 anos, na condição de aprendiz, nos termos do art. 7°, inciso XXXIII, da Constituição;
+  e
+
+  4.9.6. não possui empregados executando trabalho degradante ou forçado, observando o disposto nos incisos III e IV
+  do art. 1º e no inciso III do art. 5º da Constituição Federal.
+
+  4.10. O fornecedor organizado em cooperativa deverá declarar, ainda, em campo próprio do sistema eletrônico, que
+  cumpre os requisitos estabelecidos no art. 16 da Lei nº 14.133, de 2021.
+
+  4.11. O fornecedor deverá declarar em campo próprio do sistema se o produto ou serviço ofertado é manufaturado
+  nacional beneficiado por um dos critérios de margem de preferência indicados no Termo de Referência, quando for o
+  caso, para usufruir do benefício.
+
+  4.12. O fornecedor enquadrado como microempresa, empresa de pequeno porte ou sociedade cooperativa deverá
+  declarar, ainda, em campo próprio do sistema eletrônico, que cumpre os requisitos estabelecidos no art. 3° da Lei
+  Complementar nº 123, de 2006, estando apto a usufruir do tratamento favorecido estabelecido em seus arts. 42 a 49,
+  observado o disposto nos §§ 1º ao 3º do art. 4º, da Lei n.º 14.133, de 2021. 4.13. Desde que disponibilizada a
+  funcionalidade no sistema, fica facultado ao fornecedor, ao cadastrar sua proposta inicial, a parametrização de valor
+  final mínimo, com o registro do seu lance final aceitável (menor preço ou maior desconto, conforme o caso).
+
+
+Câmara Nacional de Modelos de Licitações e Contratos da Consultoria-Geral da União
+Modelo de Aviso de Contratação Direta – Lei nº 14.133, de 2021
+Aprovado pela Secretaria de Gestão e Inovação                                                                       5 de 13
+Identidade visual pela Secretaria de Gestão e Inovação
+Versão: MAR/2026
+  4.13.1. Feita essa opção os lances serão enviados automaticamente pelo sistema, respeitados os limites cadastrados
+  pelo fornecedor e o intervalo mínimo entre lances previsto neste aviso.
+
+  4.13.1.1. Sem prejuízo do disposto acima, os lances poderão ser enviados manualmente, na forma da seção
+  respectiva deste Aviso de Contratação Direta.
+
+  4.13.2. O valor final mínimo poderá ser alterado pelo fornecedor durante a fase de disputa, desde que não assuma
+  valor superior a lance já registrado por ele no sistema.
+
+  4.13.3. O valor mínimo parametrizado possui caráter sigiloso aos demais participantes do certame e para o órgão ou
+  entidade contratante. Apenas os lances efetivamente enviados poderão ser conhecidos dos fornecedores na forma da
+  seção seguinte deste Aviso.
+
+
+
+  5. DA FASE DE LANCES
+  5.1. A partir da data e horário estabelecidos neste Aviso de Contratação Direta, a sessão pública será
+  automaticamente aberta pelo sistema para o envio de lances públicos e sucessivos, exclusivamente por meio do
+  sistema eletrônico, sendo encerrado no horário de finalização de lances também já previsto neste Aviso.
+
+  5.2. Iniciada a etapa competitiva, os fornecedores deverão encaminhar lances exclusivamente por meio de sistema
+  eletrônico, sendo imediatamente informados do seu recebimento e do valor consignado no registro.
+
+  5.2.1. O lance deverá ser ofertado pelo valor unitário do item.
+
+  5.3. O fornecedor somente poderá oferecer valor inferior ou percentual de desconto superior ao último lance por ele
+  ofertado e registrado pelo sistema.
+
+  5.3.1. O fornecedor poderá oferecer lances sucessivos iguais ou superiores ao lance que esteja vencendo o certame,
+  desde que inferiores ao menor por ele ofertado e registrado pelo sistema, sendo tais lances definidos como “lances
+  intermediários” para os fins deste Aviso de Contratação Direta.
+
+  5.3.2. O intervalo mínimo de diferença de valores ou percentuais entre os lances, que incidirá tanto em relação aos
+  lances intermediários quanto em relação ao que cobrir a melhor oferta é de R$ 10,00 (Dez Reais ).
+
+  5.4. Havendo lances iguais ao menor já ofertado, prevalecerá aquele que for recebido e registrado primeiro no
+  sistema.
+
+  5.5. Caso o fornecedor não apresente lances, concorrerá com o valor de sua proposta.
+
+  5.6. Durante o procedimento, os fornecedores serão informados, em tempo real, do valor do menor lance ou do maior
+  desconto registrado, vedada a identificação do fornecedor.
+
+  5.7. Imediatamente após o término do prazo estabelecido para a fase de lances, haverá o seu encerramento, com o
+  ordenamento e divulgação dos lances, pelo sistema, em ordem crescente de classificação.
+
+  5.7.1. O encerramento da fase de lances ocorrerá de forma automática pontualmente no horário indicado, sem
+  qualquer possibilidade de prorrogação e não havendo tempo aleatório ou mecanismo similar.
+
+
+
+  6. DA FASE DE JULGAMENTO E ACEITAÇÃO DAS PROPOSTAS
+  6.1. Encerrada a fase de lances, quando a proposta do primeiro colocado permanecer acima do preço máximo ou
+  abaixo do desconto definido para a contratação, o gestor poderá negociar condições mais vantajosas.
+
+  6.1.1. Neste caso, será encaminhada contraproposta ao fornecedor que tenha apresentado o menor preço ou o maior
+  desconto, para que seja obtida a melhor proposta compatível em relação ao estipulado pela Administração.
+
+
+
+
+Câmara Nacional de Modelos de Licitações e Contratos da Consultoria-Geral da União
+Modelo de Aviso de Contratação Direta – Lei nº 14.133, de 2021
+Aprovado pela Secretaria de Gestão e Inovação                                                                   6 de 13
+Identidade visual pela Secretaria de Gestão e Inovação
+Versão: MAR/2026
+  6.1.2. A negociação poderá ser feita com os demais fornecedores classificados, exclusivamente por meio do sistema,
+  respeitada a ordem de classificação, quando o primeiro colocado, mesmo após a negociação, for desclassificado em
+  razão de sua proposta permanecer acima do preço máximo ou abaixo do desconto definido para a contratação.
+
+  6.2. Em qualquer caso, concluída a negociação, se houver, o resultado será divulgado a todos e registrado na ata do
+  procedimento da dispensa eletrônica, devendo esta ser anexada aos autos do processo de contratação.
+
+  6.3. Constatada a compatibilidade entre o valor da proposta e o estipulado para a contratação, será solicitado ao
+  fornecedor o envio da proposta adequada ao último lance ofertado ou ao valor negociado, se for o caso,
+  acompanhada dos documentos complementares, quando necessários.
+
+  6.3.1. Além da documentação supracitada, o fornecedor com a melhor proposta deverá apresentar proposta com
+  preços unitários e globais.
+
+  6.4. Encerrada a etapa de negociação, se houver, o gestor verificará se o fornecedor provisoriamente classificado em
+  primeiro lugar atende às condições de participação no certame, conforme previsto no art. 14 da Lei nº 14.133, de
+  2021, legislação correlata e nos itens 3.3 e seguintes deste Aviso, especialmente quanto à existência de sanção que
+  impeça a participação no processo de contratação direta ou a futura contratação, mediante a consulta aos seguintes
+  cadastros:
+
+  6.4.1. Sicaf;
+
+  6.4.2. Cadastro Nacional de Empresas Inidôneas e Suspensas – CEIS,
+
+  6.4.3. Cadastro Nacional de Empresas Punidas – CNEP e
+
+  6.4.4. Lista de licitantes inidôneos, mantida pelo Tribunal de Contas da União.
+
+  6.5. A consulta aos cadastros será realizada no nome e no CNPJ da empresa fornecedora.
+
+  6.5.1. A consulta no CEIS quanto às sanções previstas na Lei nº 8.429, de 1992, também ocorrerá no nome e no CPF
+  do sócio majoritário da empresa fornecedora, se houver, por força do art. 12 da citada lei.
+
+  6.6. Para a consulta de licitantes pessoa jurídica poderá haver a substituição das consultas ao CEIS, CNEP e Lista de
+  licitantes inidôneos pela Consulta Consolidada de Pessoa Jurídica do TCU.
+
+  6.7. Caso conste na Consulta de Situação do fornecedor a existência de Ocorrências Impeditivas Indiretas, o órgão
+  diligenciará para verificar se houve fraude por parte das empresas apontadas no Relatório de Ocorrências Impeditivas
+  Indiretas.
+
+  6.7.1. A tentativa de burla será verificada por meio dos vínculos societários, linhas de fornecimento similares, dentre
+  outros.
+
+  6.7.2. O fornecedor será convocado para manifestação previamente a uma eventual desclassificação.
+
+  6.7.3. Constatada a existência de sanção, o fornecedor será reputado inabilitado, por falta de condição de
+  participação.
+
+  6.8. Caso o fornecedor provisoriamente classificado em primeiro lugar tenha se utilizado de algum tratamento
+  favorecido às ME/EPPs ou tenha se valido da aplicação da margem de preferência, o gestor verificará se o fornecedor
+  faz jus ao benefício aplicado.
+
+  6.9. Verificadas as condições de participação e de utilização do tratamento favorecido, o gestor examinará a proposta
+  classificada em primeiro lugar quanto à adequação ao objeto e à compatibilidade do preço em relação ao máximo
+  estipulado para contratação neste Aviso de Contratação Direta e em seus anexos.
+
+  6.10. Será desclassificada a proposta vencedora que:
+
+  6.10.1. contiver vícios insanáveis;
+
+
+
+Câmara Nacional de Modelos de Licitações e Contratos da Consultoria-Geral da União
+Modelo de Aviso de Contratação Direta – Lei nº 14.133, de 2021
+Aprovado pela Secretaria de Gestão e Inovação                                                                       7 de 13
+Identidade visual pela Secretaria de Gestão e Inovação
+Versão: MAR/2026
+  6.10.2. não obedecer às especificações técnicas pormenorizadas neste Aviso ou em seus anexos; 6.10.3. apresentar
+  preços inexequíveis ou que permanecerem acima do preço máximo definido para a contratação;
+
+  6.10.4. não tiver sua exequibilidade demonstrada, quando exigido pela Administração;
+
+  6.10.5. não cumpra os critérios de aceitabilidade de preços definidos no Termo de Referência;
+
+  6.10.6. apresentar desconformidade com quaisquer outras exigências deste Aviso ou seus anexos, desde que
+  insanável.
+
+  6.11. Quando o fornecedor não conseguir comprovar que possui ou possuirá recursos suficientes para executar a
+  contento o objeto, será considerada inexequível a proposta de preços ou menor lance que:
+
+  6.11.1. for insuficiente para a cobertura dos custos da contratação, apresente preços global ou unitários simbólicos,
+  irrisórios ou de valor zero, incompatíveis com os preços dos insumos e salários de mercado, acrescidos dos
+  respectivos encargos, ainda que o ato convocatório da dispensa não tenha estabelecido limites mínimos, exceto
+  quando se referirem a materiais e instalações de propriedade do próprio fornecedor, para os quais ele renuncie a
+  parcela ou à totalidade da remuneração.
+
+  6.12. Se houver indícios de inexequibilidade da proposta de preço, ou em caso da necessidade de esclarecimentos
+  complementares, poderão ser efetuadas diligências, para que o fornecedor comprove a exequibilidade da proposta.
+
+  6.13. Erros no preenchimento da planilha não constituem motivo para a desclassificação da proposta. A planilha
+  poderá́ ser ajustada pelo fornecedor, no prazo indicado pelo sistema, desde que não haja majoração do preço e que
+  se comprove que este é o bastante para arcar com todos os custos da contratação.
+
+  6.13.1. O ajuste de que trata este dispositivo se limita a sanar erros ou falhas que não alterem a substância das
+  propostas;
+
+  6.14. Para fins de análise da proposta quanto ao cumprimento das especificações do objeto, poderá ser colhida a
+  manifestação escrita do setor requisitante do serviço ou da área especializada no objeto.
+
+  6.15. Se a proposta ou lance vencedor for desclassificado, será examinada a proposta ou lance subsequente, e,
+  assim sucessivamente, na ordem de classificação.
+
+  6.16. Havendo necessidade, a sessão será suspensa, informando-se no “chat” a nova data e horário para a sua
+  continuidade.
+
+  6.17. Encerrada a análise quanto à aceitação da proposta, será iniciada a fase de habilitação, observado o disposto
+  neste Aviso de Contratação Direta.
+
+
+
+  7. DA FASE DE HABILITAÇÃO
+  7.1. Os documentos a serem exigidos para fins de habilitação, nos termos dos arts. 62 a 70 da Lei nº 14.133, de 2021,
+  constam do Termo de Referência e serão solicitados do fornecedor mais bem classificado na fase de lances.
+
+  7.2. A habilitação dos fornecedores será verificada por meio do Sicaf, nos documentos por ele abrangidos.
+
+  7.2.1. É dever do fornecedor atualizar previamente as comprovações constantes do Sicaf para que estejam vigentes
+  na data da abertura da sessão pública, ou encaminhar, quando solicitado, a respectiva documentação atualizada.
+
+  7.2.2. O descumprimento do subitem acima implicará a inabilitação do fornecedor, exceto se a consulta aos sítios
+  eletrônicos oficiais emissores de certidões lograr êxito em encontrar a(s) certidão(ões) válida(s)
+
+              7.2.2.1 Considerando a possibilidade de participação exclusiva de ME/EPP, deverão ser preservados os
+              benefícios de regularização fiscal e trabalhista previstos nos arts. 42 e 43 da Lei Complementar nº 123/2006.
+
+
+
+
+Câmara Nacional de Modelos de Licitações e Contratos da Consultoria-Geral da União
+Modelo de Aviso de Contratação Direta – Lei nº 14.133, de 2021
+Aprovado pela Secretaria de Gestão e Inovação                                                                         8 de 13
+Identidade visual pela Secretaria de Gestão e Inovação
+Versão: MAR/2026
+  7.3. Quando permitida a participação de consórcio de empresas, a habilitação técnica, quando exigida, será feita por
+  meio do somatório dos quantitativos de cada consorciado e, para efeito de habilitação econômico-financeira, quando
+  exigida, será observado o somatório dos valores de cada consor
+
+  7.3.1. Se o consórcio não for formado integralmente por microempresas ou empresas de pequeno porte e o Termo de
+  Referência exigir requisitos de habilitação econômico-financeira, haverá um acréscimo de 20 %, para o consórcio em
+  relação ao valor exigido para os fornecedores individuais.
+
+  7.4. Na hipótese de necessidade de envio de documentos complementares, indispensáveis à confirmação dos já
+  apresentados para a habilitação, ou de documentos não constantes do Sicaf, o fornecedor será convocado a
+  encaminhá-los, em formato digital, por meio do sistema, no prazo de XX (valor por extenso) horas, sob pena de
+  inabilitação.
+
+  7.5. Somente haverá a necessidade de comprovação do preenchimento de requisitos mediante apresentação dos
+  documentos originais não-digitais quando houver dúvida em relação à integridade do documento digital.
+
+  7.6. Não serão aceitos documentos de habilitação com indicação de CNPJ/CPF diferentes, salvo aqueles legalmente
+  permitidos.
+
+  7.7. Se o fornecedor for a matriz, todos os documentos deverão estar em nome da matriz, e se o fornecedor for a filial,
+  todos os documentos deverão estar em nome da filial, exceto para atestados de capacidade técnica, e no caso
+  daqueles documentos que, pela própria natureza, comprovadamente, forem emitidos somente em nome da matriz.
+
+  7.8. Serão aceitos registros de CNPJ de fornecedor matriz e filial com diferenças de números de documentos
+  pertinentes ao CND e ao CRF/FGTS, quando for comprovada a centralização do recolhimento dessas contribuições.
+  7.11. O fornecedor provisoriamente vencedor em um item, que estiver concorrendo em outro item, ficará obrigado a
+  comprovar os requisitos de habilitação cumulativamente, isto é, somando as exigências do item em que venceu às do
+  item em que estiver concorrendo, e assim sucessivamente, sob pena de inabilitação, além da aplicação das sanções
+  cabíveis.
+
+  7.9. Havendo necessidade de analisar minuciosamente os documentos exigidos, a sessão será suspensa, sendo
+  informada a nova data e horário para a sua continuidade.
+
+  7.10. Será inabilitado o fornecedor que não comprovar sua habilitação, seja por não apresentar quaisquer dos
+  documentos exigidos, ou apresentá-los em desacordo com o estabelecido neste Aviso de Contratação Direta.
+
+              7.10.1 A ausência de determinado documento não deverá resultar necessariamente em inabilitação imediata,
+              quando for legalmente possível comprovar uma condição preexistente mediante diligência. Esse entendimento
+              encontra fundamento no art. 64 da Lei nº 14.133/2021 e no Acórdão nº 1.211/2021 – TCU – Plenário
+
+              7.10.2. Na hipótese de o fornecedor não atender às exigências para a habilitação, o órgão ou entidade
+              examinará a proposta subsequente, e assim sucessivamente, na ordem de classificação, até a apuração de
+              uma proposta que atenda às especificações do objeto e as condições de habilitação
+
+  7.11. Constatado o atendimento às exigências de habilitação, o fornecedor será habilitado.
+
+
+
+  8. DA ATA DE REGISTRO DE PREÇOS
+  8.1. Não se Aplica
+
+
+
+  9. DA FORMAÇÃO DO CADASTRO DE RESERVA
+  9.1. Não se Aplica
+
+
+
+
+Câmara Nacional de Modelos de Licitações e Contratos da Consultoria-Geral da União
+Modelo de Aviso de Contratação Direta – Lei nº 14.133, de 2021
+Aprovado pela Secretaria de Gestão e Inovação                                                                       9 de 13
+Identidade visual pela Secretaria de Gestão e Inovação
+Versão: MAR/2026
+  10. DA CONTRATAÇÃO
+  10.1. Após a homologação e adjudicação, caso se conclua pela contratação, será firmado Termo de Contrato ou
+  emitido instrumento equivalente.
+
+  10.2. O adjudicatário terá o prazo de 05 (cinco ) dias úteis, contados a partir da data de sua convocação, para aceitar
+  instrumento equivalente, conforme o caso (Nota de Empenho/Carta Contrato/Autorização), sob pena de decair o
+  direito à contratação, sem prejuízo das sanções previstas neste Aviso de Contratação Direta.
+
+  10.2.1. Alternativamente à convocação para comparecer perante o órgão ou entidade para a assinatura do Termo de
+  Contrato, a Administração poderá encaminhá-lo para assinatura, mediante correspondência postal com aviso de
+  recebimento (AR), disponibilização de acesso à sistema de processo eletrônico para esse fim ou outro meio
+  eletrônico, para que seja assinado e devolvido no prazo de 05 (cinco) dias, a contar da data de seu recebimento ou da
+  disponibilização do acesso ao sistema de processo eletrônico.
+
+  10.2.2. O prazo previsto no subitem anterior poderá ser prorrogado, por igual período, por solicitação justificada do
+  adjudicatário e aceita pela Administração. 10.3. O Aceite da Nota de Empenho ou do instrumento equivalente, emitida
+  ao fornecedor adjudicado, implica o reconhecimento de que:
+
+  10.3. O prazo de vigência da contratação é o estabelecido no Termo de Referência.
+
+  10.4. Na assinatura do contrato ou do instrumento equivalente será exigida a comprovação das condições de
+  habilitação e contratação consignadas neste aviso, que deverão ser mantidas pelo fornecedor durante a vigência do
+  contrato.
+
+
+
+  11. DAS INFRAÇÕES E SANÇÕES ADMINISTRATIVAS
+  11.1. Comete infração administrativa o fornecedor que praticar quaisquer das hipóteses previstas no art. 155 da Lei nº
+  14.133, de 2021, quais sejam:
+
+  11.1.1. dar causa à inexecução parcial do contrato;
+
+  11.1.2. dar causa à inexecução parcial do contrato que cause grave dano à Administração, ao funcionamento dos
+  serviços públicos ou ao interesse coletivo;
+
+  11.1.3. dar causa à inexecução total do contrato;
+
+  11.1.4. deixar de entregar a documentação exigida para o certame;
+
+  11.1.5. não manter a proposta, salvo em decorrência de fato superveniente devidamente justificado;
+
+  11.1.6. não celebrar o contrato ou não entregar a documentação exigida para a contratação, quando convocado
+  dentro do prazo de validade de sua proposta;
+
+  11.1.7. ensejar o retardamento da execução ou da entrega do objeto da contratação direta sem motivo justificado;
+
+  11.1.8. apresentar declaração ou documentação falsa exigida para o certame ou prestar declaração falsa durante a
+  dispensa eletrônica ou a execução do contrato;
+
+  11.1.9. fraudar a dispensa eletrônica ou praticar ato fraudulento na execução do contrato;
+
+  11.1.10. comportar-se de modo inidôneo ou cometer fraude de qualquer natureza;
+
+  11.1.10.1. Considera-se comportamento inidôneo, entre outros, a declaração falsa quanto às condições de
+  participação, quanto ao enquadramento como ME/EPP ou o conluio entre os fornecedores, em qualquer momento da
+  dispensa, mesmo após o encerramento da fase de lances.
+
+  11.1.11. praticar atos ilícitos com vistas a frustrar os objetivos deste certame; e
+
+
+Câmara Nacional de Modelos de Licitações e Contratos da Consultoria-Geral da União
+Modelo de Aviso de Contratação Direta – Lei nº 14.133, de 2021
+Aprovado pela Secretaria de Gestão e Inovação                                                                      10 de 13
+Identidade visual pela Secretaria de Gestão e Inovação
+Versão: MAR/2026
+  11.1.12. praticar ato lesivo previsto no art. 5º da Lei nº 12.846, de 1º de agosto de 2013.
+
+  11.1.13. O fornecedor que cometer qualquer das infrações discriminadas nos subitens anteriores ficará sujeito, sem
+  prejuízo da responsabilidade civil e criminal, às seguintes sanções:
+
+  11.1.14. Advertência pela falta do subitem 11.1.1 deste Aviso de Contratação Direta, quando não se justificar a
+  imposição de penalidade mais grave;
+
+  11.1.15. Multa de 5 % (cinco por cento) sobre o valor estimado do(s) item(s) prejudicado(s) pela conduta do
+  fornecedor, por qualquer das infrações dos subitens 11.1.1 a 11.1.12;
+
+  11.1.16. Impedimento de licitar e contratar no âmbito da Administração Pública direta e indireta do ente federativo que
+  tiver aplicado a sanção, pelo prazo máximo de 3 (três) anos, nos casos dos subitens 11.1.2 a 11.1.7 deste Aviso de
+  Contratação Direta, quando não se justificar a imposição de penalidade mais grave;
+
+  11.1.17. Declaração de inidoneidade para licitar ou contratar, que impedirá o responsável de licitar ou contratar no
+  âmbito da Administração Pública direta e indireta de todos os entes federativos, pelo prazo mínimo de 3 (três) anos e
+  máximo de 6 (seis) anos, nos casos dos subitens 11.1.8 a 11.1.12, bem como nos demais casos que justifiquem a
+  imposição da penalidade mais grave.
+
+  11.2. A aplicação das sanções previstas neste Aviso de Contratação Direta não exclui, em hipótese alguma, a
+  obrigação de reparação integral do dano causado à Contratante.
+
+  11.3. Todas as sanções previstas neste Aviso poderão ser aplicadas cumulativamente com a multa.
+
+  11.4. Antes da aplicação da multa, será facultada a defesa do interessado no prazo de 15 (quinze) dias úteis, contado
+  da data de sua intimação.
+
+  11.5. Se a multa aplicada e as indenizações cabíveis forem superiores ao valor do pagamento eventualmente devido
+  pelo Contratante ao Contratado, além da perda desse valor, a diferença será descontada da garantia prestada ou
+  será cobrada judicialmente.
+
+  11.6. Previamente ao encaminhamento à cobrança judicial, a multa poderá ser recolhida administrativamente no
+  prazo máximo de 30 (trinta) dias, a contar da data do recebimento da comunicação enviada pela autoridade
+  competente.
+
+  11.7. A aplicação das sanções realizar-se-á em processo administrativo que assegure o contraditório e a ampla
+  defesa ao Contratado, observando-se o procedimento previsto no caput e parágrafos do art. 158 da Lei nº 14.133, de
+  2021, para as penalidades de impedimento de licitar e contratar e de declaração de inidoneidade para licitar ou
+  contratar.
+
+  11.8. Na aplicação das sanções serão considerados:
+
+  11.8.1. a natureza e a gravidade da infração cometida;
+
+  11.8.2. as peculiaridades do caso concreto;
+
+  11.8.3. as circunstâncias agravantes ou atenuantes;
+
+  11.8.4. os danos que dela provierem para o Contratante; e
+
+  11.8.5. a implantação ou o aperfeiçoamento de programa de integridade, conforme normas e orientações dos órgãos
+  de controle. 11.9. Os atos previstos como infrações administrativas na Lei nº 14.133, de 2021, ou em outras leis de
+  licitações e contratos da Administração Pública que também sejam tipificados como atos lesivos na Lei nº 12.846, de
+  1º de agosto de 2013, serão apurados e julgados conjuntamente, nos mesmos autos, observados o rito procedimental
+  e autoridade competente definidos na referida Lei.
+
+  11.10. A personalidade jurídica do Contratado poderá ser desconsiderada sempre que utilizada com abuso do direito
+  para facilitar, encobrir ou dissimular a prática dos atos ilícitos previstos neste Contrato ou para provocar confusão
+  patrimonial, e, nesse caso, todos os efeitos das sanções aplicadas à pessoa jurídica serão estendidos aos seus
+  administradores e sócios com poderes de administração, à pessoa jurídica sucessora ou à empresa do mesmo ramo
+
+Câmara Nacional de Modelos de Licitações e Contratos da Consultoria-Geral da União
+Modelo de Aviso de Contratação Direta – Lei nº 14.133, de 2021
+Aprovado pela Secretaria de Gestão e Inovação                                                                      11 de 13
+Identidade visual pela Secretaria de Gestão e Inovação
+Versão: MAR/2026
+  com relação de coligação ou controle, de fato ou de direito, com o Contratado, observados, em todos os casos, o
+  contraditório, a ampla defesa e a obrigatoriedade de análise jurídica prévia.
+
+  11.11. O Contratante deverá, no prazo máximo 15 (quinze) dias úteis, contado da data de aplicação da sanção,
+  informar e manter atualizados os dados relativos às sanções por ele aplicadas, para fins de publicidade no Cadastro
+  Nacional de Empresas Inidôneas e Suspensas (Ceis) e no Cadastro Nacional de Empresas Punidas (Cnep),
+  instituídos no âmbito do Poder Executivo Federal.
+
+  11.12. As sanções de impedimento de licitar e contratar e declaração de inidoneidade para licitar ou contratar são
+  passíveis de reabilitação na forma do art. 163 da Lei nº 14.133, de 2021.
+
+  11.13. As sanções por atos praticados no decorrer da contratação estão previstas nos anexos a este Aviso.
+
+
+
+  12. DAS DISPOSIÇÕES GERAIS
+  12.1. No caso de todos os fornecedores restarem desclassificados ou inabilitados (procedimento fracassado), a
+  Administração poderá:
+
+  12.1.1. republicar o presente Aviso com uma nova data;
+
+  12.1.2. valer-se, para a contratação, de proposta obtida na pesquisa de preços que serviu de base ao procedimento,
+  se houver, privilegiando-se os menores preços, sempre que possível, e desde que atendidas às condições de
+  habilitação exigidas;
+
+  12.1.2.1. No caso do subitem anterior, a contratação será operacionalizada fora deste procedimento.
+
+  12.1.2.2. fixar prazo para que possa haver adequação das propostas ou da documentação de habilitação, conforme o
+  caso.
+
+  12.2. As providências dos subitens 12.1.1 e 12.1.2 também poderão ser utilizadas se não houver o comparecimento
+  de quaisquer fornecedores interessados (procedimento deserto).
+
+  12.3. Havendo a necessidade de realização de ato de qualquer natureza pelos fornecedores, cujo prazo não conste
+  deste Aviso de Contratação Direta, deverá ser atendido o prazo indicado pelo agente competente da Administração
+  na respectiva notificação.
+
+  12.4. Caberá ao fornecedor acompanhar as operações, ficando responsável pelo ônus decorrente da perda do
+  negócio diante da inobservância de quaisquer mensagens emitidas pela Administração ou de sua desconexão.
+
+  12.5. Não havendo expediente ou ocorrendo qualquer fato superveniente que impeça a realização do certame na data
+  marcada, a sessão será automaticamente transferida para o primeiro dia útil subsequente, no mesmo horário
+  anteriormente estabelecido, desde que não haja comunicação em contrário.
+
+  12.6. Os horários estabelecidos na divulgação deste procedimento e durante o envio de lances observarão o horário
+  de Brasília-DF, inclusive para contagem de tempo e registro no Sistema e na documentação relativa ao procedimento.
+
+  12.7. No julgamento das propostas e da habilitação, a Administração poderá sanar erros ou falhas que não alterem a
+  substância das propostas, dos documentos e sua validade jurídica, mediante despacho fundamentado, registrado em
+  ata e acessível a todos, atribuindo-lhes validade e eficácia para fins de habilitação e classificação.
+
+  12.8. As normas disciplinadoras deste Aviso de Contratação Direta serão sempre interpretadas em favor da
+  ampliação da disputa entre os interessados, desde que não comprometam o interesse da Administração, o princípio
+  da isonomia, a finalidade e a segurança da contratação.
+
+  12.9. Os fornecedores assumem todos os custos de preparação e apresentação de suas propostas e a Administração
+  não será, em nenhum caso, responsável por esses custos, independentemente da condução ou do resultado do
+  processo de contratação.
+
+
+
+Câmara Nacional de Modelos de Licitações e Contratos da Consultoria-Geral da União
+Modelo de Aviso de Contratação Direta – Lei nº 14.133, de 2021
+Aprovado pela Secretaria de Gestão e Inovação                                                                  12 de 13
+Identidade visual pela Secretaria de Gestão e Inovação
+Versão: MAR/2026
+  12.10. Em caso de divergência entre disposições deste Aviso de Contratação Direta e de seus anexos ou demais
+  peças que compõem o processo, prevalecerá as deste Aviso.
+
+  12.11. Da sessão pública será divulgada Ata no sistema eletrônico.
+
+  12.12. Integram este Aviso de Contratação Direta, para todos os fins e efeitos, os seguintes anexos:
+
+  12.12.1. ANEXO I – Termo de Referência
+
+  12.12.1.1. Apêndice do Anexo I – Estudo Técnico Preliminar;
+
+
+
+                                                                                                                           Manaus-AM, 29 de Dezembro de 2026.
+
+
+
+
+  13. Responsáveis
+   Todas as assinaturas eletrônicas seguem o horário oficial de Brasília e fundamentam-se no §3º do Art. 4º do Decreto nº 10.543, de 13 de novembro de
+   2020.
+                                                          Despacho: PORTARIA No. 262 do GAB/DG/CMC/IFAM, de 01.04.2025.
+
+
+
+
+                                                                               JOAO DAMASCENO MUSTAFA
+                                                                                     Responsável pela contratação direta
+
+
+
+
+Câmara Nacional de Modelos de Licitações e Contratos da Consultoria-Geral da União
+Modelo de Aviso de Contratação Direta – Lei nº 14.133, de 2021
+Aprovado pela Secretaria de Gestão e Inovação                                                                                                           13 de 13
+Identidade visual pela Secretaria de Gestão e Inovação
+Versão: MAR/2026
+                                             MINISTÉRIO DA EDUCAÇÃO – IFAM
+                                                CAMPUS MANAUS CENTRO
+
+
+
+
+                                     MINISTÉRIO DA EDUCAÇÃO
+                       SECRETARIA DE EDUCAÇÃO PROFISSIONAL E TECNOLÓGICA
+                INSTITUTO FEDERAL DE EDUCAÇÃO, CIÊNCIA E TECNOLOGIA DO AMAZONAS
+                                              CAMPUS MANAUS CENTRO
+
+                                         TERMO DE REFERÊNCIA
+                                          Lei nº 14.133, de 1º de abril de 2021
+ AQUISIÇÃO DE 02 (DOIS) NOBREAKS DE 15 kVA DESTINADOS AO DATA
+              CENTER DO CAMPUS MANAUS CENTRO
+                     Instituto Federal de Educação, Ciência e Tecnologia do Amazonas – IFAM
+                                       Campus Manaus Centro – UASG 158445.
+                                  Processo Administrativo nº 23443.006069/2026-81
+Quadro de controle da minuta
+ Campo                              Informação
+                                    Instituto Federal de Educação, Ciência e Tecnologia do Amazonas – IFAM, Campus
+ Órgão/Entidade
+                                    Manaus Centro
+ UASG                               158445
+ Processo Administrativo            23443.006069/2026-81
+ Área requisitante                  Departamento de Tecnologia da Informação – DTI
+                                    Aquisição de 02 nobreaks novos de potência nominal mínima de 15 kVA cada, com
+ Objeto                             bancos de baterias, acessórios, transporte, entrega e garantia dos produtos. Sem
+                                    instalação ou comissionamento.
+                                    Referência preliminar: R$ 61.400,00 (R$ 30.700,00 por unidade), sujeita à revalidação
+ Valor estimado
+                                    da pesquisa de preços para aquisição exclusiva.
+ Equipe de Planejamento             Portaria nº 361-GAB/DG/CMC/IFAM, de 27/05/2026.
+                                    Compatibilização DFD/PCA/ETP/Mapa de Riscos; CATMAT; pesquisa de preços
+ Campos a confirmar antes da
+                                    revisada; dotação; local e prazo de entrega; vigência; parâmetros elétricos e condições
+ divulgação/autorização da
+                                    de garantia; designação dos responsáveis; limite e somatório anual. Formalização por
+ contratação direta
+                                    Nota de Empenho e aceite do fornecedor.
+                                    Contratação direta por Dispensa Eletrônica, com fundamento no art. 75, inciso II, da Lei
+ Forma de contratação               nº 14.133/2021, observada a IN SEGES/ME nº 67/2021 e condicionada à verificação do
+                                    limite vigente e do somatório anual de despesas de mesma natureza.
+                                    Nota de Empenho de despesa, em substituição ao instrumento de contrato, sem Termo
+ Formalização                       de Contrato autônomo, nos termos do art. 95, I e § 1º, da Lei nº 14.133/2021,
+                                    condicionada à confirmação e autorização da dispensa por valor.
+
+
+
+1. CONDIÇÕES GERAIS DA CONTRATAÇÃO
+1.1. O objeto consiste exclusivamente na aquisição de 02 (duas) unidades de nobreaks novos, de potência
+nominal mínima de 15 kVA por unidade, destinados ao Data Center do IFAM – Campus Manaus Centro, com os
+bancos de baterias, módulos, cabos, conectores, PDUs, interfaces de comunicação, software de gerenciamento,
+acessórios e documentação técnica previstos no item 4, incluindo transporte, entrega, descarregamento e
+garantia dos produtos. Não integram o objeto serviços de instalação, montagem no local, interligação elétrica,
+configuração, ativação, comissionamento, treinamento, operação ou manutenção continuada.
+1.2. A contratação será processada como contratação direta por Dispensa Eletrônica, com fundamento no art.
+75, inciso II, da Lei nº 14.133/2021, na IN SEGES/ME nº 67/2021, na IN SEGES/ME nº 81/2022, na IN SEGES nº
+58/2022, na IN SEGES/ME nº 65/2021, no Decreto nº 10.947/2022, no Decreto nº 11.246/2022, na legislação de
+sustentabilidade aplicável e nas demais normas federais pertinentes. O enquadramento dependerá do limite
+vigente, do somatório anual de despesas de mesma natureza e da estimativa revisada.
+
+
+                           Termo de Referência – Processo nº 23443.006069/2026-81 – UASG 158445 | 1
+                                              MINISTÉRIO DA EDUCAÇÃO – IFAM
+                                                 CAMPUS MANAUS CENTRO
+
+
+
+
+1.3. O objeto caracteriza-se como aquisição de bens permanentes comuns, com fornecimento não continuado e
+entrega integral, sem contratação de serviços de instalação ou operação. A área técnica do IFAM validará a
+compatibilidade elétrica e as especificações antes da divulgação, apoiará o recebimento e providenciará a
+instalação posterior por profissionais habilitados. Mantém-se a classificação de aquisição de equipamentos de
+proteção elétrica, exceto TIC, sujeita à confirmação da área competente.
+                                                                     UNIDAD      QUANTID       VALOR          VALOR
+ ITEM     ESPECIFICAÇÃO                               CATMAT
+                                                                     E           ADE           UNITÁRIO*      TOTAL*
+          Nobreak on-line dupla conversão,
+          senoidal pura, 15 kVA, autonomia
+          mínima de 60 minutos na carga
+ 1                                                    627992         Unidade     02            R$ 30.700,00   R$ 61.400,00
+          dimensionada, com banco de baterias,
+          interfaces, software, acessórios, entrega
+          e garantia.
+
+* Valores preliminares da pesquisa anterior, sujeitos à revalidação para o escopo exclusivo de aquisição.
+1.4. Estimativas individualizadas de consumo: o objeto será adquirido pelo IFAM – Campus Manaus Centro, na
+qualidade de órgão demandante/contratante. Não se trata, nesta minuta, de registro de preços com órgãos
+participantes.
+                                                                                                Requisição    Quantidade
+ Órgão                        Item     Descrição resumida                        Unidade
+                                                                                                mínima        total
+ IFAM – Campus Manaus                  Nobreak 15 kVA com banco de
+                              1                                                  Unidade        02            02
+ Centro                                baterias, acessórios e garantia
+
+1.5. Os bens objeto desta contratação são caracterizados como comuns, pois seus padrões de desempenho e
+qualidade podem ser objetivamente definidos neste Termo de Referência por meio de especificações usuais de
+mercado, sem indicação de marca ou direcionamento indevido.
+1.6. O objeto da contratação não se enquadra como bem de luxo, nos termos do Decreto nº 10.818/2021, por se
+tratar de equipamento necessário à continuidade, segurança e proteção elétrica de infraestrutura institucional
+crítica.
+1.7. O prazo de vigência da aquisição será de 90 (noventa) dias, contados da ciência e aceite da Nota de
+Empenho pelo fornecedor, nos termos do art. 105 da Lei nº 14.133/2021, abrangendo fornecimento, recebimento
+e providências administrativas, sem prejuízo da garantia técnica, cujo prazo é autônomo.
+1.8. A aquisição será formalizada mediante Nota de Empenho de despesa, em substituição ao instrumento de
+contrato, sem celebração de Termo de Contrato autônomo, com fundamento no art. 95, inciso I e § 1º, da Lei nº
+14.133/2021 e na Orientação Normativa AGU nº 84/2024, desde que confirmado e autorizado o enquadramento
+da dispensa em razão de valor (art. 75, inciso II e § 1º). Não se utiliza o inciso II do art. 95 como fundamento,
+pois o prazo de entrega previsto ultrapassa 30 dias e há garantia técnica. Se o enquadramento não for
+confirmado, a instrução deverá ser revista antes da aquisição.
+1.9. A Nota de Empenho deverá identificar o fornecedor, o objeto, as quantidades, os valores unitário e total, a
+dotação e o processo administrativo, e vincular expressamente este Termo de Referência, seu Anexo I, o aviso
+de contratação direta e a proposta aceita. O fornecedor deverá receber os documentos e manifestar ciência e
+aceite por escrito ou meio eletrônico, antes do fornecimento. Aplicam-se, no que couber, as cláusulas essenciais
+do art. 92 da Lei nº 14.133/2021, inclusive obrigações, prazos, garantia, pagamento, sanções e extinção. O
+procedimento não dispensa a prévia emissão do empenho nem o registro da formalização nos autos.
+
+2. FUNDAMENTAÇÃO E DESCRIÇÃO DA NECESSIDADE DA CONTRATAÇÃO
+2.1. A contratação tem por finalidade proteger eletricamente o Data Center do IFAM – Campus Manaus Centro,
+ambiente que concentra servidores, storages, equipamentos NAS, switches, controladores de rede, sistemas
+internos, internet, arquivos institucionais, serviços virtualizados e backups essenciais ao funcionamento
+institucional.
+2.2. O Estudo Técnico Preliminar 27/2026 registra que os nobreaks atualmente existentes foram adquiridos antes
+de 2012, encontram-se tecnologicamente defasados, possuem capacidade insuficiente para a infraestrutura atual
+e dependem de manutenções corretivas e substituições periódicas de baterias. Há registro de unidade de 5 kVA
+
+
+                          Termo de Referência – Processo nº 23443.006069/2026-81 – UASG 158445 | 2
+                                             MINISTÉRIO DA EDUCAÇÃO – IFAM
+                                                CAMPUS MANAUS CENTRO
+
+
+
+
+que apresentou queima, unidade de 10 kVA, unidade de 1,2 kVA destinada a parte dos switches e equipamentos
+críticos ligados sem proteção adequada.
+2.3. Quedas, surtos, oscilações, afundamentos de tensão e desligamentos abruptos podem provocar
+indisponibilidade, corrupção de dados, falhas em sistemas de arquivos e volumes RAID, danos a fontes,
+controladoras e discos, bem como interrupção simultânea de serviços administrativos e acadêmicos.
+2.4. O ambiente hospeda mais de 30 servidores virtualizados e atende diretamente alunos, docentes, técnicos
+administrativos, pesquisadores, gestores e setores acadêmicos e administrativos, beneficiando também, de
+forma indireta, outras unidades institucionais dependentes de informações, conectividade ou serviços
+compartilhados pela infraestrutura do Campus Manaus Centro.
+2.5. A fundamentação dos quantitativos consta do ETP 27/2026, do Relatório Técnico Unificado –
+Dimensionamento e Requisitos Técnicos para Aquisição de Nobreaks, da Nota Técnica nº 13/2026 e dos
+relatórios de pesquisa de preços juntados ao processo.
+2.6. A contratação está vinculada ao Processo Administrativo nº 23443.006069/2026-81 e decorre do Documento
+de Formalização da Demanda nº 138/2025, registrado no PCA 2026 da UASG 158445. O ETP registra que os
+dados originalmente indicados no DFD/PCA, especialmente potência de 10 kVA e valor preliminar de R$
+50.000,00, devem ser atualizados para refletir a especificação consolidada de 02 nobreaks de, no mínimo, 15
+kVA por unidade e valor global de referência anterior de R$ 61.400,00, sujeito à revalidação para o novo escopo.
+ Detalhamento de planejamento                             Registro
+ PCA                                                      PCA 2026 – IFAM – UASG 158445
+ ID PCA no PNCP                                           10792928000100-0-000015/2026
+ Data de publicação no PNCP                               23/01/2026
+ Identificador da futura contratação                      158445-3/2026
+ Itens vinculados no PCA                                  243 e 244
+ Classificação originalmente registrada no PCA/DFD        Equipamentos de Controle Elétrico
+ CATMAT adotado para a especificação consolidada
+                                                          627992 – Fonte de Alimentação Ininterrupta
+ no TR
+                                                          61 – Condutores Elétricos e Equipamentos para Geração e
+ Grupo CATMAT
+                                                          Distribuição de Energia
+ Classe CATMAT                                            6130 – Conversores Elétricos Estáticos
+ PDM                                                      14302 – Fonte de Alimentação Ininterrupta
+
+
+2.7. Identificação e classificação do item no CATMAT e correspondente registro no PCA
+Para fins de identificação e padronização do objeto, adota-se o CATMAT nº 627992 – Fonte de Alimentação
+Ininterrupta, correspondente a equipamento do tipo on-line de dupla conversão, senoidal pura, potência nominal
+de 15 kVA e fator de potência igual ou superior a 0,9, pertencente ao Grupo 61 – Condutores Elétricos e
+Equipamentos para Geração e Distribuição de Energia, Classe 6130 – Conversores Elétricos Estáticos, e ao
+PDM nº 14302 – Fonte de Alimentação Ininterrupta.
+A demanda encontra-se vinculada ao Plano de Contratações Anual – PCA 2026 do IFAM, UASG 158445,
+publicado no Portal Nacional de Contratações Públicas – PNCP sob o identificador 10792928000100-0-
+000015/2026, em 23/01/2026, estando relacionada à futura contratação 158445-3/2026 e aos itens 243 e 244 do
+PCA.
+Registra-se que o DFD nº 138/2025 e o correspondente registro originário no PCA utilizaram classificação
+genérica de Equipamentos de Controle Elétrico, com especificação preliminar de nobreaks de 10 kVA. No
+aprofundamento da fase preparatória, especialmente mediante o Estudo Técnico Preliminar nº 27/2026, o
+Relatório Técnico Unificado e a pesquisa de preços, consolidou-se a especificação definitiva de 02 (duas)
+unidades de nobreaks de potência nominal mínima de 15 kVA, razão pela qual o presente Termo de Referência
+adota o CATMAT nº 627992, tecnicamente compatível com a solução definida.
+A identificação do CATMAT no presente Termo de Referência não altera a necessidade administrativa
+originalmente registrada, destinando-se a conferir maior precisão técnica, padronização e coerência entre a
+
+
+
+                           Termo de Referência – Processo nº 23443.006069/2026-81 – UASG 158445 | 3
+                                          MINISTÉRIO DA EDUCAÇÃO – IFAM
+                                             CAMPUS MANAUS CENTRO
+
+
+
+
+especificação consolidada do objeto e os documentos da fase preparatória, sem prejuízo das providências
+administrativas eventualmente necessárias para atualização ou compatibilização do registro no PCA.
+
+3. DESCRIÇÃO DA SOLUÇÃO COMO UM TODO CONSIDERADO O CICLO DE VIDA DO OBJETO E
+ESPECIFICAÇÃO DO PRODUTO
+3.1. A solução consiste na aquisição de 02 (duas) unidades de nobreaks novos, de primeiro uso, não
+recondicionados, não remanufaturados e não descontinuados, com potência nominal mínima de 15 kVA por
+unidade, totalizando capacidade nominal de 30 kVA após instalação pela Administração.
+3.2. O fornecimento contempla os equipamentos principais, bancos de baterias, módulos, cabos, conectores,
+PDUs, interfaces de comunicação, software de gerenciamento, manuais e acessórios necessários ao
+funcionamento, transporte, entrega, descarregamento e garantia técnica, sem instalação ou comissionamento
+pelo fornecedor.
+3.3. Os nobreaks deverão fornecer alimentação elétrica estável e contínua aos servidores, storages, NAS,
+switches, controladores de rede, sistemas internos, internet, arquivos institucionais e backups, protegendo- os
+contra quedas de energia, surtos elétricos, oscilações de tensão, afundamentos momentâneos, picos de energia
+e desligamentos abruptos.
+3.4. O ciclo de vida compreende fabricação, transporte, entrega, instalação posterior e operação sob
+responsabilidade da Administração, manutenção e assistência em garantia, substituição de componentes quando
+necessária e destinação ambientalmente adequada de embalagens, baterias e componentes eletroeletrônicos. A
+instalação e a manutenção fora da garantia não integram esta aquisição.
+3.5. A solução deverá permitir distribuição balanceada das cargas entre os dois equipamentos, preservando,
+sempre que tecnicamente possível, a redundância dos equipamentos com fontes duplas e evitando concentração
+de carga em uma única unidade.
+ Elemento                               Valor                          Observação
+                                                                       Carga medida ou estimada no Relatório Técnico
+ Carga RACK 001                         11.664 VA
+                                                                       Unificado.
+                                                                       Carga medida ou estimada no Relatório Técnico
+ Carga RACK 002                         7.050 VA
+                                                                       Unificado.
+ Carga total inicial                    18.714 VA                      Soma das cargas dos dois racks.
+                                                                       Margem para variações operacionais, picos de
+ Margem de segurança e crescimento      20% = 3.742,80 VA
+                                                                       consumo e ampliação.
+ Carga dimensionada                     22.456,80 VA = 22,46 kVA       Carga total acrescida da margem de 20%.
+ Capacidade nominal da solução          30.000 VA = 30 kVA             02 × 15.000 VA.
+                                                                       Diferença entre capacidade nominal e carga
+ Reserva global aproximada              7.543,20 VA
+                                                                       dimensionada.
+                                                                       Desde que a carga seja efetivamente balanceada
+ Utilização estimada                    74,86%
+                                                                       entre os equipamentos.
+
+3.6. Considerando distribuição balanceada, cada nobreak suportará carga atual estimada de 9.357 VA e carga
+dimensionada de 11.228,40 VA após margem de 20%, mantendo reserva aproximada de 3.771,60 VA por
+unidade.
+
+4. REQUISITOS DA CONTRATAÇÃO
+4.1. Requisitos técnicos mínimos
+4.1.1. A solução deverá atender aos requisitos técnicos, operacionais, ambientais e administrativos necessários
+à proteção elétrica de ambiente crítico, de forma objetiva, proporcional e sem restrição indevida à
+competitividade.
+
+
+
+
+                        Termo de Referência – Processo nº 23443.006069/2026-81 – UASG 158445 | 4
+                                            MINISTÉRIO DA EDUCAÇÃO – IFAM
+                                               CAMPUS MANAUS CENTRO
+
+
+
+
+Requisito                    Especificação mínima                                           Comprovação/observação
+                                                                                            Conferência física no
+Quantidade                   02 unidades.
+                                                                                            recebimento.
+Potência aparente            Mínimo de 15 kVA por unidade, totalizando 30 kVA após          Catálogo/datasheet e proposta
+nominal                      instalação pela Administração.                                 técnica.
+                             Potência ativa compatível com nobreak de 15 kVA, com
+Potência ativa/fator de      fator de potência de saída mínimo de 0,9, equivalente a        Informação expressa de kW e
+potência                     pelo menos 13,5 kW, preferencialmente fator de potência        fator de potência de saída.
+                             1,0.
+                             On-line de dupla conversão, com fornecimento contínuo da
+Topologia                    carga pelo inversor e sem tempo de transferência em            Catálogo técnico.
+                             condições normais de operação.
+                             Senoidal pura, estabilizada e compatível com cargas            Informar tolerância da tensão
+Forma de onda
+                             críticas de Data Center.                                       de saída.
+                             Compatível com a rede disponível, 220 Vca ou 380/220 Vca       Administração confirmará
+                             conforme definição técnica prévia da Administração, com        tensão e fases antes da
+Tensão de entrada
+                             faixa de variação sem transferência frequente para baterias    divulgação do aviso;
+                             e correção ativa do fator de potência.                         comprovar em catálogo.
+                             Saída nominal em 220 Vca, senoidal pura, estabilizada e        Confirmar em
+Tensão de saída
+                             compatível com os equipamentos do Data Center.                 catálogo/proposta.
+                             60 Hz, com sincronismo automático com a rede e operação
+                                                                                            Compatível com cargas de
+Frequência                   pelo inversor quando a frequência de entrada estiver fora da
+                                                                                            tecnologia da informação.
+                             faixa permitida.
+                             Autonomia mínima de 60 (sessenta) minutos por unidade,
+                             considerando a carga de projeto dimensionada para cada
+                             nobreak, de até 11.228,40 VA por unidade, resultante da
+                             distribuição balanceada da carga total dimensionada de
+                             22.456,80 VA entre os dois equipamentos. A autonomia
+                                                                                            Memória de cálculo de
+                             deverá ser comprovada por curva oficial do fabricante,
+Autonomia                                                                                   autonomia e curva do
+                             ferramenta oficial de dimensionamento do fabricante e/ou
+                                                                                            fabricante.
+                             memória de cálculo tecnicamente fundamentada,
+                             identificando modelo do nobreak, potência da carga
+                             considerada, fator de potência, quantidade, tecnologia e
+                             capacidade das baterias, tensão do banco e demais
+                             premissas utilizadas.
+                             Completo e dimensionado para a autonomia exigida,              Indicar tecnologia, quantidade,
+Banco de baterias            considerando carga conectada, perdas, envelhecimento das       capacidade, gabinete e
+                             baterias e margem de segurança.                                arranjo.
+                             Bypass automático interno e bypass manual de
+                             manutenção, interno ou externo, quando tecnicamente            Compatível com ambiente
+Bypass
+                             aplicável, permitindo intervenção sem desligamento da          crítico.
+                             carga.
+                             Display frontal, preferencialmente LCD, com tensão de
+                             entrada/saída, frequência, percentual de carga, estado das     O alarme sonoro deve permitir
+Display e alarmes            baterias, autonomia estimada, modo de operação, alarmes        silenciamento sem eliminar
+                             ativos e registro de eventos; alarmes visuais e sonoros para   indicação visual.
+                             falhas críticas.
+                             Proteção contra sobrecarga, curto-circuito, subtensão,
+                             sobretensão, surtos, sobretemperatura, descarga profunda
+                                                                                            Detalhar em
+Proteções elétricas          das baterias, polaridade incorreta, falha de ventilação e
+                                                                                            catálogo/proposta.
+                             demais condições capazes de danificar equipamento ou
+                             carga.
+                             Interface USB e/ou serial, slot para placa de gerenciamento
+Comunicação e                                                                               Software sem custo adicional
+                             de rede, monitoramento local e remoto, preferencialmente
+gerenciamento                                                                               de licença durante a garantia.
+                             SNMP, contatos secos ou interface equivalente.
+
+
+                          Termo de Referência – Processo nº 23443.006069/2026-81 – UASG 158445 | 5
+                                              MINISTÉRIO DA EDUCAÇÃO – IFAM
+                                                 CAMPUS MANAUS CENTRO
+
+
+
+
+    Requisito                  Especificação mínima                                           Comprovação/observação
+                               Módulos, cabos, conectores, PDUs, manuais em português,
+    Acessórios e                                                                              Entregar no recebimento
+                               placas de comunicação, diagramas, certificados aplicáveis,
+    documentação                                                                              definitivo.
+                               catálogos e lista de componentes.
+                                                                                              Não prejudica garantias legais
+                               Garantia mínima de 24 meses do equipamento, conforme
+    Garantia técnica                                                                          ou prazos superiores do
+                               item 4.7; prazo das baterias declarado expressamente.
+                                                                                              fabricante.
+                                                                                              Não serão aceitos
+                               Rede de assistência em garantia com atendimento viável
+    Assistência técnica e                                                                     equipamentos descontinuados
+                               em Manaus/AM e disponibilidade de peças por 5 anos,
+    peças                                                                                     ou sem suporte regular no
+                               conforme item 4.7.
+                                                                                              Brasil.
+
+
+4.2. Documentação técnica e proposta
+4.2.1. O interessado/proponente classificado provisoriamente em primeiro lugar no procedimento de Dispensa
+Eletrônica deverá apresentar catálogo, ficha técnica, manual ou documento equivalente do fabricante, em
+português ou acompanhado de tradução, que permita verificar o atendimento integral aos requisitos mínimos.
+4.2.2. A proposta deverá indicar marca, modelo, potência aparente, potência ativa em kW, fator de potência de
+saída, topologia, tensão de entrada e saída, frequência, autonomia, composição do banco de baterias, interfaces
+de comunicação, software, acessórios incluídos, garantia, assistência técnica e disponibilidade de peças.
+4.2.3. Poderão ser realizadas diligências, nos termos da Lei nº 14.133/2021, da IN SEGES/ME nº 67/2021 e do
+aviso de contratação direta, para esclarecer informações, confirmar características técnicas ou solicitar
+documentos complementares, vedada a alteração substancial da proposta.
+4.2.4. Para permitir a avaliação objetiva das propostas, o proponente deverá apresentar documentação técnica
+suficiente para comprovação, no mínimo, dos seguintes parâmetros: marca e modelo; potência aparente mínima
+de 15 kVA; potência ativa e fator de potência de saída; topologia on-line de dupla conversão; forma de onda
+senoidal pura; tensão nominal e respectivas tolerâncias de entrada e saída; frequência nominal; rendimento;
+capacidade de sobrecarga; características do bypass automático e de manutenção; proteções elétricas;
+interfaces de comunicação; recursos de monitoramento; composição do banco de baterias; autonomia mínima
+exigida; garantia; assistência técnica e disponibilidade de peças.
+4.2.5. Será considerada tecnicamente não conforme a proposta cuja documentação não permita comprovar
+objetivamente o atendimento aos requisitos mínimos deste Termo de Referência, facultada à Administração a
+realização de diligência para esclarecimento ou complementação de informação já existente, vedada a alteração
+substancial da proposta.
+4.3. Sustentabilidade
+4.3.1. Além dos critérios de sustentabilidade inseridos na descrição do objeto, deverão ser observados os
+seguintes requisitos, com fundamento no desenvolvimento nacional sustentável previsto na Lei nº 14.133/2021,
+no Guia Nacional de Contratações Sustentáveis da AGU e na Cartilha AGU sobre inserção de critérios de
+sustentabilidade nas contratações públicas:
+•      priorização de equipamentos com eficiência energética compatível com a necessidade do Data Center,
+       evitando superdimensionamento injustificado;
+•      dimensionamento adequado do banco de baterias conforme carga e autonomia efetivamente exigidas, com
+       vistas à segurança, vida útil e redução de desperdícios;
+•      fornecimento de equipamentos novos, de primeiro uso, sem componentes recondicionados, remanufaturados
+       ou descontinuados;
+•      destinação ambientalmente adequada de resíduos, embalagens, cabos, módulos, baterias e componentes
+       eletroeletrônicos gerados na execução, manutenção ou substituição durante a garantia, quando aplicável;
+•      observância à Política Nacional de Resíduos Sólidos, à logística reversa de baterias e componentes
+       eletroeletrônicos quando houver obrigação legal ou possibilidade operacional comprovada no mercado;
+•      preferência por embalagens recicláveis, retornáveis ou de menor impacto, sem prejuízo da proteção
+       necessária ao transporte dos equipamentos;
+
+
+
+
+                            Termo de Referência – Processo nº 23443.006069/2026-81 – UASG 158445 | 6
+                                          MINISTÉRIO DA EDUCAÇÃO – IFAM
+                                             CAMPUS MANAUS CENTRO
+
+
+
+
+•   vedação ao descarte irregular de baterias, placas, cabos, módulos, embalagens e resíduos decorrentes do
+    fornecimento ou de intervenções cobertas pela garantia;
+•   apresentação, quando solicitada pela fiscalização, de declaração, comprovante, manifesto, certificado ou
+    documento equivalente de destinação ambientalmente adequada dos resíduos sob responsabilidade do
+    fornecedor;
+•   cumprimento das normas ambientais, de segurança e saúde no trabalho aplicáveis ao manuseio de baterias,
+    transporte, descarregamento e destinação de resíduos.
+4.3.2. Certificações voluntárias, selos ou padrões de desempenho ambiental somente poderão ser exigidos como
+meio de comprovação quando previstos em norma aplicável ou acompanhados da possibilidade de comprovação
+por meios equivalentes, de modo a evitar restrição indevida à competitividade.
+4.4. Indicação e vedação de marcas ou modelos
+4.4.1. Não há indicação obrigatória de marca ou modelo. As referências técnicas deste Termo de Referência
+descrevem padrões mínimos de desempenho, qualidade, segurança, compatibilidade e garantia necessários ao
+atendimento da necessidade pública.
+4.4.2. Não serão aceitos equipamentos usados, recondicionados, remanufaturados, descontinuados, sem
+suporte regular no Brasil ou incompatíveis com a carga e com a infraestrutura elétrica do Data Center.
+4.5. Amostra, vistoria e carta de solidariedade
+4.5.1. Não será exigida amostra física na seleção, em razão do porte, custo e logística do equipamento. A
+aceitabilidade técnica será verificada mediante catálogo, ficha técnica, manual, proposta e diligências, sem
+prejuízo das verificações de recebimento.
+4.5.2. Não será exigida vistoria pelo fornecedor para instalação. A Administração deverá confirmar previamente a
+tensão, fases, frequência, aterramento, disjuntores, espaço, ventilação e demais interfaces, divulgando os
+parâmetros definitivos no aviso e no TR.
+4.5.3. Não será exigida carta de solidariedade como condição geral de habilitação. A garantia e a rede de
+assistência poderão ser comprovadas por documentação idônea do fabricante, distribuidor, rede autorizada ou
+fornecedor.
+4.6. Subcontratação
+4.6.1. Não será admitida transferência da responsabilidade principal pelo fornecimento, conformidade dos bens e
+garantia.
+4.6.2. Poderá ser utilizado transporte especializado ou rede autorizada de assistência em garantia, observado o
+art. 122 da Lei nº 14.133/2021, quando aplicável, sem exclusão da responsabilidade integral do fornecedor.
+4.6.3. Quando cabível, eventual subcontratação dependerá de autorização da Administração e comprovação da
+capacidade e regularidade da subcontratada, conforme a legislação.
+4.7. Garantia da contratação e garantia técnica
+4.7.1. Não será exigida garantia financeira da contratação (arts. 96 e seguintes da Lei nº 14.133/2021),
+considerada a natureza e o valor da aquisição de bens, sem prejuízo da garantia técnica do produto.
+4.7.2. A garantia técnica mínima dos equipamentos será de 24 (vinte e quatro) meses, contados do recebimento
+definitivo, abrangendo vícios e defeitos cobertos, peças, componentes, módulos, mão de obra e transporte para
+reparação ou substituição, sem ônus adicional. O prazo aplicável às baterias deverá ser declarado
+expressamente.
+4.7.3. A garantia deverá prever abertura de chamado por e-mail, telefone ou sistema eletrônico e resposta inicial
+em até 02 (dois) dias úteis. O fornecedor informará o procedimento de atendimento, presencial ou por retirada e
+devolução do bem, sem custo para a Administração quando coberto pela garantia.
+4.7.4. Os defeitos que impeçam ou comprometam o funcionamento da solução deverão ser sanados no prazo
+máximo de 15 (quinze) dias úteis, contado da abertura do chamado ou da constatação pela fiscalização,
+mediante reparo, substituição de componente ou substituição do equipamento, sem prejuízo de eventual
+prorrogação devidamente justificada e aceita pela Administração.
+
+
+
+
+                        Termo de Referência – Processo nº 23443.006069/2026-81 – UASG 158445 | 7
+                                         MINISTÉRIO DA EDUCAÇÃO – IFAM
+                                            CAMPUS MANAUS CENTRO
+
+
+
+
+4.7.5. A garantia técnica possui prazo autônomo em relação à vigência da aquisição. O encerramento do
+fornecimento formalizado por Nota de Empenho não extingue a garantia nem impede a apuração de
+descumprimento e a aplicação das sanções cabíveis.
+4.7.6. A proposta deverá indicar expressamente o prazo e as condições de garantia dos equipamentos e do
+banco de baterias, os canais para abertura de chamados técnicos e a forma de atendimento durante a garantia.
+4.7.7. O fornecedor responderá pela assistência em garantia, diretamente ou por rede autorizada, com
+atendimento viável em Manaus/AM, sem transferência dos custos de transporte, retirada e devolução, mão de
+obra ou componentes cobertos. A instalação inicial será providenciada pela Administração, conforme o manual e
+as condições expressas da garantia.
+4.7.8. Durante a garantia, o fornecedor manterá canais para acionamento e registro das solicitações e fornecerá
+comprovante do atendimento realizado. Não se contrata suporte continuado autônomo.
+4.7.9. Deverá ser comprovada disponibilidade de peças e componentes de reposição por, no mínimo, 5 (cinco)
+anos, diretamente ou pela rede do fabricante, a ser validada na pesquisa de mercado. Não se inclui fornecimento
+gratuito de peças fora da garantia.
+4.8. Tratamento favorecido às microempresas e empresas de pequeno porte
+4.8.1. Considerando o valor estimado do item único, inferior ao limite de R$ 80.000,00 previsto na Lei
+Complementar nº 123/2006 e no Decreto nº 8.538/2015, deverá ser avaliada a participação exclusiva de
+microempresas e empresas de pequeno porte, salvo hipótese legal de afastamento devidamente justificada nos
+autos.
+4.8.2. Por se tratar de item com duas unidades indivisíveis, a Administração deverá avaliar a aplicabilidade do
+tratamento favorecido, inclusive eventual cota reservada, conforme LC nº 123/2006 e Decreto nº 8.538/2015. A
+divisão não deverá resultar em fração de equipamento ou de seus componentes essenciais.
+4.8.3. Caso a autoridade competente decida afastar a participação exclusiva ou qualquer tratamento favorecido,
+a justificativa deverá ser expressamente registrada nos autos antes da divulgação do aviso de contratação direta
+ou da autorização da contratação.
+4.9. Margem de preferência
+4.9.1. Não se adota, nesta minuta, margem de preferência específica, por ausência de ato normativo ou
+enquadramento específico identificado nos autos. Caso a Administração identifique norma superveniente ou
+aplicável antes da divulgação do aviso de contratação direta ou da autorização da contratação, o aviso e este
+Termo de Referência deverão ser ajustados.
+
+5. MODELO DE EXECUÇÃO DO OBJETO
+5.1. Condições de fornecimento e entrega
+5.1.1. A entrega integral ocorrerá no IFAM – Campus Manaus Centro, Avenida Sete de Setembro, nº 1975, Bairro
+Centro, Manaus/AM, CEP 69020-120, no ponto de recebimento indicado pela Administração, com destinação ao
+DTI/Data Center.
+5.1.2. O prazo máximo de entrega integral, em remessa única, dos 02 (dois) nobreaks, bancos de baterias,
+acessórios e documentação será de 45 (quarenta e cinco) dias corridos, contados da ciência e aceite da Nota de
+Empenho pelo fornecedor.
+5.1.3. Eventual pedido de prorrogação deverá ser formalizado e justificado antes do vencimento do prazo de
+entrega, cabendo à Administração decidir, sem prejuízo das sanções por atraso injustificado.
+5.1.4. A Administração deverá verificar previamente a compatibilidade elétrica e física do ambiente, incluindo
+tensão, fases, disjuntores, aterramento, PDUs, ventilação e espaço, e assegurar as condições para futura
+instalação segura, em conformidade com o fabricante e as normas aplicáveis.
+5.1.5. A instalação, montagem no local, interligação, parametrização, ativação, comissionamento, testes em
+carga no Data Center e adequações de infraestrutura não são obrigações do fornecedor. A Administração
+providenciará tais atividades por equipe habilitada, observadas as condições da garantia.
+5.1.6. O preço ofertado deverá abranger todos os custos de fornecimento, acondicionamento, transporte, seguro
+quando necessário, entrega e descarregamento no local indicado, sem cobrança adicional.
+
+
+
+                       Termo de Referência – Processo nº 23443.006069/2026-81 – UASG 158445 | 8
+                                                MINISTÉRIO DA EDUCAÇÃO – IFAM
+                                                   CAMPUS MANAUS CENTRO
+
+
+
+
+    Etapa                             Responsável principal                Evidência mínima
+    Aceite da Nota de Empenho e                                            Nota de Empenho vinculada ao TR, aviso e
+                                      Fornecedor e Administração
+    alinhamento da entrega                                                 proposta aceita; registro de ciência e aceite.
+                                                                           Nota fiscal, conferência de volumes e recebimento
+    Entrega e conferência física      Fornecedor e recebedor/fiscal
+                                                                           provisório.
+    Conferência técnica e                                                  Checklist, fichas técnicas, prova de autonomia e
+                                      Fiscalização técnica/DTI
+    documental                                                             termos de garantia.
+    Recebimento definitivo            Servidor ou comissão designada       Termo detalhado de recebimento definitivo.
+
+
+5.2. Verificações mínimas de recebimento
+5.2.1. A aceitação definitiva depende da conferência física, quantitativa, técnica e documental prevista abaixo. As
+verificações funcionais que a Administração puder realizar com segurança não exigirão instalação pelo
+fornecedor nem serão confundidas com comissionamento no Data Center.
+    Verificação                    Critério mínimo                                              Evidência
+                                   Manual em português, catálogo, garantia, números de
+    Documentação                                                                                Checklist e documentos.
+                                   série, diagrama e lista de componentes.
+                                   02 equipamentos novos, banco de baterias, acessórios,
+    Conferência física                                                                          Termo de conferência.
+                                   cabos, PDUs, interfaces e componentes previstos.
+                                   Tensão, frequência, potência, fator de potência e
+    Parâmetros elétricos           compatibilidade com parâmetros definidos pela                Catálogo e ficha técnica.
+                                   Administração.
+                                   Bypass automático e manual quando aplicável, conforme
+    Bypass                                                                                      Catálogo/manual.
+                                   especificação.
+                                                                                                Curva oficial do fabricante,
+                                                                                                ferramenta oficial e/ou
+    Autonomia                      Mínimo de 60 minutos na carga de projeto por unidade.
+                                                                                                memória de cálculo
+                                                                                                tecnicamente fundamentada.
+                                   Recursos de comunicação e gerenciamento conforme
+    Comunicação e software                                                                      Documentação técnica.
+                                   item 4.
+                                                                                                Catálogo, manual e verificação
+    Alarmes e proteções            Atendimento às especificações técnicas do item 4.            segura pela Administração,
+                                                                                                quando possível.
+
+
+5.3. Condições de garantia dos produtos
+5.3.1. Durante a garantia, o fornecedor deverá responder por diagnóstico e correção dos vícios ou defeitos
+cobertos, inclusive reparação ou substituição das peças, módulos, baterias no respectivo prazo de garantia ou do
+equipamento completo, nos termos do item 4.7.
+5.3.2. A disponibilidade de peças observará o item 4.7.9, sem contratação de manutenção preventiva ou
+fornecimento continuado de peças.
+5.3.3. O transporte de ida e retorno, peças, mão de obra e demais custos de correção dos defeitos cobertos pela
+garantia serão suportados pelo fornecedor.
+5.3.4. Na hipótese de retirada do equipamento para reparo em garantia, o fornecedor deverá informar o
+procedimento, local e previsão de devolução; a Administração organizará a contingência operacional do Data
+Center.
+
+5.4. Obrigações específicas do fornecedor
+•      fornecer os bens completos, novos e compatíveis com as especificações deste Termo de Referência;
+•      entregar os equipamentos acompanhados de manuais, catálogos, certificados, garantia, números de série e
+       documentação técnica;
+
+
+
+                             Termo de Referência – Processo nº 23443.006069/2026-81 – UASG 158445 | 9
+                                               MINISTÉRIO DA EDUCAÇÃO – IFAM
+                                                  CAMPUS MANAUS CENTRO
+
+
+
+
+•      comunicar previamente qualquer impedimento para cumprimento do prazo de entrega;
+•      realizar transporte e descarregamento com segurança, preservando a integridade dos bens;
+•      observar as regras de acesso e manter seguro e organizado o local de entrega;
+•      guardar sigilo sobre informações de infraestrutura, rede, servidores e sistemas a que eventualmente tenha
+       acesso;
+•      responder por danos causados à Administração ou a terceiros em razão de ação ou omissão sua, de seus
+       empregados, prepostos ou subcontratados;
+•      manter, durante toda a execução, as condições de habilitação e regularidade exigidas;
+•      cumprir obrigações trabalhistas, previdenciárias, fiscais, ambientais, de segurança e saúde no trabalho;
+•      não utilizar trabalho infantil, trabalho forçado ou condições degradantes, e cumprir a legislação de inclusão e
+       proteção ao trabalho aplicável.
+
+6. MODELO DE GESTÃO DA CONTRATAÇÃO
+6.1. O fornecimento será acompanhado conforme a Nota de Empenho, este Termo de Referência e seu Anexo I,
+o aviso de contratação direta, a proposta aceita e a Lei nº 14.133/2021, respondendo cada parte pelas
+consequências da inexecução de suas obrigações.
+6.2. As comunicações entre a Administração e o fornecedor serão realizadas por escrito, admitidos mensagem
+eletrônica, sistema oficial ou outro meio formal indicado pelo responsável designado pelo acompanhamento da
+aquisição.
+6.3. Após a ciência e aceite da Nota de Empenho, a Administração comunicará o ponto de entrega, os contatos,
+os procedimentos de acesso e recebimento e as demais orientações necessárias.
+6.4. O acompanhamento e a fiscalização do fornecimento serão realizados pelos agentes públicos formalmente
+designados, observados o art. 117 da Lei nº 14.133/2021 e o Decreto nº 11.246/2022. A designação deverá
+anteceder o fornecimento e considerar a natureza não continuada da aquisição. A substituição do Termo de
+Contrato pela Nota de Empenho não afasta o dever de acompanhamento, fiscalização e recebimento.
+    Função                                     Atuação esperada
+                                               Coordenar o acompanhamento do fornecimento, controlar prazos,
+    Responsável pela gestão da aquisição
+                                               comunicações, notificações, recebimento, pagamento e eventuais sanções.
+    Fiscal técnico ou responsável técnico      Conferir aderência física e documental dos bens, potência, autonomia,
+    pelo recebimento                           topologia, forma de onda, comunicação e garantia.
+    Responsável pelo acompanhamento            Acompanhar regularidade documental, empenho, nota fiscal, prazos
+    administrativo, quando designado           administrativos, glosas, notificações, garantias e pagamento.
+                                               Validar a carga, a infraestrutura e as especificações previamente; apoiar
+    DTI
+                                               recebimento e planejamento da instalação posterior pela Administração.
+                                               Apoiar pesquisa de preços, consolidação do valor estimado, aviso de
+    Setor de Compras/Licitações
+                                               contratação direta/TR, diligências, análise de propostas e suporte processual.
+
+
+6.5. Acompanhamento técnico do fornecimento
+•      acompanhar a execução para assegurar o cumprimento das especificações técnicas;
+•      registrar ocorrências, falhas, atrasos, divergências e providências adotadas;
+•      emitir notificações para correção de irregularidades, fixando prazo compatível;
+•      avaliar documentação técnica, catálogos, garantia, números de série, relatórios e testes;
+•      verificar a potência, autonomia, bypass, comunicação, proteções e demais requisitos por meio de
+       conferência física e documentação técnica, sem exigir instalação ou comissionamento pelo fornecedor;
+•      informar ao responsável pela gestão da aquisição situações que demandem decisão superior ou
+       providências administrativas.
+6.6. Acompanhamento administrativo da aquisição
+•      verificar manutenção das condições de habilitação e regularidade do fornecedor;
+•      acompanhar a Nota de Empenho, nota fiscal, liquidação, eventuais ajustes legalmente cabíveis, garantias,
+       glosas e pagamento;
+
+
+                            Termo de Referência – Processo nº 23443.006069/2026-81 – UASG 158445 | 10
+                                          MINISTÉRIO DA EDUCAÇÃO – IFAM
+                                             CAMPUS MANAUS CENTRO
+
+
+
+
+•   notificar o fornecedor sobre pendências documentais ou administrativas;
+•   comunicar ao responsável pela gestão da aquisição situações que possam comprometer a execução,
+    pagamento ou regularidade do fornecimento.
+6.7. Responsável pela gestão da aquisição
+•   coordenar o acompanhamento e a fiscalização do fornecimento, mantendo registros formais da execução;
+•   acompanhar registros dos fiscais e medidas adotadas;
+•   tomar providências para formalização de processo administrativo de responsabilização, quando cabível;
+•   emitir ou consolidar avaliação de cumprimento das obrigações assumidas pelo fornecedor;
+•   encaminhar documentação pertinente ao setor competente para liquidação e pagamento;
+•   consolidar os registros de conformidade e encerramento da aquisição, quando cabível, ressalvadas as
+    obrigações de garantia;
+6.8. Obrigações da Administração. Informar as condições do local e ponto de entrega, designar os responsáveis,
+acompanhar o fornecimento, registrar ocorrências, receber os bens quando conformes, notificar vícios e efetuar
+pagamento após recebimento definitivo e regular liquidação. Providenciar a instalação posterior de forma segura
+e compatível com a garantia.
+6.9. Obrigações do fornecedor. Fornecer e entregar integralmente os bens e acessórios, cumprir os prazos,
+apresentar a documentação técnica, corrigir ou substituir itens desconformes sem ônus, manter condições de
+habilitação, honrar a garantia, responder por danos e atender às determinações da fiscalização.
+6.10. A fiscalização verificará a conformidade física e documental dos bens, os parâmetros técnicos do item 4, as
+verificações do item 5.2, prazos, garantia e demais obrigações do fornecimento, registrando ocorrências e
+providências.
+
+7. INFRAÇÕES E SANÇÕES ADMINISTRATIVAS
+7.1. Comete infração administrativa, nos termos da Lei nº 14.133/2021, o fornecedor que:
+•   der causa à inexecução parcial das obrigações de fornecimento;
+•   der causa à inexecução parcial que cause grave dano à Administração, ao funcionamento dos serviços
+    públicos ou ao interesse coletivo;
+•   der causa à inexecução total das obrigações assumidas;
+•   ensejar o retardamento da execução ou da entrega do objeto sem motivo justificado;
+•   apresentar documentação falsa ou prestar declaração falsa;
+•   praticar ato fraudulento na execução do fornecimento;
+•   comportar-se de modo inidôneo ou cometer fraude de qualquer natureza;
+•   praticar ato lesivo previsto no art. 5º da Lei nº 12.846/2013.
+7.2. Serão aplicadas, assegurados o contraditório e a ampla defesa, as sanções de advertência, multa,
+impedimento de licitar e contratar e declaração de inidoneidade para licitar ou contratar, conforme a gravidade da
+conduta e os arts. 156 a 163 da Lei nº 14.133/2021.
+7.3. A multa moratória será de 0,5% (meio por cento) por dia de atraso injustificado sobre o valor da parcela
+inadimplida, limitada a 10% (dez por cento) do valor da respectiva parcela.
+7.4. A multa compensatória poderá ser aplicada nos percentuais abaixo sobre o valor total da aquisição,
+observados os limites do art. 156, § 3º, da Lei nº 14.133/2021, a proporcionalidade e a motivação da decisão,
+sem prejuízo da reparação integral do dano:
+•   de 0,5% (meio por cento) a 5% (cinco por cento), em caso de inexecução parcial sem grave dano;
+•   de 0,5% (meio por cento) a 10% (dez por cento), em caso de inexecução total ou inexecução parcial com
+    grave dano;
+•   de 0,5% (meio por cento) a 15% (quinze por cento), em caso de apresentação de documentação falsa,
+    fraude, comportamento inidôneo ou prática de ato lesivo;
+7.5. A aplicação das sanções não exclui a obrigação de reparação integral do dano causado à Administração. As
+sanções poderão ser aplicadas cumulativamente com multa, observado o devido processo legal.
+7.6. Antes da aplicação de sanção, será facultada defesa ao interessado no prazo legal. As notificações poderão
+ser realizadas por meio eletrônico informado na proposta, no SICAF ou nos autos do processo.
+
+
+                       Termo de Referência – Processo nº 23443.006069/2026-81 – UASG 158445 | 11
+                                          MINISTÉRIO DA EDUCAÇÃO – IFAM
+                                             CAMPUS MANAUS CENTRO
+
+
+
+
+7.7. As penalidades serão registradas nos sistemas oficiais pertinentes, inclusive SICAF, quando cabível.
+
+8. CRITÉRIOS DE RECEBIMENTO E DE PAGAMENTO
+8.1. Recebimento
+8.1.1. Os bens serão recebidos provisoriamente no ato da entrega física, juntamente com a nota fiscal ou
+instrumento de cobrança equivalente, para posterior verificação de conformidade com as especificações.
+8.1.2. O recebimento provisório não constitui aceite definitivo nem afasta a obrigação do fornecedor de corrigir ou
+substituir itens desconformes.
+8.1.3. Os bens poderão ser rejeitados, no todo ou em parte, inclusive antes do recebimento provisório, quando
+em desacordo com este Termo de Referência, a proposta ou os documentos técnicos apresentados.
+8.1.4. O fornecedor deverá substituir, reparar ou corrigir, às suas expensas, o objeto rejeitado, no prazo de até
+10 (dez) dias úteis, contado da notificação, salvo prazo diverso justificado e aceito pela fiscalização.
+8.1.5. O recebimento definitivo ocorrerá em até 10 (dez) dias úteis após a entrega integral dos bens e
+documentos, por servidor ou comissão designada, mediante termo detalhado que comprove a conformidade com
+as exigências, conforme art. 140, II, da Lei nº 14.133/2021.
+8.1.6. O prazo de recebimento definitivo poderá ser excepcionalmente prorrogado, de forma justificada, por igual
+período, quando houver necessidade de diligências para aferição da conformidade dos bens com os requisitos
+deste Termo de Referência.
+8.1.7. A instalação, montagem no local, interligação elétrica, ativação e comissionamento serão providenciados
+posteriormente pela Administração, por equipe habilitada e em conformidade com os requisitos do fabricante.
+Não constituem prestação a cargo do fornecedor nem condição de recebimento da aquisição.
+8.1.8. Critérios objetivos para o recebimento provisório. O recebimento provisório compreenderá, no mínimo, a
+conferência quantitativa das 02 (duas) unidades, identificação de marca, modelo e números de série, integridade
+física dos equipamentos e embalagens, existência do banco de baterias, módulos, cabos, conectores, PDUs,
+interfaces de comunicação e demais acessórios previstos, bem como apresentação da nota fiscal e da
+documentação técnica inicial. A constatação de avarias, ausência de componentes ou divergência evidente em
+relação à proposta ou às especificações deste Termo de Referência ensejará registro da ocorrência e adoção
+das providências para correção ou substituição.
+8.1.9. O recebimento definitivo exige a aprovação da conferência física, quantitativa e documental prevista no
+item 5.2, comprovação técnica da autonomia mínima de 60 minutos na carga de projeto por unidade, dos
+parâmetros elétricos, bypass, alarmes, proteções e comunicação, entrega de manuais, diagramas,
+documentação e termos de garantia, e ausência de avarias ou desconformidades impeditivas. Não se exige
+relatório de instalação ou comissionamento no Data Center.
+8.1.10. O recebimento provisório ou definitivo não excluirá a responsabilidade do fornecedor por vícios, defeitos,
+incorreções, garantia, assistência técnica ou demais obrigações decorrentes da contratação.
+8.2. Liquidação e pagamento
+8.2.1. Recebida a nota fiscal ou documento de cobrança equivalente, correrá o prazo de 5 (cinco) dias úteis para
+liquidação, prorrogável por igual período, observadas as regras de recebimento e a redução de prazo prevista no
+art. 7º da IN SEGES/ME nº 77/2022 para despesas até o limite do art. 75, II, da Lei nº 14.133/2021.
+8.2.2. Para liquidação, verificar a nota fiscal, data de emissão, identificação da Nota de Empenho, dados do
+órgão e fornecedor, descrição dos bens, quantidades, valor e retenções aplicáveis.
+8.2.3. A nota fiscal deverá estar acompanhada da comprovação de regularidade fiscal, social e trabalhista,
+mediante consulta ao SICAF ou apresentação de documentação equivalente quando necessário.
+8.2.4. Havendo erro na nota fiscal, inconsistência na execução ou pendência impeditiva, o prazo de liquidação
+ficará suspenso até que o fornecedor providencie a regularização.
+8.2.5. O pagamento será efetuado em parcela única, em até 10 (dez) dias úteis contados da finalização da
+liquidação da despesa, por ordem bancária para crédito em conta indicada pelo fornecedor.
+8.2.6. Não haverá antecipação de pagamento.
+8.2.7. Quando do pagamento, serão efetuadas as retenções tributárias previstas na legislação aplicável.
+
+
+                       Termo de Referência – Processo nº 23443.006069/2026-81 – UASG 158445 | 12
+                                                 MINISTÉRIO DA EDUCAÇÃO – IFAM
+                                                    CAMPUS MANAUS CENTRO
+
+
+
+
+8.2.8. O pagamento ficará condicionado ao recebimento definitivo dos bens, à aprovação da documentação e à
+regular liquidação da despesa, não sendo suficiente o recebimento provisório.
+8.2.9. No caso de atraso de pagamento por culpa exclusiva da Administração, os valores devidos serão
+atualizados monetariamente pelo IPCA, ou outro índice que venha a substituí-lo, entre o termo final do prazo de
+pagamento e a data de efetiva quitação.
+8.3. Reajuste
+8.3.1. Os preços são fixos e irreajustáveis pelo período de um ano contado da data do orçamento estimado
+atualizado que fundamentar a contratação, observada a legislação pertinente.
+8.3.2. Caso transcorra um ano desde a data do orçamento estimado e ainda subsista obrigação de fornecimento
+com impacto econômico, será observado, se cabível, o reajuste pelo IPCA, mediante registro formal nos autos,
+conforme a legislação. Não haverá repactuação de mão de obra, por se tratar exclusivamente de aquisição de
+bens.
+
+9. FORMA E CRITÉRIOS DE SELEÇÃO DO FORNECEDOR E FORMA DE FORNECIMENTO
+9.1. Forma de seleção e critério de escolha da proposta
+9.1.1. O fornecedor será selecionado por contratação direta, mediante Dispensa Eletrônica com fundamento no
+art. 75, inciso II, da Lei nº 14.133/2021 e IN SEGES/ME nº 67/2021, pelo critério de menor preço do item único,
+observadas as especificações, condições de fornecimento, entrega e garantia.
+9.1.2. Adota-se item único com quantidade de duas unidades de mesma especificação; cada unidade deve ser
+fornecida com seus componentes essenciais, incluindo banco de baterias e acessórios compatíveis, a fim de
+preservar a funcionalidade e a padronização técnica, sem inclusão de serviços de instalação.
+9.1.3. A disputa/seleção eletrônica ocorrerá entre fornecedores capazes de entregar a solução completa,
+observadas as exigências técnicas indispensáveis e a vedação a restrições injustificadas.
+9.1.4. A adoção da Dispensa Eletrônica e a formalização por Nota de Empenho ficam condicionadas à
+confirmação de que o valor estimado revalidado (referência preliminar de R$ 61.400,00) é inferior ao limite
+vigente do art. 75, inciso II, da Lei nº 14.133/2021 (R$ 65.492,11 no exercício de 2026, conforme Decreto nº
+12.807/2025), observado também o somatório anual de despesas da unidade gestora e de objetos de mesma
+natureza, na forma do art. 75, § 1º. Se a contratação ocorrer em outro exercício, será aplicado o limite então
+vigente. Não se admite fracionamento indevido de despesas.
+9.2. Forma de fornecimento
+9.2.1. O fornecimento será integral, em entrega única, compreendendo os 02 (dois) nobreaks, bancos de
+baterias, acessórios, documentação e garantia técnica, nos termos da Nota de Empenho e deste Termo de
+Referência, sem parcelas de prestação de serviços.
+9.3. Critérios de aceitabilidade de preços
+9.3.1. O valor de referência anterior é de R$ 61.400,00, equivalente a R$ 30.700,00 por unidade. O preço
+máximo aceitável deverá ser confirmado pela pesquisa de preços adequada ao escopo exclusivo de aquisição
+antes da divulgação.
+                                                              Data da                                        Preço de
+ Fonte/Órgão                     Identificação                contratação de      Fornecedor vencedor        referência
+                                                              referência                                     anterior
+ Consórcio Intermunicipal                                                         G QU4TRO Soluções
+                                 18443577000133-1-
+ Brasil Central/GO –                                          12/05/2026          Inteligentes Ltda – CNPJ   R$ 27.400,00
+                                 000004/2026
+ CIABC/GO                                                                         24.997.327/0001-48
+                                                                                  VIZZEN Comércio e
+ Fundação de Hematologia
+                                 34306340000167-1-                                Serviço em Equipamentos
+ e Hemoterapia da Bahia –                                     12/05/2026                                     R$ 34.000,00
+                                 000027/2026                                      Eletrônicos Ltda – CNPJ
+ HEMOBA/BA
+                                                                                  32.986.160/0001-48
+ Média aritmética                -                            -                   -                          R$ 30.700,00
+
+
+
+
+                            Termo de Referência – Processo nº 23443.006069/2026-81 – UASG 158445 | 13
+                                             MINISTÉRIO DA EDUCAÇÃO – IFAM
+                                                CAMPUS MANAUS CENTRO
+
+
+
+
+                                                          Data da                                       Preço de
+ Fonte/Órgão                 Identificação                contratação de      Fornecedor vencedor       referência
+                                                          referência                                    anterior
+ Valor global para 02
+                             -                            -                   -                         R$ 61.400,00
+ unidades
+
+9.3.2. A estimativa anterior foi apurada por média aritmética de 02 (duas) cotações válidas obtidas no PNCP por
+meio da ferramenta Banco de Preços, com mediana de R$ 30.700,00, desvio padrão amostral de R$ 4.666,90 e
+coeficiente de variação de 15,20%, conforme Nota Técnica nº 13/2026 e relatórios de cotação.
+9.3.3. A Nota Técnica nº 13/2026 justificou a utilização de duas referências de preços. A Administração deverá
+atualizar ou revalidar a pesquisa para o fornecimento exclusivo de bens sem instalação, observada a IN
+SEGES/ME nº 65/2021, inclusive a justificativa e aprovação exigidas pelo art. 6º, § 5º, caso se utilize menos de
+três preços.
+9.3.4. Será desclassificada ou recusada a proposta que apresentar preço final superior ao valor máximo
+aceitável, inexequibilidade não afastada por diligência ou incompatibilidade com as especificações técnicas.
+9.4. Exigências de habilitação
+9.4.1. Para fins de habilitação, o interessado deverá comprovar os requisitos de habilitação jurídica, fiscal, social,
+trabalhista, econômico-financeira e técnica previstos no aviso de contratação direta, na Lei nº 14.133/2021 e
+neste Termo de Referência.
+9.4.2. A habilitação jurídica será comprovada mediante apresentação dos atos constitutivos e registros
+pertinentes ao tipo jurídico do fornecedor, acompanhados de alterações ou consolidação.
+9.4.3. A habilitação fiscal, social e trabalhista compreenderá, no mínimo, comprovação de inscrição no CNPJ,
+regularidade perante Fazenda Nacional, FGTS, Justiça do Trabalho e demais cadastros fiscais pertinentes ao
+objeto.
+9.4.4. A qualificação econômico-financeira observará as exigências do aviso de contratação direta, podendo
+compreender certidão negativa de falência, balanço patrimonial e demais demonstrações contábeis, quando
+exigíveis, observada a proporcionalidade em razão do valor e da natureza do objeto.
+9.4.5. Caso exigida e justificada de forma proporcional no aviso, a qualificação técnica será comprovada por um
+ou mais atestados de fornecimento de nobreaks ou equipamentos de proteção elétrica de complexidade
+tecnológica semelhante, emitidos por pessoa jurídica pública ou privada.
+9.4.6. As exigências técnicas limitar-se-ão à capacidade de fornecimento dos bens e cumprimento da garantia,
+admitindo-se experiências similares. Não se exigirá experiência em instalação, ativação ou comissionamento.
+9.4.7. A proposta deverá demonstrar a viabilidade de acionamento da garantia em Manaus/AM diretamente, pelo
+fabricante, pela assistência autorizada ou por meio equivalente, nos termos do item 4.7.
+
+10. ESTIMATIVAS DO VALOR DA CONTRATAÇÃO
+10.1. A estimativa anterior de R$ 61.400,00 (sessenta e um mil e quatrocentos reais) permanece registrada como
+referência preliminar, sujeita à revalidação antes da divulgação ou autorização da contratação, em razão da
+alteração do escopo.
+10.2. O valor unitário de referência anterior é R$ 30.700,00, correspondente à média das duas cotações
+registradas no PNCP. A tabela do item 1.1 e as referências abaixo deverão ser atualizadas caso a pesquisa
+revisada indique valores distintos.
+10.3. A nova pesquisa deverá contemplar exclusivamente os equipamentos principais, bancos de baterias para
+autonomia de 1 hora na carga de projeto, interfaces de comunicação, software, módulos, cabos, conectores,
+PDUs, demais acessórios, transporte, entrega, descarregamento e garantia, sem incluir preço de instalação,
+interligação, comissionamento, configuração, treinamento ou serviços continuados.
+10.4. A estimativa de custo levou em consideração os riscos da contratação e sua alocação entre Administração
+e fornecedor, conforme Mapa de Riscos juntado aos autos e síntese constante do Anexo II deste Termo de
+Referência.
+
+
+
+
+                        Termo de Referência – Processo nº 23443.006069/2026-81 – UASG 158445 | 14
+                                          MINISTÉRIO DA EDUCAÇÃO – IFAM
+                                             CAMPUS MANAUS CENTRO
+
+
+
+
+11. ADEQUAÇÃO ORÇAMENTÁRIA
+11.1. As despesas decorrentes da presente contratação correrão à conta de recursos específicos consignados
+no Orçamento Geral da União, conforme disponibilidade e adequação orçamentária a serem certificadas pela
+unidade competente antes da autorização da contratação.
+PTRES: 231658
+Fonte: 1000000000
+UGR: 158445
+Ação: 20RG
+Natureza da Despesa: 44.90.52.30
+Plano Interno: L20RGP6007N
+Valor: R$ 61.400,00
+Documento: Dotação Orçamentária nº 886/2026 – COF/CMC
+11.2. A autorização da aquisição e a emissão da Nota de Empenho ficam condicionadas à revalidação da
+pesquisa de preços, confirmação da suficiência e adequação orçamentária, atualização do DFD nº 138/2025 e
+PCA 2026, quando cabível, e verificação do limite vigente e somatório das despesas da mesma natureza, nos
+termos do art. 75, § 1º, da Lei nº 14.133/2021.
+
+12. DISPOSIÇÕES FINAIS
+12.1. As informações contidas neste Termo de Referência não são classificadas como sigilosas. O orçamento
+estimado poderá ser divulgado no aviso de contratação direta ou nos documentos da contratação direta, salvo
+decisão motivada da autoridade competente em sentido diverso, observada a Lei nº 14.133/2021.
+12.2. Integram a instrução o ETP nº 27/2026, Relatório Técnico Unificado, Nota Técnica nº 13/2026, relatórios de
+pesquisa de preços, Mapa de Riscos e demais documentos do Processo nº 23443.006069/2026-81. Antes da
+autorização, deverão ser adequados ao novo escopo exclusivo de aquisição, em especial as especificações,
+riscos e estimativa de valor.
+12.3. Antes da divulgação e autorização da contratação direta, a equipe deverá confirmar CATMAT e PCA,
+dotação, endereço, prazo de entrega e vigência, parâmetros elétricos definitivos, condições de garantia quando a
+instalação for realizada pela Administração, disponibilidade de equipe habilitada ou outra solução regular para
+instalação posterior, designações dos responsáveis, pesquisa de preços e somatório anual das despesas de
+mesma natureza. Deverá registrar a decisão motivada de substituição do Termo de Contrato pela Nota de
+Empenho (art. 95, I e § 1º) e assegurar a vinculação dos documentos indicados no item 1.9. A minuta deverá ser
+validada e assinada pela equipe competente.
+                            Manaus/AM, ____ de __________________ de ______.
+
+
+
+                              __________________________________________
+    MAURO SID LIMA DO NASCIMENTO SIAPE 2335120 – Integrante Administrativo (Coordenador da Equipe)
+
+ANEXO I – CONDIÇÕES APLICÁVEIS À NOTA DE EMPENHO: OBRIGAÇÕES, EXTINÇÃO,
+ALTERAÇÕES E FORO
+1. Obrigações da Administração
+•    exigir o cumprimento de todas as obrigações assumidas pelo fornecedor;
+•    receber o objeto no prazo e condições estabelecidos neste Termo de Referência;
+•    acompanhar e fiscalizar o fornecimento formalizado pela Nota de Empenho;
+•    notificar o fornecedor sobre vícios, defeitos, incorreções, falhas ou irregularidades, fixando prazo para
+     correção;
+•    efetuar o pagamento devido, após regular liquidação da despesa;
+•    aplicar as sanções previstas na lei, no aviso de contratação direta, na Nota de Empenho e neste Termo de
+     Referência;
+
+
+
+
+                       Termo de Referência – Processo nº 23443.006069/2026-81 – UASG 158445 | 15
+                                          MINISTÉRIO DA EDUCAÇÃO – IFAM
+                                             CAMPUS MANAUS CENTRO
+
+
+
+
+•   decidir sobre solicitações e reclamações relacionadas à execução, ressalvados requerimentos
+    manifestamente impertinentes ou protelatórios;
+•   não responder por compromissos assumidos pelo fornecedor com terceiros, ainda que vinculados à
+    execução do objeto.
+
+2. Obrigações do fornecedor
+•   cumprir todas as obrigações constantes deste Termo de Referência, do aviso de contratação direta, da Nota
+    de Empenho e da proposta aceita;
+•   entregar o objeto acompanhado dos manuais em português e da relação de assistência técnica;
+•   responsabilizar-se por vícios e danos decorrentes do objeto;
+•   reparar, corrigir, remover ou substituir, às suas expensas, o objeto com vícios, defeitos ou incorreções;
+•   manter, durante a execução, todas as condições exigidas para habilitação;
+•   apresentar documentação de regularidade quando necessário à liquidação e pagamento;
+•   cumprir normas de segurança, ambientais e trabalhistas;
+•   guardar sigilo sobre informações obtidas em razão da execução;
+•   orientar seus empregados e prepostos sobre confidencialidade e regras de acesso ao local de entrega;
+•   não transferir a terceiros a responsabilidade pela execução da parcela principal do objeto.
+
+3. Encerramento e extinção da aquisição
+3.1. O ajuste formalizado pela Nota de Empenho será extinto quando cumpridas as obrigações de ambas as
+partes, ainda que antes do prazo previsto, preservadas a garantia e a responsabilidade por vícios, quando
+aplicáveis.
+3.2. Se as obrigações não forem cumpridas no prazo estipulado, a vigência ficará prorrogada até a conclusão do
+objeto, nos termos do art. 111 da Lei nº 14.133/2021, com registro nos autos e readequação do cronograma, sem
+prejuízo da apuração de responsabilidade quando a mora decorrer de culpa do fornecedor.
+3.3. A contratação poderá ser extinta antes de cumpridas as obrigações nela estipuladas, ou antes do prazo
+fixado, por algum dos motivos previstos nos arts. 137 a 139 da Lei nº 14.133/2021, assegurados o contraditório e
+a ampla defesa.
+
+4. Alterações
+4.1. Eventuais alterações das condições do ajuste formalizado pela Nota de Empenho observarão, no que
+couber, os arts. 124 e seguintes da Lei nº 14.133/2021, com motivação, autorização, registro nos autos e
+atualização do instrumento quando necessário.
+4.2. O fornecedor deverá aceitar, nas mesmas condições do ajuste, os acréscimos ou supressões legalmente
+cabíveis até o limite previsto no art. 125 da Lei nº 14.133/2021, respeitado o objeto e o enquadramento legal da
+aquisição.
+4.3. Registros que não caracterizem alteração das condições pactuadas poderão ser efetuados por simples
+apostila, quando cabível, na forma do art. 136 da Lei nº 14.133/2021.
+
+5. Casos omissos e foro
+5.1. Os casos omissos serão decididos pela Administração segundo a Lei nº 14.133/2021 e demais normas
+federais aplicáveis e, subsidiariamente, segundo o Código de Defesa do Consumidor e normas e princípios
+gerais dos contratos.
+5.2. Fica definido o Foro da Justiça Federal em Manaus/AM, Seção Judiciária do Amazonas, para dirimir litígios
+decorrentes do ajuste formalizado pela Nota de Empenho que não possam ser compostos pela conciliação, nos
+termos do art. 92, § 1º, da Lei nº 14.133/2021.
+
+ANEXO II – SÍNTESE DA MATRIZ DE RISCOS
+Este anexo apresenta a síntese revisada dos riscos prioritários da aquisição de bens, sem substituir o Mapa de
+Riscos completo, que deverá ser compatibilizado com este escopo e atualizado conforme eventos relevantes.
+
+
+
+
+                       Termo de Referência – Processo nº 23443.006069/2026-81 – UASG 158445 | 16
+                                             MINISTÉRIO DA EDUCAÇÃO – IFAM
+                                                CAMPUS MANAUS CENTRO
+
+
+
+
+Item e risco                        Fase e alocação                Tratamento preventivo mínimo
+M-01 – Inconsistência entre                                        Realizar checklist de coerência, atualizar DFD/PCA e
+                                    Fase: Planejamento
+Portaria, DFD, PCA, ETP, TR e                                      avaliar retificação formal da Portaria para refletir a
+                                    Alocação: Administração
+demais artefatos.                                                  solução de 15 kVA.
+M-02 – Disponibilidade ou
+adequação orçamentária              Fase: Planejamento             Confirmar dotação, fonte e reserva, considerando valor
+insuficiente para o valor           Alocação: Administração        revalidado para a aquisição exclusiva.
+revisado.
+A-02 – Dimensionamento              Fase: Planejamento e
+                                                                   Validar memória de cálculo e compatibilidade elétrica
+quantitativo ou potência            recebimento. Alocação:
+                                                                   antes da aquisição; conferir documentação e bens.
+incompatível com a carga real.      Administração e fornecedor.
+A-03 – Autonomia mínima             Fase:                          Exigir autonomia de 60 minutos e comprovação técnica
+insuficiente para desligamento      Planejamento/Recebimento       conforme item 4, sem comissionamento pelo
+seguro.                             Alocação: Fornecedor           fornecedor.
+G-01 – Especificação técnica
+                                                                   Detalhar requisitos mínimos em catálogo/proposta: 15
+insuficiente de topologia,          Fase: Planejamento/Seleção
+                                                                   kVA, kW, FP, dupla conversão, senoidal pura,
+potência, fator de potência e       Alocação: Administração
+                                                                   SNMP/software.
+comunicação.
+G-02 – Banco de baterias
+                                    Fase: Seleção/Execução         Exigir banco completo, curva de autonomia,
+subdimensionado ou sem
+                                    Alocação: Fornecedor           componentes, garantia e comprovação no recebimento.
+comprovação técnica.
+J-01 – Incompatibilidade elétrica   Fase: Planejamento.            Realizar validação elétrica e física e divulgar parâmetros
+do local de instalação.             Alocação: Administração.       definitivos antes da seleção.
+J-03 – Ausência de condições        Fase: Planejamento e pós-      Definir previamente equipe habilitada ou solução regular
+para instalação posterior ou        entrega. Alocação:             para instalação posterior e confirmar condições do
+perda de garantia.                  Administração.                 fabricante; não transferir essa obrigação ao fornecedor.
+I-01 – Pesquisa de preços                                          Revalidar pesquisa de preços para o escopo exclusivo
+                                    Fase: Planejamento/Seleção
+insuficiente, desatualizada ou                                     de bens; atualizar Nota Técnica nº 13/2026, quando
+                                    Alocação: Administração
+sem análise crítica.                                               necessário.
+I-02 – Critérios de habilitação,
+                                                                   Distinguir requisito técnico indispensável de preferência,
+aceitação e comprovação             Fase: Seleção Alocação:
+                                                                   admitir meios equivalentes e realizar diligências para
+técnica excessivos ou               Administração
+                                                                   evitar restrição indevida.
+insuficientes.
+                                    Fase:
+I-05 – Falha na exigência de                                       Prever logística reversa/destinação adequada de
+                                    Planejamento/Execução
+sustentabilidade e destinação                                      baterias, componentes eletroeletrônicos e embalagens,
+                                    Alocação: Administração e
+ambiental.                                                         com comprovação quando solicitada.
+                                    fornecedor
+
+
+
+
+                          Termo de Referência – Processo nº 23443.006069/2026-81 – UASG 158445 | 17
+                                                                                                        UASG 158445
+
+
+                                  INST.F,ED.,CIENC.E TEC.DO AM/C.MANAUS CENTRO
+
+
+                                  Estudo Técnico Preliminar 27/2026
+
+1. Informações Básicas
+Número do processo: 23443.006069/2026-81
+
+
+
+
+2. Descrição da necessidade
+A contratação tem por finalidade proteger eletricamente o Data Center do IFAM - Campus Manaus Centro,
+ambiente que concentra servidores, storages, equipamentos NAS, switches, controladores de rede, sistemas
+internos, internet, arquivos institucionais, serviços virtualizados e backups essenciais ao funcionamento
+institucional.
+
+Os nobreaks atualmente existentes foram adquiridos antes de 2012, encontram-se tecnologicamente defasados,
+possuem capacidade insuficiente para a infraestrutura atual e dependem de manutenções corretivas e substituições
+periódicas de baterias. Há registro de unidade de 5 kVA que apresentou queima, unidade de 10 kVA, unidade de
+1,2 kVA destinada a parte dos switches e equipamentos críticos ligados sem proteção adequada.
+
+O histórico informado inclui falhas recorrentes, sobrecarga da solução existente e queima de discos do storage de
+câmeras em contexto de ausência de proteção elétrica adequada. Quedas, surtos, oscilações, afundamentos de
+tensão e desligamentos abruptos podem provocar indisponibilidade, corrupção de dados, falhas em sistemas de
+arquivos e volumes RAID, danos a fontes e controladoras e interrupção simultânea de serviços administrativos e
+acadêmicos.
+
+O ambiente hospeda mais de 30 servidores virtualizados e atende diretamente alunos, docentes, técnicos
+administrativos, pesquisadores, gestores e setores acadêmicos e administrativos. Também beneficia indiretamente
+outras unidades institucionais que dependem de informações, conectividade ou serviços compartilhados pela
+infraestrutura do Campus Manaus Centro.
+
+O Relatório Técnico Unificado consolidou a carga apurada dos racks do Data Center em 18.714 VA, sendo 11.664
+VA no RACK 001 e 7.050 VA no RACK 002. Aplicada a margem de segurança e crescimento de 20%, a carga
+dimensionada passa a ser de 22.456,80 VA, equivalente a aproximadamente 22,46 kVA.
+
+A aquisição de duas unidades de 15 kVA permite distribuir as cargas, preservar a redundância dos equipamentos
+com fontes duplas, reduzir a concentração de risco em um único nobreak e manter margem para crescimento. A
+solução resultará em capacidade nominal total de 30.000 VA, utilização estimada de 74,86% e reserva global
+aproximada de 7.543,20 VA, desde que a carga seja efetivamente balanceada entre os dois equipamentos.
+
+Embora os equipamentos sejam destinados ao Data Center e tenham impacto direto em serviços tecnológicos, o
+objeto deve ser tratado, para fins deste planejamento, como aquisição de bens/equipamentos de proteção elétrica,
+com serviços acessórios indispensáveis à instalação, ativação, comissionamento e testes, e não como contratação
+de solução de Tecnologia da Informação e Comunicação.
+
+
+
+
+                                                                                                               1 de 14
+3. Área requisitante
+                         Área Requisitante                                                Responsável
+Departamento de Tecnologia da Informação – DTI               Adielson Basílio Almeida de Oliveira
+
+
+
+
+4. Descrição dos Requisitos da Contratação
+A solução deverá atender aos requisitos técnicos, operacionais, ambientais e administrativos necessários à
+proteção elétrica de ambiente crítico. Os requisitos abaixo consolidam as informações do ETP originário, do
+Relatório Técnico Unificado e da Nota Técnica nº 13/2026, devendo ser detalhados no Termo de Referência de
+forma objetiva, proporcional e sem restrição indevida à competitividade.
+
+
+                                                                                            Observação para o Termo de
+      Requisito                        Especificação revisada consolidada
+                                                                                                    Referência
+
+
+                                                                                           Confirmado pelo ETP, pelo
+Quantidade                02 unidades.                                                     Relatório Técnico Unificado e
+                                                                                           pela pesquisa de preços.
+
+
+                                                                                           Especificação definitiva a ser
+Potência aparente         Mínimo de 15 kVA por unidade, totalizando capacidade
+                                                                                           refletida no TR, DFD, PCA e
+nominal                   nominal instalada de 30 kVA.
+                                                                                           documentos orçamentários.
+
+
+                       Potência ativa compatível com nobreak de 15 kVA,
+                       considerando fator de potência de saída mínimo de 0,9,              Exigir informação expressa da
+Potência ativa / fator
+                       equivalente a pelo menos 13,5 kW, preferencialmente                 potência ativa em kW e do fator
+de potência
+                       fator de potência 1,0, observada a capacidade real do               de potência de saída.
+                       modelo ofertado.
+
+
+                          Nobreak on-line de dupla conversão, com fornecimento
+                                                                                           Requisito indispensável para
+Topologia                 contínuo da carga pelo inversor e sem tempo de
+                                                                                           ambiente crítico.
+                          transferência em condições normais de operação.
+
+
+                          Senoidal pura, estabilizada e compatível com cargas              Confirmar tolerância de tensão
+Forma de onda
+                          críticas de Data Center.                                         de saída em catálogo técnico.
+
+
+                          Tensão nominal compatível com a rede elétrica disponível
+                          no local de instalação, preferencialmente 220 Vca ou 380 Definir tensão, fases,
+Tensão de entrada         /220 Vca, conforme levantamento técnico; admitir faixa   frequência, disjuntores e
+                          de variação de entrada sem transferência frequente para  conexões após vistoria técnica.
+                          baterias e possuir correção ativa do fator de potência.
+
+
+
+
+                                                                                                                          2 de 14
+Tensão de saída       Saída nominal em 220 Vca, senoidal pura, estabilizada e
+                      compatível com os equipamentos do Data Center.              A tolerância da tensão de saída
+                                                                                  deve ser informada pelo
+                                                                                  fabricante.
+
+
+                                                                              A estabilidade da frequência de
+                      Frequência nominal de 60 Hz, com sincronismo
+                                                                              saída deve atender
+Frequência            automático com a rede e operação pelo inversor quando a
+                                                                              equipamentos de tecnologia da
+                      frequência de entrada estiver fora da faixa permitida.
+                                                                              informação.
+
+
+                                                                                  Fornecedor deve apresentar
+                      Mínimo de 1 hora na carga de projeto atribuída a cada
+Autonomia                                                                         memória de cálculo de
+                      unidade.
+                                                                                  autonomia e curva do fabricante.
+
+
+                                                                                  Definir barramento, quantidade,
+                      Completo e dimensionado para a autonomia exigida,
+                                                                                  capacidade, gabinetes e
+Banco de baterias     considerando carga efetivamente conectada, perdas,
+                                                                                  tecnologia após vistoria e
+                      envelhecimento das baterias e margem de segurança.
+                                                                                  memória de cálculo.
+
+
+                      Bypass automático interno para transferência da carga em    Compatível com ambiente
+                      caso de sobrecarga, falha do inversor ou condição           crítico e com manutenção sem
+Bypass
+                      anormal; bypass manual de manutenção, interno ou            desligamento da carga, quando
+                      externo, quando tecnicamente aplicável.                     aplicável.
+
+
+                      Display frontal, preferencialmente LCD, com indicação de
+                      tensão de entrada e saída, frequência, percentual de carga, Detalhar parâmetros mínimos
+Display e sinalização
+                      estado das baterias, autonomia estimada, modo de             de supervisão.
+                      operação, alarmes ativos e histórico ou registro de eventos.
+
+
+                      Alarmes visuais e sonoros para falha de rede, bateria
+                                                                                  Deve ser possível silenciar o
+                      baixa, falha de bateria, sobrecarga, temperatura elevada,
+Alarmes                                                                           alarme sonoro sem eliminar a
+                      falha interna, operação em bypass, anormalidade no
+                                                                                  indicação visual.
+                      inversor e necessidade de manutenção.
+
+
+                      Proteção contra sobrecarga, curto-circuito, subtensão,
+                      sobretensão, surtos, sobretemperatura, descarga profunda    Detalhar tecnicamente sem
+Proteções elétricas   das baterias, polaridade incorreta, falha de ventilação e   direcionamento de marca
+                      demais condições capazes de danificar o equipamento ou      /modelo.
+                      a carga.
+
+
+                      Interface USB e/ou serial, além de slot para placa de
+                                                                                  Definir compatibilidade com
+                      gerenciamento de rede; permitir monitoramento local e
+Comunicação                                                                       infraestrutura de supervisão da
+                      remoto, preferencialmente com protocolo SNMP e
+                                                                                  instituição.
+                      contatos secos ou interface equivalente.
+
+
+
+
+                                                                                                               3 de 14
+Software de                                                                        Compatibilizar com sistemas
+                      Software de monitoramento e gerenciamento, sem custo         operacionais e ambiente
+gerenciamento
+                      adicional de licença durante a vigência da garantia, capaz   virtualizado utilizados pela
+                      de apresentar parâmetros elétricos, registrar eventos,       instituição.
+                      emitir alertas, realizar desligamento programado e gerar
+                      relatórios.
+
+
+                                                                            Incluir todos os itens
+                      Módulos, cabos, conectores, PDUs, manuais, placas de
+                                                                            indispensáveis para evitar
+Acessórios            comunicação e demais componentes necessários ao pleno
+                                                                            contratações complementares
+                      funcionamento.
+                                                                            desnecessárias.
+
+
+                      Entrega, posicionamento, instalação, interligação,
+                                                                                  Obrigatórios na solução,
+                      parametrização, ativação, comissionamento, testes com
+Serviços acessórios                                                               quando tecnicamente aplicáveis
+                      carga, testes de bypass, verificação de autonomia,
+                                                                                  ao escopo.
+                      orientação/treinamento básico e emissão de relatório final.
+
+
+                      Garantia integral mínima recomendada de 24 meses para o
+                      equipamento, incluindo peças, mão de obra, deslocamento O TR deverá justificar prazo e
+Garantia
+                      e atendimento no local; para baterias, indicar          abrangência da garantia.
+                      expressamente o prazo de garantia.
+
+
+                      Assistência técnica autorizada ou equipe capacitada para
+                      atendimento em Manaus/AM, com canais de suporte,
+                                                                                 Requisito vinculado à
+Assistência técnica   prazos máximos de resposta e solução, atendimento
+                                                                                 criticidade do Data Center.
+                      presencial quando necessário e relatório técnico após cada
+                      intervenção.
+
+
+                      Disponibilidade de peças, módulos, placas, ventiladores,
+                                                                                   Não aceitar equipamentos
+Disponibilidade de    baterias e demais componentes de reposição por período
+                                                                                   descontinuados ou sem suporte
+peças                 mínimo recomendado de 5 anos após o recebimento
+                                                                                   regular no Brasil.
+                      definitivo.
+
+
+                      Manual em português, diagramas elétricos, certificados,
+Documentação          catálogos, lista de componentes, plano de manutenção        Documentação exigida no
+técnica               preventiva, relatório de testes e identificação dos números recebimento.
+                      de série.
+
+
+
+
+5. Levantamento de Mercado
+Para atendimento da necessidade, foram examinadas alternativas de manutenção e substituição, considerando
+criticidade, carga instalada, obsolescência, histórico de falhas, necessidade de autonomia e preservação de
+redundância.
+
+
+                                                                                                               4 de 14
+Manutenção dos nobreaks existentes: não recomendada como solução definitiva, pois não elimina a obsolescência,
+a insuficiência de capacidade, a limitação de autonomia nem o risco de falhas recorrentes.
+
+Substituição isolada de baterias ou manutenção corretiva: insuficiente como solução de longo prazo, embora possa
+ser necessária apenas como medida de contingência até a implantação dos novos equipamentos.
+
+Aquisição de uma única unidade de maior capacidade: não recomendada, pois concentra toda a proteção em um
+único ponto de falha, dificulta a preservação da redundância das fontes duplas e aumenta o risco de
+indisponibilidade simultânea do Data Center.
+
+Aquisição de duas unidades novas: alternativa recomendada, com potência nominal mínima de 15 kVA por
+unidade, topologia on-line de dupla conversão e banco de baterias para autonomia mínima de 1 hora na carga de
+projeto atribuída a cada nobreak, permitindo balanceamento, redundância operacional, gerenciamento e margem
+para crescimento.
+
+O mercado dispõe de soluções profissionais de alimentação ininterrupta para ambientes críticos. A pesquisa de
+preços formal para a especificação consolidada foi concluída em 06 de agosto de 2026, por meio da ferramenta
+Banco de Preços, com utilização de dados oficiais do Portal Nacional de Contratações Públicas - PNCP, nos
+termos da Nota Técnica nº 13/2026. Foram juntados aos autos o Relatório de Cotação Resumida, o Mapa
+Comparativo de Preços, o Relatório Memorial de Cálculo, o Relatório Curva ABC e o Relatório de Cotação
+Detalhada e Completa.
+
+A análise crítica registrou duas cotações válidas, com valores de R$ 27.400,00 e R$ 34.000,00, resultando em
+valor médio unitário de R$ 30.700,00 e valor global de R$ 61.400,00 para 02 unidades. A utilização de menos de
+três preços foi justificada pela especificidade técnica da solução de 15 kVA, autonomia mínima de 1 hora e
+serviços acessórios de instalação e comissionamento para ambiente de Data Center, com fundamento no art. 6º, §
+5º, da IN SEGES/ME nº 65/2021, conforme análise da Nota Técnica nº 13/2026.
+
+
+
+6. Descrição da solução como um todo
+A solução consiste na aquisição de 02 unidades de nobreaks novos, destinados à proteção elétrica do Data Center
+do IFAM - Campus Manaus Centro, com capacidade nominal mínima de 15 kVA por unidade, totalizando 30
+kVA instalados. A redação anterior que mencionava 10 kVA por unidade deve ser substituída pela especificação
+consolidada de 15 kVA por unidade, conforme memória de cálculo do Relatório Técnico Unificado.
+
+A solução deverá contemplar equipamentos adequados à proteção de ambiente crítico, capazes de fornecer
+alimentação elétrica estável e contínua aos servidores, storages, NAS, switches, controladores de rede,
+equipamentos de armazenamento, sistemas internos, internet, arquivos institucionais e backups.
+
+Os nobreaks deverão proteger os equipamentos contra quedas de energia, surtos elétricos, oscilações de tensão,
+afundamentos momentâneos, picos de energia e desligamentos abruptos, permitindo tempo adequado para
+desligamento seguro dos equipamentos e redução dos riscos de perda de dados, corrupção de arquivos, falhas de
+armazenamento e danos físicos.
+
+A solução deverá incluir os equipamentos principais, banco de baterias, módulos, cabos, conectores, PDUs,
+interfaces de comunicação, software de gerenciamento, manuais, acessórios necessários ao funcionamento,
+entrega, posicionamento, instalação, interligação, parametrização, ativação, comissionamento, testes de
+funcionamento, testes com carga, verificação de bypass e autonomia, orientação básica à equipe responsável,
+garantia, assistência técnica e suporte compatíveis com a criticidade do Data Center.
+
+
+
+
+                                                                                                                5 de 14
+A entrega deverá ocorrer no IFAM - Campus Manaus Centro, no Departamento de Tecnologia da Informação -
+DTI, devendo a instalação física ocorrer no Data Center, local onde se encontram os equipamentos críticos a
+serem protegidos.
+
+Registra-se que a solução deve ser classificada como aquisição de bem/equipamento de proteção elétrica com
+serviços acessórios necessários à entrega em funcionamento, sem prejuízo da participação da área técnica de
+tecnologia da informação na especificação da carga protegida e na validação operacional.
+
+
+
+7. Estimativa das Quantidades a serem Contratadas
+A quantidade estimada é de 02 unidades de nobreaks, cada uma com potência nominal mínima de 15 kVA. O
+quantitativo permite distribuição de cargas, redundância, manutenção sem concentração completa do risco e
+margem para expansão da infraestrutura.
+
+A memória de cálculo consolidada substitui as referências preliminares de 10 kVA e resolve a inconsistência
+anteriormente registrada quanto à carga de referência. Para fins deste ETP, a carga apurada é expressa em VA
+/kVA, conforme quadro abaixo.
+
+
+           Elemento                        Valor                                Observação
+
+
+                                                           Carga medida ou estimada informada no Relatório
+RACK 001                        11.664 VA
+                                                           Técnico Unificado.
+
+
+                                                           Carga medida ou estimada informada no Relatório
+RACK 002                        7.050 VA
+                                                           Técnico Unificado.
+
+
+Carga total inicial             18.714 VA                  11.664 VA + 7.050 VA.
+
+
+Margem de segurança e                                      Margem para variações operacionais, picos de
+                                20% = 3.742,80 VA
+crescimento                                                consumo e eventual ampliação dos equipamentos.
+
+
+                                22.456,80 VA = 22,46
+Carga dimensionada                                         18.714 VA + 3.742,80 VA.
+                                kVA
+
+
+Capacidade nominal da solução 30.000 VA = 30 kVA           02 × 15.000 VA.
+
+
+Reserva global                  7.543,20 VA                30.000 VA - 22.456,80 VA.
+
+
+Utilização estimada             74,86%                     (22.456,80 / 30.000) × 100.
+
+
+
+Considerando distribuição balanceada entre os dois equipamentos, a carga atribuída a cada nobreak será a seguinte:
+
+
+
+
+                                                                                                               6 de 14
+ Equipamento         Carga atual    Carga com margem         Capacidade          Utilização       Reserva
+                                         de 20%               nominal            estimada         estimada
+
+
+Nobreak 01       9.357 VA          11.228,40 VA           15.000 VA           74,86%          3.771,60 VA
+
+
+Nobreak 02       9.357 VA          11.228,40 VA           15.000 VA           74,86%          3.771,60 VA
+
+
+TOTAL            18.714 VA         22.456,80 VA           30.000 VA           74,86%          7.543,20 VA
+
+
+
+A área requisitante apresentou o inventário preliminar abaixo como referência para o dimensionamento. A
+potência nominal das fontes não corresponde necessariamente ao consumo simultâneo real e deverá ser
+confrontada com medições elétricas e com a distribuição efetivamente implantada nos racks.
+
+
+    Item                   Equipamento                              Configuração elétrica informada
+
+
+1          Servidor HP                                  2 fontes de 750 W
+
+
+2          Servidor HP                                  2 fontes de 500 W
+
+
+3          Storage                                      2 fontes - potência não informada
+
+
+4          Servidor HP                                  2 fontes de 750 W
+
+
+5          Servidor HP                                  2 fontes de 750 W
+
+
+6          Servidor Dell                                2 fontes de 1.100 W
+
+
+7          Servidor Dell                                2 fontes de 1.100 W
+
+
+8          Servidor Dell                                2 fontes de 1.100 W
+
+
+9          Servidor Dell                                2 fontes de 800 W
+
+
+10         Controlador de rede                          1 fonte - potência não informada
+
+
+           Equipamento utilizado como servidor de
+11                                                      500 W
+           arquivos
+
+
+12         02 equipamentos NAS                          60 W cada
+
+
+
+
+                                                                                                             7 de 14
+13          07 switches de rede                          Inclui switches PoE de 24 e 48 portas e outros switches
+                                                         de 48 portas
+
+
+
+A distribuição final das cargas deverá ser confirmada em vistoria, preservando, sempre que tecnicamente possível,
+a redundância dos equipamentos com fontes duplas e evitando concentração de carga em uma única unidade.
+
+
+
+8. Estimativa do Valor da Contratação
+Valor (R$): 50.000,00
+
+Valor (R$): 61.400,00.
+
+O valor estimado da contratação deve ser atualizado para R$ 61.400,00 (sessenta e um mil e quatrocentos reais),
+correspondente a 02 unidades de nobreaks de no mínimo 15 kVA, ao valor unitário estimado de R$ 30.700,00
+(trinta mil e setecentos reais). O valor foi definido com base na pesquisa de preços formal realizada em 06 de
+agosto de 2026, registrada na Nota Técnica nº 13/2026 e nos relatórios oficiais gerados pelo Banco de Preços.
+
+
+     Referência               Escopo considerado         Valor unitário    Valor global          Situação
+
+
+                                                                                          Referência preliminar
+                        02 unidades de 10 kVA -                                           superada pela
+DFD nº 138/2025                                         R$ 25.000,00      R$ 50.000,00
+                        estimativa preliminar                                             especificação
+                                                                                          consolidada de 15 kVA.
+
+
+                                                                                          Não representa
+                                                                                          integralmente a
+                                                                                          especificação
+Pesquisa de preços 02 unidades de no mínimo 10
+                                                        R$ 26.587,26      R$ 53.174,52    consolidada de 15
+de 30/07/2026      kVA
+                                                                                          kVA, autonomia
+                                                                                          mínima de 1 hora e
+                                                                                          serviços acessórios.
+
+
+                                                                                          Valor de referência
+Pesquisa de preços 02 unidades de no mínimo 15                                            final para atualização
+validada pela Nota kVA, autonomia mínima de 1           R$ 30.700,00      R$ 61.400,00    do ETP, DFD, PCA e
+Técnica nº 13/2026 hora e serviços acessórios                                             disponibilidade
+                                                                                          orçamentária.
+
+
+
+A pesquisa de preços observou o art. 23, caput e § 1º, incisos I e II, da Lei nº 14.133/2021, e a IN SEGES/ME nº
+65/2021, com priorização de dados do Portal Nacional de Contratações Públicas - PNCP, por meio da ferramenta
+Banco de Preços.
+
+
+                                                   Data da
+Nº     Órgão/Fonte PNCP           Identificação              Homologação     Fornecedor vencedor         Preço
+                                                   licitação
+
+
+                                                                                                                 8 de 14
+    CONSORCIO
+                                                                             G QU4TRO SOLUCOES
+    INTERMUNICIPAL               18443577000133- 12/05                                               R$
+1                                                             01/06/2026     INTELIGENTES LTDA -
+    BRASIL CENTRAL               1-000004/2026   /2026                                               27.400,00
+                                                                             CNPJ 24.997.327/0001-48
+    /GO / CIABC/GO
+
+
+                                                                             VIZZEN COMERCIO E
+    FUNDAÇÃO DE
+                                                                             SERVICO EM
+    HEMATOLOGIA E     34306340000167- 12/05                                                          R$
+2                                                             29/05/2026     EQUIPAMENTOS
+    HEMOTERAPIA DA 1-000027/2026      /2026                                                          34.000,00
+                                                                             ELETRONICOS LTDA -
+    BAHIA - HEMOBA/BA
+                                                                             CNPJ 32.986.160/0001-48
+
+
+
+
+           Critério                                                   Resultado
+
+
+Método matemático aplicado        Média aritmética simples dos preços obtidos.
+
+
+Cálculo da média                  (R$ 27.400,00 + R$ 34.000,00) / 2 = R$ 30.700,00.
+
+
+Valor global                      R$ 30.700,00 × 2 unidades = R$ 61.400,00.
+
+
+Mediana dos preços obtidos        R$ 30.700,00.
+
+
+Desvio padrão amostral            R$ 4.666,90.
+
+
+Coeficiente de variação           15,20%, considerado aceitável na análise crítica da pesquisa.
+
+
+                                  70% da média = R$ 21.490,00; 130% da média = R$ 39.910,00. Ambas as
+Faixa de aceitação estatística
+                                  cotações válidas ficaram dentro da faixa.
+
+
+                                  Adoção excepcional admitida pelo art. 6º, § 5º, da IN SEGES/ME nº 65/2021,
+Justificativa para menos de       justificada pela especificidade técnica do objeto de 15 kVA, autonomia mínima de
+três preços                       1 hora e serviços acessórios de instalação e comissionamento para ambiente de
+                                  Data Center.
+
+
+                                  O item único “Nobreak de 15 kVA” representa 100% do valor global estimado,
+Curva ABC
+                                  reforçando a coerência do não parcelamento da solução.
+
+
+
+O valor global revisado de R$ 61.400,00 supera em R$ 11.400,00 a estimativa preliminar de R$ 50.000,00
+constante do DFD nº 138/2025 e do ETP originário, representando acréscimo de 22,80%. O acréscimo é
+justificado pela revisão técnica da solução, que passou de referência preliminar de 10 kVA para especificação
+
+
+                                                                                                                9 de 14
+consolidada de 15 kVA por equipamento, com autonomia mínima de 1 hora, banco de baterias, acessórios,
+instalação, comissionamento, testes, garantia e suporte.
+
+Providência administrativa: atualizar o DFD nº 138/2025, o PCA 2026, a disponibilidade orçamentária e os
+demais registros processuais para o valor estimado de R$ 61.400,00, sem prejuízo da conferência pela autoridade
+competente e da juntada integral dos relatórios da pesquisa aos autos.
+
+
+
+9. Justificativa para o Parcelamento ou não da Solução
+Não se recomenda o parcelamento da solução por componentes isolados, pois nobreak, banco de baterias,
+módulos, cabos, conectores, software, instalação, testes e garantia formam um conjunto integrado cuja
+compatibilidade deve ser assegurada pelo fornecedor.
+
+A fragmentação pode dificultar a responsabilização, comprometer a autonomia, gerar incompatibilidades,
+dificultar a execução dos testes integrados e prejudicar a garantia. Recomenda-se item único com quantidade de
+02 unidades, ou lote único quando os serviços e acessórios forem discriminados, preservando padronização,
+integração e responsabilização por resultado.
+
+A Curva ABC da cotação confirma que o item único “Nobreak de 15 kVA” concentra 100% do valor global
+estimado, o que é compatível com o não parcelamento, desde que a contratação seja descrita de forma objetiva e
+permita competição entre fornecedores capazes de entregar a solução completa.
+
+A competição poderá ocorrer entre fornecedores capazes de entregar a solução completa, observadas as exigências
+técnicas indispensáveis e a vedação a restrições injustificadas.
+
+
+
+10. Contratações Correlatas e/ou Interdependentes
+Não houve aquisição ou substituição integral de nobreaks desde 2012. As intervenções anteriores consistiram
+principalmente em manutenção corretiva e substituição de baterias de 12 V, com referência aproximada a 40
+baterias na unidade de 10 kVA e 20 baterias na unidade de 5 kVA.
+
+Os registros fotográficos disponibilizados demonstram a existência física de unidades, módulos e bancos de
+baterias e servem como apoio documental da configuração atual. As imagens, isoladamente, não substituem laudo,
+medição ou diagnóstico técnico quanto a potência, autonomia, sobrecarga ou causa de falha.
+
+Antes da contratação, deverá ser realizada vistoria técnica para verificar circuitos dedicados, quadro de
+distribuição, disjuntores, aterramento, tomadas, cabeamento, PDUs, espaço físico, ventilação e climatização. A
+vistoria determinará se as adequações poderão ser executadas no próprio escopo ou se demandarão contratação
+correlata ou interdependente.
+
+Caso sejam identificadas inadequações elétricas ou físicas não compatíveis com o escopo de fornecimento e
+instalação dos nobreaks, deverão ser planejadas as providências próprias, com definição de responsável, prazo e
+eventual contratação correlata, de modo que os equipamentos sejam instalados apenas em condições seguras e
+compatíveis.
+
+
+
+
+                                                                                                              10 de 14
+11. Alinhamento entre a Contratação e o Planejamento
+A contratação decorre do Documento de Formalização da Demanda nº 138/2025, registrado no PCA 2026 da
+UASG 158445, e está vinculada ao Processo nº 23443.006069/2026-81. A necessidade relaciona-se à
+continuidade dos serviços institucionais sustentados pelo Data Center.
+
+O DFD registra originalmente 02 nobreaks de 10 kVA, valor preliminar de R$ 50.000,00 e data prevista de
+conclusão de 02/01/2026. Esses dados devem ser atualizados para refletir a especificação definitiva de 02
+nobreaks de no mínimo 15 kVA, o valor estimado revisado de R$ 61.400,00 e o cronograma atualizado do
+procedimento.
+
+A Portaria nº 361 - GAB/DG/CMC/IFAM, de 27/05/2026, designou a Equipe de Planejamento da Contratação e
+atribuiu a elaboração do ETP, Termo de Referência/Projeto Básico, Matriz de Riscos e demais documentos
+preparatórios.
+
+Para assegurar coerência processual, recomenda-se avaliar a retificação da Portaria nº 361/2026 quanto à potência
+originalmente indicada de 10 kVA e quanto ao enquadramento da representação técnica como TIC, adequando-a,
+se confirmado administrativamente, ao planejamento da aquisição de equipamentos de proteção elétrica de no
+mínimo 15 kVA, com serviços acessórios indispensáveis à instalação e comissionamento.
+
+Deve ser juntada aos autos a Nota Técnica nº 13/2026, com os relatórios de cotação que sustentam a estimativa
+orçamentária, para subsidiar a atualização do ETP, do DFD, do PCA 2026, da reserva/disponibilidade
+orçamentária, do Termo de Referência e da Matriz de Riscos.
+
+
+
+12. Benefícios a serem alcançados com a contratação
+A contratação deverá produzir os seguintes benefícios:
+
+      continuidade e maior disponibilidade dos sistemas institucionais, internet, armazenamento, virtualização e
+      backups;
+      proteção de servidores, storages, NAS, switches, controladores, fontes, discos e demais ativos críticos;
+      redução de desligamentos abruptos, corrupção de dados, falhas em sistemas de arquivos e volumes RAID;
+      preservação do patrimônio público e diminuição de manutenções corretivas emergenciais;
+      melhor distribuição das cargas e preservação da redundância dos equipamentos com fontes duplas;
+      autonomia mínima para desligamento seguro em interrupções prolongadas;
+      maior resiliência operacional para as atividades de ensino, pesquisa, extensão e gestão administrativa;
+      monitoramento local e remoto das condições elétricas, alarmes e eventos, facilitando atuação preventiva;
+      redução do risco de indisponibilidade simultânea dos serviços compartilhados com outras unidades
+      institucionais;
+      margem de segurança e crescimento de 20%, com reserva global aproximada de 7,54 kVA conforme
+      dimensionamento técnico.
+
+
+
+13. Providências a serem Adotadas
+   1. Formalizar a especificação definitiva de 02 nobreaks com potência nominal mínima de 15 kVA por unidade
+      e autonomia mínima de 1 hora na carga de projeto.
+   2. Juntar aos autos o Relatório Técnico Unificado, a memória de cálculo e a tabela de requisitos técnicos
+      mínimos, utilizando-os como base para o Termo de Referência.
+
+
+
+                                                                                                               11 de 14
+   3. Juntar aos autos a Nota Técnica nº 13/2026, o Relatório de Cotação Resumida, o Mapa Comparativo de
+      Preços, o Relatório Memorial de Cálculo, o Relatório Curva ABC e o Relatório de Cotação Detalhada e
+      Completa, adotando o valor estimado de R$ 61.400,00 como referência da contratação.
+   4. Registrar a carga de referência em VA/kVA, conforme memória de cálculo: RACK 001 com 11.664 VA,
+      RACK 002 com 7.050 VA, total de 18.714 VA e carga dimensionada de 22.456,80 VA após margem de
+      20%.
+   5. Validar, por vistoria técnica, a distribuição das cargas entre as duas unidades, preservando a redundância
+      dos equipamentos com fontes duplas.
+   6. Definir tensão de entrada, tensão de saída, fases, frequência, conexões, disjuntores, quadro de distribuição,
+      aterramento, PDUs, espaço físico, ventilação e climatização.
+   7. Dimensionar o banco de baterias para autonomia mínima de 1 hora na carga atribuída a cada nobreak,
+      exigindo memória de cálculo de autonomia e curva do fabricante.
+   8. Executar ou contratar as adequações elétricas e físicas indicadas pela vistoria antes da instalação, caso não
+      estejam abrangidas pelo escopo principal.
+   9. Atualizar o DFD nº 138/2025, o PCA 2026, a disponibilidade orçamentária e os demais registros de
+      planejamento quanto à potência, ao valor estimado de R$ 61.400,00, ao cronograma e à natureza do objeto.
+  10. Elaborar o Termo de Referência com requisitos, acessórios, entrega, instalação, ativação, comissionamento,
+      testes, garantia, assistência técnica, suporte e documentação.
+  11. Definir critérios objetivos de recebimento provisório e definitivo, incluindo conferência documental,
+      inspeção física, testes funcionais, testes com carga, testes de bypass e verificação da autonomia.
+  12. Atualizar o Mapa de Riscos, contemplando subdimensionamento, autonomia insuficiente, incompatibilidade
+      elétrica, atraso, instalação inadequada, falha nos testes, indisponibilidade do Data Center, variação de preços
+      e destinação irregular de baterias.
+  13. Juntar aos autos registros fotográficos, medições, memória de cálculo, vistoria, pesquisa de preços,
+      comprovação de vinculação ao PCA e demais manifestações técnicas.
+  14. Avaliar a necessidade de retificação dos documentos de planejamento e designação para refletir a potência e
+      a natureza definitiva do objeto.
+
+
+
+14. Possíveis Impactos Ambientais
+A contratação pode gerar impactos relacionados ao consumo de energia, fabricação e futura substituição de
+baterias, componentes eletroeletrônicos, cabos, módulos, embalagens e resíduos provenientes da instalação e
+manutenção.
+
+A substituição de equipamentos antigos e sujeitos a falhas por solução adequadamente dimensionada e eficiente
+pode reduzir perdas elétricas, manutenções emergenciais, danos a outros equipamentos e desperdício de recursos
+públicos.
+
+O Termo de Referência deverá prever medidas mitigadoras compatíveis com o objeto, especialmente:
+
+      eficiência energética compatível com a necessidade, sem superdimensionamento injustificado;
+      dimensionamento do banco de baterias conforme carga e autonomia efetivamente requeridas;
+      destinação ambientalmente adequada de baterias, placas, cabos, módulos, equipamentos e embalagens;
+      observância à logística reversa de baterias e componentes quando aplicável;
+      vedação ao descarte irregular e comprovação da destinação ambientalmente adequada quando solicitada;
+      preferência por embalagens recicláveis, retornáveis ou de menor impacto, sem restrição indevida à
+      competitividade;
+      orientações de operação e manutenção que preservem eficiência, vida útil e segurança;
+      previsão de que a contratada deverá cumprir a legislação ambiental aplicável e as orientações de
+      sustentabilidade pertinentes à aquisição de aparelhos elétricos, baterias e resíduos eletroeletrônicos.
+
+
+                                                                                                                12 de 14
+15. Declaração de Viabilidade
+Esta equipe de planejamento declara viável esta contratação.
+
+15.1. Justificativa da Viabilidade
+
+Com base no dimensionamento apresentado no Relatório Técnico Unificado, a solução composta por 02 nobreaks
+de 15 kVA apresenta viabilidade técnica para atendimento da carga atual de 18.714 VA, acrescida de margem de
+segurança e crescimento de 20%, resultando em carga dimensionada de aproximadamente 22,46 kVA, capacidade
+instalada de 30 kVA, utilização estimada de 74,86% e reserva global aproximada de 7,54 kVA.
+
+A viabilidade econômico-orçamentária passa a estar fundamentada na pesquisa de preços formalizada pela Nota
+Técnica nº 13/2026, que aprovou o valor unitário estimado de R$ 30.700,00 e o valor global estimado de R$
+61.400,00, calculados pela média aritmética das cotações válidas obtidas no PNCP. A amostra de 02 preços foi
+justificada nos autos pela elevada especificidade técnica do objeto, com base no art. 6º, § 5º, da IN SEGES/ME nº
+65/2021.
+
+A contratação é considerada técnica e economicamente viável, condicionada à confirmação de disponibilidade
+orçamentária, à atualização do DFD nº 138/2025 e do PCA 2026, à conclusão da vistoria técnica, à adequação do
+Termo de Referência e do Mapa de Riscos, e à aprovação das providências administrativas cabíveis.
+
+
+
+16. Responsáveis
+Todas as assinaturas eletrônicas seguem o horário oficial de Brasília e fundamentam-se no §3º do Art. 4º do Decreto nº 10.543, de 13 de novembro de
+2020.
+
+
+
+
+                                                  JOSE GILENO LUCAS DE OLIVEIRA
+                                                               Representante da Área Técnica
+
+
+
+
+                                            ADIELSON BASILIO ALMEIDA DE OLIVEIRA
+                                                          Representante da Área Requisitante
+
+                                                    Assinou eletronicamente em 06/08/2026 às 17:54:47.
+
+
+
+
+                                                           GLAUBER PIRES PENA
+                                                               Representante da Área Técnica
+
+
+
+
+                                                                                                                                               13 de 14
+  ISRAEL DE SOUSA SARMENTO
+       Representante da Área de Compras
+
+ Assinou eletronicamente em 07/08/2026 às 00:33:43.
+
+
+
+
+MAURO SID LIMA DO NASCIMENTO
+            Coordenador da Equipe
+
+ Assinou eletronicamente em 06/08/2026 às 17:13:57.
+
+
+
+
+                                                      14 de 14
+                                MINISTÉRIO DA EDUCAÇÃO
+                            INSTITUTO FEDERAL DO AMAZONAS
+
+
+ESTUDO TÉCNICO PRELIMINAR DIGITAL Nº 203/2026 - GAM/CMC (11.01.03.01.08.07)
+
+Nº do Protocolo: NÃO PROTOCOLADO
+                                                            Manaus-AM, 22 de Setembro de 2026
+
+
+                          ETP158445_000027_2026_assinado_3.pdf
+
+                         Total de páginas do documento original: 14
+
+
+
+
+                                 (Assinado digitalmente em 22/09/2026 11:36 )
+                                   MAURO SID LIMA DO NASCIMENTO
+                                                ADMINISTRADOR
+                                                   2335120
+
+
+
+
+     Para verificar a autenticidade deste documento entre em https://sig.ifam.edu.br/documentos/
+informando seu número: 203, ano: 2026, tipo: ESTUDO TÉCNICO PRELIMINAR DIGITAL, data
+                   de Assinatura: 22/09/2026 e o código de verificação: c18edeb1ee
+                                MINISTÉRIO DA EDUCAÇÃO
+                            INSTITUTO FEDERAL DO AMAZONAS
+
+
+ESTUDO TÉCNICO PRELIMINAR DIGITAL Nº 282/2026 - GAM/CMC (11.01.03.01.08.07)
+
+Nº do Protocolo: NÃO PROTOCOLADO
+                                                           Manaus-AM, 16 de Novembro de 2026
+
+
+                        008-ETP158445_000027_2026_assinado_3.pdf
+
+                         Total de páginas do documento original: 15
+
+
+
+
+                                 (Assinado digitalmente em 16/12/2026 10:16 )
+                                   MAURO SID LIMA DO NASCIMENTO
+                                                ADMINISTRADOR
+                                                   2335120
+
+
+
+
+     Para verificar a autenticidade deste documento entre em https://sig.ifam.edu.br/documentos/
+informando seu número: 282, ano: 2026, tipo: ESTUDO TÉCNICO PRELIMINAR DIGITAL, data
+                   de Assinatura: 16/11/2026 e o código de verificação: 37e47e9181
+

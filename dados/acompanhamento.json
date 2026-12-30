@@ -726,5 +726,69 @@
   "ano": 2026,
   "seq": 247,
   "encerramento": "2027-01-18T09:00:00"
+ },
+ {
+  "controle": "63761944000100-1-000037/2026",
+  "nome": "Gov. Jorge Teixeira PE 044/2026",
+  "cnpj": "63761944000100",
+  "ano": 2026,
+  "seq": 37,
+  "encerramento": "9999"
+ },
+ {
+  "controle": "10792928000100-1-000244/2026",
+  "nome": "INSTITUTO FEDERAL DE EDUCACAO, CIENCIA E TECNOLOGIA DO AMAZONAS 3/2026",
+  "cnpj": "10792928000100",
+  "ano": 2026,
+  "seq": 244,
+  "encerramento": "2027-01-25T08:59:00"
+ },
+ {
+  "controle": "63608947000108-1-000088/2026",
+  "nome": "SECRETARIA DE ESTADO DA JUSTICA E SEGURANCA PUBLICA SEJUSP 91/2026",
+  "cnpj": "63608947000108",
+  "ano": 2026,
+  "seq": 88,
+  "encerramento": "9999"
+ },
+ {
+  "controle": "84745389000194-1-000176/2026",
+  "nome": "MUNICIPIO DE SAO FELIPE D'OESTE 54/2026",
+  "cnpj": "84745389000194",
+  "ano": 2026,
+  "seq": 176,
+  "encerramento": "2027-01-14T08:59:00"
+ },
+ {
+  "controle": "04628111000106-1-000059/2026",
+  "nome": "MUNICIPIO DE BERURI 32/2026",
+  "cnpj": "04628111000106",
+  "ano": 2026,
+  "seq": 59,
+  "encerramento": "2027-01-13T09:00:00"
+ },
+ {
+  "controle": "04628111000106-1-000060/2026",
+  "nome": "MUNICIPIO DE BERURI 33/2026",
+  "cnpj": "04628111000106",
+  "ano": 2026,
+  "seq": 60,
+  "encerramento": "2027-01-13T14:00:00"
+ },
+ {
+  "controle": "63762025000142-1-000157/2026",
+  "nome": "MUNICIPIO DE ALTO PARAISO 069/2026",
+  "cnpj": "63762025000142",
+  "ano": 2026,
+  "seq": 157,
+  "encerramento": "2027-01-28T10:00:00"
+ },
+ {
+  "controle": "04632212000142-1-000250/2026",
+  "nome": "MUNICIPIO DE PRESIDENTE MEDICI 095/2026",
+  "cnpj": "04632212000142",
+  "ano": 2026,
+  "seq": 250,
+  "encerramento": "2027-01-22T09:10:00"
  }
 ]

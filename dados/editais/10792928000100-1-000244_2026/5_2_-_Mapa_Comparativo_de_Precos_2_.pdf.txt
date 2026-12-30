@@ -1,0 +1,79 @@
+                         SERVIÇO PÚBLICO FEDERAL MINISTÉRIO DA EDUCAÇÃO SECRETARIA DE
+                           EDUCAÇÃO PROFISSIONAL E TECNOLÓGICA INSTITUTO FEDERAL DE
+                          EDUCAÇÃO, CIÊNCIA E TECNOLOGIA DO AMAZONAS CAMPUS MANAUS
+                         CENTRO DEPARTAMENTO DE ADMINISTRAÇÃO E PLANEJAMENTO E-mail:
+                              compras@ifam.edu.br / atas.srp.cmc@ifam.edu.br Fone: (92) 3621-6790
+                                   CNPJ: 10.792.928/0005-33         Responsável: ISRAEL DE SOUSA SARMENTO                         Matrícula: 1794572              Telefone: (68) 99972-0485
+                                                                            Departamento: Coordenação de Compras e Serviços
+
+Equipe de Atuação em Cotação:
+
+
+ Nome                                                          Matrícula                     Departamento                                                                                Telefone
+
+ Israel de Souza Sarmento                                      1794572                       Coordenação de Compras e Serviços                                                           (92) 3621-6790
+
+
+
+
+                                                                        Mapa Comparativo de Preços
+ Os cálculos deste relatório foram elaborados com base nas metodologias descritas na 4ª edição do Manual de Orientação de Pesquisa de Preços do Superior Tribunal de Justiça (STJ). A
+ utilização desse manual assegura a precisão e a confiabilidade dos cálculos apresentados, conforme os padrões estabelecidos pelo STJ. Para mais detalhes, acesse aqui.
+
+
+
+
+                                                                                              Critérios Estatísticos Gerais
+
+
+     30%                                                                Preços excessivamente elevados: valores superiores a 30% da média do rol de preços obtidos
+
+
+     70%                                                                          Inexequível: valores inferiores a 70% da média do rol de preços obtidos
+
+
+
+
+                                                                                             Critérios Estatísticos por item
+
+
+                                                                                                                                                                                                          Válidos
+Nº          Código - Item               Média         Mediana           Desvio Padrão Amostral            Coeficiente de Variação           Método Estatístico           Preço Mínimo
+                                                                                                                                                                                                 Média              Mediana
+
+
+ 1      Nobreak de 15 Kva             R$ 30.700,00   R$ 30.700,00               4666,90                            15,20                            Média                R$ 27.400,00      R$ 30.700,00         R$ 30.700,00
+
+
+
+
+       Especifi                                                                                                                                                                                                        Obs
+Item               Und      Qtd                             Cotação                                   Parâmetros                 Empresas                     Porte         Valor Unit    Média      Avaliação
+        cação                                                                                                                                                                                                        Avaliação
+
+
+                                    CONSORCIO INTERMUNICIPAL BRASIL CENTRAL/GO / 54438               Portal Nacional       24.997.327/0001-48 - G
+                                                                                                                                                            Empresa de         R$
+                                      - CONSORCIO INTERFEDERATIVO AUTARQUICO BRASIL                  de Contratações       QU4TRO SOLUCOES                                                               VÁLIDO
+                                                                                                                                                        Pequeno Porte       27.400,00
+                                                     CENTRAL (CIABC/GO)                                 Públicas           INTELIGENTES LTDA
+       Nobreak
+                                                                                                                                                                                            R$
+ 1      de 15      un       2,00                                                                                            32.986.160/0001-48 -
+                                                                                                                                                                                         30.700,00
+           Kva                      FUNDACAO DE HEMATOLOGIA E HEMOTERAPIA DA BAHIA /                 Portal Nacional       VIZZEN COMERCIO E
+                                                                                                                                                                               R$
+                                     19700 - FUNDAÇÃO DE HEMATOLOGIA E HEMOTERAPIA DA                de Contratações           SERVICO EM               Microempresa                                     VÁLIDO
+                                                                                                                                                                            34.000,00
+                                                             BAHIA                                      Públicas              EQUIPAMENTOS
+
+                                                                                                                           ELETRONICOS LTDA
+
+
+
+
+                  Relatório gerado no dia 06/08/2026 11:28:04 (IP: 2804:3868:f2ea:4200:5958:be10:ea71:a58f)
+                  Código Validação: BC5to2Ye%2bjVv7O%2bZ1rVA060PmhTr3%2fSiwQkoxmPjddhKrMaCcHCd02XqO84Qpq9kKh1PJz7Zulg%3d
+                  http://www.bancodeprecos.com.br/CertificadoAutenticidade?token=BC5to2Ye%252bjVv7O%252bZ1rVA060PmhTr3%252fSiwQkoxmPjddhKrMaCcHCd02XqO84Qpq
+                  9kKh1PJz7Zulg%253d                                                                                                                        1/1
+

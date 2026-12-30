@@ -1,0 +1,811 @@
+                                                                                                        UASG 158445
+
+
+                                  INST.F,ED.,CIENC.E TEC.DO AM/C.MANAUS CENTRO
+
+
+                                  Estudo Técnico Preliminar 27/2026
+
+1. Informações Básicas
+Número do processo: 23443.006069/2026-81
+
+
+
+
+2. Descrição da necessidade
+A contratação tem por finalidade proteger eletricamente o Data Center do IFAM - Campus Manaus Centro,
+ambiente que concentra servidores, storages, equipamentos NAS, switches, controladores de rede, sistemas
+internos, internet, arquivos institucionais, serviços virtualizados e backups essenciais ao funcionamento
+institucional.
+
+Os nobreaks atualmente existentes foram adquiridos antes de 2012, encontram-se tecnologicamente defasados,
+possuem capacidade insuficiente para a infraestrutura atual e dependem de manutenções corretivas e substituições
+periódicas de baterias. Há registro de unidade de 5 kVA que apresentou queima, unidade de 10 kVA, unidade de
+1,2 kVA destinada a parte dos switches e equipamentos críticos ligados sem proteção adequada.
+
+O histórico informado inclui falhas recorrentes, sobrecarga da solução existente e queima de discos do storage de
+câmeras em contexto de ausência de proteção elétrica adequada. Quedas, surtos, oscilações, afundamentos de
+tensão e desligamentos abruptos podem provocar indisponibilidade, corrupção de dados, falhas em sistemas de
+arquivos e volumes RAID, danos a fontes e controladoras e interrupção simultânea de serviços administrativos e
+acadêmicos.
+
+O ambiente hospeda mais de 30 servidores virtualizados e atende diretamente alunos, docentes, técnicos
+administrativos, pesquisadores, gestores e setores acadêmicos e administrativos. Também beneficia indiretamente
+outras unidades institucionais que dependem de informações, conectividade ou serviços compartilhados pela
+infraestrutura do Campus Manaus Centro.
+
+O Relatório Técnico Unificado consolidou a carga apurada dos racks do Data Center em 18.714 VA, sendo 11.664
+VA no RACK 001 e 7.050 VA no RACK 002. Aplicada a margem de segurança e crescimento de 20%, a carga
+dimensionada passa a ser de 22.456,80 VA, equivalente a aproximadamente 22,46 kVA.
+
+A aquisição de duas unidades de 15 kVA permite distribuir as cargas, preservar a redundância dos equipamentos
+com fontes duplas, reduzir a concentração de risco em um único nobreak e manter margem para crescimento. A
+solução resultará em capacidade nominal total de 30.000 VA, utilização estimada de 74,86% e reserva global
+aproximada de 7.543,20 VA, desde que a carga seja efetivamente balanceada entre os dois equipamentos.
+
+Embora os equipamentos sejam destinados ao Data Center e tenham impacto direto em serviços tecnológicos, o
+objeto deve ser tratado, para fins deste planejamento, como aquisição de bens/equipamentos de proteção elétrica,
+com serviços acessórios indispensáveis à instalação, ativação, comissionamento e testes, e não como contratação
+de solução de Tecnologia da Informação e Comunicação.
+
+
+
+
+                                                                                                               1 de 14
+3. Área requisitante
+                         Área Requisitante                                                Responsável
+Departamento de Tecnologia da Informação – DTI               Adielson Basílio Almeida de Oliveira
+
+
+
+
+4. Descrição dos Requisitos da Contratação
+A solução deverá atender aos requisitos técnicos, operacionais, ambientais e administrativos necessários à
+proteção elétrica de ambiente crítico. Os requisitos abaixo consolidam as informações do ETP originário, do
+Relatório Técnico Unificado e da Nota Técnica nº 13/2026, devendo ser detalhados no Termo de Referência de
+forma objetiva, proporcional e sem restrição indevida à competitividade.
+
+
+                                                                                            Observação para o Termo de
+      Requisito                        Especificação revisada consolidada
+                                                                                                    Referência
+
+
+                                                                                           Confirmado pelo ETP, pelo
+Quantidade                02 unidades.                                                     Relatório Técnico Unificado e
+                                                                                           pela pesquisa de preços.
+
+
+                                                                                           Especificação definitiva a ser
+Potência aparente         Mínimo de 15 kVA por unidade, totalizando capacidade
+                                                                                           refletida no TR, DFD, PCA e
+nominal                   nominal instalada de 30 kVA.
+                                                                                           documentos orçamentários.
+
+
+                       Potência ativa compatível com nobreak de 15 kVA,
+                       considerando fator de potência de saída mínimo de 0,9,              Exigir informação expressa da
+Potência ativa / fator
+                       equivalente a pelo menos 13,5 kW, preferencialmente                 potência ativa em kW e do fator
+de potência
+                       fator de potência 1,0, observada a capacidade real do               de potência de saída.
+                       modelo ofertado.
+
+
+                          Nobreak on-line de dupla conversão, com fornecimento
+                                                                                           Requisito indispensável para
+Topologia                 contínuo da carga pelo inversor e sem tempo de
+                                                                                           ambiente crítico.
+                          transferência em condições normais de operação.
+
+
+                          Senoidal pura, estabilizada e compatível com cargas              Confirmar tolerância de tensão
+Forma de onda
+                          críticas de Data Center.                                         de saída em catálogo técnico.
+
+
+                          Tensão nominal compatível com a rede elétrica disponível
+                          no local de instalação, preferencialmente 220 Vca ou 380 Definir tensão, fases,
+Tensão de entrada         /220 Vca, conforme levantamento técnico; admitir faixa   frequência, disjuntores e
+                          de variação de entrada sem transferência frequente para  conexões após vistoria técnica.
+                          baterias e possuir correção ativa do fator de potência.
+
+
+
+
+                                                                                                                          2 de 14
+Tensão de saída       Saída nominal em 220 Vca, senoidal pura, estabilizada e
+                      compatível com os equipamentos do Data Center.              A tolerância da tensão de saída
+                                                                                  deve ser informada pelo
+                                                                                  fabricante.
+
+
+                                                                              A estabilidade da frequência de
+                      Frequência nominal de 60 Hz, com sincronismo
+                                                                              saída deve atender
+Frequência            automático com a rede e operação pelo inversor quando a
+                                                                              equipamentos de tecnologia da
+                      frequência de entrada estiver fora da faixa permitida.
+                                                                              informação.
+
+
+                                                                                  Fornecedor deve apresentar
+                      Mínimo de 1 hora na carga de projeto atribuída a cada
+Autonomia                                                                         memória de cálculo de
+                      unidade.
+                                                                                  autonomia e curva do fabricante.
+
+
+                                                                                  Definir barramento, quantidade,
+                      Completo e dimensionado para a autonomia exigida,
+                                                                                  capacidade, gabinetes e
+Banco de baterias     considerando carga efetivamente conectada, perdas,
+                                                                                  tecnologia após vistoria e
+                      envelhecimento das baterias e margem de segurança.
+                                                                                  memória de cálculo.
+
+
+                      Bypass automático interno para transferência da carga em    Compatível com ambiente
+                      caso de sobrecarga, falha do inversor ou condição           crítico e com manutenção sem
+Bypass
+                      anormal; bypass manual de manutenção, interno ou            desligamento da carga, quando
+                      externo, quando tecnicamente aplicável.                     aplicável.
+
+
+                      Display frontal, preferencialmente LCD, com indicação de
+                      tensão de entrada e saída, frequência, percentual de carga, Detalhar parâmetros mínimos
+Display e sinalização
+                      estado das baterias, autonomia estimada, modo de             de supervisão.
+                      operação, alarmes ativos e histórico ou registro de eventos.
+
+
+                      Alarmes visuais e sonoros para falha de rede, bateria
+                                                                                  Deve ser possível silenciar o
+                      baixa, falha de bateria, sobrecarga, temperatura elevada,
+Alarmes                                                                           alarme sonoro sem eliminar a
+                      falha interna, operação em bypass, anormalidade no
+                                                                                  indicação visual.
+                      inversor e necessidade de manutenção.
+
+
+                      Proteção contra sobrecarga, curto-circuito, subtensão,
+                      sobretensão, surtos, sobretemperatura, descarga profunda    Detalhar tecnicamente sem
+Proteções elétricas   das baterias, polaridade incorreta, falha de ventilação e   direcionamento de marca
+                      demais condições capazes de danificar o equipamento ou      /modelo.
+                      a carga.
+
+
+                      Interface USB e/ou serial, além de slot para placa de
+                                                                                  Definir compatibilidade com
+                      gerenciamento de rede; permitir monitoramento local e
+Comunicação                                                                       infraestrutura de supervisão da
+                      remoto, preferencialmente com protocolo SNMP e
+                                                                                  instituição.
+                      contatos secos ou interface equivalente.
+
+
+
+
+                                                                                                               3 de 14
+Software de                                                                        Compatibilizar com sistemas
+                      Software de monitoramento e gerenciamento, sem custo         operacionais e ambiente
+gerenciamento
+                      adicional de licença durante a vigência da garantia, capaz   virtualizado utilizados pela
+                      de apresentar parâmetros elétricos, registrar eventos,       instituição.
+                      emitir alertas, realizar desligamento programado e gerar
+                      relatórios.
+
+
+                                                                            Incluir todos os itens
+                      Módulos, cabos, conectores, PDUs, manuais, placas de
+                                                                            indispensáveis para evitar
+Acessórios            comunicação e demais componentes necessários ao pleno
+                                                                            contratações complementares
+                      funcionamento.
+                                                                            desnecessárias.
+
+
+                      Entrega, posicionamento, instalação, interligação,
+                                                                                  Obrigatórios na solução,
+                      parametrização, ativação, comissionamento, testes com
+Serviços acessórios                                                               quando tecnicamente aplicáveis
+                      carga, testes de bypass, verificação de autonomia,
+                                                                                  ao escopo.
+                      orientação/treinamento básico e emissão de relatório final.
+
+
+                      Garantia integral mínima recomendada de 24 meses para o
+                      equipamento, incluindo peças, mão de obra, deslocamento O TR deverá justificar prazo e
+Garantia
+                      e atendimento no local; para baterias, indicar          abrangência da garantia.
+                      expressamente o prazo de garantia.
+
+
+                      Assistência técnica autorizada ou equipe capacitada para
+                      atendimento em Manaus/AM, com canais de suporte,
+                                                                                 Requisito vinculado à
+Assistência técnica   prazos máximos de resposta e solução, atendimento
+                                                                                 criticidade do Data Center.
+                      presencial quando necessário e relatório técnico após cada
+                      intervenção.
+
+
+                      Disponibilidade de peças, módulos, placas, ventiladores,
+                                                                                   Não aceitar equipamentos
+Disponibilidade de    baterias e demais componentes de reposição por período
+                                                                                   descontinuados ou sem suporte
+peças                 mínimo recomendado de 5 anos após o recebimento
+                                                                                   regular no Brasil.
+                      definitivo.
+
+
+                      Manual em português, diagramas elétricos, certificados,
+Documentação          catálogos, lista de componentes, plano de manutenção        Documentação exigida no
+técnica               preventiva, relatório de testes e identificação dos números recebimento.
+                      de série.
+
+
+
+
+5. Levantamento de Mercado
+Para atendimento da necessidade, foram examinadas alternativas de manutenção e substituição, considerando
+criticidade, carga instalada, obsolescência, histórico de falhas, necessidade de autonomia e preservação de
+redundância.
+
+
+                                                                                                               4 de 14
+Manutenção dos nobreaks existentes: não recomendada como solução definitiva, pois não elimina a obsolescência,
+a insuficiência de capacidade, a limitação de autonomia nem o risco de falhas recorrentes.
+
+Substituição isolada de baterias ou manutenção corretiva: insuficiente como solução de longo prazo, embora possa
+ser necessária apenas como medida de contingência até a implantação dos novos equipamentos.
+
+Aquisição de uma única unidade de maior capacidade: não recomendada, pois concentra toda a proteção em um
+único ponto de falha, dificulta a preservação da redundância das fontes duplas e aumenta o risco de
+indisponibilidade simultânea do Data Center.
+
+Aquisição de duas unidades novas: alternativa recomendada, com potência nominal mínima de 15 kVA por
+unidade, topologia on-line de dupla conversão e banco de baterias para autonomia mínima de 1 hora na carga de
+projeto atribuída a cada nobreak, permitindo balanceamento, redundância operacional, gerenciamento e margem
+para crescimento.
+
+O mercado dispõe de soluções profissionais de alimentação ininterrupta para ambientes críticos. A pesquisa de
+preços formal para a especificação consolidada foi concluída em 06 de agosto de 2026, por meio da ferramenta
+Banco de Preços, com utilização de dados oficiais do Portal Nacional de Contratações Públicas - PNCP, nos
+termos da Nota Técnica nº 13/2026. Foram juntados aos autos o Relatório de Cotação Resumida, o Mapa
+Comparativo de Preços, o Relatório Memorial de Cálculo, o Relatório Curva ABC e o Relatório de Cotação
+Detalhada e Completa.
+
+A análise crítica registrou duas cotações válidas, com valores de R$ 27.400,00 e R$ 34.000,00, resultando em
+valor médio unitário de R$ 30.700,00 e valor global de R$ 61.400,00 para 02 unidades. A utilização de menos de
+três preços foi justificada pela especificidade técnica da solução de 15 kVA, autonomia mínima de 1 hora e
+serviços acessórios de instalação e comissionamento para ambiente de Data Center, com fundamento no art. 6º, §
+5º, da IN SEGES/ME nº 65/2021, conforme análise da Nota Técnica nº 13/2026.
+
+
+
+6. Descrição da solução como um todo
+A solução consiste na aquisição de 02 unidades de nobreaks novos, destinados à proteção elétrica do Data Center
+do IFAM - Campus Manaus Centro, com capacidade nominal mínima de 15 kVA por unidade, totalizando 30
+kVA instalados. A redação anterior que mencionava 10 kVA por unidade deve ser substituída pela especificação
+consolidada de 15 kVA por unidade, conforme memória de cálculo do Relatório Técnico Unificado.
+
+A solução deverá contemplar equipamentos adequados à proteção de ambiente crítico, capazes de fornecer
+alimentação elétrica estável e contínua aos servidores, storages, NAS, switches, controladores de rede,
+equipamentos de armazenamento, sistemas internos, internet, arquivos institucionais e backups.
+
+Os nobreaks deverão proteger os equipamentos contra quedas de energia, surtos elétricos, oscilações de tensão,
+afundamentos momentâneos, picos de energia e desligamentos abruptos, permitindo tempo adequado para
+desligamento seguro dos equipamentos e redução dos riscos de perda de dados, corrupção de arquivos, falhas de
+armazenamento e danos físicos.
+
+A solução deverá incluir os equipamentos principais, banco de baterias, módulos, cabos, conectores, PDUs,
+interfaces de comunicação, software de gerenciamento, manuais, acessórios necessários ao funcionamento,
+entrega, posicionamento, instalação, interligação, parametrização, ativação, comissionamento, testes de
+funcionamento, testes com carga, verificação de bypass e autonomia, orientação básica à equipe responsável,
+garantia, assistência técnica e suporte compatíveis com a criticidade do Data Center.
+
+
+
+
+                                                                                                                5 de 14
+A entrega deverá ocorrer no IFAM - Campus Manaus Centro, no Departamento de Tecnologia da Informação -
+DTI, devendo a instalação física ocorrer no Data Center, local onde se encontram os equipamentos críticos a
+serem protegidos.
+
+Registra-se que a solução deve ser classificada como aquisição de bem/equipamento de proteção elétrica com
+serviços acessórios necessários à entrega em funcionamento, sem prejuízo da participação da área técnica de
+tecnologia da informação na especificação da carga protegida e na validação operacional.
+
+
+
+7. Estimativa das Quantidades a serem Contratadas
+A quantidade estimada é de 02 unidades de nobreaks, cada uma com potência nominal mínima de 15 kVA. O
+quantitativo permite distribuição de cargas, redundância, manutenção sem concentração completa do risco e
+margem para expansão da infraestrutura.
+
+A memória de cálculo consolidada substitui as referências preliminares de 10 kVA e resolve a inconsistência
+anteriormente registrada quanto à carga de referência. Para fins deste ETP, a carga apurada é expressa em VA
+/kVA, conforme quadro abaixo.
+
+
+           Elemento                        Valor                                Observação
+
+
+                                                           Carga medida ou estimada informada no Relatório
+RACK 001                        11.664 VA
+                                                           Técnico Unificado.
+
+
+                                                           Carga medida ou estimada informada no Relatório
+RACK 002                        7.050 VA
+                                                           Técnico Unificado.
+
+
+Carga total inicial             18.714 VA                  11.664 VA + 7.050 VA.
+
+
+Margem de segurança e                                      Margem para variações operacionais, picos de
+                                20% = 3.742,80 VA
+crescimento                                                consumo e eventual ampliação dos equipamentos.
+
+
+                                22.456,80 VA = 22,46
+Carga dimensionada                                         18.714 VA + 3.742,80 VA.
+                                kVA
+
+
+Capacidade nominal da solução 30.000 VA = 30 kVA           02 × 15.000 VA.
+
+
+Reserva global                  7.543,20 VA                30.000 VA - 22.456,80 VA.
+
+
+Utilização estimada             74,86%                     (22.456,80 / 30.000) × 100.
+
+
+
+Considerando distribuição balanceada entre os dois equipamentos, a carga atribuída a cada nobreak será a seguinte:
+
+
+
+
+                                                                                                               6 de 14
+ Equipamento         Carga atual    Carga com margem         Capacidade          Utilização       Reserva
+                                         de 20%               nominal            estimada         estimada
+
+
+Nobreak 01       9.357 VA          11.228,40 VA           15.000 VA           74,86%          3.771,60 VA
+
+
+Nobreak 02       9.357 VA          11.228,40 VA           15.000 VA           74,86%          3.771,60 VA
+
+
+TOTAL            18.714 VA         22.456,80 VA           30.000 VA           74,86%          7.543,20 VA
+
+
+
+A área requisitante apresentou o inventário preliminar abaixo como referência para o dimensionamento. A
+potência nominal das fontes não corresponde necessariamente ao consumo simultâneo real e deverá ser
+confrontada com medições elétricas e com a distribuição efetivamente implantada nos racks.
+
+
+    Item                   Equipamento                              Configuração elétrica informada
+
+
+1          Servidor HP                                  2 fontes de 750 W
+
+
+2          Servidor HP                                  2 fontes de 500 W
+
+
+3          Storage                                      2 fontes - potência não informada
+
+
+4          Servidor HP                                  2 fontes de 750 W
+
+
+5          Servidor HP                                  2 fontes de 750 W
+
+
+6          Servidor Dell                                2 fontes de 1.100 W
+
+
+7          Servidor Dell                                2 fontes de 1.100 W
+
+
+8          Servidor Dell                                2 fontes de 1.100 W
+
+
+9          Servidor Dell                                2 fontes de 800 W
+
+
+10         Controlador de rede                          1 fonte - potência não informada
+
+
+           Equipamento utilizado como servidor de
+11                                                      500 W
+           arquivos
+
+
+12         02 equipamentos NAS                          60 W cada
+
+
+
+
+                                                                                                             7 de 14
+13          07 switches de rede                          Inclui switches PoE de 24 e 48 portas e outros switches
+                                                         de 48 portas
+
+
+
+A distribuição final das cargas deverá ser confirmada em vistoria, preservando, sempre que tecnicamente possível,
+a redundância dos equipamentos com fontes duplas e evitando concentração de carga em uma única unidade.
+
+
+
+8. Estimativa do Valor da Contratação
+Valor (R$): 50.000,00
+
+Valor (R$): 61.400,00.
+
+O valor estimado da contratação deve ser atualizado para R$ 61.400,00 (sessenta e um mil e quatrocentos reais),
+correspondente a 02 unidades de nobreaks de no mínimo 15 kVA, ao valor unitário estimado de R$ 30.700,00
+(trinta mil e setecentos reais). O valor foi definido com base na pesquisa de preços formal realizada em 06 de
+agosto de 2026, registrada na Nota Técnica nº 13/2026 e nos relatórios oficiais gerados pelo Banco de Preços.
+
+
+     Referência               Escopo considerado         Valor unitário    Valor global          Situação
+
+
+                                                                                          Referência preliminar
+                        02 unidades de 10 kVA -                                           superada pela
+DFD nº 138/2025                                         R$ 25.000,00      R$ 50.000,00
+                        estimativa preliminar                                             especificação
+                                                                                          consolidada de 15 kVA.
+
+
+                                                                                          Não representa
+                                                                                          integralmente a
+                                                                                          especificação
+Pesquisa de preços 02 unidades de no mínimo 10
+                                                        R$ 26.587,26      R$ 53.174,52    consolidada de 15
+de 30/07/2026      kVA
+                                                                                          kVA, autonomia
+                                                                                          mínima de 1 hora e
+                                                                                          serviços acessórios.
+
+
+                                                                                          Valor de referência
+Pesquisa de preços 02 unidades de no mínimo 15                                            final para atualização
+validada pela Nota kVA, autonomia mínima de 1           R$ 30.700,00      R$ 61.400,00    do ETP, DFD, PCA e
+Técnica nº 13/2026 hora e serviços acessórios                                             disponibilidade
+                                                                                          orçamentária.
+
+
+
+A pesquisa de preços observou o art. 23, caput e § 1º, incisos I e II, da Lei nº 14.133/2021, e a IN SEGES/ME nº
+65/2021, com priorização de dados do Portal Nacional de Contratações Públicas - PNCP, por meio da ferramenta
+Banco de Preços.
+
+
+                                                   Data da
+Nº     Órgão/Fonte PNCP           Identificação              Homologação     Fornecedor vencedor         Preço
+                                                   licitação
+
+
+                                                                                                                 8 de 14
+    CONSORCIO
+                                                                             G QU4TRO SOLUCOES
+    INTERMUNICIPAL               18443577000133- 12/05                                               R$
+1                                                             01/06/2026     INTELIGENTES LTDA -
+    BRASIL CENTRAL               1-000004/2026   /2026                                               27.400,00
+                                                                             CNPJ 24.997.327/0001-48
+    /GO / CIABC/GO
+
+
+                                                                             VIZZEN COMERCIO E
+    FUNDAÇÃO DE
+                                                                             SERVICO EM
+    HEMATOLOGIA E     34306340000167- 12/05                                                          R$
+2                                                             29/05/2026     EQUIPAMENTOS
+    HEMOTERAPIA DA 1-000027/2026      /2026                                                          34.000,00
+                                                                             ELETRONICOS LTDA -
+    BAHIA - HEMOBA/BA
+                                                                             CNPJ 32.986.160/0001-48
+
+
+
+
+           Critério                                                   Resultado
+
+
+Método matemático aplicado        Média aritmética simples dos preços obtidos.
+
+
+Cálculo da média                  (R$ 27.400,00 + R$ 34.000,00) / 2 = R$ 30.700,00.
+
+
+Valor global                      R$ 30.700,00 × 2 unidades = R$ 61.400,00.
+
+
+Mediana dos preços obtidos        R$ 30.700,00.
+
+
+Desvio padrão amostral            R$ 4.666,90.
+
+
+Coeficiente de variação           15,20%, considerado aceitável na análise crítica da pesquisa.
+
+
+                                  70% da média = R$ 21.490,00; 130% da média = R$ 39.910,00. Ambas as
+Faixa de aceitação estatística
+                                  cotações válidas ficaram dentro da faixa.
+
+
+                                  Adoção excepcional admitida pelo art. 6º, § 5º, da IN SEGES/ME nº 65/2021,
+Justificativa para menos de       justificada pela especificidade técnica do objeto de 15 kVA, autonomia mínima de
+três preços                       1 hora e serviços acessórios de instalação e comissionamento para ambiente de
+                                  Data Center.
+
+
+                                  O item único “Nobreak de 15 kVA” representa 100% do valor global estimado,
+Curva ABC
+                                  reforçando a coerência do não parcelamento da solução.
+
+
+
+O valor global revisado de R$ 61.400,00 supera em R$ 11.400,00 a estimativa preliminar de R$ 50.000,00
+constante do DFD nº 138/2025 e do ETP originário, representando acréscimo de 22,80%. O acréscimo é
+justificado pela revisão técnica da solução, que passou de referência preliminar de 10 kVA para especificação
+
+
+                                                                                                                9 de 14
+consolidada de 15 kVA por equipamento, com autonomia mínima de 1 hora, banco de baterias, acessórios,
+instalação, comissionamento, testes, garantia e suporte.
+
+Providência administrativa: atualizar o DFD nº 138/2025, o PCA 2026, a disponibilidade orçamentária e os
+demais registros processuais para o valor estimado de R$ 61.400,00, sem prejuízo da conferência pela autoridade
+competente e da juntada integral dos relatórios da pesquisa aos autos.
+
+
+
+9. Justificativa para o Parcelamento ou não da Solução
+Não se recomenda o parcelamento da solução por componentes isolados, pois nobreak, banco de baterias,
+módulos, cabos, conectores, software, instalação, testes e garantia formam um conjunto integrado cuja
+compatibilidade deve ser assegurada pelo fornecedor.
+
+A fragmentação pode dificultar a responsabilização, comprometer a autonomia, gerar incompatibilidades,
+dificultar a execução dos testes integrados e prejudicar a garantia. Recomenda-se item único com quantidade de
+02 unidades, ou lote único quando os serviços e acessórios forem discriminados, preservando padronização,
+integração e responsabilização por resultado.
+
+A Curva ABC da cotação confirma que o item único “Nobreak de 15 kVA” concentra 100% do valor global
+estimado, o que é compatível com o não parcelamento, desde que a contratação seja descrita de forma objetiva e
+permita competição entre fornecedores capazes de entregar a solução completa.
+
+A competição poderá ocorrer entre fornecedores capazes de entregar a solução completa, observadas as exigências
+técnicas indispensáveis e a vedação a restrições injustificadas.
+
+
+
+9.1. Justificativa para a não utilização do Sistema de Registro de Preços – SRP
+
+Não será adotado o Sistema de Registro de Preços – SRP para a presente aquisição, tendo em vista as
+características específicas da demanda. Trata-se de aquisição destinada exclusivamente ao atendimento do Data
+Center do IFAM – Campus Manaus Centro, referente a 02 (duas) unidades de nobreaks de potência nominal
+mínima de 15 kVA, com quantitativo previamente definido e dimensionado com base na carga elétrica
+atualmente instalada e na necessidade de redundância operacional.
+
+A aquisição possui caráter específico e pontual, destinada ao suprimento de necessidade concreta e previamente
+identificada do Campus, não havendo previsão de contratações permanentes ou frequentes do mesmo objeto, de
+entregas parceladas ao longo do exercício, de atendimento a múltiplos órgãos ou entidades, nem impossibilidade
+de definição prévia do quantitativo necessário. Ademais, os equipamentos constituem bens permanentes, cuja
+aquisição ocorrerá de forma única, acompanhada dos acessórios e serviços indispensáveis à instalação, ativação,
+comissionamento e funcionamento da solução.
+
+Dessa forma, não se verificam, no caso concreto, circunstâncias que tornem conveniente a adoção do SRP,
+especialmente aquelas previstas no art. 3º do Decreto nº 11.462/2023. Assim, considera-se mais adequada e
+eficiente a realização de contratação específica para aquisição imediata das 02 unidades previstas, em
+observância aos princípios da eficiência, economicidade, planejamento e adequação da contratação à necessidade
+administrativa.
+
+
+
+
+                                                                                                            10 de 14
+10. Contratações Correlatas e/ou Interdependentes
+Não houve aquisição ou substituição integral de nobreaks desde 2012. As intervenções anteriores consistiram
+principalmente em manutenção corretiva e substituição de baterias de 12 V, com referência aproximada a 40
+baterias na unidade de 10 kVA e 20 baterias na unidade de 5 kVA.
+
+Os registros fotográficos disponibilizados demonstram a existência física de unidades, módulos e bancos de
+baterias e servem como apoio documental da configuração atual. As imagens, isoladamente, não substituem laudo,
+medição ou diagnóstico técnico quanto a potência, autonomia, sobrecarga ou causa de falha.
+
+Antes da contratação, deverá ser realizada vistoria técnica para verificar circuitos dedicados, quadro de
+distribuição, disjuntores, aterramento, tomadas, cabeamento, PDUs, espaço físico, ventilação e climatização. A
+vistoria determinará se as adequações poderão ser executadas no próprio escopo ou se demandarão contratação
+correlata ou interdependente.
+
+Caso sejam identificadas inadequações elétricas ou físicas não compatíveis com o escopo de fornecimento e
+instalação dos nobreaks, deverão ser planejadas as providências próprias, com definição de responsável, prazo e
+eventual contratação correlata, de modo que os equipamentos sejam instalados apenas em condições seguras e
+compatíveis.
+
+
+
+11. Alinhamento entre a Contratação e o Planejamento
+A contratação decorre do Documento de Formalização da Demanda nº 138/2025, registrado no PCA 2026 da
+UASG 158445, e está vinculada ao Processo nº 23443.006069/2026-81. A necessidade relaciona-se à
+continuidade dos serviços institucionais sustentados pelo Data Center.
+
+O DFD registra originalmente 02 nobreaks de 10 kVA, valor preliminar de R$ 50.000,00 e data prevista de
+conclusão de 02/01/2026. Esses dados devem ser atualizados para refletir a especificação definitiva de 02
+nobreaks de no mínimo 15 kVA, o valor estimado revisado de R$ 61.400,00 e o cronograma atualizado do
+procedimento.
+
+A Portaria nº 361 - GAB/DG/CMC/IFAM, de 27/05/2026, designou a Equipe de Planejamento da Contratação e
+atribuiu a elaboração do ETP, Termo de Referência/Projeto Básico, Matriz de Riscos e demais documentos
+preparatórios.
+
+Para assegurar coerência processual, recomenda-se avaliar a retificação da Portaria nº 361/2026 quanto à potência
+originalmente indicada de 10 kVA e quanto ao enquadramento da representação técnica como TIC, adequando-a,
+se confirmado administrativamente, ao planejamento da aquisição de equipamentos de proteção elétrica de no
+mínimo 15 kVA, com serviços acessórios indispensáveis à instalação e comissionamento.
+
+Deve ser juntada aos autos a Nota Técnica nº 13/2026, com os relatórios de cotação que sustentam a estimativa
+orçamentária, para subsidiar a atualização do ETP, do DFD, do PCA 2026, da reserva/disponibilidade
+orçamentária, do Termo de Referência e da Matriz de Riscos.
+
+
+
+12. Benefícios a serem alcançados com a contratação
+A contratação deverá produzir os seguintes benefícios:
+
+      continuidade e maior disponibilidade dos sistemas institucionais, internet, armazenamento, virtualização e
+      backups;
+
+
+                                                                                                              11 de 14
+     proteção de servidores, storages, NAS, switches, controladores, fontes, discos e demais ativos críticos;
+     redução de desligamentos abruptos, corrupção de dados, falhas em sistemas de arquivos e volumes RAID;
+     preservação do patrimônio público e diminuição de manutenções corretivas emergenciais;
+     melhor distribuição das cargas e preservação da redundância dos equipamentos com fontes duplas;
+     autonomia mínima para desligamento seguro em interrupções prolongadas;
+     maior resiliência operacional para as atividades de ensino, pesquisa, extensão e gestão administrativa;
+     monitoramento local e remoto das condições elétricas, alarmes e eventos, facilitando atuação preventiva;
+     redução do risco de indisponibilidade simultânea dos serviços compartilhados com outras unidades
+     institucionais;
+     margem de segurança e crescimento de 20%, com reserva global aproximada de 7,54 kVA conforme
+     dimensionamento técnico.
+
+
+
+13. Providências a serem Adotadas
+   1. Formalizar a especificação definitiva de 02 nobreaks com potência nominal mínima de 15 kVA por unidade
+      e autonomia mínima de 1 hora na carga de projeto.
+   2. Juntar aos autos o Relatório Técnico Unificado, a memória de cálculo e a tabela de requisitos técnicos
+      mínimos, utilizando-os como base para o Termo de Referência.
+   3. Juntar aos autos a Nota Técnica nº 13/2026, o Relatório de Cotação Resumida, o Mapa Comparativo de
+      Preços, o Relatório Memorial de Cálculo, o Relatório Curva ABC e o Relatório de Cotação Detalhada e
+      Completa, adotando o valor estimado de R$ 61.400,00 como referência da contratação.
+   4. Registrar a carga de referência em VA/kVA, conforme memória de cálculo: RACK 001 com 11.664 VA,
+      RACK 002 com 7.050 VA, total de 18.714 VA e carga dimensionada de 22.456,80 VA após margem de
+      20%.
+   5. Validar, por vistoria técnica, a distribuição das cargas entre as duas unidades, preservando a redundância
+      dos equipamentos com fontes duplas.
+   6. Definir tensão de entrada, tensão de saída, fases, frequência, conexões, disjuntores, quadro de distribuição,
+      aterramento, PDUs, espaço físico, ventilação e climatização.
+   7. Dimensionar o banco de baterias para autonomia mínima de 1 hora na carga atribuída a cada nobreak,
+      exigindo memória de cálculo de autonomia e curva do fabricante.
+   8. Executar ou contratar as adequações elétricas e físicas indicadas pela vistoria antes da instalação, caso não
+      estejam abrangidas pelo escopo principal.
+   9. Atualizar o DFD nº 138/2025, o PCA 2026, a disponibilidade orçamentária e os demais registros de
+      planejamento quanto à potência, ao valor estimado de R$ 61.400,00, ao cronograma e à natureza do objeto.
+  10. Elaborar o Termo de Referência com requisitos, acessórios, entrega, instalação, ativação, comissionamento,
+      testes, garantia, assistência técnica, suporte e documentação.
+  11. Definir critérios objetivos de recebimento provisório e definitivo, incluindo conferência documental,
+      inspeção física, testes funcionais, testes com carga, testes de bypass e verificação da autonomia.
+  12. Atualizar o Mapa de Riscos, contemplando subdimensionamento, autonomia insuficiente, incompatibilidade
+      elétrica, atraso, instalação inadequada, falha nos testes, indisponibilidade do Data Center, variação de preços
+      e destinação irregular de baterias.
+  13. Juntar aos autos registros fotográficos, medições, memória de cálculo, vistoria, pesquisa de preços,
+      comprovação de vinculação ao PCA e demais manifestações técnicas.
+  14. Avaliar a necessidade de retificação dos documentos de planejamento e designação para refletir a potência e
+      a natureza definitiva do objeto.
+
+
+
+
+                                                                                                                12 de 14
+14. Possíveis Impactos Ambientais
+A contratação pode gerar impactos relacionados ao consumo de energia, fabricação e futura substituição de
+baterias, componentes eletroeletrônicos, cabos, módulos, embalagens e resíduos provenientes da instalação e
+manutenção.
+
+A substituição de equipamentos antigos e sujeitos a falhas por solução adequadamente dimensionada e eficiente
+pode reduzir perdas elétricas, manutenções emergenciais, danos a outros equipamentos e desperdício de recursos
+públicos.
+
+O Termo de Referência deverá prever medidas mitigadoras compatíveis com o objeto, especialmente:
+
+        eficiência energética compatível com a necessidade, sem superdimensionamento injustificado;
+        dimensionamento do banco de baterias conforme carga e autonomia efetivamente requeridas;
+        destinação ambientalmente adequada de baterias, placas, cabos, módulos, equipamentos e embalagens;
+        observância à logística reversa de baterias e componentes quando aplicável;
+        vedação ao descarte irregular e comprovação da destinação ambientalmente adequada quando solicitada;
+        preferência por embalagens recicláveis, retornáveis ou de menor impacto, sem restrição indevida à
+        competitividade;
+        orientações de operação e manutenção que preservem eficiência, vida útil e segurança;
+        previsão de que a contratada deverá cumprir a legislação ambiental aplicável e as orientações de
+        sustentabilidade pertinentes à aquisição de aparelhos elétricos, baterias e resíduos eletroeletrônicos.
+
+
+
+15. Declaração de Viabilidade
+Esta equipe de planejamento declara viável esta contratação.
+
+15.1. Justificativa da Viabilidade
+
+Com base no dimensionamento apresentado no Relatório Técnico Unificado, a solução composta por 02 nobreaks
+de 15 kVA apresenta viabilidade técnica para atendimento da carga atual de 18.714 VA, acrescida de margem de
+segurança e crescimento de 20%, resultando em carga dimensionada de aproximadamente 22,46 kVA, capacidade
+instalada de 30 kVA, utilização estimada de 74,86% e reserva global aproximada de 7,54 kVA.
+
+A viabilidade econômico-orçamentária passa a estar fundamentada na pesquisa de preços formalizada pela Nota
+Técnica nº 13/2026, que aprovou o valor unitário estimado de R$ 30.700,00 e o valor global estimado de R$
+61.400,00, calculados pela média aritmética das cotações válidas obtidas no PNCP. A amostra de 02 preços foi
+justificada nos autos pela elevada especificidade técnica do objeto, com base no art. 6º, § 5º, da IN SEGES/ME nº
+65/2021.
+
+A contratação é considerada técnica e economicamente viável, condicionada à confirmação de disponibilidade
+orçamentária, à atualização do DFD nº 138/2025 e do PCA 2026, à conclusão da vistoria técnica, à adequação do
+Termo de Referência e do Mapa de Riscos, e à aprovação das providências administrativas cabíveis.
+
+
+
+16. Responsáveis
+Todas as assinaturas eletrônicas seguem o horário oficial de Brasília e fundamentam-se no §3º do Art. 4º do Decreto nº 10.543, de 13 de novembro de
+2020.
+
+
+
+
+                                                                                                                                               13 de 14
+   JOSE GILENO LUCAS DE OLIVEIRA
+            Representante da Área Técnica
+
+
+
+
+ADIELSON BASILIO ALMEIDA DE OLIVEIRA
+         Representante da Área Requisitante
+
+
+
+
+          GLAUBER PIRES PENA
+            Representante da Área Técnica
+
+
+
+
+     ISRAEL DE SOUSA SARMENTO
+          Representante da Área de Compras
+
+    Assinou eletronicamente em 15/10/2026 às 11:08:24.
+
+
+
+
+   MAURO SID LIMA DO NASCIMENTO
+               Coordenador da Equipe
+
+    Assinou eletronicamente em 14/10/2026 às 16:02:37.
+
+
+
+
+                                                         14 de 14
+
