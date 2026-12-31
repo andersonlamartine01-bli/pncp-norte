@@ -1,0 +1,160 @@
+                                                                                                                                             UASG 200384
+
+
+                                            SUPERINT.REGIONAL DE P.FEDERAL NO EST.DE RR
+
+
+                                   Mapa de Gerenciamento de Riscos 28/2026
+
+1. Informações Básicas
+
+Número do Mapa de Gerenciamento de Riscos                                 Responsável pela Edição                               Data de Criação
+28/2026                                                                   MARCELO BITENCOURT LEITE                              30/12/2026 19:43
+Status do Mapa de Gerenciamento de Riscos
+Concluído (Planejamento)
+Objeto do Mapa de Riscos
+Aquisição de ferramentas de abertura para o GPI/RR
+
+
+
+2. Histórico de Revisões
+
+
+Nenhuma Revisão encontrada.
+
+
+3. Riscos Identificados
+Número    Risco                    Causa do Risco                                     Fase             Alocado para         Nível do Risco (I x P) Nº Item
+                                   Ausência de verificação do somatório das
+          Enquadramento            despesas de mesma natureza realizadas pela
+R-01      indevido na dispensa unidade gestora no exercício financeiro, ou Planejamento                Administração                Alto
+          por valor                enquadramento inadequado no art. 75, inciso II,
+                                   da Lei nº 14.133/2021.
+               Impactos
+  1            Caracterização de fracionamento de despesa, anulação da contratação e responsabilização dos agentes
+              Ações Preventivas
+  P-01        Levantar as contratações da UASG 200384 no exercício para o mesmo ramo e juntar o Responsável: MARCELO BITENCOURT LEITE
+              resultado aos autos
+  P-02        Registrar nos autos a situação do processo e a razão da contratação por dispensa              Responsável: MARCELO BITENCOURT LEITE
+              Ações de Contingência
+  C-01        Suspender a dispensa e adotar pregão, se a soma ultrapassar o limite legal                    Responsável: MARCELO BITENCOURT LEITE
+
+Número    Risco                  Causa do Risco                                      Fase           Alocado para           Nível do Risco (I x P)    Nº Item
+                                 Utilização de preços de equipamentos não
+          Estimativa de preços equivalentes, divergências na composição dos
+R-02                                                                                 Planejamento   Administração                 Médio
+          inadequada             kits ou ausência de consideração dos custos de
+                                 entrega em Boa Vista/RR.
+               Impactos
+  1            Contratação com sobrepreço ou falta de propostas dentro do valor estimado
+              Ações Preventivas
+  P-01        Conferir a comparabilidade de cada preço e justificar os valores desconsiderados           Responsável: ALEXANDRE     DE              ARAUJO
+                                                                                                                      CAVALCANTI JUNIOR
+              Ações de Contingência
+  C-01        Negociar com o primeiro colocado ou refazer a pesquisa de preços                           Responsável: ALEXANDRE     DE              ARAUJO
+                                                                                                                      CAVALCANTI JUNIOR
+
+Número    Risco                    Causa do Risco                                 Fase                       Alocado para     Nível do Risco (I x P) Nº Item
+                                   Especificações     técnicas     excessivamente
+          Dispensa deserta ou restritivas, baixa participação de fornecedores
+R-03                                                                              Seleção do Fornecedor      Administração           Médio
+          fracassada               ou apresentação de propostas incompatíveis
+                                   com as condições estabelecidas.
+               Impactos
+  1            Atraso na aquisição dos equipamentos e manutenção das limitações operacionais atualmente enfrentadas pelo GPI.
+              Ações Preventivas
+  P-01        Estabelecer especificações baseadas em requisitos mínimos de desempenho, admitindo Responsável: ALEXANDRE                   DE       ARAUJO
+              produtos equivalentes.                                                                                     CAVALCANTI JUNIOR
+  P-02        Realizar divulgação adequada da dispensa eletrônica, observando os prazos e procedimentos Responsável: WITONY ELYS HOMERO DE
+              aplicáveis.                                                                                                SOUSA
+               Ações de Contingência
+
+
+
+
+                                                                                                                                                       1 de 3
+ C-01         Avaliar a republicação do procedimento ou a adoção das medidas previstas no art. 22 da IN Responsável: WITONY           ELYS    HOMERO        DE
+              SEGES/ME nº 67/2021, observados os requisitos legais.                                                  SOUSA
+
+Número    Risco                   Causa do Risco                                   Fase                      Alocado para         Nível do Risco (I x P) Nº Item
+          Entrega              de
+                                  Fornecimento do macaco hidráulico sem
+          equipamento
+R-04                              bomba, mangueira ou acessórios necessários, ou Gestão de Contrato          Administração               Médio
+          incompleto           ou
+                                  entrega de componentes incompatíveis entre si.
+          incompatível
+               Impactos
+ 1             Impossibilidade de utilização do equipamento, necessidade de providências adicionais e prejuízo ao atendimento da demanda operacional.
+              Ações Preventivas
+ P-01         Especificar expressamente no Termo de Referência que o item 2 compreende kit completo, Responsável: ALEXANDRE                    DE       ARAUJO
+              incluindo macaco, bomba, mangueira e acessórios compatíveis.                                                 CAVALCANTI JUNIOR
+ P-02         Exigir a identificação dos componentes do conjunto na proposta e conferir sua Responsável: ALEXANDRE                             DE       ARAUJO
+              compatibilidade antes da aceitação.                                                                          CAVALCANTI JUNIOR
+              Ações de Contingência
+ C-01         Recusar o recebimento definitivo e exigir a complementação ou substituição dos Responsável: ALEXANDRE                            DE       ARAUJO
+              componentes, sem custos adicionais para a Administração.                                                     CAVALCANTI JUNIOR
+
+Número    Risco                    Causa do Risco                                Fase                     Alocado para        Nível do Risco (I x P) Nº Item
+          Atraso ou falta de Falta de estoque, dificuldade de transporte até
+R-05                                                                             Gestão de Contrato       Administração              Médio
+          entrega                  Boa Vista ou descumprimento pelo fornecedor
+               Impactos
+ 1             Atraso na disponibilização dos equipamentos ao GPI e prolongamento das limitações operacionais identificadas.
+              Ações Preventivas
+ P-01         Acompanhar o cumprimento do prazo contratual e solicitar informações sobre o andamento da Responsável: MARCELO BITENCOURT LEITE
+              entrega.
+              Ações de Contingência
+ C-01         Notificar o fornecedor e propor a apuração de sanção                                        Responsável: ALEXANDRE           DE       ARAUJO
+                                                                                                                          CAVALCANTI JUNIOR
+
+Número    Risco                    Causa do Risco                                   Fase               Alocado para            Nível do Risco (I x P)   Nº Item
+          Uso ou manutenção Ausência de orientação dos operadores,
+R-06      inadequados         dos utilização em desacordo com os manuais ou Planejamento               Administração                    Médio
+          equipamentos             falta de inspeção e manutenção preventiva.
+               Impactos
+ 1             Acidentes durante a utilização, danos aos equipamentos, redução da vida útil e comprometimento da segurança operacional.
+              Ações Preventivas
+ P-01         Disponibilizar os manuais e promover orientação dos operadores quanto à utilização segura Responsável: ALEXANDRE                DE      ARAUJO
+              dos equipamentos.                                                                                           CAVALCANTI JUNIOR
+ P-02         Estabelecer responsável pela guarda e rotina de inspeção e manutenção preventiva, conforme Responsável: ALEXANDRE               DE      ARAUJO
+              recomendações dos fabricantes.                                                                              CAVALCANTI JUNIOR
+              Ações de Contingência
+ C-01         Retirar de uso o equipamento que apresentar falha ou condições inseguras e providenciar Responsável: ALEXANDRE                  DE      ARAUJO
+              avaliação técnica, manutenção ou acionamento da garantia.                                                   CAVALCANTI JUNIOR
+
+
+4. Acompanhamento das Ações de Tratamento de Riscos
+
+
+Nenhum acompanhamento incluído.
+
+
+5. Responsáveis / Assinantes
+
+Equipe de Planejamento
+
+
+
+
+                                                         MARCELO BITENCOURT LEITE
+                                                                    Integrante Requisitante
+
+
+
+
+                                             ALEXANDRE DE ARAUJO CAVALCANTI JUNIOR
+                                                                      Integrante Técnico
+
+
+
+
+                                                                                                                                                           2 de 3
+WITONY ELYS HOMERO DE SOUSA
+      Integrante Administrativo
+
+
+
+
+                                  3 de 3
+

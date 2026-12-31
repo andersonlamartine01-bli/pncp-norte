@@ -1,0 +1,551 @@
+                                                                                                         UASG 200384
+
+
+                                   SUPERINT.REGIONAL DE P.FEDERAL NO EST.DE RR
+
+
+                                  Estudo Técnico Preliminar 36/2026
+
+1. Informações Básicas
+Número do processo: 08485.007042/2026-25
+
+
+
+
+2. Descrição da necessidade
+2.1. O presente Estudo Técnico Preliminar tem por finalidade avaliar a viabilidade técnica e econômica da aquisição
+de equipamentos hidráulicos destinados ao Grupo de Pronta Intervenção (GPI) da Superintendência Regional da
+Polícia Federal em Roraima (SR/PF/RR), visando ao aprimoramento das condições de segurança e eficiência nas
+atividades operacionais que demandem abertura forçada de acessos.
+
+2.2. A contratação pretendida compreende a aquisição de uma ferramenta hidráulica multifuncional para entrada
+forçada e de um kit hidráulico para abertura de portas, mediante procedimento de dispensa de licitação em razão do
+valor, com fundamento no art. 75, inciso II, da Lei nº 14.133/2021, observados os requisitos legais aplicáveis.
+
+2.3. O Grupo de Pronta Intervenção (GPI) constitui unidade especializada no apoio às atividades operacionais da SR
+/PF/RR, atuando, entre outras atribuições, no cumprimento de mandados judiciais e em diligências que envolvam
+situações de maior complexidade e risco.
+
+2.4. Durante essas operações, as equipes podem se deparar com obstáculos físicos que dificultam o acesso aos
+locais de interesse, tais como portas reforçadas, grades metálicas, cadeados e sistemas de fechamento com múltiplas
+travas, exigindo o emprego de equipamentos adequados para sua transposição.
+
+2.5. Atualmente, o GPI dispõe predominantemente de ferramentas manuais convencionais, como alicates de grande
+porte, marretas, pés de cabra e aríetes. Embora esses instrumentos permaneçam úteis em determinadas situações,
+sua utilização apresenta limitações diante de estruturas mais resistentes, podendo exigir esforços físicos elevados e
+sucessivas tentativas de abertura.
+
+2.6. A demora na transposição desses obstáculos pode comprometer a eficiência das diligências, prolongar a
+exposição dos policiais em áreas de risco e ampliar a possibilidade de reação dos envolvidos, fuga ou destruição de
+elementos de interesse investigativo.
+
+2.7. Nesse contexto, identifica-se a necessidade de disponibilizar equipamentos hidráulicos especializados que
+proporcionem maior capacidade de corte, separação e abertura de acessos, com acionamento controlado e
+condições adequadas de portabilidade.
+
+2.8. Considerando as características geográficas de Roraima e a possibilidade de realização de diligências em
+localidades afastadas da sede, também se mostra relevante a utilização de equipamentos que não dependam de
+alimentação elétrica disponível no local da operação.
+
+2.9. A contratação busca, portanto, suprir uma deficiência operacional identificada, proporcionando melhores
+condições de atuação ao GPI, com potencial redução do tempo de intervenção, do esforço físico empregado e da
+exposição dos policiais e de terceiros a situações de risco.
+
+
+
+3. Área requisitante
+                         Área Requisitante                                        Responsável
+
+
+
+                                                                                                                 1 de 9
+Setor de Administração e Logística - SELOG/SR/PF/RR        MARCELO BITENCOURT LEITE
+
+
+
+
+4. Descrição dos Requisitos da Contratação
+4.1. Os equipamentos deverão ser novos, de primeiro uso, adequados à utilização operacional e capazes de atender
+às funcionalidades descritas neste estudo.
+
+4.2. As especificações técnicas deverão observar critérios de desempenho, segurança, ergonomia, portabilidade e
+compatibilidade, admitindo-se equipamentos equivalentes que atendam às necessidades da Administração.
+
+4.3. Item 1: Ferramenta hidráulica multifuncional para entrada forçada
+
+4.3.1. Equipamento portátil, de acionamento hidráulico manual, com bomba integrada, destinado à execução de
+operações de corte, separação, levantamento e abertura forçada de acessos.
+
+4.3.2. Deverá apresentar, como características técnicas de referência:
+
+a) funcionamento autônomo, sem necessidade de bateria ou bomba hidráulica externa;
+
+b) capacidade para realizar operações de corte, separação, levantamento e abertura forçada;
+
+c) força de corte compatível com a utilização em elementos metálicos, tendo como referência capacidade máxima de
+139 kN;
+
+d) capacidade de separação adequada à abertura controlada de acessos, tendo como referência força mínima de 26
+kN, medida a 25 mm da extremidade;
+
+e) distância de separação de aproximadamente 125 mm ou superior;
+
+f) abertura de corte compatível com elementos metálicos utilizados em grades, cadeados e estruturas semelhantes;
+
+g) peso e dimensões que permitam transporte e operação manual por um único servidor;
+
+h) componentes de corte resistentes e substituíveis, quando aplicável;
+
+i) dispositivos de segurança e controle compatíveis com a natureza do equipamento;
+
+j) atendimento às normas técnicas pertinentes à sua categoria, mediante documentação do fabricante.
+
+4.3.3. Os parâmetros apresentados constituem referências técnicas extraídas dos equipamentos identificados no
+levantamento de mercado, devendo ser consolidados no Termo de Referência de forma a assegurar o desempenho
+necessário, sem restrição injustificada da competitividade.
+
+4.4. Item 2: Kit hidráulico para abertura de portas
+
+4.4.1. Conjunto completo destinado à abertura forçada de portas resistentes, composto por macaco hidráulico, bomba
+de acionamento e mangueira hidráulica compatível, acompanhado dos componentes e acessórios indispensáveis ao
+seu funcionamento.
+
+4.4.2. O conjunto deverá apresentar as seguintes características funcionais:
+
+a) capacidade de abertura de portas resistentes, inclusive aquelas dotadas de múltiplos sistemas de fechamento;
+
+b) acionamento hidráulico controlado;
+
+c) curso de expansão adequado à abertura de portas reforçadas, tendo como referência aproximadamente 300 mm;
+
+d) força de separação elevada e sustentada ao longo do curso operacional, compatível com a finalidade pretendida;
+
+e) configuração que permita ao operador posicionar-se lateralmente à porta, reduzindo sua exposição direta;
+
+
+
+                                                                                                                   2 de 9
+f) estrutura portátil, resistente e apropriada ao transporte em viaturas operacionais;
+
+g) bomba hidráulica com capacidade de pressão, vazão e volume de óleo compatíveis com o macaco;
+
+h) mangueira hidráulica com comprimento adequado ao emprego operacional e conexões compatíveis com o conjunto;
+
+i) fornecimento de todos os acessórios necessários à montagem, conexão e utilização segura do sistema.
+
+4.4.3. O fornecimento deverá contemplar o conjunto completo e funcional, não sendo admitida a entrega isolada do
+macaco hidráulico sem os componentes necessários ao seu acionamento.
+
+4.4.4. O valor ofertado para o item contempla o macaco hidráulico, a bomba e a mangueira compatíveis, não havendo
+necessidade de aquisição complementar desses componentes.
+
+4.5. Requisitos gerais
+
+4.5.1. Os equipamentos deverão ser fornecidos novos, sem uso anterior, acompanhados dos respectivos manuais de
+operação, manutenção e segurança em língua portuguesa.
+
+4.5.2. Deverá ser assegurada garantia mínima de 12 (doze) meses, contados do recebimento definitivo, sem prejuízo
+de eventual garantia superior oferecida pelo fabricante.
+
+4.5.3. O fornecedor deverá disponibilizar informações sobre assistência técnica e procedimentos para acionamento da
+garantia no território nacional.
+
+4.5.4. A entrega deverá ocorrer na sede da SR/PF/RR, situada na Avenida Brasil, nº 551, Boa Vista/RR, no prazo
+máximo de 60 (sessenta) dias, contado do recebimento da nota de empenho ou instrumento equivalente, observadas
+as condições estabelecidas no Termo de Referência.
+
+4.5.5. O preço deverá contemplar todos os custos necessários ao fornecimento, inclusive tributos, frete, seguros,
+embalagens e demais despesas incidentes.
+
+4.5.6. Os equipamentos deverão ser entregues acompanhados de orientações básicas sobre operação, inspeção,
+conservação e segurança, disponibilizadas presencialmente ou por meio remoto.
+
+4.5.7. O recebimento definitivo ficará condicionado à verificação da conformidade dos equipamentos com as
+especificações contratadas e, quando cabível, à demonstração de seu funcionamento.
+
+
+
+5. Levantamento de Mercado
+5.1. Alternativas de solução
+
+5.1.1. Para atendimento da necessidade identificada, foram avaliadas alternativas disponíveis no mercado,
+considerando capacidade operacional, autonomia, portabilidade, custos de aquisição e adequação às condições de
+utilização pelo GPI.
+
+5.1.2. Alternativa 1: Manutenção exclusiva dos equipamentos manuais existentes.
+
+Consiste na continuidade da utilização de alicates, marretas, pés de cabra e aríetes atualmente disponíveis.
+
+Embora não implique desembolso imediato para aquisição, essa alternativa não elimina as limitações identificadas,
+especialmente diante de portas reforçadas, grades e sistemas de fechamento mais resistentes.
+
+Dessa forma, não atende satisfatoriamente à necessidade de ampliar a capacidade operacional do GPI.
+
+5.1.3. Alternativa 2: Aquisição de ferramenta hidráulica manual autônoma e kit hidráulico para abertura de portas.
+
+Compreende a aquisição de dois equipamentos complementares:
+
+
+
+
+                                                                                                                     3 de 9
+a) ferramenta hidráulica multifuncional, com acionamento manual integrado, destinada às atividades de corte,
+separação e abertura forçada;
+
+b) kit hidráulico completo para abertura de portas, composto por macaco, bomba, mangueira e acessórios
+compatíveis.
+
+Essa configuração oferece versatilidade operacional, capacidade de atuação em diferentes tipos de obstáculos e
+independência de alimentação elétrica externa, conforme a configuração da bomba fornecida.
+
+A ferramenta multifuncional permite utilização autônoma, enquanto o kit de abertura de portas oferece capacidade
+específica para transposição de acessos resistentes.
+
+O menor valor global identificado nas propostas comerciais para essa alternativa foi de R$ 52.620,00.
+
+5.1.4. Alternativa 3: Aquisição de ferramenta hidráulica manual autônoma e macaco hidráulico alimentado por bateria.
+
+Apresenta como vantagem a dispensa de bomba hidráulica externa para acionamento do macaco.
+
+Entretanto, envolve maior peso do equipamento, dependência de baterias e carregadores, necessidade de
+gerenciamento de carga e custo de aquisição superior ao da alternativa anterior.
+
+5.1.5. Alternativa 4: Aquisição de ferramenta hidráulica combinada e macaco para abertura de portas, ambos
+alimentados por bateria.
+
+Oferece elevada capacidade operacional e maior variedade de funcionalidades.
+
+Contudo, apresenta custo significativamente superior, maior peso dos equipamentos e dependência de sistemas de
+alimentação e recarga, características que não se mostram indispensáveis para o atendimento da demanda
+inicialmente identificada.
+
+5.2. Análise comparativa
+
+5.2.1. A análise das alternativas demonstra que a aquisição de ferramenta hidráulica manual autônoma e kit hidráulico
+completo para abertura de portas apresenta relação favorável entre funcionalidade, autonomia, portabilidade e custo.
+
+5.2.2. A solução permite ampliar a capacidade operacional do GPI sem exigir a substituição dos equipamentos
+manuais existentes, que permanecerão disponíveis para utilização complementar.
+
+5.2.3. Também evita a aquisição de sistemas de maior complexidade e custo, cujas funcionalidades adicionais não se
+mostram essenciais para a necessidade atualmente identificada.
+
+5.3. Formas de contratação avaliadas
+
+5.3.1. Além das alternativas técnicas, foram consideradas as possibilidades de contratação por pregão eletrônico,
+adesão a ata de registro de preços e dispensa de licitação em razão do valor.
+
+5.3.2. A adesão a ata de registro de preços depende da existência de ata vigente e compatível com o objeto, bem
+como do atendimento aos requisitos legais e regulamentares aplicáveis. Na pesquisa preliminar realizada, não foram
+identificadas atas disponíveis que atendessem à necessidade.
+
+5.3.3. O pregão eletrônico constitui modalidade adequada à aquisição de bens comuns, mediante procedimento
+competitivo, sendo alternativa juridicamente possível para a presente demanda.
+
+5.3.4. Entretanto, considerando o valor estimado, a quantidade reduzida de equipamentos, a entrega única e a
+ausência de prestação continuada, a dispensa de licitação em razão do valor apresenta-se como alternativa
+proporcional às características da contratação, desde que atendidos os requisitos legais.
+
+5.3.5. O art. 75, inciso II, da Lei nº 14.133/2021 admite a contratação direta para compras e outros serviços dentro do
+limite legal vigente.
+
+
+
+
+                                                                                                                   4 de 9
+5.3.6. O valor preliminar de R$ 52.620,00 encontra-se abaixo do limite de R$ 65.492,11, estabelecido para o exercício
+de 2026 pelo Decreto nº 12.807/2025.
+
+5.3.7. O enquadramento deverá observar o disposto no art. 75, § 1º, da Lei nº 14.133/2021, especialmente quanto ao
+somatório das despesas realizadas pela unidade gestora no exercício financeiro e àquelas relativas a objetos de
+mesma natureza.
+
+5.3.8. A contratação direta deverá ser instruída conforme o art. 72 da Lei nº 14.133/2021 e processada com
+observância das regras de publicidade, seleção da proposta mais vantajosa e demais exigências aplicáveis.
+
+5.4. Solução escolhida
+
+5.4.1. Diante das alternativas analisadas, considera-se mais adequada a aquisição de 01 (uma) ferramenta hidráulica
+multifuncional para entrada forçada e 01 (um) kit hidráulico completo para abertura de portas.
+
+5.4.2. A solução apresenta capacidade técnica compatível com a necessidade identificada, custo inferior ao das
+alternativas de maior complexidade e condições adequadas de utilização pelo GPI.
+
+5.4.3. Propõe-se a realização da contratação mediante dispensa de licitação em razão do valor, com fundamento no
+art. 75, inciso II, da Lei nº 14.133/2021, condicionada à confirmação do enquadramento legal e ao atendimento dos
+demais requisitos pertinentes.
+
+
+
+6. Descrição da solução como um todo
+6.1. A solução consiste na aquisição de dois equipamentos hidráulicos especializados e complementares, destinados
+ao emprego nas atividades operacionais do Grupo de Pronta Intervenção da SR/PF/RR.
+
+6.2. O primeiro equipamento será uma ferramenta hidráulica multifuncional portátil, com acionamento manual
+integrado, destinada à realização de operações de corte, separação, levantamento e abertura forçada de acessos,
+sem necessidade de alimentação elétrica ou bomba externa.
+
+6.3. O segundo equipamento será um kit hidráulico completo para abertura de portas, composto por macaco
+hidráulico, bomba de acionamento, mangueira compatível e acessórios necessários ao funcionamento do conjunto.
+
+6.4. A aquisição do kit completo assegura a compatibilidade entre os componentes e permite sua utilização após o
+recebimento e a realização das verificações e orientações necessárias, sem depender de contratação complementar.
+
+6.5. Os equipamentos serão utilizados conforme as características de cada situação operacional, podendo atuar de
+maneira complementar aos instrumentos manuais já disponíveis.
+
+6.6. A solução compreende o fornecimento dos equipamentos, seus componentes indispensáveis, manuais, garantia,
+orientações básicas de utilização e demais condições necessárias à entrega de bens aptos ao emprego operacional.
+
+6.7. A manutenção preventiva deverá observar as recomendações dos fabricantes, cabendo à unidade responsável
+estabelecer procedimentos periódicos de inspeção, conservação e armazenamento.
+
+6.8. Eventuais defeitos identificados durante o período de garantia deverão ser tratados conforme as condições
+contratuais e as obrigações assumidas pelo fornecedor.
+
+
+
+7. Estimativa das Quantidades a serem Contratadas
+7.1. A definição das quantidades considerou a demanda apresentada pelo Grupo de Pronta Intervenção, a natureza
+reutilizável dos equipamentos e sua utilização coletiva durante as operações.
+
+7.2. Diferentemente de materiais de consumo individual, os equipamentos pretendidos serão empregados conforme a
+necessidade de cada diligência, não havendo justificativa para aquisição de uma unidade por policial.
+
+
+
+                                                                                                                 5 de 9
+7.3. Estima-se necessária a aquisição das seguintes quantidades:
+
+Item 1: 01 (uma) ferramenta hidráulica multifuncional para entrada forçada.
+
+Item 2: 01 (um) kit hidráulico completo para abertura de portas, incluindo macaco hidráulico, bomba, mangueira e
+acessórios necessários.
+
+7.4. A memória de cálculo considera o atendimento inicial de uma equipe operacional, mediante disponibilização de
+uma unidade de cada equipamento especializado.
+
+7.5. A quantidade proposta representa o mínimo necessário para suprir a deficiência identificada, evitando aquisições
+superiores à demanda atual e reduzindo o risco de ociosidade dos bens.
+
+7.6. Não há histórico de consumo ou substituição desses equipamentos que permita a utilização de séries anteriores
+como parâmetro, uma vez que se trata de aquisição destinada à ampliação da capacidade operacional atualmente
+disponível.
+
+
+
+8. Estimativa do Valor da Contratação
+Valor (R$): 52.620,00
+
+8.1. A estimativa preliminar de preços foi elaborada a partir de propostas comerciais obtidas junto a fornecedores do
+ramo, complementadas por pesquisa de contratação pública de objeto semelhante, observadas as disposições da
+Instrução Normativa SEGES/ME nº 65/2021.
+
+8.2. Foram identificados os seguintes valores nas propostas comerciais:
+
+                          Fornecedor          Item 1           Item 2             Total
+                         Resgatécnica      R$ 14.040,00    R$ 38.580,00       R$ 52.620,00
+                        Nordine Soluções   R$ 15.300,00    R$ 46.600,00       R$ 61.900,00
+                            Multitec       R$ 16.100,00    R$ 40.500,00       R$ 56.600,00
+
+8.3. Adicionalmente, foi identificada contratação pública referente à ferramenta hidráulica para entrada forçada, no
+valor unitário de R$ 19.300,00, utilizada como parâmetro complementar de avaliação.
+
+8.4. O menor valor global identificado nas propostas foi de R$ 52.620,00 (cinquenta e dois mil seiscentos e vinte
+reais), correspondente ao fornecimento dos dois itens pela empresa Resgatécnica.
+
+8.5. Para o item 2, considera-se a confirmação obtida junto à empresa de que o valor ofertado contempla o kit
+hidráulico completo, composto por macaco, bomba, mangueira e componentes necessários ao funcionamento.
+
+8.6. O valor de R$ 52.620,00 constitui referência preliminar de menor preço identificado, devendo a estimativa
+definitiva observar a metodologia de cálculo justificada no relatório de pesquisa de preços, com análise da
+comparabilidade das propostas, condições de fornecimento e eventuais diferenças entre os conjuntos ofertados.
+
+8.7. A pesquisa de preços deverá integrar a instrução processual, acompanhada dos documentos comprobatórios e
+da memória de cálculo utilizada para definição do valor estimado.
+
+8.8. O valor definitivo da contratação deverá ser atualizado no sistema após a consolidação da pesquisa, preservando-
+se a correspondência entre o ETP, o Termo de Referência e os demais documentos da contratação.
+
+
+
+9. Justificativa para o Parcelamento ou não da Solução
+9.1. A contratação será estruturada em dois itens, com possibilidade de seleção e adjudicação individualizada,
+considerando que os equipamentos possuem funcionalidades distintas e podem ser fornecidos por empresas
+diferentes.
+
+
+                                                                                                                 6 de 9
+9.2. O item 1 corresponde à ferramenta hidráulica multifuncional autônoma, enquanto o item 2 compreende o kit
+hidráulico completo para abertura de portas.
+
+9.3. O kit do item 2 deverá ser fornecido como conjunto único e funcional, preservando a compatibilidade entre
+macaco, bomba, mangueira e demais componentes, de modo a evitar riscos técnicos decorrentes do fornecimento
+isolado de peças por empresas distintas.
+
+9.4. O parcelamento em dois itens favorece a competitividade e permite a participação de fornecedores
+especializados, sem comprometer a funcionalidade da solução.
+
+9.5. A divisão não caracteriza fracionamento indevido da despesa, uma vez que os itens integram o mesmo
+planejamento e seus valores deverão ser considerados conjuntamente para fins de enquadramento da contratação
+direta, sem prejuízo da verificação das demais despesas de mesma natureza prevista na legislação.
+
+9.6. A estruturação proposta observa o princípio do parcelamento previsto no art. 40, inciso V, alínea "b", da Lei nº
+14.133/2021, quando tecnicamente viável e economicamente vantajoso.
+
+
+
+10. Contratações Correlatas e/ou Interdependentes
+10.1. Não foram identificadas contratações correlatas ou interdependentes indispensáveis à implementação da
+solução proposta.
+
+
+
+11. Alinhamento entre a Contratação e o Planejamento
+11.1. A contratação está alinhada às necessidades institucionais da Polícia Federal, especialmente quanto ao
+aperfeiçoamento das condições materiais necessárias ao desempenho de suas atribuições e à utilização eficiente dos
+recursos públicos.
+
+11.2. A disponibilização de equipamentos especializados ao Grupo de Pronta Intervenção contribui para o
+fortalecimento da capacidade operacional da SR/PF/RR e para a melhoria das condições de segurança nas
+atividades desenvolvidas.
+
+11.3. A demanda consta do Plano de Contratações Anual de 2026, conforme as seguintes informações:
+
+      ID do PCA no PNCP: 00394494000136-0-000012/2026.
+      Data de publicação: 25/03/2025.
+      ID do item no PCA: 660.
+      Classe/Grupo: 4240 - Equipamento para Segurança e Salvamento.
+      Identificador da futura contratação: 200384-54/2026.
+
+
+
+12. Benefícios a serem alcançados com a contratação
+12.1. A contratação pretende proporcionar os seguintes benefícios:
+
+12.1.1. Ampliação da capacidade operacional do GPI para abertura de portas, grades, cadeados e outros obstáculos
+físicos.
+
+12.1.2. Potencial redução do tempo necessário à transposição de acessos resistentes durante diligências.
+
+12.1.3. Melhoria das condições de segurança dos policiais, mediante utilização de equipamentos que permitam maior
+controle das operações de abertura.
+
+12.1.4. Redução do esforço físico exigido dos operadores em comparação com determinadas técnicas
+exclusivamente manuais.
+
+
+
+                                                                                                                 7 de 9
+12.1.5. Maior autonomia operacional em localidades afastadas da sede, inclusive na ausência de alimentação elétrica
+disponível no ambiente de utilização.
+
+12.1.6. Disponibilização de equipamentos com funcionalidades complementares, permitindo a escolha da ferramenta
+mais adequada às características de cada situação.
+
+12.1.7. Melhor aproveitamento dos instrumentos manuais existentes, que permanecerão disponíveis como meios
+auxiliares.
+
+12.2. Os benefícios esperados possuem natureza predominantemente operacional e qualitativa, não sendo possível
+estabelecer previamente indicadores quantitativos confiáveis de redução de tempo ou esforço, diante da inexistência
+de histórico de utilização de equipamentos equivalentes pela unidade.
+
+
+
+13. Providências a serem Adotadas
+13.1. Previamente ao emprego dos equipamentos, deverão ser adotadas as seguintes providências:
+
+13.1.1. Designação de servidor responsável pelo acompanhamento do fornecimento e pela verificação da
+conformidade dos bens recebidos.
+
+13.1.2. Conferência dos equipamentos, componentes e acessórios, especialmente quanto à entrega completa do kit
+hidráulico de abertura de portas.
+
+13.1.3. Verificação de funcionamento e compatibilidade dos componentes, conforme orientações dos fabricantes.
+
+13.1.4. Disponibilização dos manuais de operação, manutenção e segurança aos servidores responsáveis pela
+utilização.
+
+13.1.5. Orientação e capacitação dos operadores do GPI quanto ao emprego seguro dos equipamentos.
+
+13.1.6. Definição de local adequado para guarda, conservação e transporte dos bens.
+
+13.1.7. Estabelecimento de rotina de inspeção e manutenção preventiva, observadas as recomendações dos
+fabricantes.
+
+13.1.8. Realização dos procedimentos de incorporação patrimonial e registro dos equipamentos nos sistemas de
+controle de bens da unidade.
+
+13.2. As providências poderão ser executadas pelas unidades competentes da SR/PF/RR, não sendo identificada,
+neste momento, necessidade de adequações estruturais específicas para recebimento dos equipamentos.
+
+
+
+14. Possíveis Impactos Ambientais
+14.1. Considerando a natureza e a quantidade dos equipamentos pretendidos, os impactos ambientais associados à
+contratação são considerados reduzidos.
+
+14.2. Os principais aspectos ambientais estão relacionados à utilização e eventual substituição de fluidos hidráulicos,
+à conservação dos componentes e ao descarte dos equipamentos ao término de sua vida útil.
+
+14.3. Para mitigação desses impactos, deverão ser observadas as seguintes medidas:
+
+14.3.1. Realização de inspeções e manutenção preventiva, visando evitar vazamentos e prolongar a vida útil dos
+equipamentos.
+
+14.3.2. Acondicionamento e destinação ambientalmente adequada de óleos hidráulicos, fluidos e demais resíduos
+gerados durante a manutenção.
+
+14.3.3. Priorização, quando possível, de embalagens recicláveis ou reutilizáveis.
+
+
+                                                                                                                   8 de 9
+14.3.4. Observância das recomendações dos fabricantes quanto ao armazenamento, conservação e descarte dos
+componentes.
+
+14.3.5. Destinação ambientalmente adequada dos materiais ao final de sua vida útil, conforme as normas aplicáveis.
+
+14.4. Não se identificam impactos ambientais significativos que inviabilizem a contratação pretendida.
+
+
+
+15. Declaração de Viabilidade
+Esta equipe de planejamento declara viável esta contratação.
+
+15.1. Justificativa da Viabilidade
+
+15.2. A equipe de planejamento considera tecnicamente viável a aquisição de uma ferramenta hidráulica
+multifuncional para entrada forçada e de um kit hidráulico completo para abertura de portas, destinados ao Grupo de
+Pronta Intervenção da SR/PF/RR.
+
+
+
+16. Responsáveis
+Todas as assinaturas eletrônicas seguem o horário oficial de Brasília e fundamentam-se no §3º do Art. 4º do Decreto nº 10.543, de 13 de novembro de
+2020.
+
+
+
+
+                                                     MARCELO BITENCOURT LEITE
+                                                                Integrante Requisitante
+
+                                                    Assinou eletronicamente em 31/12/2026 às 08:13:05.
+
+
+
+
+                                         ALEXANDRE DE ARAUJO CAVALCANTI JUNIOR
+                                                                  Integrante Técnico
+
+
+
+
+                                                  WITONY ELYS HOMERO DE SOUSA
+                                                               Integrante Administrativo
+
+
+
+
+                                                                                                                                                  9 de 9
+
